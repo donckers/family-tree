@@ -1,0 +1,1257 @@
+{
+  "schema_version": "1.0",
+  "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
+  "roots": [
+    {
+      "id": "root-family",
+      "label": "Donckers & Stover",
+      "generation": 0
+    },
+    {
+      "id": "root-donckers",
+      "label": "Donckers Line",
+      "generation": 1,
+      "branch": "donckers"
+    },
+    {
+      "id": "root-stover",
+      "label": "Stover Line",
+      "generation": 1,
+      "branch": "stover"
+    }
+  ],
+  "parent_child": [
+    {
+      "id": "pc-family-donckers",
+      "parent": "root-family",
+      "child": "root-donckers",
+      "relation": "branch"
+    },
+    {
+      "id": "pc-root-donckers-donckers-4",
+      "parent": "root-donckers",
+      "child": "donckers-4",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-root-donckers-donckers-5",
+      "parent": "root-donckers",
+      "child": "donckers-5",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-root-donckers-donckers-6",
+      "parent": "root-donckers",
+      "child": "donckers-6",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-root-donckers-donckers-7",
+      "parent": "root-donckers",
+      "child": "donckers-7",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-family-stover",
+      "parent": "root-family",
+      "child": "root-stover",
+      "relation": "branch"
+    },
+    {
+      "id": "pc-root-stover-stover-4",
+      "parent": "root-stover",
+      "child": "stover-4",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-root-stover-stover-5",
+      "parent": "root-stover",
+      "child": "stover-5",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-root-stover-stover-6",
+      "parent": "root-stover",
+      "child": "stover-6",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-root-stover-stover-7",
+      "parent": "root-stover",
+      "child": "stover-7",
+      "relation": "anchor-descendant"
+    },
+    {
+      "id": "pc-donckers-8-donckers-4",
+      "parent": "donckers-8",
+      "child": "donckers-4",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-9-donckers-4",
+      "parent": "donckers-9",
+      "child": "donckers-4",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-10-donckers-5",
+      "parent": "donckers-10",
+      "child": "donckers-5",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-11-donckers-5",
+      "parent": "donckers-11",
+      "child": "donckers-5",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-12-donckers-6",
+      "parent": "donckers-12",
+      "child": "donckers-6",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-13-donckers-6",
+      "parent": "donckers-13",
+      "child": "donckers-6",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-14-donckers-7",
+      "parent": "donckers-14",
+      "child": "donckers-7",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-15-donckers-7",
+      "parent": "donckers-15",
+      "child": "donckers-7",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-16-donckers-8",
+      "parent": "donckers-16",
+      "child": "donckers-8",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-17-donckers-8",
+      "parent": "donckers-17",
+      "child": "donckers-8",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-18-donckers-9",
+      "parent": "donckers-18",
+      "child": "donckers-9",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-19-donckers-9",
+      "parent": "donckers-19",
+      "child": "donckers-9",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-20-donckers-10",
+      "parent": "donckers-20",
+      "child": "donckers-10",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-21-donckers-10",
+      "parent": "donckers-21",
+      "child": "donckers-10",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-22-donckers-11",
+      "parent": "donckers-22",
+      "child": "donckers-11",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-23-donckers-11",
+      "parent": "donckers-23",
+      "child": "donckers-11",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-24-donckers-12",
+      "parent": "donckers-24",
+      "child": "donckers-12",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-25-donckers-12",
+      "parent": "donckers-25",
+      "child": "donckers-12",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-26-donckers-13",
+      "parent": "donckers-26",
+      "child": "donckers-13",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-27-donckers-13",
+      "parent": "donckers-27",
+      "child": "donckers-13",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-28-donckers-14",
+      "parent": "donckers-28",
+      "child": "donckers-14",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-29-donckers-14",
+      "parent": "donckers-29",
+      "child": "donckers-14",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-30-donckers-15",
+      "parent": "donckers-30",
+      "child": "donckers-15",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-31-donckers-15",
+      "parent": "donckers-31",
+      "child": "donckers-15",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-32-donckers-16",
+      "parent": "donckers-32",
+      "child": "donckers-16",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-33-donckers-16",
+      "parent": "donckers-33",
+      "child": "donckers-16",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-34-donckers-17",
+      "parent": "donckers-34",
+      "child": "donckers-17",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-35-donckers-17",
+      "parent": "donckers-35",
+      "child": "donckers-17",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-36-donckers-18",
+      "parent": "donckers-36",
+      "child": "donckers-18",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-37-donckers-18",
+      "parent": "donckers-37",
+      "child": "donckers-18",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-38-donckers-19",
+      "parent": "donckers-38",
+      "child": "donckers-19",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-39-donckers-19",
+      "parent": "donckers-39",
+      "child": "donckers-19",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-40-donckers-20",
+      "parent": "donckers-40",
+      "child": "donckers-20",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-41-donckers-20",
+      "parent": "donckers-41",
+      "child": "donckers-20",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-42-donckers-21",
+      "parent": "donckers-42",
+      "child": "donckers-21",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-48-donckers-24",
+      "parent": "donckers-48",
+      "child": "donckers-24",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-49-donckers-24",
+      "parent": "donckers-49",
+      "child": "donckers-24",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-50-donckers-25",
+      "parent": "donckers-50",
+      "child": "donckers-25",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-51-donckers-25",
+      "parent": "donckers-51",
+      "child": "donckers-25",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-52-donckers-26",
+      "parent": "donckers-52",
+      "child": "donckers-26",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-53-donckers-26",
+      "parent": "donckers-53",
+      "child": "donckers-26",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-56-donckers-28",
+      "parent": "donckers-56",
+      "child": "donckers-28",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-57-donckers-28",
+      "parent": "donckers-57",
+      "child": "donckers-28",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-61-donckers-30",
+      "parent": "donckers-61",
+      "child": "donckers-30",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-62-donckers-31",
+      "parent": "donckers-62",
+      "child": "donckers-31",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-63-donckers-31",
+      "parent": "donckers-63",
+      "child": "donckers-31",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-8-stover-4",
+      "parent": "stover-8",
+      "child": "stover-4",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-9-stover-4",
+      "parent": "stover-9",
+      "child": "stover-4",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-10-stover-5",
+      "parent": "stover-10",
+      "child": "stover-5",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-11-stover-5",
+      "parent": "stover-11",
+      "child": "stover-5",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-12-stover-6",
+      "parent": "stover-12",
+      "child": "stover-6",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-13-stover-6",
+      "parent": "stover-13",
+      "child": "stover-6",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-14-stover-7",
+      "parent": "stover-14",
+      "child": "stover-7",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-15-stover-7",
+      "parent": "stover-15",
+      "child": "stover-7",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-16-stover-8",
+      "parent": "stover-16",
+      "child": "stover-8",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-17-stover-8",
+      "parent": "stover-17",
+      "child": "stover-8",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-18-stover-9",
+      "parent": "stover-18",
+      "child": "stover-9",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-19-stover-9",
+      "parent": "stover-19",
+      "child": "stover-9",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-20-stover-10",
+      "parent": "stover-20",
+      "child": "stover-10",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-21-stover-10",
+      "parent": "stover-21",
+      "child": "stover-10",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-22-stover-11",
+      "parent": "stover-22",
+      "child": "stover-11",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-24-stover-12",
+      "parent": "stover-24",
+      "child": "stover-12",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-25-stover-12",
+      "parent": "stover-25",
+      "child": "stover-12",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-26-stover-13",
+      "parent": "stover-26",
+      "child": "stover-13",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-27-stover-13",
+      "parent": "stover-27",
+      "child": "stover-13",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-28-stover-14",
+      "parent": "stover-28",
+      "child": "stover-14",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-29-stover-14",
+      "parent": "stover-29",
+      "child": "stover-14",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-30-stover-15",
+      "parent": "stover-30",
+      "child": "stover-15",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-31-stover-15",
+      "parent": "stover-31",
+      "child": "stover-15",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-36-stover-18",
+      "parent": "stover-36",
+      "child": "stover-18",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-48-stover-24",
+      "parent": "stover-48",
+      "child": "stover-24",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-49-stover-24",
+      "parent": "stover-49",
+      "child": "stover-24",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-52-stover-26",
+      "parent": "stover-52",
+      "child": "stover-26",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-53-stover-26",
+      "parent": "stover-53",
+      "child": "stover-26",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-60-stover-30",
+      "parent": "stover-60",
+      "child": "stover-30",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-61-stover-30",
+      "parent": "stover-61",
+      "child": "stover-30",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-56-stover-28",
+      "parent": "stover-56",
+      "child": "stover-28",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-57-stover-28",
+      "parent": "stover-57",
+      "child": "stover-28",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-62-stover-31",
+      "parent": "stover-62",
+      "child": "stover-31",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-63-stover-31",
+      "parent": "stover-63",
+      "child": "stover-31",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-114-stover-57",
+      "parent": "stover-114",
+      "child": "stover-57",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-64-donckers-32",
+      "parent": "donckers-64",
+      "child": "donckers-32",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-65-donckers-32",
+      "parent": "donckers-65",
+      "child": "donckers-32",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-66-donckers-33",
+      "parent": "donckers-66",
+      "child": "donckers-33",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-68-donckers-34",
+      "parent": "donckers-68",
+      "child": "donckers-34",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-70-donckers-35",
+      "parent": "donckers-70",
+      "child": "donckers-35",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-40-stover-20",
+      "parent": "stover-40",
+      "child": "stover-20",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-41-stover-20",
+      "parent": "stover-41",
+      "child": "stover-20",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-42-stover-21",
+      "parent": "stover-42",
+      "child": "stover-21",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-43-stover-21",
+      "parent": "stover-43",
+      "child": "stover-21",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-86-stover-43",
+      "parent": "stover-86",
+      "child": "stover-43",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-87-stover-43",
+      "parent": "stover-87",
+      "child": "stover-43",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-72-donckers-36",
+      "parent": "donckers-72",
+      "child": "donckers-36",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-76-donckers-38",
+      "parent": "donckers-76",
+      "child": "donckers-38",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-128-donckers-64",
+      "parent": "donckers-128",
+      "child": "donckers-64",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-129-donckers-64",
+      "parent": "donckers-129",
+      "child": "donckers-64",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-256-donckers-128",
+      "parent": "donckers-256",
+      "child": "donckers-128",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-132-donckers-66",
+      "parent": "donckers-132",
+      "child": "donckers-66",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-264-donckers-132",
+      "parent": "donckers-264",
+      "child": "donckers-132",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-528-donckers-264",
+      "parent": "donckers-528",
+      "child": "donckers-264",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-144-donckers-72",
+      "parent": "donckers-144",
+      "child": "donckers-72",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-152-donckers-76",
+      "parent": "donckers-152",
+      "child": "donckers-76",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-172-stover-86",
+      "parent": "stover-172",
+      "child": "stover-86",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-174-stover-87",
+      "parent": "stover-174",
+      "child": "stover-87",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-175-stover-87",
+      "parent": "stover-175",
+      "child": "stover-87",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-512-donckers-256",
+      "parent": "donckers-512",
+      "child": "donckers-256",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-1056-donckers-528",
+      "parent": "donckers-1056",
+      "child": "donckers-528",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-2112-donckers-1056",
+      "parent": "donckers-2112",
+      "child": "donckers-1056",
+      "relation": "father"
+    }
+  ],
+  "spouses": [
+    {
+      "id": "sp-donckers-4-donckers-5",
+      "a": "donckers-4",
+      "b": "donckers-5",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-6-donckers-7",
+      "a": "donckers-6",
+      "b": "donckers-7",
+      "marriage": {
+        "year": 1919,
+        "month": 8,
+        "day": 31,
+        "iso": "1919-08-31",
+        "display": "31 Aug 1919",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-8-donckers-9",
+      "a": "donckers-8",
+      "b": "donckers-9",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-10-donckers-11",
+      "a": "donckers-10",
+      "b": "donckers-11",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-12-donckers-13",
+      "a": "donckers-12",
+      "b": "donckers-13",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-14-donckers-15",
+      "a": "donckers-14",
+      "b": "donckers-15",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-16-donckers-17",
+      "a": "donckers-16",
+      "b": "donckers-17",
+      "marriage": {
+        "year": 1886,
+        "month": 5,
+        "day": 12,
+        "iso": "1886-05-12",
+        "display": "12 May 1886",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-18-donckers-19",
+      "a": "donckers-18",
+      "b": "donckers-19",
+      "marriage": {
+        "year": 1881,
+        "month": 2,
+        "day": 16,
+        "iso": "1881-02-16",
+        "display": "16 Feb 1881",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-20-donckers-21",
+      "a": "donckers-20",
+      "b": "donckers-21",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-22-donckers-23",
+      "a": "donckers-22",
+      "b": "donckers-23",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-24-donckers-25",
+      "a": "donckers-24",
+      "b": "donckers-25",
+      "marriage": {
+        "year": 1884,
+        "month": 10,
+        "day": 15,
+        "iso": "1884-10-15",
+        "display": "15 Oct 1884",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-26-donckers-27",
+      "a": "donckers-26",
+      "b": "donckers-27",
+      "marriage": {
+        "year": 1881,
+        "month": null,
+        "day": null,
+        "iso": "1881",
+        "display": "1881",
+        "precision": "year"
+      }
+    },
+    {
+      "id": "sp-donckers-28-donckers-29",
+      "a": "donckers-28",
+      "b": "donckers-29",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-30-donckers-31",
+      "a": "donckers-30",
+      "b": "donckers-31",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-4-stover-5",
+      "a": "stover-4",
+      "b": "stover-5",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-6-stover-7",
+      "a": "stover-6",
+      "b": "stover-7",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-8-stover-9",
+      "a": "stover-8",
+      "b": "stover-9",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-10-stover-11",
+      "a": "stover-10",
+      "b": "stover-11",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-12-stover-13",
+      "a": "stover-12",
+      "b": "stover-13",
+      "marriage": {
+        "year": 1907,
+        "month": 11,
+        "day": 21,
+        "iso": "1907-11-21",
+        "display": "21 Nov 1907",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-14-stover-15",
+      "a": "stover-14",
+      "b": "stover-15",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-16-stover-17",
+      "a": "stover-16",
+      "b": "stover-17",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-18-stover-19",
+      "a": "stover-18",
+      "b": "stover-19",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-24-stover-25",
+      "a": "stover-24",
+      "b": "stover-25",
+      "marriage": {
+        "year": 1870,
+        "month": null,
+        "day": null,
+        "iso": "1870",
+        "display": "1870",
+        "precision": "year"
+      }
+    },
+    {
+      "id": "sp-stover-26-stover-27",
+      "a": "stover-26",
+      "b": "stover-27",
+      "marriage": {
+        "year": 1885,
+        "month": 3,
+        "day": 17,
+        "iso": "1885-03-17",
+        "display": "17 Mar 1885",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-52-stover-53",
+      "a": "stover-52",
+      "b": "stover-53",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-30-stover-31",
+      "a": "stover-30",
+      "b": "stover-31",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-28-stover-29",
+      "a": "stover-28",
+      "b": "stover-29",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-56-stover-57",
+      "a": "stover-56",
+      "b": "stover-57",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-60-stover-61",
+      "a": "stover-60",
+      "b": "stover-61",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-62-stover-63",
+      "a": "stover-62",
+      "b": "stover-63",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-32-donckers-33",
+      "a": "donckers-32",
+      "b": "donckers-33",
+      "marriage": {
+        "year": 1856,
+        "month": 6,
+        "day": 4,
+        "iso": "1856-06-04",
+        "display": "4 Jun 1856",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-34-donckers-35",
+      "a": "donckers-34",
+      "b": "donckers-35",
+      "marriage": {
+        "year": 1860,
+        "month": 1,
+        "day": 30,
+        "iso": "1860-01-30",
+        "display": "30 Jan 1860",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-52-donckers-53",
+      "a": "donckers-52",
+      "b": "donckers-53",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-40-donckers-41",
+      "a": "donckers-40",
+      "b": "donckers-41",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-48-donckers-49",
+      "a": "donckers-48",
+      "b": "donckers-49",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-50-donckers-51",
+      "a": "donckers-50",
+      "b": "donckers-51",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-56-donckers-57",
+      "a": "donckers-56",
+      "b": "donckers-57",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-62-donckers-63",
+      "a": "donckers-62",
+      "b": "donckers-63",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-20-stover-21",
+      "a": "stover-20",
+      "b": "stover-21",
+      "marriage": {
+        "year": 1877,
+        "month": 5,
+        "day": 13,
+        "iso": "1877-05-13",
+        "display": "13 May 1877",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-40-stover-41",
+      "a": "stover-40",
+      "b": "stover-41",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-42-stover-43",
+      "a": "stover-42",
+      "b": "stover-43",
+      "marriage": {
+        "year": 1838,
+        "month": 8,
+        "day": 24,
+        "iso": "1838-08-24",
+        "display": "24 Aug 1838",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-48-stover-49",
+      "a": "stover-48",
+      "b": "stover-49",
+      "marriage": {
+        "year": 1821,
+        "month": null,
+        "day": null,
+        "iso": "1821",
+        "display": "1821",
+        "precision": "year"
+      }
+    },
+    {
+      "id": "sp-donckers-36-donckers-37",
+      "a": "donckers-36",
+      "b": "donckers-37",
+      "marriage": {
+        "year": 1847,
+        "month": 11,
+        "day": 17,
+        "iso": "1847-11-17",
+        "display": "17 Nov 1847",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-38-donckers-39",
+      "a": "donckers-38",
+      "b": "donckers-39",
+      "marriage": {
+        "year": 1859,
+        "month": 2,
+        "day": 21,
+        "iso": "1859-02-21",
+        "display": "21 Feb 1859",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-64-donckers-65",
+      "a": "donckers-64",
+      "b": "donckers-65",
+      "marriage": {
+        "year": 1825,
+        "month": 4,
+        "day": 27,
+        "iso": "1825-04-27",
+        "display": "27 Apr 1825",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-128-donckers-129",
+      "a": "donckers-128",
+      "b": "donckers-129",
+      "marriage": {
+        "year": 1786,
+        "month": 2,
+        "day": 21,
+        "iso": "1786-02-21",
+        "display": "21 Feb 1786",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-86-stover-87",
+      "a": "stover-86",
+      "b": "stover-87",
+      "marriage": {
+        "year": 1813,
+        "month": 4,
+        "day": 24,
+        "iso": "1813-04-24",
+        "display": "24 Apr 1813",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-174-stover-175",
+      "a": "stover-174",
+      "b": "stover-175",
+      "marriage": null
+    }
+  ],
+  "heritage_lineages": [
+    {
+      "id": "flanders",
+      "name": "Belgian Flanders 1587–1907",
+      "years": [
+        1587,
+        1907
+      ],
+      "branch": "donckers",
+      "summary": "Lokeren, Mechelen, Beveren-Waas, Kieldrecht and Kallo — from Jan de Roover (1587) through the Donckers, Impens, Cavens, De Roover and Van Broeck households.",
+      "path": [
+        "Lokeren",
+        "Mechelen",
+        "Beveren-Waas",
+        "Kieldrecht",
+        "Kallo",
+        "Superior, WI",
+        "Chicago"
+      ],
+      "people_heritage": "flanders"
+    },
+    {
+      "id": "appalachia",
+      "name": "Appalachian & Revolutionary War 1757–1956",
+      "years": [
+        1757,
+        1956
+      ],
+      "branch": "stover",
+      "summary": "DAR Patriot John Stiles Sr. (#A204398), the 1837 Macon County McConnell deed, Cowee and Fannin County, and the Stover–Holden mountain families of north Georgia.",
+      "path": [
+        "Virginia",
+        "Savannah, GA",
+        "Haywood Co., NC",
+        "Macon Co., NC",
+        "Fannin Co., GA",
+        "Ellijay, GA"
+      ],
+      "people_heritage": "appalachia"
+    },
+    {
+      "id": "german-russian",
+      "name": "German-Russian Württemberg → Odessa → North Dakota 1804–1922",
+      "years": [
+        1804,
+        1922
+      ],
+      "branch": "stover",
+      "summary": "Black Sea German colonists after the 1804 manifesto: Ulm to Güldendorf near Odessa, then Campbell and Corson Counties, South Dakota, and later California.",
+      "path": [
+        "Württemberg",
+        "Ulm",
+        "Güldendorf / Odessa",
+        "Campbell Co., SD",
+        "McLaughlin, SD",
+        "Lodi / Manteca, CA"
+      ],
+      "people_heritage": "german-russian"
+    },
+    {
+      "id": "overland",
+      "name": "Overland Trail Biddle Line",
+      "years": [
+        1805,
+        1892
+      ],
+      "branch": "stover",
+      "summary": "Thomas Biddle of Walsall died crossing the plains in August 1865; Harriet Westley continued to Ogden, Utah, where the Stone family later appears.",
+      "path": [
+        "Walsall, England",
+        "American Plains (1865)",
+        "Ogden, UT",
+        "San Diego, CA"
+      ],
+      "people_heritage": "overland"
+    },
+    {
+      "id": "sicily",
+      "name": "Carlentini → Omaha Little Italy",
+      "years": [
+        1889,
+        1990
+      ],
+      "branch": "donckers",
+      "summary": "Nigro and Finocchiaro emigrants from Carlentini, Siracusa, who settled Omaha’s Little Italy.",
+      "path": [
+        "Carlentini, Sicily",
+        "Omaha, NE"
+      ],
+      "people_heritage": "sicily"
+    },
+    {
+      "id": "scotland-ireland",
+      "name": "Scotland, Ireland & the Chicago Browns",
+      "years": [
+        1884,
+        1978
+      ],
+      "branch": "donckers",
+      "summary": "Gallagher, Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
+      "path": [
+        "Motherwell",
+        "Toronto",
+        "Chicago"
+      ],
+      "people_heritage": "scotland-ireland"
+    }
+  ]
+}

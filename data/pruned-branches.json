@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
+  "pruned_branches": [
+    {
+      "label": "Oliver Fine Hughes & Ida Saloma Yeisley + Benjamin Franklin Hughes (Civil War 1865) & Yeisley/Morris Gen 4–5+",
+      "gedcom_ids": [
+        "@I352539571925@",
+        "@I352539571953@",
+        "@I352539572304@",
+        "@I352539572287@",
+        "@I352539572009@",
+        "@I352539571994@"
+      ],
+      "branch": "stover",
+      "generations": "Gen 4–5+",
+      "confidence_score": 5,
+      "reason": "Oliver & Ida married 27 Feb 1887 — 7 years after Gen. Thomas Commodore Hughes's Apr 1880 birth; 1880/1900 censuses confirm William Patrick Hughes & Louisa M. Lindsay.",
+      "replaced_by": "William Patrick Hughes (1853–1930) & Louisa M. Lindsay (1853–1894) -> Gilbert Daniel Hughes & Louisa Jane Mason; Rev. Larkin Albert Lindsay & Rachael McConnell Stiles.",
+      "sources": [
+        "https://www.findagrave.com/memorial/36388125/general_thomas-commodore-hughes",
+        "https://www.findagrave.com/memorial/3530685/william-patrick-hughes",
+        "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+      ]
+    },
+    {
+      "label": "Peter Cahill & Ann \"Nancy\" McAvenny + stray 1857 \"Wife Bridget McGhee\" marriage on Margaret Gallacher",
+      "gedcom_ids": [
+        "@I352539555908@",
+        "@I352539555925@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 4–5",
+      "confidence_score": 5,
+      "reason": "Ann (b. 1829) marrying 29 Nov 1838 aged ~9 is impossible; surname differs from Gallacher; 1857 Dalkeith marriage occurred when Margaret was ~4.",
+      "replaced_by": "Open brick wall (requires 1879 Glasgow marriage record on ScotlandsPeople).",
+      "sources": [
+        "GEDCOM records of @I352539554776@, @I352539555908@, @I352539555925@"
+      ]
+    },
+    {
+      "label": "Edward Biddulph (b. 1723) & Biddulph Baronet / Floyer / Dering / Skeffington / Cave / Twysden Noble Chain",
+      "gedcom_ids": [
+        "@I352560112732@"
+      ],
+      "branch": "stover",
+      "generations": "Gen 8–17 (via Emma Biddle)",
+      "confidence_score": 10,
+      "reason": "Landed Families (#618) shows the real Edward Biddulph (bapt. 11 Jul 1723, Sutton Coldfield) was a Nottingham attorney with no documented Walsall marriage or son William Biddle (1765–1845); upper line has impossible ages (Floyer fathering at age 5; Dering/Bettenham at age 13).",
+      "replaced_by": "Active pedigree stops at Emma Biddle (Gen 5); Walsall parents Thomas Biddle (1805–1865) & Harriet Westley (1806–1876) noted as 45% [Unverified].",
+      "sources": [
+        "https://landedfamilies.blogspot.com/2025/11/618-biddulph-of-elmhurst-hall-westcombe.html",
+        "baseline-audit.md"
+      ]
+    },
+    {
+      "label": "Merged 1867–1957 dates & \"van Megroot\" surname on Maria Ludovica Cavens",
+      "gedcom_ids": [
+        "@I352539557499@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 4 (event merge)",
+      "confidence_score": 0,
+      "reason": "Maria Ludovica Cavens died 1896; 1867–1957 belongs to Gustavus Donckers's 2nd wife, Maria Ludovica van Megroot (m. 6 Jan 1897, Kallo).",
+      "replaced_by": "Separate non-bloodline spouse entry for Maria Ludovica van Megroot (1867–1957).",
+      "sources": [
+        "https://www.geneanet.org/fonds/individus/?go=1&nom=van+Megroot&prenom=Maria+Ludovica&prenom_operateur=or&size=30"
+      ]
+    },
+    {
+      "label": "Merged stray names & dates on \"Elija Bud Cloer\" (1844/1848/1851 births; 20 Dec 1928 death)",
+      "gedcom_ids": [
+        "@I352539571586@"
+      ],
+      "branch": "stover",
+      "generations": "Gen 4 (event merge)",
+      "confidence_score": 10,
+      "reason": "Five name variants and four birth years merged into one record; Find a Grave 10968847 identifies Lizzie's father as Elijah Berton Clore (Dec 1853–15 Jul 1927).",
+      "replaced_by": "Cleaned profile for Elijah Berton Clore (1853–1927); Lizzie's mother (Ahn 23) remains open (15% [Unverified]).",
+      "sources": [
+        "https://www.findagrave.com/memorial/10968847/elijah-berton-clore"
+      ]
+    },
+    {
+      "label": "Catharina Tieleman as duplicate mother of Johanna Catharina de Roover (1779–1840)",
+      "gedcom_ids": [
+        "@I352609964932@",
+        "@F38@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 6–7 Collateral (Kieldrecht/Clinge)",
+      "confidence_score": 5,
+      "reason": "Primary 21 Sep 1840 Clinge civil death act (Zeeuws Archief zar:32F62A6E-3585-4ADC-B59A-33FF6580E9B4) names Anna Maria van Hoeck as Johanna Catharina de Roover's mother.",
+      "replaced_by": "Anna Maria van Hoeck (@I352609964931@) confirmed as sole mother (95% [Confirmed]).",
+      "sources": [
+        "https://www.openarchieven.nl/zar:32F62A6E-3585-4ADC-B59A-33FF6580E9B4"
+      ]
+    },
+    {
+      "label": "John Howlett merged 106-year lifespan (1747 Bath, Somerset -> 1853 Marylebone, London)",
+      "gedcom_ids": [
+        "@I352539556957@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 8 (Kent/England line)",
+      "confidence_score": 20,
+      "reason": "GEDCOM merges a 1747 Bath birth with a 31 Jan 1853 Marylebone death (age 106 across distant counties) — likely two different John Howletts.",
+      "replaced_by": "Flagged as unverified merge pending Kent/London parish verification.",
+      "sources": [
+        "GEDCOM @I352539556957@"
+      ]
+    }
+  ],
+  "non_tree_spouses": [
+    {
+      "name": "Maria Ludovica (Maria Louisa) van Megroot",
+      "relationship": "2nd wife of Gustavus Donckers (step-2nd-great-grandmother; non-bloodline)",
+      "birth": "15 Mar 1867 Koewacht, Zeeland, Netherlands",
+      "death": "30 Apr 1957 Beveren-Waas, Belgium",
+      "marriage": "6 Jan 1897 Kallo, Belgium",
+      "occupation": "Dienstmeid (maidservant)",
+      "parents": [
+        "Eugenius (van) Megroot d. 1907",
+        "Natalia Kamoen b. 1837"
+      ],
+      "notes": "10–12 children with Gustavus (Honore's half-siblings). Any 1884 NY arrival is almost certainly a namesake (15% confidence).",
+      "confidence": "[Confirmed]",
+      "confidence_score": 95,
+      "sources": [
+        "https://www.geneanet.org/fonds/individus/?go=1&nom=van+Megroot&prenom=Maria+Ludovica&prenom_operateur=or&size=30"
+      ]
+    },
+    {
+      "name": "Lydia M. (Scheidel, Maas) Brown",
+      "relationship": "2nd wife of Francis James \"Bud\" Brown (Donckers Gen 2)",
+      "birth": "31 Aug 1919",
+      "death": "24 Jan 2015 Oak Lawn, IL",
+      "confidence": "[Confirmed]",
+      "confidence_score": 95,
+      "sources": [
+        "https://www.dignitymemorial.com/obituaries/chicago-il/lydia-brown-6296203",
+        "https://www.findagrave.com/memorial/285108573/francis-j-brown"
+      ]
+    },
+    {
+      "name": "Caroline (Karolina) Hepperle",
+      "relationship": "1st wife of Ludwig Klingman Sr. (m. 1870, Stover Gen 4)",
+      "birth": "1853 South Russia",
+      "death": "1883",
+      "confidence": "[Likely]",
+      "confidence_score": 85,
+      "sources": [
+        "https://www.findagrave.com/memorial/93713988/ludwig-klingman",
+        "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+      ]
+    },
+    {
+      "name": "Mary Elizabeth (Haywood) Stone",
+      "relationship": "3rd wife of George Leonard Stone (Stover Gen 3)",
+      "birth": "1891",
+      "death": "1971",
+      "confidence": "[Likely]",
+      "confidence_score": 80,
+      "sources": [
+        "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
+      ]
+    }
+  ],
+  "confidence_legend": {
+    "[Confirmed]": "primary record or 2+ independent sources",
+    "[Likely]": "single credible source",
+    "[Unverified]": "weak/ambiguous or not yet checked"
+  }
+}

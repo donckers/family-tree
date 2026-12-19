@@ -1,0 +1,5405 @@
+{
+  "schema_version": "4.0",
+  "generated": "2026-12-19 CT",
+  "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
+  "scope": "Phase 7 Deepest Roots (Gen 0-11): 119 active verified ancestors — reaching 1587 Lokeren (Jan de Roover) & 1653 Mechelen (Physician Joannes Franciscus Donckers) on Daniel's side, and DAR Patriot John Stiles Sr. (1757) & 1837 deed-confirmed William McConnell on Elizabeth's side; 7 pruned branches/merges.",
+  "confidence_legend": {
+    "[Confirmed]": "primary record or 2+ independent sources",
+    "[Likely]": "single credible source",
+    "[Unverified]": "weak/ambiguous or not yet checked"
+  },
+  "people": {
+    "@I75648294@": {
+      "name": "August Emiel \"Gus\" Donckers",
+      "branch": "donckers",
+      "ahnentafel": 4,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "burial",
+          "tree_value": "Wheaton",
+          "verified_value": "Assumption Cemetery, Wheaton",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/115208973/august-emiel-donckers"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 14 Feb 1923 Superior WI; d. 7 Jun 2013",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/115208973/august-emiel-donckers",
+            "https://www.williams-kampp.com/obituaries/August-E-Donckers?obId=4389990"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [
+        {
+          "detail": "Junior Achievement volunteer at Kennedy High School 10+ years; parishioner of St. Bede the Venerable; 18 grandchildren and 25 great-grandchildren at death",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/115208973/august-emiel-donckers"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "US Army, WWII, European Theatre; Purple Heart",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/115208973/august-emiel-donckers"
+          ]
+        }
+      ],
+      "occupations": [
+        {
+          "detail": "Accountant and assistant treasurer, Tee-Pak Company, 31 years; DePaul University 1951",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/115208973/august-emiel-donckers"
+          ]
+        }
+      ],
+      "burial": {
+        "place": "Assumption Cemetery, Wheaton, DuPage Co., IL",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/115208973/august-emiel-donckers"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/115208973/august-emiel-donckers"
+        },
+        {
+          "type": "tree_media",
+          "id": "photo \"August Emile Donckers\""
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I75648580@": {
+      "name": "Luciella Irene (Nigro) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 5,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 14 Feb 1924 Omaha NE; d. 15 Jun 2018",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/190639804/luciella-irene-donckers",
+            "https://www.legacy.com/us/obituaries/latimes/name/nelly-nigro-obituary?id=15242927"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "1945 Omaha World-Herald item tagged \"Second_Lieut_Luciella_I_Nigro\" (paywalled, not viewed)",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM citation, Newspapers.com image 882426539"
+          ]
+        }
+      ],
+      "occupations": [],
+      "burial": {
+        "place": "Assumption Cemetery, Wheaton, IL",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/190639804/luciella-irene-donckers"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/190639804/luciella-irene-donckers"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I75648802@": {
+      "name": "Francis James \"Bud\" Brown",
+      "branch": "donckers",
+      "ahnentafel": 6,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 26 Oct 1922; d. 26 Feb 2012 Chicago",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.dignitymemorial.com/obituaries/chicago-il/francis-brown-5009980",
+            "https://www.findagrave.com/memorial/285108573/francis-j-brown"
+          ]
+        },
+        {
+          "claim": "2nd wife Lydia M. (Scheidel, Maas) Brown confirmed: b. 31 Aug 1919, d. 24 Jan 2015 Oak Lawn, IL (Ridge Funeral Home)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 95,
+          "sources": [
+            "https://www.dignitymemorial.com/obituaries/chicago-il/lydia-brown-6296203"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "second wife",
+          "name": "Lydia nee Scheidel (Maas) 1919-2015",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.dignitymemorial.com/obituaries/chicago-il/francis-brown-5009980",
+            "https://www.findagrave.com/memorial/285108573/francis-j-brown"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "WWII US Navy veteran",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.dignitymemorial.com/obituaries/chicago-il/francis-brown-5009980"
+          ]
+        }
+      ],
+      "occupations": [],
+      "burial": {
+        "place": "St. Mary Catholic Cemetery, Evergreen Park, IL, Sec. St. Anne, Lot 1286",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/285108573/francis-j-brown"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/285108573/francis-j-brown"
+        },
+        {
+          "type": "obituary",
+          "url": "https://www.dignitymemorial.com/obituaries/chicago-il/francis-brown-5009980"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539079299@": {
+      "name": "Rosina Margaret (Gallagher) Brown",
+      "branch": "donckers",
+      "ahnentafel": 7,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "burial",
+          "tree_value": "Visiletion",
+          "verified_value": "Saint Mary Catholic Cemetery, Evergreen Park, IL, Sec. St. Anne, Lot 1286",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/189775992/rosina-margaret-brown"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 8 May 1922 Scotland; d. 2 Sep 1978 Chicago",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/189775992/rosina-margaret-brown"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "possible sibling",
+          "name": "Dunston (named in Sr. Mary Gallagher obituary)",
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Saint Mary Catholic Cemetery, Evergreen Park, IL, Sec. St. Anne, Lot 1286",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/189775992/rosina-margaret-brown"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/189775992/rosina-margaret-brown"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I1751603772@": {
+      "name": "Honore Emile \"Henry\" Donckers",
+      "branch": "donckers",
+      "ahnentafel": 8,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 5 May 1894 Kallo; d. 10 Apr 1938 Chicago",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081684/honore-donckers"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "full siblings",
+          "names": [
+            "Juliana Victoria 1886-1962 (in tree)",
+            "Germania Philomina 1888-",
+            "Emilius Henricus 1890-1918",
+            "Alphonsina Maria 1891-",
+            "Emilia Maria 1893-1939",
+            "Petrus Ludovicus 1894-1894",
+            "Clothilda Maria 1895-1896"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus"
+          ]
+        },
+        {
+          "relation": "half-siblings (father Gustavus + Maria Ludovica van Megroot)",
+          "names": [
+            "Rumondus 1897-1945",
+            "Arthur Josephus 1900-",
+            "Coralia Valentina 1900-1972",
+            "Achillus 1902-1996",
+            "Petrus 1903-1903",
+            "Cesarius Alphonsius 1904-",
+            "Sylvia Emilia 1905-1995",
+            "Augusta Maria 1906-1906",
+            "Martha Augusta 1909-1991",
+            "Albertus Josephus 1910-1911"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "marriage date",
+          "values": {
+            "tree": "25 Jul 1917",
+            "findagrave_biography": "25 June 1917",
+            "geneanet_dcarole10": "15 July 1917 (Calloo)"
+          },
+          "assessment": "25 Jul 1917 supported by tree + 2 Geneanet trees; needs civil marriage act",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081684/honore-donckers",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Hortense&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "detail": "Farmer in Belgium; emigrated 1920; worked on the ore docks in Superior, Wisconsin; moved to Chicago May 1930; lost infant son Francis to influenza Nov 1930; died of esophageal cancer",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081684/honore-donckers"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "farmer (Belgium); laborer on Superior ore docks; janitor (Chicago)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081684/honore-donckers",
+            "GEDCOM residence notes"
+          ]
+        }
+      ],
+      "burial": {
+        "place": "Saint Mary Catholic Cemetery, Evergreen Park, IL, Sec. J, Block 4, Grave 464",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/135081684/honore-donckers"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/135081684/honore-donckers"
+        },
+        {
+          "type": "tree_media",
+          "id": "Das Schiff Kroonland"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I20443858880@": {
+      "name": "Hortense (Impens) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 9,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 5 Apr 1889 Beveren; d. 1 Oct 1965 Northbrook IL",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081774/hortense-donckers"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [
+        {
+          "detail": "Followed Honore to the US in Oct 1920 with 10-month-old son Emile; widowed 1938; naturalized in Chicago early 1950s",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081684/honore-donckers",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Saint Mary Catholic Cemetery, Evergreen Park, IL, Block 4, Section J, Grave 462",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/135081774/hortense-donckers"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/135081774/hortense-donckers"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I18999056803@": {
+      "name": "Rosario (Sebastiano) Nigro",
+      "branch": "donckers",
+      "ahnentafel": 10,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "birthplace",
+          "tree_value": "Sicilia, Italy",
+          "verified_value": "Carlentini, Provincia di Siracusa, Sicilia",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/154479019/rosario-sebastiano-nigro"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 2 Jan 1889 Carlentini, Siracusa, Sicily; d. 22 Sep 1990 Omaha (aged 101)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/154479019/rosario-sebastiano-nigro"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Omaha Little Italy was largely settled by emigrants from Carlentini",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://historyharvest.unl.edu/exhibits/show/omaha-little-italy-2018/becoming-american"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Calvary Catholic Cemetery, Omaha, NE, plot Holy Family",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/154479019/rosario-sebastiano-nigro"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/154479019/rosario-sebastiano-nigro"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539079348@": {
+      "name": "Rosa (Finocchiaro) Nigro",
+      "branch": "donckers",
+      "ahnentafel": 11,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 16 Sep 1901 Carlentini; d. 18 Apr 1973 Omaha",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/154479018/rosa-nigro"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Calvary Catholic Cemetery, Omaha, NE, plot Holy Family",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/154479018/rosa-nigro"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/154479018/rosa-nigro"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539551848@": {
+      "name": "Frank James Brown",
+      "branch": "donckers",
+      "ahnentafel": 12,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1895 Toronto; no death recorded",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM citations only"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [
+        {
+          "detail": "1930 Chicago streetcar motorman; 1940 bartender (tree census notes); daughter Mary married a Hennessy (tree photo caption)",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [
+        {
+          "type": "tree_media",
+          "id": "Brown Family x2; Honey and Grampa"
+        }
+      ],
+      "open_leads": [
+        "Death date/place and burial unknown; no Find a Grave match"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539551849@": {
+      "name": "Florence Grace (Lang) Brown",
+      "branch": "donckers",
+      "ahnentafel": 13,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "death Oct 1981, Indiana (tree: 28 Oct 1981, Winamac)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8065526/florence-brown"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "tree": "28 Jun 1897",
+            "findagrave": "12 Nov 1897 Chicago"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8065526/florence-brown"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "detail": "Son Pvt Edward W. Brown (1924-1944) died during WWII",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8065526/florence-brown"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Holy Sepulchre Catholic Cemetery, Alsip, IL, Section 8, Block 15, Lot 17, Grave 1",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/8065526/florence-brown"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/8065526/florence-brown"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 65,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539554018@": {
+      "name": "Thomas Joseph Gallagher",
+      "branch": "donckers",
+      "ahnentafel": 14,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "d. 27 Oct 1946 Chicago",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/189775280/thomas-joseph-gallagher"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "tree": "16 Mar 1888",
+            "findagrave": "6 Mar 1888 Glasgow City"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/189775280/thomas-joseph-gallagher"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "blacksmith (1930); watchman (1940)",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM census notes"
+          ]
+        }
+      ],
+      "burial": {
+        "place": "Saint Mary Catholic Cemetery, Evergreen Park, IL, Sec DX, Lot 65",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/189775280/thomas-joseph-gallagher"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/189775280/thomas-joseph-gallagher"
+        }
+      ],
+      "open_leads": [
+        "Scottish statutory birth record to settle 6 vs 16 Mar 1888"
+      ],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539554056@": {
+      "name": "Rosina \"Lena\" (Neeson) Gallagher",
+      "branch": "donckers",
+      "ahnentafel": 15,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 19 Jul 1890 Motherwell; d. 30 Jun 1968 Chicago",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/189775237/rosina-gallagher",
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Saint Mary Catholic Cemetery, Evergreen Park, IL, Sec DX, Lot 65",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/189775237/rosina-gallagher"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/189775237/rosina-gallagher"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539557489@": {
+      "name": "Gustavus Donckers",
+      "branch": "donckers",
+      "ahnentafel": 16,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 3 Sep 1860 Kieldrecht; d. 2 Jan 1942 Beveren",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/pierredemesmaek?lang=en&p=gustavus&n=donckers",
+            "https://gw.geneanet.org/mmdewilde?lang=en&n=donckers&p=gustavus"
+          ]
+        },
+        {
+          "claim": "second marriage 6 Jan 1897 Kallo to Maria Ludovica van Megroot",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/mmdewilde?lang=en&n=donckers&p=gustavus",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Gustavus&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "second wife (not in tree as a person)",
+          "name": "Maria Ludovica (Maria Louisa) van Megroot, b. 15 Mar 1867 Koewacht, Zeeland; d. 30 Apr 1957 Beveren-Waas; parents Eugenius van Megroot & Natalia Kamoen",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Gustavus&prenom_operateur=or&size=50"
+          ]
+        },
+        {
+          "relation": "siblings",
+          "names": [
+            "Joanna Ludovica 1857-1940",
+            "Petrus Joannes 1858-"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/mmdewilde?lang=en&n=donckers&p=gustavus"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "cultivateur / landbouwer (farmer)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539557499@": {
+      "name": "Maria Ludovica Cavens",
+      "branch": "donckers",
+      "ahnentafel": 17,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "birth (second)",
+          "tree_value": "15 March 1867 Koewacht, Zeeland",
+          "verified_value": "belongs to second wife Maria Ludovica van Megroot - remove from Cavens",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ]
+        },
+        {
+          "field": "death (second)",
+          "tree_value": "30 April 1957 Beveren",
+          "verified_value": "belongs to second wife Maria Ludovica van Megroot - remove from Cavens",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ]
+        },
+        {
+          "field": "alternate name",
+          "tree_value": "Maria Ludovica X /Van Megroot/",
+          "verified_value": "belongs to the second wife - remove from Cavens",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Gustavus&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 28 Jun 1861 Kallo; d. 3 Aug 1896 Kallo; m. Gustavus 12 May 1886 Kallo",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/pierredemesmaek?lang=en&n=cavens&p=maria+ludovica",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=cavens&p=maria+ludovica"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "journaliere / aubergiste (day labourer / innkeeper)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=cavens&p=maria+ludovica"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "19 May 1884 New York arrival: check manifest to see whether it is Cavens or a namesake [Unverified]"
+      ],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539079604@": {
+      "name": "Vitalis Impens",
+      "branch": "donckers",
+      "ahnentafel": 18,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "birth",
+          "tree_value": "12/13/1859",
+          "verified_value": "13 December 1859, Beveren",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 13 Dec 1859 Beveren (tree \"12/13/1859\")",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50"
+          ]
+        },
+        {
+          "claim": "married Leonia Van Broeck 16 Feb 1881",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "parents (brick wall)",
+          "names": [
+            "Carolus Ludovicus Impens b. 28 Jul 1821 Beveren, linen weaver",
+            "Amelie Deckers (m. 17 Nov 1847)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Carolus+Ludovicus&prenom_operateur=and&size=50"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "blokmaker (clog maker)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Confirm parents with Beveren civil birth record; death date unknown"
+      ],
+      "confidence_score": 65,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539079606@": {
+      "name": "Leona (Leonia) Van Broeck",
+      "branch": "donckers",
+      "ahnentafel": 19,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "name",
+          "tree_value": "Leona",
+          "verified_value": "Leonia (Find a Grave, Geneanet)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/135081774/hortense-donckers"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 5 Mar 1862 Beveren; d. 1914 (tree 18 Jun 1914)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Leonia&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "parents (brick wall)",
+          "names": [
+            "Joseph Van Broeck 18 Jun 1821 - 3 Sep 1907 Beveren, blokmaker",
+            "Antonia (Antonetta) Beeldens (m. 21 Feb 1859)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Leonia&prenom_operateur=or&size=50",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Joseph&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "kantwerkster (lacemaker)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Leonia&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 65,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539557372@": {
+      "name": "Salvatore Nigro",
+      "branch": "donckers",
+      "ahnentafel": 20,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "no open record matched this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM citations only"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "NY 1892 residence vs death abt 1892 Carlentini; Antenati Carlentini"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539557402@": {
+      "name": "Lucia Failla",
+      "branch": "donckers",
+      "ahnentafel": 21,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "no open record matched this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM citations only"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Antenati Carlentini registers"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539557444@": {
+      "name": "Sebastiana Inno",
+      "branch": "donckers",
+      "ahnentafel": 23,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "no open record matched this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM citations only"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Omaha death 1934; Nebraska death index"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539557430@": {
+      "name": "Giuseppe Finocchiaro",
+      "branch": "donckers",
+      "ahnentafel": 22,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "no memorial found; tree cites 1920/1930 census and WWI draft card",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM citations only"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "possible children not in tree",
+          "names": [
+            "Louis (Luciano) Finocchiaro c.1897-1984 - relationship unverified"
+          ],
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://omaha.com/archives/finocchiaros-omaha-wine-business-grew-better-than-loess-hills-grapevines/article_0650a04e-9fa1-11e6-ab1f-6742778f4cfe.html"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Omaha Finocchiaro family: six \"Finocchiaro Brothers\" grocery stores by mid-1930s; Louis Finocchiaro wholesale wine business; came from Carlentini",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://omaha.com/archives/finocchiaros-omaha-wine-business-grew-better-than-loess-hills-grapevines/article_0650a04e-9fa1-11e6-ab1f-6742778f4cfe.html"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Find burial (Omaha Catholic cemeteries)"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539554667@": {
+      "name": "John Henry Brown",
+      "branch": "donckers",
+      "ahnentafel": 24,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "m. 15 Oct 1884 Toronto, mechanic, s/o John & Margaret Brown (tree transcription of Ontario registration)",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM marriage note"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "mechanic",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM marriage note"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Ontario 1884 marriage image; 1861/1871 Trafalgar census; death unknown"
+      ],
+      "confidence_score": 75,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539554690@": {
+      "name": "Florence (Flora) Docherty",
+      "branch": "donckers",
+      "ahnentafel": 25,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "no open record matched",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Illinois death index / obituary 1956 Berwyn"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352543130747@": {
+      "name": "Jacob Lang",
+      "branch": "donckers",
+      "ahnentafel": 26,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 21 Mar 1860; d. 28 May 1901 (tree 29 May 1901); m. Anna 1881",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "daughters not in tree",
+          "names": [
+            "Mary C. Lang Fitzgerald 1884-1974",
+            "Margaret Lang Brennan 1887-1913",
+            "Catherine Lang 1889-1914",
+            "Josephine V. Lang Crowley 1891-1971",
+            "Helen Ann Lang Peterson 1893-1954"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Oak Woods Cemetery, Chicago, IL, Section L1, plot 488",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/8464303/jacob-lang"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/8464303/jacob-lang"
+        },
+        {
+          "type": "tree_media",
+          "id": "@O52@ Jacob Lang"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 75,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352543130769@": {
+      "name": "Anna Veronica Nieson (Lang, Lundin, Schlack)",
+      "branch": "donckers",
+      "ahnentafel": 27,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 29 Sep 1861 Trier, Germany; d. 13 Mar 1930 Chicago",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464347/anna_v-schlack",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "later husbands",
+          "names": [
+            "Uno Argot Lundine 1879-1904 (m. 1904)",
+            "William Schlack 1859-1929 (m. 1906)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464347/anna_v-schlack"
+          ]
+        },
+        {
+          "relation": "mother (per death record, possibly anglicised)",
+          "names": [
+            "Catherine Williams"
+          ],
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464347/anna_v-schlack"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Oak Woods Cemetery, Chicago, IL, Section L1, lot 488",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/8464347/anna_v-schlack"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/8464347/anna_v-schlack"
+        },
+        {
+          "type": "tree_media",
+          "id": "@O38@ Anna Lang"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539554763@": {
+      "name": "Michael Gallagher",
+      "branch": "donckers",
+      "ahnentafel": 28,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "not checked against open records this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "marriages",
+          "values": {
+            "tree": "28 Sep 1857 twice; 1 Jan 1879 and 27 Jan 1879"
+          },
+          "assessment": "duplicate entries",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Scottish death 1891 / Irish baptism; stray 1857 marriage note",
+        "no Find a Grave match; ScotlandsPeople paywalled"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539554776@": {
+      "name": "Margaret C Gallacher",
+      "branch": "donckers",
+      "ahnentafel": 29,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "not checked against open records this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "parents",
+          "values": {
+            "tree": "Peter Cahill & Ann Nancy McAvenny",
+            "issue": "Ann b. 1829 married 29 Nov 1838 Cootehill aged ~9; surname differs from Gallacher"
+          },
+          "assessment": "parents probably wrong",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM records of @I352539555908@ and @I352539555925@"
+          ]
+        },
+        {
+          "field": "marriage",
+          "values": {
+            "tree": "28 Sep 1857 Dalkeith, \"Wife Bridget McGhee\""
+          },
+          "assessment": "stray entry from another couple",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "detail": "Died 13 Apr 1897 in the Glasgow City Poorhouse, Parliamentary Rd",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "parents listed as Peter Cahill & Ann McAvenny - possible merge"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539554817@": {
+      "name": "Patrick Neeson",
+      "branch": "donckers",
+      "ahnentafel": 30,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "not checked against open records this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Scottish death 1938 Motherwell; father missing",
+        "no Find a Grave match; father missing (Ahn 60)"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539554842@": {
+      "name": "Elizabeth Greenan",
+      "branch": "donckers",
+      "ahnentafel": 31,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "not checked against open records this pass",
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Scottish records; media caption typo 1958 -> 1858",
+        "no open record checked beyond tree censuses 1861/1871"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539571270@": {
+      "name": "Arville Woodrow Stover",
+      "branch": "stover",
+      "ahnentafel": 4,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "death",
+          "tree_value": "About 1995",
+          "verified_value": "22 May 1992",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 12 Oct 1912; d. 22 May 1992",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109",
+            "https://www.findagrave.com/memorial/205465542/linda-van_fleet"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "siblings",
+          "names": [
+            "Bertha Mae (Johnson) 1910-87",
+            "Ova J (Coffee) 1911-96",
+            "Ollie S (Cochran) 1915-84",
+            "Charlie Hassell 1917-77",
+            "Toy H 1920-93",
+            "Howard Sammy 1922-44",
+            "Paul E 1928-2001",
+            "Pauline (Simmons) 1932-2013"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "relation": "children not in tree (from daughter Linda's obituary)",
+          "names": [
+            "Dean (Petty)",
+            "Allyne (Fitzgibbons)",
+            "Wanda (McArthur)",
+            "Joy (Hoff)",
+            "Virgil",
+            "Edward",
+            "Edison",
+            "R.W. (Roland Woodrow 1938-1995)",
+            "Aaron",
+            "Betty (Burrows)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/205465542/linda-van_fleet"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Faith Chapel Church of God of Prophecy Cemetery, Ellijay, Gilmer Co., GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/166675109"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/166675109"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539570310@": {
+      "name": "Cora Inez (Hughes) Stover",
+      "branch": "stover",
+      "ahnentafel": 5,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "birth/death",
+          "tree_value": "blank / \"Georgia\"",
+          "verified_value": "14 May 1919 - 25 Feb 1999",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 14 May 1919 Georgia; d. 25 Feb 1999",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "siblings",
+          "names": [
+            "Carrie N (Batey) 1916-94",
+            "J. C. 1921-2006",
+            "Lucy Ethel (Askew) 1923-2006",
+            "Rufus Henry 1925-83",
+            "James Samuel 1928-84",
+            "Maria B (Bitzis) 1934-90"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Faith Chapel Church of God of Prophecy Cemetery, Ellijay, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/235564007"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "tree_media",
+          "id": "@O96@ Obituary; @O14@; @O92@; @O121@ Faith Tabernacle; @O33@ Heritage of Gilmer County; @O128@"
+        },
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/235564007"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 65,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539569914@": {
+      "name": "Milton D(iesert) Quenzer",
+      "branch": "stover",
+      "ahnentafel": 6,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "birth",
+          "tree_value": "1923",
+          "verified_value": "4 Jul 1922, McLaughlin, SD",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/224155561"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 4 Jul 1922 McLaughlin, Corson Co., SD; d. 31 Jan 2010",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/224155561"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "PFC, US Marine Corps, WWII, 1st Marine Division, 2nd Battalion, E Company (headstone)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/224155561"
+          ]
+        }
+      ],
+      "occupations": [],
+      "burial": {
+        "place": "Park View Cemetery, Manteca, San Joaquin Co., CA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/224155561"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave_headstone",
+          "url": "https://www.findagrave.com/memorial/224155561"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 65,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539681693@": {
+      "name": "Lucille Margaret (Stone) Quenzer",
+      "branch": "stover",
+      "ahnentafel": 7,
+      "generation": 2,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "dates",
+          "tree_value": "about 1923 - about 1998",
+          "verified_value": "12 Sep 1923 - 26 Dec 1998",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/224155552"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 12 Sep 1923 National City, CA; d. 26 Dec 1998",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/224155552"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Park View Cemetery, Manteca, CA, plot O/30/3/4",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/224155552"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/224155552"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 65,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539573323@": {
+      "name": "Henry Roland \"Roll\" Stover",
+      "branch": "stover",
+      "ahnentafel": 8,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "d. 15 Jan 1967",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63314468",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "tree": "25 Mar 1887",
+            "findagrave": "7 Mar 1887 Diamond, Gilmer Co. (funeral-home marker year 1888)"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63314468"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "New Liberty Baptist Church Cemetery, Ellijay, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/63314468"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "tree_media",
+          "id": "@O49@ Rollind and Daisy Holden Stover"
+        },
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/63314468"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539573356@": {
+      "name": "Daisy L(ula) Holden Stover",
+      "branch": "stover",
+      "ahnentafel": 9,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 4 Mar 1894; d. 22 Feb 1960",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63314523",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "New Liberty Baptist Church Cemetery, Ellijay, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/63314523"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/63314523"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539571534@": {
+      "name": "General Thomas Commodore \"Cam\" Hughes",
+      "branch": "stover",
+      "ahnentafel": 10,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [
+        {
+          "field": "parents",
+          "tree_value": "Oliver Fine Hughes & Ida Saloma Yeisley",
+          "verified_value": "William Patrick Hughes (1853-1930) & Louisa M. Lindsay (1853-1894)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388125/general_thomas-commodore-hughes",
+            "https://www.findagrave.com/memorial/3530685/william-patrick-hughes",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ]
+        }
+      ],
+      "verified_facts": [
+        {
+          "claim": "b. 10 Apr 1880 (Cowee, Macon Co., NC); d. 8 Aug 1956 Cobb Co., GA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388125",
+            "GEDCOM"
+          ]
+        },
+        {
+          "claim": "1880 census Cowee, Macon Co., NC lists Cammodore Hughes 1/2 in household of William P. and Louisa Hughes; 1900 census Hemptown, Fannin Co., GA lists Thomas Hughes 19 NC in William's household",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "parents (correct)",
+          "names": [
+            "William Patrick Hughes 1853-1930 (San Francisco National Cemetery)",
+            "Louisa M Lindsay Hughes 1853-1894 (Cowee Baptist Church Cemetery)"
+          ],
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/3530685/william-patrick-hughes",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        },
+        {
+          "relation": "sibling",
+          "names": [
+            "Elizabeth \"Lizzie\" Hughes McConnell 1885-1939"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/3530685/william-patrick-hughes"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "parents",
+          "values": {
+            "tree": "Oliver Fine Hughes (b. 1865) & Ida Saloma Yeisley (b. 1867), m. 27 Feb 1887",
+            "findagrave": "William Patrick Hughes 1853-1930 & Louisa M. Lindsay 1853-1894"
+          },
+          "assessment": "Tree parents married 7 years after his birth; Oliver was 15 in 1880. If Find a Grave is right, Gen 4-5 Hughes/Yeisley line incl. Civil War Benjamin Franklin Hughes is not Elizabeth's ancestry",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388125",
+            "https://genealogytrails.com/wash/douglas/births.html"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Liberty Hill Cemetery, Acworth, Cobb Co., GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/36388125"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "tree_media",
+          "id": "@O10@ Pickens Co GA map"
+        },
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/36388125"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539571553@": {
+      "name": "Kitty Elizabeth Cloer (Elizabeth \"Lizzie\" Clore)",
+      "branch": "stover",
+      "ahnentafel": 11,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "d. 11 Apr 1968 Bartow Co., GA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388124",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "siblings",
+          "names": [
+            "Abe Clore 1898-1975",
+            "George D. Clore 1900-1925"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388124"
+          ]
+        },
+        {
+          "relation": "mother",
+          "names": [
+            "missing in tree (Ahn 23)"
+          ],
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "tree": "Feb 1880 Towns Co., GA",
+            "findagrave": "20 Nov 1889 Georgia"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388124"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Liberty Hill Cemetery, Acworth, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/36388124",
+          "GEDCOM media note"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "tree_media",
+          "id": "@O53@, @O141@ T C and Elizabeth Hughes, Liberty Hill Cemetery"
+        },
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/36388124"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539682225@": {
+      "name": "Fred H. Quenzer",
+      "branch": "stover",
+      "ahnentafel": 12,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 15 Oct 1884 Russia; d. 28 Oct 1946 Stockton",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108185212",
+            "GEDCOM"
+          ]
+        },
+        {
+          "claim": "m. Rosina Klingman 21 Nov 1907, Herreid, Campbell Co., SD",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108185212"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "children not in tree",
+          "names": [
+            "Herbert",
+            "Thelma (Holland)",
+            "Gertrude E. (Charters)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108185212"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [
+        {
+          "detail": "Member of Lodi First Baptist Church",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108185212"
+          ]
+        }
+      ],
+      "historical_links": [
+        {
+          "detail": "German-Russian (Black Sea German) settlers: South Russia -> Campbell Co., SD -> California Central Valley",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108185212",
+            "GEDCOM birthplaces"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Park View Cemetery, Manteca, CA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/108185212"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/108185212"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539682247@": {
+      "name": "Rosina (Klingman) Quenzer",
+      "branch": "stover",
+      "ahnentafel": 13,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 29 Jan 1888 Russia; d. 20 Nov 1970 Lodi",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "siblings / half-siblings",
+          "names": [
+            "August 1898-1943 (brother)",
+            "half: Elisabeth (Sieler) 1873-1948",
+            "Johann Jakob 1874-1948",
+            "Ludwig Jr 1877-1931",
+            "Karl 1879-1910",
+            "Frederick J 1881-1954"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [
+        {
+          "detail": "Lived in Stockton 26 years, in Lodi from 1960",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Park View Cemetery, Manteca, CA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/108184537"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "tree_media",
+          "id": "@O100@ Wedding Portrait; @O34@ 4 generations; @O115@; @O120@; @O95@"
+        },
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/108184537"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539681789@": {
+      "name": "George Leonard Stone",
+      "branch": "stover",
+      "ahnentafel": 14,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 17 May 1892 Ogden, UT; d. 15 Jun 1965 San Diego Co.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/112348030/george-leonard-stone",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "spouses",
+          "names": [
+            "Ruby Almira Stagg Koeth 1894-1975 (m. 1911)",
+            "Mary Elizabeth Haywood Stone 1891-1971 (third wife, not in tree)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "Memorial marked \"V Veteran\"; branch not stated",
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
+          ]
+        }
+      ],
+      "occupations": [],
+      "burial": {
+        "place": "Greenwood Memorial Park, San Diego, CA, plot Ferndale",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539681887@": {
+      "name": "Gladys Lucille (Pruitt) Stone",
+      "branch": "stover",
+      "ahnentafel": 15,
+      "generation": 3,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 10 Dec 1901 Missouri; d. 1 Jul 1944 San Diego Co.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/113911723/gladys-lucille-stone",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "sibling",
+          "names": [
+            "Rev. Russell Franklin Pruitt 1893-1946"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/113911723/gladys-lucille-stone"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "birth year",
+          "values": {
+            "tree": "1901",
+            "findagrave_note": "1900 census (California) age 5/12 -> b. 1899"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/113911723/gladys-lucille-stone"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Greenwood Memorial Park, San Diego, CA, Ferndale, Lot 192",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/113911723/gladys-lucille-stone"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/113911723/gladys-lucille-stone"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539573412@": {
+      "name": "Samuel Messer Stover",
+      "branch": "stover",
+      "ahnentafel": 16,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 10 May 1852; d. 9 Nov 1922",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "parents (Gen 5, not in tree)",
+          "names": [
+            "Elisha (Beauregard) Stover 1811-1901",
+            "Rutha Jane Ralston 1814-1897"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Mount Pleasant Baptist Church Cemetery #2, Gilmer Co., GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/18345655"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/18345655"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539573399@": {
+      "name": "Mary Melissa (Johnson) Stover",
+      "branch": "stover",
+      "ahnentafel": 17,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 23 May 1857; d. 18 Feb 1951",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345722",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "parents (Gen 5, not in tree)",
+          "names": [
+            "Amos Johnson 1817-1858",
+            "Elizabeth Ann \"Betty\" Jones 1833-1895"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345722"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Mount Pleasant Baptist Church Cemetery #2, Gilmer Co., GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/18345722"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/18345722"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539573376@": {
+      "name": "Andrew Jackson Holden",
+      "branch": "stover",
+      "ahnentafel": 18,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 30 Nov 1856; d. 1 Dec 1922",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "mother (not in tree)",
+          "names": [
+            "Lydia Elidy Bearden Holden 1825-1900"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "New Liberty Baptist Church Cemetery, Ellijay, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/28210479"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/28210479"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539573365@": {
+      "name": "Mary Ann (Mathis) Holden",
+      "branch": "stover",
+      "ahnentafel": 19,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 27 Mar 1860; d. 19 Mar 1933",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210478",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "New Liberty Baptist Church Cemetery, Ellijay, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/28210478"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/28210478"
+        }
+      ],
+      "open_leads": [
+        "parents unknown"
+      ],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352631185989@": {
+      "name": "Rev. John William Holden",
+      "branch": "stover",
+      "ahnentafel": 36,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 28 Feb 1822 Pickens SC; d. 17 Nov 1894 Ellijay; m. Lydia Bearden 1841",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/60371874",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "father (not in tree)",
+          "names": [
+            "Uriah Holden 1793-1866"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/60371874"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "Memorial marked \"V Veteran\"; war not stated",
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/60371874"
+          ]
+        }
+      ],
+      "occupations": [
+        {
+          "detail": "Minister (Rev.)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/60371874"
+          ]
+        }
+      ],
+      "burial": {
+        "place": "New Liberty Baptist Church Cemetery, Ellijay, GA",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/60371874"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/60371874"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539571586@": {
+      "name": "Elijah Berton Clore (cleaned from merged Elija Bud Cloer)",
+      "branch": "stover",
+      "ahnentafel": 22,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "Probably Elijah Berton Clore, b. Dec 1853 NC, d. 15 Jul 1927; Macedonia Baptist Church Cemetery, Wolf Creek, Cherokee Co., NC",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/10968847"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "spouse on memorial",
+          "names": [
+            "Lue Arta Jarrett Clore 1879-1934 (m. 1897) - married after Lizzie's 1889 birth, so likely not Lizzie's mother"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/10968847"
+          ]
+        },
+        {
+          "relation": "additional children (2007 forum)",
+          "names": [
+            "Henry Clore (buried Macedonia, no dates)",
+            "Jack Clore (b. 5 Sep 1905, Cherokee Co. delayed birth)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.support.genealogy.com/forum/surnames/topics/clore/44/"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "name/birth/death",
+          "values": {
+            "tree": "5 names; births 1844, 1848, 1851, 1853; deaths 15 Jul 1927 and 20 Dec 1928",
+            "findagrave": "Elijah Berton Clore b. Dec 1853 d. 15 Jul 1927"
+          },
+          "assessment": "Merged record; 1844/1848/1851 births and 1928 death probably other men",
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/10968847",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/10968847"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 85,
+      "confidence_rationale": "Find a Grave 10968847 matches Dec 1853–15 Jul 1927 and links daughter Lizzie; stray merged dates pruned."
+    },
+    "@I352539682340@": {
+      "name": "Johann Georg (Georg) Quenzer",
+      "branch": "stover",
+      "ahnentafel": 24,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 25 Dec 1844 Russia; d. 25 Nov 1907",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632",
+            "GEDCOM"
+          ]
+        },
+        {
+          "claim": "Born at Gueldendorf, South Russia; emigrated to America 1905; married Maria Wolfer 1870; ten or more children",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "parents (Gen 5, not in tree)",
+          "names": [
+            "Johann Adam Quenzer b. 1821",
+            "Christina (Rosina) Ebinger b. 1821"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632",
+            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "death place",
+          "values": {
+            "tree": "Campbell, SD",
+            "findagrave": "Minneapolis, Hennepin Co., MN"
+          },
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632"
+          ]
+        },
+        {
+          "field": "birth year",
+          "values": {
+            "tree/findagrave": "1844",
+            "odessa3": "1846"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Black Sea German of Gueldendorf (Glueckstal colony) near Odessa; late emigration 1905 to South Dakota",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Knodenfeldt Cemetery, Campbell Co., SD",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/96015632"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/96015632"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539682419@": {
+      "name": "Anna Maria (Wolfer) Quenzer",
+      "branch": "stover",
+      "ahnentafel": 25,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "Odessa3 Gueldendorf list: Anna MARIA Wolfer 1850 oo Johann GEORG Quenzer 1844",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.odessa3.org/collections/villages/link/gueld-sz.txt"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "death 6 Oct 1916 Herreid SD and burial not found on Find a Grave"
+      ],
+      "confidence_score": 75,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352539683185@": {
+      "name": "Ludwig II Klingman Sr",
+      "branch": "stover",
+      "ahnentafel": 26,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 25 Jul 1851 Russia",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/93713988",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "first wife (not in tree)",
+          "names": [
+            "Caroline (Karolina) Hepperle 1853-1883, m. 1870"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/93713988",
+            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "death date",
+          "values": {
+            "tree": "4 May 1921",
+            "findagrave": "8 May 1921"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/93713988"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Fairview Cemetery, Herreid, Campbell Co., SD",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/93713988"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/93713988"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352539683101@": {
+      "name": "Magdalena (Lautermilch) Klingman",
+      "branch": "stover",
+      "ahnentafel": 27,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. Sep 1861 South Russia; d. 30 Jan 1927 Campbell Co., SD; m. Ludwig 17 Mar 1885 South Russia",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/98109037",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "second husband",
+          "names": [
+            "Matthias Klingman of Streeter ND (m. 28 Dec 1922)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/98109037"
+          ]
+        },
+        {
+          "relation": "children",
+          "names": [
+            "John, Rosina, Magdalena (Russia); August (SD)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/98109037"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "marriage 1873 Russia in tree",
+          "values": {
+            "tree": "1873",
+            "note": "unexplained; she was 12"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "GEDCOM"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/98109037"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352546253413@": {
+      "name": "Johannes Ludwig Klingmann",
+      "branch": "stover",
+      "ahnentafel": 52,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "Odessa3: Johannes LUDWIG Klingmann 1801 -1-oo Maria Dorothea Barth 1802 -2-oo Elisabetha Flinmann-Weikum 1813",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 75,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352560104203@": {
+      "name": "Catharina Elisabetha Klingmännin",
+      "branch": "stover",
+      "ahnentafel": 53,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "identity",
+          "values": {
+            "tree": "Catharina Elisabetha Klingmaennin b. 25 Oct 1813",
+            "odessa3": "second wife Elisabetha Flinmann-Weikum b. 1813"
+          },
+          "assessment": "possibly same woman",
+          "confidence": "[Unverified]",
+          "sources": [
+            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "baseline duplicate candidates among Klingmann parents (Gen 6-7)"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103345@": {
+      "name": "William Franklin Pruitt",
+      "branch": "stover",
+      "ahnentafel": 30,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1870 Indiana; d. 20 Mar 1932 Yakima, WA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/204709214",
+            "GEDCOM"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "spouses",
+          "values": {
+            "findagrave": "Cora Mamie Russell (m. 1892), Sarah J Brister (m. 1917)",
+            "tree": "Adda E Maxfield (Gladys's mother)"
+          },
+          "assessment": "Adda not linked on memorial",
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/204709214"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Riverside Memorial Park, Spokane, WA, plot Jonquil",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/204709214"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/204709214"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352560103162@": {
+      "name": "Frederick William Stone",
+      "branch": "stover",
+      "ahnentafel": 28,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103176@": {
+      "name": "Nellie Pearce Stone",
+      "branch": "stover",
+      "ahnentafel": 29,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103358@": {
+      "name": "Adda E Maxfield",
+      "branch": "stover",
+      "ahnentafel": 31,
+      "generation": 4,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103221@": {
+      "name": "William Sidney Stone (Stonehouse)",
+      "branch": "stover",
+      "ahnentafel": 56,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103386@": {
+      "name": "John H Pruitt",
+      "branch": "stover",
+      "ahnentafel": 60,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103401@": {
+      "name": "Mary E. Vanlandingham",
+      "branch": "stover",
+      "ahnentafel": 61,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352562293351@": {
+      "name": "Wm. H. Maxfield",
+      "branch": "stover",
+      "ahnentafel": 62,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352562293383@": {
+      "name": "Matilda Luce",
+      "branch": "stover",
+      "ahnentafel": 63,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "no open-source match found/checked in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352560103230@": {
+      "name": "Emma Biddle",
+      "branch": "stover",
+      "ahnentafel": 57,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Exact noble-line break pinpointed at G07->G08: Landed Families (#618) shows Edward Biddulph (bapt. 11 Jul 1723, Sutton Coldfield) was a Nottingham attorney of Clement's Inn with no documented Walsall marriage or son William Biddle (1765-1845). G08-G17 Biddulph/Floyer/Dering noble chain PRUNED (10% confidence). Her Walsall parents Thomas Biddle (1805-Aug 1865 crossing the Plains near Missouri) & Harriet Westley (1806-1876 Ogden UT) remain 45% [Unverified].",
+          "confidence": "[Unverified]",
+          "confidence_score": 45,
+          "sources": [
+            "https://landedfamilies.blogspot.com/2025/11/618-biddulph-of-elmhurst-hall-westcombe.html"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352609964734@": {
+      "name": "Egiedius Donckers",
+      "branch": "donckers",
+      "ahnentafel": 32,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 21 Mar 1830 Kieldrecht; m. 4 Jun 1856; d. 17 Mar 1861",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Egidius&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 6 parents (Geneanet dcarole10, 75%)",
+          "names": [
+            "Joannes Donckers",
+            "Petronella Hey"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Egidius&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "woodcutter (bucheron)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Egidius&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352539557513@": {
+      "name": "Victoria De Roover",
+      "branch": "donckers",
+      "ahnentafel": 33,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 26 Jul 1829; d. 23 Apr 1899 Verrebroek",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "second marriage",
+          "names": [
+            "remarried 27 Oct 1875 (some trees)"
+          ],
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=50"
+          ]
+        },
+        {
+          "relation": "Gen 6 parents (Geneanet dcarole10, 75%)",
+          "names": [
+            "Petrus Joannes De Roover",
+            "Joanna Cornelia Van Ranst"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "lacemaker / housekeeper / innkeeper (varies by tree)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352633111137@": {
+      "name": "Josephus Cavens",
+      "branch": "donckers",
+      "ahnentafel": 34,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 28 Dec 1813 Kallo; m. 30 Jan 1860; d. 13 Jan 1865",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Cavens&prenom=Josephus&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 6 parents (Geneanet dcarole10, 75%)",
+          "names": [
+            "Petrus Dominicus Cavens",
+            "Maria Josepha Stuer"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Cavens&prenom=Josephus&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "farmer",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Cavens&prenom=Josephus&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 92,
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+    },
+    "@I352631566685@": {
+      "name": "Nathalie Moenssens",
+      "branch": "donckers",
+      "ahnentafel": 35,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 16 May 1836",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Moenssens&prenom=Nathalie&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "second husband",
+          "names": [
+            "Benedictus Verhaegen (m. 22 Nov 1865)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Moenssens&prenom=Nathalie&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "death date",
+          "values": {
+            "tree": "10 Oct 1914",
+            "geneanet": "10 or 13 Oct 1914; one tree 1896"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Moenssens&prenom=Nathalie&prenom_operateur=or&size=50"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352543130786@": {
+      "name": "Jacob Lang Sr",
+      "branch": "donckers",
+      "ahnentafel": 52,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "d. 1886 Eden, Erie Co., NY",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "GEDCOM",
+            "https://www.findagrave.com/memorial/63196200/jacob-lang"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "children on memorial",
+          "names": [
+            "Catherine Lang Galley 1848-1871",
+            "Maggie Lang 1852-1906",
+            "Flora Lang 1866-1887"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63196200/jacob-lang"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "birth year",
+          "values": {
+            "tree": "20 Jun 1825",
+            "findagrave": "1823"
+          },
+          "confidence": "[Unverified]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63196200/jacob-lang"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Baden (Blankenloch) emigrant settled in Erie County, NY",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63196200/jacob-lang"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Evergreen Cemetery, Eden, Erie Co., NY",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/63196200/jacob-lang"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/63196200/jacob-lang"
+        }
+      ],
+      "open_leads": [],
+      "confidence_score": 78,
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+    },
+    "@I352543130788@": {
+      "name": "Elizabeth (Hecker) Lang",
+      "branch": "donckers",
+      "ahnentafel": 53,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "1822-1896, spouse of Jacob Lang Sr",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/63196200/jacob-lang"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [],
+      "confidence_score": 75,
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+    },
+    "@I352631568354@": {
+      "name": "Antonio Nigro",
+      "branch": "donckers",
+      "ahnentafel": 40,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352631568388@": {
+      "name": "Carmella Failla",
+      "branch": "donckers",
+      "ahnentafel": 41,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352631568407@": {
+      "name": "Rosario Failla",
+      "branch": "donckers",
+      "ahnentafel": 42,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539556342@": {
+      "name": "John Brown",
+      "branch": "donckers",
+      "ahnentafel": 48,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539556360@": {
+      "name": "Margaret \"Maggie\" Coulter",
+      "branch": "donckers",
+      "ahnentafel": 49,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539556760@": {
+      "name": "James Docharty",
+      "branch": "donckers",
+      "ahnentafel": 50,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539556789@": {
+      "name": "Mary Currie",
+      "branch": "donckers",
+      "ahnentafel": 51,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352541308094@": {
+      "name": "Michaelis Galagher",
+      "branch": "donckers",
+      "ahnentafel": 56,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539555264@": {
+      "name": "Catherina Reilly",
+      "branch": "donckers",
+      "ahnentafel": 57,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539554881@": {
+      "name": "Rose McCann",
+      "branch": "donckers",
+      "ahnentafel": 61,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539555572@": {
+      "name": "Patrick Greenan",
+      "branch": "donckers",
+      "ahnentafel": 62,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@I352539555606@": {
+      "name": "Mary McGurk",
+      "branch": "donckers",
+      "ahnentafel": 63,
+      "generation": 5,
+      "living_status": "deceased",
+      "corrections": [],
+      "verified_facts": [],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "not verified in Phase 3 [Unverified]"
+      ],
+      "confidence_score": 35,
+      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+    },
+    "@NEW_STOVER_20@": {
+      "name": "William Patrick Hughes",
+      "branch": "stover",
+      "ahnentafel": 20,
+      "generation": 4,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 95,
+      "confidence_rationale": "Confirmed via reciprocal Find a Grave memorials (3530685, 36388125) and 1880/1900 US Census transcriptions.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. Apr 1853 Macon Co., NC; d. 1 Oct 1930 Vallejo, Solano Co., CA; m. Louisa M. Lindsay 13 May 1877 Macon Co., NC",
+          "confidence": "[Confirmed]",
+          "confidence_score": 95,
+          "sources": [
+            "https://www.findagrave.com/memorial/3530685/william-patrick-hughes",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "children (1900 Fannin Co. GA census)",
+          "names": [
+            "Emmer/Lizza (1878/1885)",
+            "Gen. Thomas Commodore \"Cam\" (1880–1956)",
+            "Doctor (1882)",
+            "Artha (1884)",
+            "Canca (1888)",
+            "Mary (1893)",
+            "Margrea (1895 — date conflict with mother's 1894 death, 45%)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "Find a Grave \"V Veteran\" marker & San Francisco National Cemetery burial; branch/war not yet retrieved (35% [Unverified])",
+          "confidence": "[Unverified]",
+          "confidence_score": 35,
+          "sources": [
+            "https://www.findagrave.com/memorial/3530685/william-patrick-hughes"
+          ]
+        }
+      ],
+      "occupations": [],
+      "burial": {
+        "place": "San Francisco National Cemetery, Section B, Site 996",
+        "confidence": "[Confirmed]",
+        "sources": [
+          "https://www.findagrave.com/memorial/3530685/william-patrick-hughes"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/3530685/william-patrick-hughes"
+        }
+      ],
+      "open_leads": []
+    },
+    "@NEW_STOVER_21@": {
+      "name": "Louisa M. (Lindsay) Hughes",
+      "branch": "stover",
+      "ahnentafel": 21,
+      "generation": 4,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 95,
+      "confidence_rationale": "Confirmed via Find a Grave 19786372 (1860/1880/1900 census abstracts) and independent Lindsay family record.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 10 Apr 1853 Macon Co., NC; d. 11 Apr 1894 Macon Co., NC; m. William Patrick Hughes 13 May 1877 Macon Co., NC",
+          "confidence": "[Confirmed]",
+          "confidence_score": 95,
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [
+        {
+          "field": "death date vs youngest child Margrea",
+          "values": {
+            "memorial": "d. 11 Apr 1894",
+            "1900_census": "Margrea b. Jun 1895"
+          },
+          "assessment": "Either Louisa died after Jun 1895 or Margrea's birth year/mother differs (45%)",
+          "confidence": "[Unverified]",
+          "confidence_score": 45,
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        }
+      ],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": {
+        "place": "Cowee Baptist Church Cemetery, Macon Co., NC (unmarked grave)",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+        ]
+      },
+      "media_leads": [
+        {
+          "type": "findagrave",
+          "url": "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+        }
+      ],
+      "open_leads": []
+    },
+    "@NEW_STOVER_40@": {
+      "name": "Gilbert Daniel Hughes",
+      "branch": "stover",
+      "ahnentafel": 40,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 75,
+      "confidence_rationale": "Named as William Patrick Hughes's father in Louisa's detailed Find a Grave 19786372 biography; primary dates not yet retrieved.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "Resident of Cowee area, Macon Co., NC; father of William Patrick Hughes and Burton Hughes",
+          "confidence": "[Likely]",
+          "confidence_score": 75,
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Retrieve vital dates & Civil War service in Macon Co., NC records (30% [Unverified])"
+      ]
+    },
+    "@NEW_STOVER_41@": {
+      "name": "Louisa Jane (Mason) Hughes",
+      "branch": "stover",
+      "ahnentafel": 41,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 75,
+      "confidence_rationale": "Named as William Patrick Hughes's mother in Find a Grave 19786372 biography; wedding witness Gilbert Mason likely relative.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "Wife of Gilbert Daniel Hughes; mother of William Patrick Hughes (Macon Co., NC)",
+          "confidence": "[Likely]",
+          "confidence_score": 75,
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": [
+        "Retrieve vital dates & Mason parentage in Macon Co., NC (30% [Unverified])"
+      ]
+    },
+    "@NEW_STOVER_42@": {
+      "name": "Rev. Larkin Albert Lindsay",
+      "branch": "stover",
+      "ahnentafel": 42,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed by 1860 Cowee NC census transcription (Find a Grave 19786372) and independent Lindsay family record.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1815 South Carolina; d. 11 Jul 1885 Macon Co., NC; m. Rachael Stiles 24 Aug 1838 Macon Co., NC; 12 children",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Eldest son George J. Lindsay (b. ca. 1841) died 16 Dec 1861 in Staunton, VA in the Civil War (80% [Likely]) — true Civil War family link replacing pruned Benjamin Franklin Hughes",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Baptist preacher, Cowee area, Macon Co., NC",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_43@": {
+      "name": "Rachael McConnell (Stiles) Lindsay",
+      "branch": "stover",
+      "ahnentafel": 43,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed by 1860 Cowee NC census transcription (Find a Grave 19786372) and independent Lindsay family record.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1817 Haywood Co., NC; d. 4 May 1898 Macon Co., NC; m. Rev. Larkin Albert Lindsay 24 Aug 1838 Macon Co., NC",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_48@": {
+      "name": "Johann Adam Quenzer",
+      "branch": "stover",
+      "ahnentafel": 48,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Named as Georg Quenzer's father on Find a Grave 96015632 and Odessa3 Güldendorf village list.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1821 Güldendorf, South Russia; m. Christina Rosina Ebinger (b. 1821)",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632/georg-quenzer",
+            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_49@": {
+      "name": "Christina Rosina (Ebinger) Quenzer",
+      "branch": "stover",
+      "ahnentafel": 49,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Named as Georg Quenzer's mother on Find a Grave 96015632 and Odessa3 Güldendorf village list.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1821 Güldendorf, South Russia; m. Johann Adam Quenzer",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632/georg-quenzer",
+            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_36@": {
+      "name": "Carolus Ludovicus Impens",
+      "branch": "donckers",
+      "ahnentafel": 36,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock's Waasland Geneanet database (sdebock1); civil birth/marriage act still to be checked.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 28 Jul 1821 Beveren-Waas; m. Amelie Deckers 17 Nov 1847 Melsele; 10 children",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Carolus+Ludovicus&prenom_operateur=or&size=30"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 6 parents (sdebock1)",
+          "names": [
+            "Engelbertus Dominicus Impens",
+            "Isabella (Isabelle Marie) Braem"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Carolus+Ludovicus&prenom_operateur=or&size=30"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Linnenwever / Wever / Kloddengaarder (linen weaver & rag collector)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Carolus+Ludovicus&prenom_operateur=or&size=30"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_37@": {
+      "name": "Amelie (Deckers) Impens",
+      "branch": "donckers",
+      "ahnentafel": 37,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock's Waasland Geneanet database (sdebock1); civil act still to be checked.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 13 Feb 1826 Melsele, Beveren-Waas; m. Carolus Ludovicus Impens 17 Nov 1847; 10 children",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Deckers&prenom=Amelie&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 6 parents (sdebock1)",
+          "names": [
+            "Joannes Deckers",
+            "Isabella Van Oorschot"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Deckers&prenom=Amelie&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Kantwerkster (lacemaker)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Deckers&prenom=Amelie&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_38@": {
+      "name": "Joseph Van Broeck",
+      "branch": "donckers",
+      "ahnentafel": 38,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock's Waasland Geneanet database (sdebock1); civil act still to be checked.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 18 Jun 1821 Beveren-Waas; d. 3 Sep 1907 Beveren-Waas; m. Antonia Beeldens 21 Feb 1859; 2 children",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Joseph&prenom_operateur=or&size=30"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 6 parents (sdebock1)",
+          "names": [
+            "Daniël Van Broeck",
+            "Maria Amelberga Van Esbroeck"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Joseph&prenom_operateur=or&size=30"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Blokmaker (clog maker — same trade as son-in-law Vitalis Impens)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Joseph&prenom_operateur=or&size=30"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_39@": {
+      "name": "Antonia (Beeldens) Van Broeck",
+      "branch": "donckers",
+      "ahnentafel": 39,
+      "generation": 5,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock's Waasland Geneanet database (sdebock1); civil act still to be checked.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 13 May 1828 Melsele; d. 9 Feb 1914 Beveren-Waas; m. Joseph Van Broeck 21 Feb 1859; 2 children",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Beeldens&prenom=Antonia&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 6 parents (sdebock1)",
+          "names": [
+            "Petrus Joannes Beeldens",
+            "Francisca Vercauteren"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Beeldens&prenom=Antonia&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Winkelierster (shopkeeper)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Beeldens&prenom=Antonia&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_64@": {
+      "name": "Joannes Donckers",
+      "branch": "donckers",
+      "ahnentafel": 64,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Geneanet dcarole10; born under French Napoleonic annexation in Beveren.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 3 Apr 1798 Beveren (département de l'Escaut, France); m. Petronella Hey 27 Apr 1825; d. 26 Oct 1850 Kieldrecht",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Charpentier (carpenter)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_65@": {
+      "name": "Petronella (Hey) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 65,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 75,
+      "confidence_rationale": "Named as wife of Joannes Donckers and mother of Egiedius Donckers in Geneanet dcarole10.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "m. Joannes Donckers 27 Apr 1825 Beveren-Waas",
+          "confidence": "[Likely]",
+          "confidence_score": 75,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_128@": {
+      "name": "Petrus Josephus Donckers",
+      "branch": "donckers",
+      "ahnentafel": 128,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Geneanet dcarole10; lived across Austrian Netherlands, French annexation, Dutch rule, and 1830 Belgian Revolution.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 25 Aug 1763 Melsbroek (Austrian Netherlands); m. Elisabeth Van Damme 21 Feb 1786 Beveren; d. 17 Aug 1831 Verrebroek",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Petrus+Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 8 parents (dcarole10, 70%)",
+          "names": [
+            "Joannes Franciscus Donckers",
+            "Anna Maria De Doncker"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Petrus+Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Aubergiste / Charpentier (innkeeper & carpenter)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Petrus+Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_129@": {
+      "name": "Elisabeth (Van Damme) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 129,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 75,
+      "confidence_rationale": "Named as wife of Petrus Josephus Donckers in Geneanet dcarole10.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "m. Petrus Josephus Donckers 21 Feb 1786 Beveren (Austrian Netherlands)",
+          "confidence": "[Likely]",
+          "confidence_score": 75,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Petrus+Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352539557529@": {
+      "name": "Petrus Johannes De Roover",
+      "branch": "donckers",
+      "ahnentafel": 66,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 85,
+      "confidence_rationale": "GEDCOM and Geneanet dcarole10 agree on Kieldrecht vital dates (1782–1834).",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 24 Jan 1782 Kieldrecht; d. 1 Mar 1834 Kieldrecht; spouse Joanna Cornelia Van Ranst (1793–1861)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352539557628@": {
+      "name": "Josephus De Roover",
+      "branch": "donckers",
+      "ahnentafel": 132,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 85,
+      "confidence_rationale": "GEDCOM and Geneanet dcarole10 agree on 1748–1803 Kieldrecht dates and marriage to Maria Theresia Peirsman.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 22 Oct 1748 Kieldrecht (Austrian Netherlands); m. Maria Theresia Peirsman 24 Apr 1781; d. 30 Jul 1803 Kieldrecht (French département de l'Escaut)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Ouvrier (laborer)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352539557675@": {
+      "name": "Judocus (Jodokus) De Roover",
+      "branch": "donckers",
+      "ahnentafel": 264,
+      "generation": 8,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across GEDCOM and 3 Geneanet trees (dcarole10, bishopjoan, wprovers).",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 26 May 1705 Lokeren; d. 15 Feb 1774 Kieldrecht; spouse Maria Catharina Slagmulders (1708–1766)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Josephus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_68@": {
+      "name": "Petrus Dominicus Cavens",
+      "branch": "donckers",
+      "ahnentafel": 68,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across 2 independent Geneanet trees (wekke, dcarole10); Kallo farmer.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 22 Nov 1773 Kallo (Austrian Netherlands); m. Maria Josepha Stuer 7 Mar 1804 Kallo (French Empire); d. 3 Apr 1823 Kallo",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Cavens&prenom=Petrus+Dominicus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 7 parents (wekke, 75%)",
+          "names": [
+            "Pieter Cavens",
+            "Appolonia Cornelis"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Cavens&prenom=Petrus+Dominicus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Landbouwer (farmer)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Cavens&prenom=Petrus+Dominicus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352633111136@": {
+      "name": "Bavo Moenssens",
+      "branch": "donckers",
+      "ahnentafel": 70,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across GEDCOM and 2 Geneanet trees (dcarole10, ajervis).",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 10 Aug 1795 Kallo; m. Petronella Van Craenenbroeck 30 Apr 1823 Kallo; d. 7 Feb 1861 Kallo",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Moenssens&prenom=Bavo&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 7 parents (dcarole10, 75%)",
+          "names": [
+            "Joannes Franciscus Moenssens",
+            "Maria Dorothea Wauters"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Moenssens&prenom=Bavo&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Werkman / Journalier (day laborer)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Moenssens&prenom=Bavo&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_72@": {
+      "name": "Engelbertus Dominicus Impens",
+      "branch": "donckers",
+      "ahnentafel": 72,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock Waasland database (sdebock1); weaver in Beveren-Waas.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1784 Beveren; m. Isabella Braem 18 Sep 1813 Melsele; d. 31 Jan 1849 Beveren",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Engelbertus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 7 parents (sdebock1, 75%)",
+          "names": [
+            "Joannes Jacobus Impens",
+            "Amelberga Cleys"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Engelbertus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Wever (weaver)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Engelbertus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_76@": {
+      "name": "Daniël Van Broeck",
+      "branch": "donckers",
+      "ahnentafel": 76,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock Waasland database (sdebock1); laborer/artisan in Beveren.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1791 Beveren; m. Maria Amelberga Van Esbroeck 27 Dec 1820 Beveren",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Daniel&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 7 parents (sdebock1, 75%)",
+          "names": [
+            "Josephus Emmanuel Van Broeck",
+            "Barbara Judoca Peckstadt"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Daniel&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Arbeider / Handwerker (laborer/artisan)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Daniel&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_86@": {
+      "name": "Charles Middleton Stiles",
+      "branch": "stover",
+      "ahnentafel": 86,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across WikiTree Stiles-475 and independent Stiles family page (marriage, census, land records).",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca. 1792 Lincoln Co., NC; d. 1850s prob. Polk Co., TN; m. Kisiah McConnell 24 Apr 1813 Haywood Co., NC; 10 children",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-475"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_87@": {
+      "name": "Kisiah (McConnell) Stiles",
+      "branch": "stover",
+      "ahnentafel": 87,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across WikiTree Stiles-475 and independent Stiles family page.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca. 1796 NC; d. after 1880 Jackson Co., NC; m. Charles Middleton Stiles 24 Apr 1813 Haywood Co., NC",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-475"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_172@": {
+      "name": "John Stiles Sr. (DAR Patriot #A204398)",
+      "branch": "stover",
+      "ahnentafel": 172,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 90,
+      "confidence_rationale": "Confirmed Revolutionary War patriot via WikiTree Stiles-475 (citing DAR Patriot Ancestor A204398) and independent Stiles family page.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1 Feb 1757 Virginia (enlisted Savannah, GA); d. 17 Sep 1833 Haywood/Jackson Co., NC; m. 1st Sarah (ca. 1754–1818), 2nd Lucy Beasley (1820)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 90,
+          "sources": [
+            "https://www.wikitree.com/wiki/Stiles-475",
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 8 parents (WikiTree, 60%)",
+          "names": [
+            "John Stiles (abt. 1732–aft. 1820, England)",
+            "Unknown (Halijohn) Stiles (abt. 1733–abt. 1792, NC)"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stiles-475"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [
+        {
+          "detail": "American Revolution — Private, Georgia Militia; Sergeant, Continental Army; DAR Patriot Ancestor #A204398 (90% [Confirmed])",
+          "confidence": "[Confirmed]",
+          "confidence_score": 90,
+          "sources": [
+            "https://www.wikitree.com/wiki/Stiles-475"
+          ]
+        }
+      ],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352560112676@": {
+      "name": "Thomas Biddle",
+      "branch": "stover",
+      "ahnentafel": 114,
+      "generation": 6,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 55,
+      "confidence_rationale": "GEDCOM + FamilySearch Public Ancestors LZF6-89X match Walsall->Plains pioneer record; primary overland company list pending.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1 Jan 1805 Walsall, Staffordshire, England; d. Aug 1865 crossing the American Plains near Missouri; spouse Harriet Westley (1806–1876 Ogden, UT)",
+          "confidence": "[Likely]",
+          "confidence_score": 55,
+          "sources": [
+            "GEDCOM",
+            "https://ancestors.familysearch.org/en/LZF6-89X"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [
+        {
+          "detail": "Died crossing the American Plains (Aug 1865) en route to Utah; widow Harriet Westley settled in Ogden, UT (55% [Likely])",
+          "confidence": "[Likely]",
+          "confidence_score": 55,
+          "sources": [
+            "GEDCOM",
+            "https://ancestors.familysearch.org/en/LZF6-89X"
+          ]
+        }
+      ],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_256@": {
+      "name": "Joannes Franciscus Donckers (Physician)",
+      "branch": "donckers",
+      "ahnentafel": 256,
+      "generation": 8,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Confirmed across 2 independent Geneanet trees (dcarole10, josmich); physician in Mechelen/Melsbroek.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 28 Apr 1704 Malines (Mechelen), Spanish Netherlands; m. 1st Joanna Isabella Rottiers (1726), 2nd Anna Maria De Doncker (25 Jan 1763); d. 15 Jul 1775 Melsbroek, Austrian Netherlands",
+          "confidence": "[Confirmed]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes+Franciscus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Médecin (Physician)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes+Franciscus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_512@": {
+      "name": "Joannes Franciscus Donckers Sr.",
+      "branch": "donckers",
+      "ahnentafel": 512,
+      "generation": 9,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 75,
+      "confidence_rationale": "Traced in Geneanet dcarole10; Mechelen (Malines), Spanish/Austrian Netherlands.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 4 Nov 1653 Malines, Spanish Netherlands; m. Theresia Elisabeth Viers 24 Jan 1690; d. 3 Jan 1732 Malines",
+          "confidence": "[Likely]",
+          "confidence_score": 75,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes+Franciscus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 10 parents (dcarole10, 70%)",
+          "names": [
+            "Franciscus Donckers",
+            "Catharina Verhoeven"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes+Franciscus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352539557701@": {
+      "name": "Laurentius (Laurent) de Roover",
+      "branch": "donckers",
+      "ahnentafel": 528,
+      "generation": 9,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across GEDCOM and Geneanet (dcarole10, mmdewilde); Lokeren, Flanders.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 30/31 Jan 1663 Lokeren; m. Anna van Acker 15 Jul 1699; d. 16 Feb 1716 Lokeren",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Laurentius&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352631566793@": {
+      "name": "Livinius de Roover",
+      "branch": "donckers",
+      "ahnentafel": 1056,
+      "generation": 10,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across GEDCOM and 3 independent Geneanet trees (wprovers, safetybeertje, pweyn1); Lokeren.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 7 Nov 1629 Lokeren; m. Elisabeth Van Assel 7 Jan 1657 (7 children); d. 19 Aug 1702 Lokeren",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Livinius&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@I352631566916@": {
+      "name": "Jan de Roover",
+      "branch": "donckers",
+      "ahnentafel": 2112,
+      "generation": 11,
+      "living_status": "deceased",
+      "in_gedcom": true,
+      "confidence_score": 80,
+      "confidence_rationale": "Deepest verified Belgian ancestor; confirmed across GEDCOM and 3 Geneanet trees (Lokeren, 1587).",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1587 Lokeren, Spanish Netherlands; spouse Maria Vos (b. 1590)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 80,
+          "sources": [
+            "GEDCOM",
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Livinius&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_144@": {
+      "name": "Joannes Jacobus Impens",
+      "branch": "donckers",
+      "ahnentafel": 144,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 80,
+      "confidence_rationale": "Traced in Stefan de Bock Waasland database (sdebock1); weaver in Beveren-Waas.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 11 Oct 1736 Beveren; m. Amelberga Cleys 3 May 1774; d. 27 Jan 1799 Beveren",
+          "confidence": "[Likely]",
+          "confidence_score": 80,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Joannes+Jacobus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 8 parents (sdebock1, 75%)",
+          "names": [
+            "Michael Impens",
+            "Theresia Asselman"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Joannes+Jacobus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Wever (weaver)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Joannes+Jacobus&prenom_operateur=or&size=20"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_DONCKERS_152@": {
+      "name": "Josephus Emmanuel Van Broeck",
+      "branch": "donckers",
+      "ahnentafel": 152,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed across 2 independent Geneanet trees (lhelsemans, sdebock1); lived to age 90 in Beveren-Waas.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "b. 31 Dec 1758 / 1 Jan 1759 Beveren; m. Barbara Judoca Peckstadt 25 Apr 1786; d. 12 Feb 1849 Beveren (age 90)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 85,
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Josephus+Emmanuel&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "missing_relatives": [
+        {
+          "relation": "Gen 8 parents (lhelsemans, 75%)",
+          "names": [
+            "Philippus Josephus Van Broeck",
+            "Catharina Maes"
+          ],
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Josephus+Emmanuel&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [
+        {
+          "detail": "Hovenier (gardener)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.geneanet.org/fonds/individus/?go=1&nom=Van+Broeck&prenom=Josephus+Emmanuel&prenom_operateur=or&size=15"
+          ]
+        }
+      ],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_174@": {
+      "name": "William McConnell",
+      "branch": "stover",
+      "ahnentafel": 174,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 95,
+      "confidence_rationale": "Confirmed by primary Macon Co., NC Deed Book E, p. 66 (27 Feb 1837) naming Charles & Kesiah Stiles among his heirs.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "d. before 27 Feb 1837 Macon Co., NC; wife Rachel; heirs include Kesiah (McConnell) Stiles, David, Milas, John, William, Jane, Rachel, Agnes, Patience",
+          "confidence": "[Confirmed]",
+          "confidence_score": 95,
+          "sources": [
+            "https://martygrant.com/genealogy/familydata/grpf29635.html"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    },
+    "@NEW_STOVER_175@": {
+      "name": "Rachel (Unknown) McConnell",
+      "branch": "stover",
+      "ahnentafel": 175,
+      "generation": 7,
+      "living_status": "deceased",
+      "in_gedcom": false,
+      "confidence_score": 90,
+      "confidence_rationale": "Confirmed as wife of William McConnell and mother of Kesiah McConnell Stiles via Marty Grant / Macon Co. records.",
+      "corrections": [],
+      "verified_facts": [
+        {
+          "claim": "Wife of William McConnell (d. bef. 1837, Macon Co., NC); mother of Kesiah (McConnell) Stiles",
+          "confidence": "[Confirmed]",
+          "confidence_score": 90,
+          "sources": [
+            "https://martygrant.com/genealogy/familydata/grpf29635.html"
+          ]
+        }
+      ],
+      "missing_relatives": [],
+      "conflicts": [],
+      "stories": [],
+      "historical_links": [],
+      "military": [],
+      "occupations": [],
+      "burial": null,
+      "media_leads": [],
+      "open_leads": []
+    }
+  },
+  "non_tree_persons": [
+    {
+      "name": "Maria Ludovica (Maria Louisa) van Megroot",
+      "relationship": "2nd wife of Gustavus Donckers (step-2nd-great-grandmother; non-bloodline)",
+      "birth": "15 Mar 1867 Koewacht, Zeeland, Netherlands",
+      "death": "30 Apr 1957 Beveren-Waas, Belgium",
+      "marriage": "6 Jan 1897 Kallo, Belgium",
+      "occupation": "Dienstmeid (maidservant)",
+      "parents": [
+        "Eugenius (van) Megroot d. 1907",
+        "Natalia Kamoen b. 1837"
+      ],
+      "notes": "10–12 children with Gustavus (Honore's half-siblings). Any 1884 NY arrival is almost certainly a namesake (15% confidence).",
+      "confidence": "[Confirmed]",
+      "confidence_score": 95,
+      "sources": [
+        "https://www.geneanet.org/fonds/individus/?go=1&nom=van+Megroot&prenom=Maria+Ludovica&prenom_operateur=or&size=30"
+      ]
+    },
+    {
+      "name": "Lydia M. (Scheidel, Maas) Brown",
+      "relationship": "2nd wife of Francis James \"Bud\" Brown (Donckers Gen 2)",
+      "birth": "31 Aug 1919",
+      "death": "24 Jan 2015 Oak Lawn, IL",
+      "confidence": "[Confirmed]",
+      "confidence_score": 95,
+      "sources": [
+        "https://www.dignitymemorial.com/obituaries/chicago-il/lydia-brown-6296203",
+        "https://www.findagrave.com/memorial/285108573/francis-j-brown"
+      ]
+    },
+    {
+      "name": "Caroline (Karolina) Hepperle",
+      "relationship": "1st wife of Ludwig Klingman Sr. (m. 1870, Stover Gen 4)",
+      "birth": "1853 South Russia",
+      "death": "1883",
+      "confidence": "[Likely]",
+      "confidence_score": 85,
+      "sources": [
+        "https://www.findagrave.com/memorial/93713988/ludwig-klingman",
+        "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+      ]
+    },
+    {
+      "name": "Mary Elizabeth (Haywood) Stone",
+      "relationship": "3rd wife of George Leonard Stone (Stover Gen 3)",
+      "birth": "1891",
+      "death": "1971",
+      "confidence": "[Likely]",
+      "confidence_score": 80,
+      "sources": [
+        "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
+      ]
+    }
+  ],
+  "pruned_branches": [
+    {
+      "label": "Oliver Fine Hughes & Ida Saloma Yeisley + Benjamin Franklin Hughes (Civil War 1865) & Yeisley/Morris Gen 4–5+",
+      "gedcom_ids": [
+        "@I352539571925@",
+        "@I352539571953@",
+        "@I352539572304@",
+        "@I352539572287@",
+        "@I352539572009@",
+        "@I352539571994@"
+      ],
+      "branch": "stover",
+      "generations": "Gen 4–5+",
+      "confidence_score": 5,
+      "reason": "Oliver & Ida married 27 Feb 1887 — 7 years after Gen. Thomas Commodore Hughes's Apr 1880 birth; 1880/1900 censuses confirm William Patrick Hughes & Louisa M. Lindsay.",
+      "replaced_by": "William Patrick Hughes (1853–1930) & Louisa M. Lindsay (1853–1894) -> Gilbert Daniel Hughes & Louisa Jane Mason; Rev. Larkin Albert Lindsay & Rachael McConnell Stiles.",
+      "sources": [
+        "https://www.findagrave.com/memorial/36388125/general_thomas-commodore-hughes",
+        "https://www.findagrave.com/memorial/3530685/william-patrick-hughes",
+        "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+      ]
+    },
+    {
+      "label": "Peter Cahill & Ann \"Nancy\" McAvenny + stray 1857 \"Wife Bridget McGhee\" marriage on Margaret Gallacher",
+      "gedcom_ids": [
+        "@I352539555908@",
+        "@I352539555925@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 4–5",
+      "confidence_score": 5,
+      "reason": "Ann (b. 1829) marrying 29 Nov 1838 aged ~9 is impossible; surname differs from Gallacher; 1857 Dalkeith marriage occurred when Margaret was ~4.",
+      "replaced_by": "Open brick wall (requires 1879 Glasgow marriage record on ScotlandsPeople).",
+      "sources": [
+        "GEDCOM records of @I352539554776@, @I352539555908@, @I352539555925@"
+      ]
+    },
+    {
+      "label": "Edward Biddulph (b. 1723) & Biddulph Baronet / Floyer / Dering / Skeffington / Cave / Twysden Noble Chain",
+      "gedcom_ids": [
+        "@I352560112732@"
+      ],
+      "branch": "stover",
+      "generations": "Gen 8–17 (via Emma Biddle)",
+      "confidence_score": 10,
+      "reason": "Landed Families (#618) shows the real Edward Biddulph (bapt. 11 Jul 1723, Sutton Coldfield) was a Nottingham attorney with no documented Walsall marriage or son William Biddle (1765–1845); upper line has impossible ages (Floyer fathering at age 5; Dering/Bettenham at age 13).",
+      "replaced_by": "Active pedigree stops at Emma Biddle (Gen 5); Walsall parents Thomas Biddle (1805–1865) & Harriet Westley (1806–1876) noted as 45% [Unverified].",
+      "sources": [
+        "https://landedfamilies.blogspot.com/2025/11/618-biddulph-of-elmhurst-hall-westcombe.html",
+        "baseline-audit.md"
+      ]
+    },
+    {
+      "label": "Merged 1867–1957 dates & \"van Megroot\" surname on Maria Ludovica Cavens",
+      "gedcom_ids": [
+        "@I352539557499@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 4 (event merge)",
+      "confidence_score": 0,
+      "reason": "Maria Ludovica Cavens died 1896; 1867–1957 belongs to Gustavus Donckers's 2nd wife, Maria Ludovica van Megroot (m. 6 Jan 1897, Kallo).",
+      "replaced_by": "Separate non-bloodline spouse entry for Maria Ludovica van Megroot (1867–1957).",
+      "sources": [
+        "https://www.geneanet.org/fonds/individus/?go=1&nom=van+Megroot&prenom=Maria+Ludovica&prenom_operateur=or&size=30"
+      ]
+    },
+    {
+      "label": "Merged stray names & dates on \"Elija Bud Cloer\" (1844/1848/1851 births; 20 Dec 1928 death)",
+      "gedcom_ids": [
+        "@I352539571586@"
+      ],
+      "branch": "stover",
+      "generations": "Gen 4 (event merge)",
+      "confidence_score": 10,
+      "reason": "Five name variants and four birth years merged into one record; Find a Grave 10968847 identifies Lizzie's father as Elijah Berton Clore (Dec 1853–15 Jul 1927).",
+      "replaced_by": "Cleaned profile for Elijah Berton Clore (1853–1927); Lizzie's mother (Ahn 23) remains open (15% [Unverified]).",
+      "sources": [
+        "https://www.findagrave.com/memorial/10968847/elijah-berton-clore"
+      ]
+    },
+    {
+      "label": "Catharina Tieleman as duplicate mother of Johanna Catharina de Roover (1779–1840)",
+      "gedcom_ids": [
+        "@I352609964932@",
+        "@F38@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 6–7 Collateral (Kieldrecht/Clinge)",
+      "confidence_score": 5,
+      "reason": "Primary 21 Sep 1840 Clinge civil death act (Zeeuws Archief zar:32F62A6E-3585-4ADC-B59A-33FF6580E9B4) names Anna Maria van Hoeck as Johanna Catharina de Roover's mother.",
+      "replaced_by": "Anna Maria van Hoeck (@I352609964931@) confirmed as sole mother (95% [Confirmed]).",
+      "sources": [
+        "https://www.openarchieven.nl/zar:32F62A6E-3585-4ADC-B59A-33FF6580E9B4"
+      ]
+    },
+    {
+      "label": "John Howlett merged 106-year lifespan (1747 Bath, Somerset -> 1853 Marylebone, London)",
+      "gedcom_ids": [
+        "@I352539556957@"
+      ],
+      "branch": "donckers",
+      "generations": "Gen 8 (Kent/England line)",
+      "confidence_score": 20,
+      "reason": "GEDCOM merges a 1747 Bath birth with a 31 Jan 1853 Marylebone death (age 106 across distant counties) — likely two different John Howletts.",
+      "replaced_by": "Flagged as unverified merge pending Kent/London parish verification.",
+      "sources": [
+        "GEDCOM @I352539556957@"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3787 @@
+{
+  "schema_version": "1.0",
+  "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
+  "event_kinds": [
+    "born",
+    "lived",
+    "married",
+    "traveled",
+    "worked",
+    "military",
+    "died"
+  ],
+  "people": [
+    {
+      "person_id": "donckers-4",
+      "name": "August Emiel \"Gus\" Donckers",
+      "branch": "donckers",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1923,
+          "place_id": "superior",
+          "label": "Superior, Wisconsin",
+          "lat": 46.7208,
+          "lng": -92.1041,
+          "detail": "August Emiel \"Gus\" Donckers born",
+          "source_text": "Superior WI"
+        },
+        {
+          "kind": "lived",
+          "year": 1923,
+          "place_id": "superior",
+          "label": "Superior, Wisconsin",
+          "lat": 46.7208,
+          "lng": -92.1041,
+          "detail": "Documented residence: Superior, Wisconsin",
+          "source_text": "Superior WI"
+        },
+        {
+          "kind": "worked",
+          "year": 1923,
+          "place_id": "superior",
+          "label": "Superior, Wisconsin",
+          "lat": 46.7208,
+          "lng": -92.1041,
+          "detail": "Accountant and assistant treasurer, Tee-Pak Company, 31 years; DePaul University 1951",
+          "source_text": "Superior WI"
+        },
+        {
+          "kind": "died",
+          "year": 2013,
+          "place_id": "wheaton",
+          "label": "Wheaton, Illinois",
+          "lat": 41.8661,
+          "lng": -88.107,
+          "detail": "August Emiel \"Gus\" Donckers died",
+          "source_text": "Assumption Cemetery, Wheaton, DuPage Co., IL"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-5",
+      "name": "Luciella Irene (Nigro) Donckers",
+      "branch": "donckers",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1924,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Luciella Irene (Nigro) Donckers born",
+          "source_text": "Omaha NE"
+        },
+        {
+          "kind": "lived",
+          "year": 1924,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Documented residence: Omaha, Nebraska",
+          "source_text": "Omaha NE"
+        },
+        {
+          "kind": "military",
+          "year": 1924,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "1945 Omaha World-Herald item tagged \"Second_Lieut_Luciella_I_Nigro\" (paywalled, not viewed)",
+          "source_text": "1945 Omaha World-Herald item tagged \"Second_Lieut_Luciella_I_Nigro\" (paywalled, not viewed)"
+        },
+        {
+          "kind": "died",
+          "year": 2018,
+          "place_id": "wheaton",
+          "label": "Wheaton, Illinois",
+          "lat": 41.8661,
+          "lng": -88.107,
+          "detail": "Luciella Irene (Nigro) Donckers died",
+          "source_text": "Assumption Cemetery, Wheaton, IL"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-6",
+      "name": "Francis James \"Bud\" Brown",
+      "branch": "donckers",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "died",
+          "year": 2012,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Francis James \"Bud\" Brown died",
+          "source_text": "Chicago"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-7",
+      "name": "Rosina Margaret (Gallagher) Brown",
+      "branch": "donckers",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1922,
+          "place_id": "scotland",
+          "label": "Scotland",
+          "lat": 56.4907,
+          "lng": -4.2026,
+          "detail": "Rosina Margaret (Gallagher) Brown born",
+          "source_text": "Scotland"
+        },
+        {
+          "kind": "died",
+          "year": 1978,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Rosina Margaret (Gallagher) Brown died",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "lived",
+          "year": 1978,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Later residence: Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "traveled",
+          "year": 1978,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Moved from Scotland to Chicago, Illinois",
+          "source_text": "Chicago"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-8",
+      "name": "Honore Emile \"Henry\" Donckers",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1894,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Honore Emile \"Henry\" Donckers born",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "worked",
+          "year": 1894,
+          "place_id": "superior",
+          "label": "Superior, Wisconsin",
+          "lat": 46.7208,
+          "lng": -92.1041,
+          "detail": "farmer (Belgium); laborer on Superior ore docks; janitor (Chicago)",
+          "source_text": "farmer (Belgium); laborer on Superior ore docks; janitor (Chicago)"
+        },
+        {
+          "kind": "died",
+          "year": 1938,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Honore Emile \"Henry\" Donckers died",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "lived",
+          "year": 1938,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Later residence: Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "traveled",
+          "year": 1938,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Moved from Kallo, Belgium to Chicago, Illinois",
+          "source_text": "Chicago"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-9",
+      "name": "Hortense (Impens) Donckers",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1889,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Hortense (Impens) Donckers born",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "died",
+          "year": 1965,
+          "place_id": "northbrook",
+          "label": "Northbrook, Illinois",
+          "lat": 42.1275,
+          "lng": -87.829,
+          "detail": "Hortense (Impens) Donckers died",
+          "source_text": "Northbrook IL"
+        },
+        {
+          "kind": "lived",
+          "year": 1965,
+          "place_id": "northbrook",
+          "label": "Northbrook, Illinois",
+          "lat": 42.1275,
+          "lng": -87.829,
+          "detail": "Later residence: Northbrook, Illinois",
+          "source_text": "Northbrook IL"
+        },
+        {
+          "kind": "traveled",
+          "year": 1965,
+          "place_id": "northbrook",
+          "label": "Northbrook, Illinois",
+          "lat": 42.1275,
+          "lng": -87.829,
+          "detail": "Moved from Beveren, Belgium to Northbrook, Illinois",
+          "source_text": "Northbrook IL"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-10",
+      "name": "Rosario (Sebastiano) Nigro",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1889,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Rosario (Sebastiano) Nigro born",
+          "source_text": "Carlentini, Siracusa, Sicily"
+        },
+        {
+          "kind": "died",
+          "year": 1990,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Rosario (Sebastiano) Nigro died",
+          "source_text": "Omaha (aged 101)"
+        },
+        {
+          "kind": "lived",
+          "year": 1990,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Later residence: Omaha, Nebraska",
+          "source_text": "Omaha (aged 101)"
+        },
+        {
+          "kind": "traveled",
+          "year": 1990,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Moved from Carlentini, Sicily to Omaha, Nebraska",
+          "source_text": "Omaha (aged 101)"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-11",
+      "name": "Rosa (Finocchiaro) Nigro",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1901,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Rosa (Finocchiaro) Nigro born",
+          "source_text": "Carlentini"
+        },
+        {
+          "kind": "died",
+          "year": 1973,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Rosa (Finocchiaro) Nigro died",
+          "source_text": "Omaha"
+        },
+        {
+          "kind": "lived",
+          "year": 1973,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Later residence: Omaha, Nebraska",
+          "source_text": "Omaha"
+        },
+        {
+          "kind": "traveled",
+          "year": 1973,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Moved from Carlentini, Sicily to Omaha, Nebraska",
+          "source_text": "Omaha"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-12",
+      "name": "Frank James Brown",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1895,
+          "place_id": "toronto",
+          "label": "Toronto, Ontario",
+          "lat": 43.6532,
+          "lng": -79.3832,
+          "detail": "Frank James Brown born",
+          "source_text": "Toronto"
+        },
+        {
+          "kind": "lived",
+          "year": 1895,
+          "place_id": "toronto",
+          "label": "Toronto, Ontario",
+          "lat": 43.6532,
+          "lng": -79.3832,
+          "detail": "Documented residence: Toronto, Ontario",
+          "source_text": "Toronto"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-13",
+      "name": "Florence Grace (Lang) Brown",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1981,
+          "place_id": "indiana",
+          "label": "Indiana",
+          "lat": 39.7684,
+          "lng": -86.1581,
+          "detail": "Florence Grace (Lang) Brown died",
+          "source_text": "Indiana (tree: 28 Oct 1981, Winamac)"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-14",
+      "name": "Thomas Joseph Gallagher",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1946,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Thomas Joseph Gallagher died",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "worked",
+          "year": null,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "blacksmith (1930); watchman (1940)",
+          "source_text": "Chicago"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-15",
+      "name": "Rosina \"Lena\" (Neeson) Gallagher",
+      "branch": "donckers",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1890,
+          "place_id": "motherwell",
+          "label": "Motherwell, Scotland",
+          "lat": 55.789,
+          "lng": -3.991,
+          "detail": "Rosina \"Lena\" (Neeson) Gallagher born",
+          "source_text": "Motherwell"
+        },
+        {
+          "kind": "died",
+          "year": 1968,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Rosina \"Lena\" (Neeson) Gallagher died",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "lived",
+          "year": 1968,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Later residence: Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "traveled",
+          "year": 1968,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Moved from Motherwell, Scotland to Chicago, Illinois",
+          "source_text": "Chicago"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-16",
+      "name": "Gustavus Donckers",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1860,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Gustavus Donckers born",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "worked",
+          "year": 1860,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "cultivateur / landbouwer (farmer)",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "died",
+          "year": 1942,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Gustavus Donckers died",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1942,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Later residence: Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "traveled",
+          "year": 1942,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Moved from Kieldrecht, Belgium to Beveren, Belgium",
+          "source_text": "Beveren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-17",
+      "name": "Maria Ludovica Cavens",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1861,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Maria Ludovica Cavens born",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "lived",
+          "year": 1861,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Documented residence: Kallo, Belgium",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "worked",
+          "year": 1861,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "journaliere / aubergiste (day labourer / innkeeper)",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "married",
+          "year": 1886,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Maria Ludovica Cavens married",
+          "source_text": "Gustavus 12 May 1886 Kallo"
+        },
+        {
+          "kind": "died",
+          "year": 1896,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Maria Ludovica Cavens died",
+          "source_text": "Kallo"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-18",
+      "name": "Vitalis Impens",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1859,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Vitalis Impens born",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1859,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "worked",
+          "year": 1859,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "blokmaker (clog maker)",
+          "source_text": "Beveren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-19",
+      "name": "Leona (Leonia) Van Broeck",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1862,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Leona (Leonia) Van Broeck born",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1862,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "worked",
+          "year": 1862,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "kantwerkster (lacemaker)",
+          "source_text": "Beveren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-20",
+      "name": "Salvatore Nigro",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-21",
+      "name": "Lucia Failla",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-23",
+      "name": "Sebastiana Inno",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-22",
+      "name": "Giuseppe Finocchiaro",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-24",
+      "name": "John Henry Brown",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "married",
+          "year": 1884,
+          "place_id": "toronto",
+          "label": "Toronto, Ontario",
+          "lat": 43.6532,
+          "lng": -79.3832,
+          "detail": "John Henry Brown married",
+          "source_text": "Toronto, mechanic, s/o John & Margaret Brown (tree transcription of Ontario registration)"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-25",
+      "name": "Florence (Flora) Docherty",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-26",
+      "name": "Jacob Lang",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1901,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Jacob Lang died",
+          "source_text": "Oak Woods Cemetery, Chicago, IL, Section L1, plot 488"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-27",
+      "name": "Anna Veronica Nieson (Lang, Lundin, Schlack)",
+      "branch": "donckers",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1861,
+          "place_id": "trier",
+          "label": "Trier, Germany",
+          "lat": 49.749,
+          "lng": 6.6371,
+          "detail": "Anna Veronica Nieson (Lang, Lundin, Schlack) born",
+          "source_text": "Trier, Germany"
+        },
+        {
+          "kind": "died",
+          "year": 1930,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Anna Veronica Nieson (Lang, Lundin, Schlack) died",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "lived",
+          "year": 1930,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Later residence: Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "traveled",
+          "year": 1930,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Moved from Trier, Germany to Chicago, Illinois",
+          "source_text": "Chicago"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-28",
+      "name": "Michael Gallagher",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-29",
+      "name": "Margaret C Gallacher",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-30",
+      "name": "Patrick Neeson",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "donckers-31",
+      "name": "Elizabeth Greenan",
+      "branch": "donckers",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "stover-4",
+      "name": "Arville Woodrow Stover",
+      "branch": "stover",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1992,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Arville Woodrow Stover died",
+          "source_text": "Faith Chapel Church of God of Prophecy Cemetery, Ellijay, Gilmer Co., GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-5",
+      "name": "Cora Inez (Hughes) Stover",
+      "branch": "stover",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1919,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Cora Inez (Hughes) Stover born",
+          "source_text": "Georgia"
+        },
+        {
+          "kind": "lived",
+          "year": 1919,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Documented residence: Georgia",
+          "source_text": "Georgia"
+        },
+        {
+          "kind": "died",
+          "year": 1999,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Cora Inez (Hughes) Stover died",
+          "source_text": "Faith Chapel Church of God of Prophecy Cemetery, Ellijay, GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-6",
+      "name": "Milton D(iesert) Quenzer",
+      "branch": "stover",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1922,
+          "place_id": "mclaughlin",
+          "label": "McLaughlin, South Dakota",
+          "lat": 45.813,
+          "lng": -100.811,
+          "detail": "Milton D(iesert) Quenzer born",
+          "source_text": "McLaughlin, Corson Co., SD"
+        },
+        {
+          "kind": "lived",
+          "year": 1922,
+          "place_id": "mclaughlin",
+          "label": "McLaughlin, South Dakota",
+          "lat": 45.813,
+          "lng": -100.811,
+          "detail": "Documented residence: McLaughlin, South Dakota",
+          "source_text": "McLaughlin, Corson Co., SD"
+        },
+        {
+          "kind": "died",
+          "year": 2010,
+          "place_id": "manteca",
+          "label": "Manteca, California",
+          "lat": 37.7974,
+          "lng": -121.2161,
+          "detail": "Milton D(iesert) Quenzer died",
+          "source_text": "Park View Cemetery, Manteca, San Joaquin Co., CA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-7",
+      "name": "Lucille Margaret (Stone) Quenzer",
+      "branch": "stover",
+      "generation": 2,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1923,
+          "place_id": "national-city",
+          "label": "National City, California",
+          "lat": 32.6781,
+          "lng": -117.0992,
+          "detail": "Lucille Margaret (Stone) Quenzer born",
+          "source_text": "National City, CA"
+        },
+        {
+          "kind": "lived",
+          "year": 1923,
+          "place_id": "national-city",
+          "label": "National City, California",
+          "lat": 32.6781,
+          "lng": -117.0992,
+          "detail": "Documented residence: National City, California",
+          "source_text": "National City, CA"
+        },
+        {
+          "kind": "died",
+          "year": 1998,
+          "place_id": "manteca",
+          "label": "Manteca, California",
+          "lat": 37.7974,
+          "lng": -121.2161,
+          "detail": "Lucille Margaret (Stone) Quenzer died",
+          "source_text": "Park View Cemetery, Manteca, CA, plot O/30/3/4"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-8",
+      "name": "Henry Roland \"Roll\" Stover",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1967,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Henry Roland \"Roll\" Stover died",
+          "source_text": "New Liberty Baptist Church Cemetery, Ellijay, GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-9",
+      "name": "Daisy L(ula) Holden Stover",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1960,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Daisy L(ula) Holden Stover died",
+          "source_text": "New Liberty Baptist Church Cemetery, Ellijay, GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-10",
+      "name": "General Thomas Commodore \"Cam\" Hughes",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1880,
+          "place_id": "cowee",
+          "label": "Cowee, Macon County, North Carolina",
+          "lat": 35.27,
+          "lng": -83.43,
+          "detail": "General Thomas Commodore \"Cam\" Hughes born",
+          "source_text": "Cowee, Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1956,
+          "place_id": "cobb-co",
+          "label": "Cobb County, Georgia",
+          "lat": 33.94,
+          "lng": -84.58,
+          "detail": "General Thomas Commodore \"Cam\" Hughes died",
+          "source_text": "Cobb Co., GA"
+        },
+        {
+          "kind": "lived",
+          "year": 1956,
+          "place_id": "cobb-co",
+          "label": "Cobb County, Georgia",
+          "lat": 33.94,
+          "lng": -84.58,
+          "detail": "Later residence: Cobb County, Georgia",
+          "source_text": "Cobb Co., GA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1956,
+          "place_id": "cobb-co",
+          "label": "Cobb County, Georgia",
+          "lat": 33.94,
+          "lng": -84.58,
+          "detail": "Moved from Cowee, Macon County, North Carolina to Cobb County, Georgia",
+          "source_text": "Cobb Co., GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-11",
+      "name": "Kitty Elizabeth Cloer (Elizabeth \"Lizzie\" Clore)",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1968,
+          "place_id": "bartow-co",
+          "label": "Bartow County, Georgia",
+          "lat": 34.24,
+          "lng": -84.84,
+          "detail": "Kitty Elizabeth Cloer (Elizabeth \"Lizzie\" Clore) died",
+          "source_text": "Bartow Co., GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-12",
+      "name": "Fred H. Quenzer",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1884,
+          "place_id": "russia",
+          "label": "Black Sea German colonies, South Russia",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Fred H. Quenzer born",
+          "source_text": "Russia"
+        },
+        {
+          "kind": "married",
+          "year": 1907,
+          "place_id": "herreid",
+          "label": "Herreid, South Dakota",
+          "lat": 45.838,
+          "lng": -100.072,
+          "detail": "Fred H. Quenzer married",
+          "source_text": "Rosina Klingman 21 Nov 1907, Herreid, Campbell Co., SD"
+        },
+        {
+          "kind": "died",
+          "year": 1946,
+          "place_id": "stockton",
+          "label": "Stockton, California",
+          "lat": 37.9577,
+          "lng": -121.2908,
+          "detail": "Fred H. Quenzer died",
+          "source_text": "Stockton"
+        },
+        {
+          "kind": "lived",
+          "year": 1946,
+          "place_id": "stockton",
+          "label": "Stockton, California",
+          "lat": 37.9577,
+          "lng": -121.2908,
+          "detail": "Later residence: Stockton, California",
+          "source_text": "Stockton"
+        },
+        {
+          "kind": "traveled",
+          "year": 1946,
+          "place_id": "stockton",
+          "label": "Stockton, California",
+          "lat": 37.9577,
+          "lng": -121.2908,
+          "detail": "Moved from Black Sea German colonies, South Russia to Stockton, California",
+          "source_text": "Stockton"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-13",
+      "name": "Rosina (Klingman) Quenzer",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1888,
+          "place_id": "russia",
+          "label": "Black Sea German colonies, South Russia",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Rosina (Klingman) Quenzer born",
+          "source_text": "Russia"
+        },
+        {
+          "kind": "died",
+          "year": 1970,
+          "place_id": "lodi",
+          "label": "Lodi, California",
+          "lat": 38.1341,
+          "lng": -121.2722,
+          "detail": "Rosina (Klingman) Quenzer died",
+          "source_text": "Lodi"
+        },
+        {
+          "kind": "lived",
+          "year": 1970,
+          "place_id": "lodi",
+          "label": "Lodi, California",
+          "lat": 38.1341,
+          "lng": -121.2722,
+          "detail": "Later residence: Lodi, California",
+          "source_text": "Lodi"
+        },
+        {
+          "kind": "traveled",
+          "year": 1970,
+          "place_id": "lodi",
+          "label": "Lodi, California",
+          "lat": 38.1341,
+          "lng": -121.2722,
+          "detail": "Moved from Black Sea German colonies, South Russia to Lodi, California",
+          "source_text": "Lodi"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-14",
+      "name": "George Leonard Stone",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1892,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "George Leonard Stone born",
+          "source_text": "Ogden, UT"
+        },
+        {
+          "kind": "died",
+          "year": 1965,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "George Leonard Stone died",
+          "source_text": "San Diego Co"
+        },
+        {
+          "kind": "lived",
+          "year": 1965,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "Later residence: San Diego, California",
+          "source_text": "San Diego Co"
+        },
+        {
+          "kind": "traveled",
+          "year": 1965,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "Moved from Ogden, Utah to San Diego, California",
+          "source_text": "San Diego Co"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-15",
+      "name": "Gladys Lucille (Pruitt) Stone",
+      "branch": "stover",
+      "generation": 3,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1901,
+          "place_id": "missouri",
+          "label": "American Plains near Missouri",
+          "lat": 38.5767,
+          "lng": -92.1735,
+          "detail": "Gladys Lucille (Pruitt) Stone born",
+          "source_text": "Missouri"
+        },
+        {
+          "kind": "died",
+          "year": 1944,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "Gladys Lucille (Pruitt) Stone died",
+          "source_text": "San Diego Co"
+        },
+        {
+          "kind": "lived",
+          "year": 1944,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "Later residence: San Diego, California",
+          "source_text": "San Diego Co"
+        },
+        {
+          "kind": "traveled",
+          "year": 1944,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "Moved from American Plains near Missouri to San Diego, California",
+          "source_text": "San Diego Co"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-16",
+      "name": "Samuel Messer Stover",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1922,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Samuel Messer Stover died",
+          "source_text": "Mount Pleasant Baptist Church Cemetery #2, Gilmer Co., GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-17",
+      "name": "Mary Melissa (Johnson) Stover",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1951,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Mary Melissa (Johnson) Stover died",
+          "source_text": "Mount Pleasant Baptist Church Cemetery #2, Gilmer Co., GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-18",
+      "name": "Andrew Jackson Holden",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1922,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Andrew Jackson Holden died",
+          "source_text": "New Liberty Baptist Church Cemetery, Ellijay, GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-19",
+      "name": "Mary Ann (Mathis) Holden",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1933,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Mary Ann (Mathis) Holden died",
+          "source_text": "New Liberty Baptist Church Cemetery, Ellijay, GA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-36",
+      "name": "Rev. John William Holden",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1822,
+          "place_id": "pickens-sc",
+          "label": "Pickens County, South Carolina",
+          "lat": 34.883,
+          "lng": -82.707,
+          "detail": "Rev. John William Holden born",
+          "source_text": "Pickens SC"
+        },
+        {
+          "kind": "worked",
+          "year": 1822,
+          "place_id": "pickens-sc",
+          "label": "Pickens County, South Carolina",
+          "lat": 34.883,
+          "lng": -82.707,
+          "detail": "Minister (Rev.)",
+          "source_text": "Pickens SC"
+        },
+        {
+          "kind": "died",
+          "year": 1894,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Rev. John William Holden died",
+          "source_text": "Ellijay"
+        },
+        {
+          "kind": "lived",
+          "year": 1894,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Later residence: Ellijay, Georgia",
+          "source_text": "Ellijay"
+        },
+        {
+          "kind": "traveled",
+          "year": 1894,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Moved from Pickens County, South Carolina to Ellijay, Georgia",
+          "source_text": "Ellijay"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-22",
+      "name": "Elijah Berton Clore (cleaned from merged Elija Bud Cloer)",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1853,
+          "place_id": "nc",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Elijah Berton Clore (cleaned from merged Elija Bud Cloer) born",
+          "source_text": "NC"
+        },
+        {
+          "kind": "lived",
+          "year": 1853,
+          "place_id": "nc",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Documented residence: North Carolina",
+          "source_text": "NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-24",
+      "name": "Johann Georg (Georg) Quenzer",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1844,
+          "place_id": "russia",
+          "label": "Black Sea German colonies, South Russia",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Johann Georg (Georg) Quenzer born",
+          "source_text": "Russia"
+        },
+        {
+          "kind": "lived",
+          "year": 1844,
+          "place_id": "russia",
+          "label": "Black Sea German colonies, South Russia",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Documented residence: Black Sea German colonies, South Russia",
+          "source_text": "Russia"
+        },
+        {
+          "kind": "died",
+          "year": 1907,
+          "place_id": "campbell-co",
+          "label": "Campbell County, South Dakota",
+          "lat": 45.77,
+          "lng": -100.05,
+          "detail": "Johann Georg (Georg) Quenzer died",
+          "source_text": "Knodenfeldt Cemetery, Campbell Co., SD"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-25",
+      "name": "Anna Maria (Wolfer) Quenzer",
+      "branch": "stover",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "stover-26",
+      "name": "Ludwig II Klingman Sr",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1851,
+          "place_id": "russia",
+          "label": "Black Sea German colonies, South Russia",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Ludwig II Klingman Sr born",
+          "source_text": "Russia"
+        },
+        {
+          "kind": "lived",
+          "year": 1851,
+          "place_id": "russia",
+          "label": "Black Sea German colonies, South Russia",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Documented residence: Black Sea German colonies, South Russia",
+          "source_text": "Russia"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "herreid",
+          "label": "Herreid, South Dakota",
+          "lat": 45.838,
+          "lng": -100.072,
+          "detail": "Ludwig II Klingman Sr died",
+          "source_text": "Fairview Cemetery, Herreid, Campbell Co., SD"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-27",
+      "name": "Magdalena (Lautermilch) Klingman",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1861,
+          "place_id": "south-russia",
+          "label": "South Russia / Black Sea colonies",
+          "lat": 46.48,
+          "lng": 30.73,
+          "detail": "Magdalena (Lautermilch) Klingman born",
+          "source_text": "South Russia"
+        },
+        {
+          "kind": "married",
+          "year": 1885,
+          "place_id": "south-russia",
+          "label": "South Russia / Black Sea colonies",
+          "lat": 46.48,
+          "lng": 30.73,
+          "detail": "Magdalena (Lautermilch) Klingman married",
+          "source_text": "Ludwig 17 Mar 1885 South Russia"
+        },
+        {
+          "kind": "died",
+          "year": 1927,
+          "place_id": "campbell-co",
+          "label": "Campbell County, South Dakota",
+          "lat": 45.77,
+          "lng": -100.05,
+          "detail": "Magdalena (Lautermilch) Klingman died",
+          "source_text": "Campbell Co., SD"
+        },
+        {
+          "kind": "lived",
+          "year": 1927,
+          "place_id": "campbell-co",
+          "label": "Campbell County, South Dakota",
+          "lat": 45.77,
+          "lng": -100.05,
+          "detail": "Later residence: Campbell County, South Dakota",
+          "source_text": "Campbell Co., SD"
+        },
+        {
+          "kind": "traveled",
+          "year": 1927,
+          "place_id": "campbell-co",
+          "label": "Campbell County, South Dakota",
+          "lat": 45.77,
+          "lng": -100.05,
+          "detail": "Moved from South Russia / Black Sea colonies to Campbell County, South Dakota",
+          "source_text": "Campbell Co., SD"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-52",
+      "name": "Johannes Ludwig Klingmann",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-53",
+      "name": "Catharina Elisabetha Klingmännin",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-30",
+      "name": "William Franklin Pruitt",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1870,
+          "place_id": "indiana",
+          "label": "Indiana",
+          "lat": 39.7684,
+          "lng": -86.1581,
+          "detail": "William Franklin Pruitt born",
+          "source_text": "Indiana"
+        },
+        {
+          "kind": "died",
+          "year": 1932,
+          "place_id": "yakima",
+          "label": "Yakima, Washington",
+          "lat": 46.6021,
+          "lng": -120.5059,
+          "detail": "William Franklin Pruitt died",
+          "source_text": "Yakima, WA"
+        },
+        {
+          "kind": "lived",
+          "year": 1932,
+          "place_id": "yakima",
+          "label": "Yakima, Washington",
+          "lat": 46.6021,
+          "lng": -120.5059,
+          "detail": "Later residence: Yakima, Washington",
+          "source_text": "Yakima, WA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1932,
+          "place_id": "yakima",
+          "label": "Yakima, Washington",
+          "lat": 46.6021,
+          "lng": -120.5059,
+          "detail": "Moved from Indiana to Yakima, Washington",
+          "source_text": "Yakima, WA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-28",
+      "name": "Frederick William Stone",
+      "branch": "stover",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "stover-29",
+      "name": "Nellie Pearce Stone",
+      "branch": "stover",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "stover-31",
+      "name": "Adda E Maxfield",
+      "branch": "stover",
+      "generation": 4,
+      "events": []
+    },
+    {
+      "person_id": "stover-56",
+      "name": "William Sidney Stone (Stonehouse)",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-60",
+      "name": "John H Pruitt",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-61",
+      "name": "Mary E. Vanlandingham",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-62",
+      "name": "Wm. H. Maxfield",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-63",
+      "name": "Matilda Luce",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-57",
+      "name": "Emma Biddle",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-32",
+      "name": "Egiedius Donckers",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1830,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Egiedius Donckers born",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "lived",
+          "year": 1830,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Documented residence: Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "worked",
+          "year": 1830,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "woodcutter (bucheron)",
+          "source_text": "Kieldrecht"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-33",
+      "name": "Victoria De Roover",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "worked",
+          "year": 1829,
+          "place_id": "verrebroek",
+          "label": "Verrebroek, Belgium",
+          "lat": 51.27,
+          "lng": 4.193,
+          "detail": "lacemaker / housekeeper / innkeeper (varies by tree)",
+          "source_text": "Verrebroek"
+        },
+        {
+          "kind": "died",
+          "year": 1899,
+          "place_id": "verrebroek",
+          "label": "Verrebroek, Belgium",
+          "lat": 51.27,
+          "lng": 4.193,
+          "detail": "Victoria De Roover died",
+          "source_text": "Verrebroek"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-34",
+      "name": "Josephus Cavens",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1813,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Josephus Cavens born",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "lived",
+          "year": 1813,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Documented residence: Kallo, Belgium",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "worked",
+          "year": 1813,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "farmer",
+          "source_text": "Kallo"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-35",
+      "name": "Nathalie Moenssens",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-52",
+      "name": "Jacob Lang Sr",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1886,
+          "place_id": "eden-erie",
+          "label": "Eden, Erie County, New York",
+          "lat": 42.652,
+          "lng": -78.896,
+          "detail": "Jacob Lang Sr died",
+          "source_text": "Eden, Erie Co., NY"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-53",
+      "name": "Elizabeth (Hecker) Lang",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-40",
+      "name": "Antonio Nigro",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-41",
+      "name": "Carmella Failla",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-42",
+      "name": "Rosario Failla",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-48",
+      "name": "John Brown",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-49",
+      "name": "Margaret \"Maggie\" Coulter",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-50",
+      "name": "James Docharty",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-51",
+      "name": "Mary Currie",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-56",
+      "name": "Michaelis Galagher",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-57",
+      "name": "Catherina Reilly",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-61",
+      "name": "Rose McCann",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-62",
+      "name": "Patrick Greenan",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "donckers-63",
+      "name": "Mary McGurk",
+      "branch": "donckers",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-20",
+      "name": "William Patrick Hughes",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1853,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "William Patrick Hughes born",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "military",
+          "year": 1853,
+          "place_id": "san-francisco",
+          "label": "San Francisco, California",
+          "lat": 37.7749,
+          "lng": -122.4194,
+          "detail": "Find a Grave \"V Veteran\" marker & San Francisco National Cemetery burial; branch/war not yet retrieved (35% [Unverified])",
+          "source_text": "Find a Grave \"V Veteran\" marker & San Francisco National Cemetery burial; branch/war not yet retrieved (35% [Unverified])"
+        },
+        {
+          "kind": "married",
+          "year": 1877,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "William Patrick Hughes married",
+          "source_text": "Louisa M. Lindsay 13 May 1877 Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1930,
+          "place_id": "vallejo",
+          "label": "Vallejo, California",
+          "lat": 38.1041,
+          "lng": -122.2566,
+          "detail": "William Patrick Hughes died",
+          "source_text": "Vallejo, Solano Co., CA"
+        },
+        {
+          "kind": "lived",
+          "year": 1930,
+          "place_id": "vallejo",
+          "label": "Vallejo, California",
+          "lat": 38.1041,
+          "lng": -122.2566,
+          "detail": "Later residence: Vallejo, California",
+          "source_text": "Vallejo, Solano Co., CA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1930,
+          "place_id": "vallejo",
+          "label": "Vallejo, California",
+          "lat": 38.1041,
+          "lng": -122.2566,
+          "detail": "Moved from Macon County, North Carolina to Vallejo, California",
+          "source_text": "Vallejo, Solano Co., CA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-21",
+      "name": "Louisa M. (Lindsay) Hughes",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1853,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Louisa M. (Lindsay) Hughes born",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "lived",
+          "year": 1853,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Documented residence: Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "married",
+          "year": 1877,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Louisa M. (Lindsay) Hughes married",
+          "source_text": "William Patrick Hughes 13 May 1877 Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1894,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Louisa M. (Lindsay) Hughes died",
+          "source_text": "Macon Co., NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-40",
+      "name": "Gilbert Daniel Hughes",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-41",
+      "name": "Louisa Jane (Mason) Hughes",
+      "branch": "stover",
+      "generation": 5,
+      "events": []
+    },
+    {
+      "person_id": "stover-42",
+      "name": "Rev. Larkin Albert Lindsay",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1815,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Rev. Larkin Albert Lindsay born",
+          "source_text": "South Carolina"
+        },
+        {
+          "kind": "worked",
+          "year": 1815,
+          "place_id": "cowee",
+          "label": "Cowee, Macon County, North Carolina",
+          "lat": 35.27,
+          "lng": -83.43,
+          "detail": "Baptist preacher, Cowee area, Macon Co., NC",
+          "source_text": "Baptist preacher, Cowee area, Macon Co., NC"
+        },
+        {
+          "kind": "married",
+          "year": 1838,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Rev. Larkin Albert Lindsay married",
+          "source_text": "Rachael Stiles 24 Aug 1838 Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1885,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Rev. Larkin Albert Lindsay died",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "lived",
+          "year": 1885,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Later residence: Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "traveled",
+          "year": 1885,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Moved from South Carolina to Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-43",
+      "name": "Rachael McConnell (Stiles) Lindsay",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1817,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "Rachael McConnell (Stiles) Lindsay born",
+          "source_text": "Haywood Co., NC"
+        },
+        {
+          "kind": "married",
+          "year": 1838,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Rachael McConnell (Stiles) Lindsay married",
+          "source_text": "Rev. Larkin Albert Lindsay 24 Aug 1838 Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1898,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Rachael McConnell (Stiles) Lindsay died",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "lived",
+          "year": 1898,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Later residence: Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "traveled",
+          "year": 1898,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Moved from Haywood County, North Carolina to Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-48",
+      "name": "Johann Adam Quenzer",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1821,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Johann Adam Quenzer born",
+          "source_text": "Güldendorf, South Russia"
+        },
+        {
+          "kind": "lived",
+          "year": 1821,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Documented residence: Güldendorf / Gueldendorf, near Odessa",
+          "source_text": "Güldendorf, South Russia"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-49",
+      "name": "Christina Rosina (Ebinger) Quenzer",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1821,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Christina Rosina (Ebinger) Quenzer born",
+          "source_text": "Güldendorf, South Russia"
+        },
+        {
+          "kind": "lived",
+          "year": 1821,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Documented residence: Güldendorf / Gueldendorf, near Odessa",
+          "source_text": "Güldendorf, South Russia"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-36",
+      "name": "Carolus Ludovicus Impens",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1821,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Carolus Ludovicus Impens born",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "lived",
+          "year": 1821,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren-Waas, Belgium",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "worked",
+          "year": 1821,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Linnenwever / Wever / Kloddengaarder (linen weaver & rag collector)",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "married",
+          "year": 1847,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Carolus Ludovicus Impens married",
+          "source_text": "Amelie Deckers 17 Nov 1847 Melsele"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-37",
+      "name": "Amelie (Deckers) Impens",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1826,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Amelie (Deckers) Impens born",
+          "source_text": "Melsele, Beveren-Waas"
+        },
+        {
+          "kind": "lived",
+          "year": 1826,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Documented residence: Melsele, Belgium",
+          "source_text": "Melsele, Beveren-Waas"
+        },
+        {
+          "kind": "worked",
+          "year": 1826,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Kantwerkster (lacemaker)",
+          "source_text": "Melsele, Beveren-Waas"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-38",
+      "name": "Joseph Van Broeck",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1821,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Joseph Van Broeck born",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "lived",
+          "year": 1821,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren-Waas, Belgium",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "worked",
+          "year": 1821,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Blokmaker (clog maker — same trade as son-in-law Vitalis Impens)",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "died",
+          "year": 1907,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Joseph Van Broeck died",
+          "source_text": "Beveren-Waas"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-39",
+      "name": "Antonia (Beeldens) Van Broeck",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1828,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Antonia (Beeldens) Van Broeck born",
+          "source_text": "Melsele"
+        },
+        {
+          "kind": "worked",
+          "year": 1828,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Winkelierster (shopkeeper)",
+          "source_text": "Melsele"
+        },
+        {
+          "kind": "died",
+          "year": 1914,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Antonia (Beeldens) Van Broeck died",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "lived",
+          "year": 1914,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Later residence: Beveren-Waas, Belgium",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "traveled",
+          "year": 1914,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Moved from Melsele, Belgium to Beveren-Waas, Belgium",
+          "source_text": "Beveren-Waas"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-64",
+      "name": "Joannes Donckers",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1798,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Joannes Donckers born",
+          "source_text": "Beveren (département de l'Escaut, France)"
+        },
+        {
+          "kind": "worked",
+          "year": 1798,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Charpentier (carpenter)",
+          "source_text": "Beveren (département de l'Escaut, France)"
+        },
+        {
+          "kind": "died",
+          "year": 1850,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Joannes Donckers died",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "lived",
+          "year": 1850,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Later residence: Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "traveled",
+          "year": 1850,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Moved from Beveren, Belgium to Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-65",
+      "name": "Petronella (Hey) Donckers",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "married",
+          "year": 1825,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Petronella (Hey) Donckers married",
+          "source_text": "Joannes Donckers 27 Apr 1825 Beveren-Waas"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-128",
+      "name": "Petrus Josephus Donckers",
+      "branch": "donckers",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1763,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Petrus Josephus Donckers born",
+          "source_text": "Melsbroek (Austrian Netherlands)"
+        },
+        {
+          "kind": "worked",
+          "year": 1763,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Aubergiste / Charpentier (innkeeper & carpenter)",
+          "source_text": "Melsbroek (Austrian Netherlands)"
+        },
+        {
+          "kind": "married",
+          "year": 1786,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Petrus Josephus Donckers married",
+          "source_text": "Elisabeth Van Damme 21 Feb 1786 Beveren"
+        },
+        {
+          "kind": "died",
+          "year": 1831,
+          "place_id": "verrebroek",
+          "label": "Verrebroek, Belgium",
+          "lat": 51.27,
+          "lng": 4.193,
+          "detail": "Petrus Josephus Donckers died",
+          "source_text": "Verrebroek"
+        },
+        {
+          "kind": "lived",
+          "year": 1831,
+          "place_id": "verrebroek",
+          "label": "Verrebroek, Belgium",
+          "lat": 51.27,
+          "lng": 4.193,
+          "detail": "Later residence: Verrebroek, Belgium",
+          "source_text": "Verrebroek"
+        },
+        {
+          "kind": "traveled",
+          "year": 1831,
+          "place_id": "verrebroek",
+          "label": "Verrebroek, Belgium",
+          "lat": 51.27,
+          "lng": 4.193,
+          "detail": "Moved from Melsbroek, Belgium to Verrebroek, Belgium",
+          "source_text": "Verrebroek"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-129",
+      "name": "Elisabeth (Van Damme) Donckers",
+      "branch": "donckers",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "married",
+          "year": 1786,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Elisabeth (Van Damme) Donckers married",
+          "source_text": "Petrus Josephus Donckers 21 Feb 1786 Beveren (Austrian Netherlands)"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-66",
+      "name": "Petrus Johannes De Roover",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1782,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Petrus Johannes De Roover born",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "lived",
+          "year": 1782,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Documented residence: Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "died",
+          "year": 1834,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Petrus Johannes De Roover died",
+          "source_text": "Kieldrecht"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-132",
+      "name": "Josephus De Roover",
+      "branch": "donckers",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1748,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Josephus De Roover born",
+          "source_text": "Kieldrecht (Austrian Netherlands)"
+        },
+        {
+          "kind": "lived",
+          "year": 1748,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Documented residence: Kieldrecht, Belgium",
+          "source_text": "Kieldrecht (Austrian Netherlands)"
+        },
+        {
+          "kind": "worked",
+          "year": 1748,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Ouvrier (laborer)",
+          "source_text": "Kieldrecht (Austrian Netherlands)"
+        },
+        {
+          "kind": "died",
+          "year": 1803,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Josephus De Roover died",
+          "source_text": "Kieldrecht (French département de l'Escaut)"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-264",
+      "name": "Judocus (Jodokus) De Roover",
+      "branch": "donckers",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1705,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Judocus (Jodokus) De Roover born",
+          "source_text": "Lokeren"
+        },
+        {
+          "kind": "died",
+          "year": 1774,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Judocus (Jodokus) De Roover died",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "lived",
+          "year": 1774,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Later residence: Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "traveled",
+          "year": 1774,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Moved from Lokeren, Belgium to Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-68",
+      "name": "Petrus Dominicus Cavens",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1773,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Petrus Dominicus Cavens born",
+          "source_text": "Kallo (Austrian Netherlands)"
+        },
+        {
+          "kind": "lived",
+          "year": 1773,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Documented residence: Kallo, Belgium",
+          "source_text": "Kallo (Austrian Netherlands)"
+        },
+        {
+          "kind": "worked",
+          "year": 1773,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Landbouwer (farmer)",
+          "source_text": "Kallo (Austrian Netherlands)"
+        },
+        {
+          "kind": "married",
+          "year": 1804,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Petrus Dominicus Cavens married",
+          "source_text": "Maria Josepha Stuer 7 Mar 1804 Kallo (French Empire)"
+        },
+        {
+          "kind": "died",
+          "year": 1823,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Petrus Dominicus Cavens died",
+          "source_text": "Kallo"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-70",
+      "name": "Bavo Moenssens",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1795,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Bavo Moenssens born",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "lived",
+          "year": 1795,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Documented residence: Kallo, Belgium",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "worked",
+          "year": 1795,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Werkman / Journalier (day laborer)",
+          "source_text": "Kallo"
+        },
+        {
+          "kind": "married",
+          "year": 1823,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Bavo Moenssens married",
+          "source_text": "Petronella Van Craenenbroeck 30 Apr 1823 Kallo"
+        },
+        {
+          "kind": "died",
+          "year": 1861,
+          "place_id": "kallo",
+          "label": "Kallo, Belgium",
+          "lat": 51.252,
+          "lng": 4.275,
+          "detail": "Bavo Moenssens died",
+          "source_text": "Kallo"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-72",
+      "name": "Engelbertus Dominicus Impens",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1784,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Engelbertus Dominicus Impens born",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1784,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "worked",
+          "year": 1784,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Wever (weaver)",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "married",
+          "year": 1813,
+          "place_id": "melsele",
+          "label": "Melsele, Belgium",
+          "lat": 51.241,
+          "lng": 4.282,
+          "detail": "Engelbertus Dominicus Impens married",
+          "source_text": "Isabella Braem 18 Sep 1813 Melsele"
+        },
+        {
+          "kind": "died",
+          "year": 1849,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Engelbertus Dominicus Impens died",
+          "source_text": "Beveren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-76",
+      "name": "Daniël Van Broeck",
+      "branch": "donckers",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1791,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Daniël Van Broeck born",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1791,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "worked",
+          "year": 1791,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Arbeider / Handwerker (laborer/artisan)",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "married",
+          "year": 1820,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Daniël Van Broeck married",
+          "source_text": "Maria Amelberga Van Esbroeck 27 Dec 1820 Beveren"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-86",
+      "name": "Charles Middleton Stiles",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1792,
+          "place_id": "lincoln-co.-nc",
+          "label": "Lincoln County, North Carolina",
+          "lat": 35.48,
+          "lng": -81.22,
+          "detail": "Charles Middleton Stiles born",
+          "source_text": "Lincoln Co., NC"
+        },
+        {
+          "kind": "married",
+          "year": 1813,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "Charles Middleton Stiles married",
+          "source_text": "Kisiah McConnell 24 Apr 1813 Haywood Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1850,
+          "place_id": "polk-co",
+          "label": "Polk County, Tennessee",
+          "lat": 35.12,
+          "lng": -84.52,
+          "detail": "Charles Middleton Stiles died",
+          "source_text": "prob. Polk Co., TN"
+        },
+        {
+          "kind": "lived",
+          "year": 1850,
+          "place_id": "polk-co",
+          "label": "Polk County, Tennessee",
+          "lat": 35.12,
+          "lng": -84.52,
+          "detail": "Later residence: Polk County, Tennessee",
+          "source_text": "prob. Polk Co., TN"
+        },
+        {
+          "kind": "traveled",
+          "year": 1850,
+          "place_id": "polk-co",
+          "label": "Polk County, Tennessee",
+          "lat": 35.12,
+          "lng": -84.52,
+          "detail": "Moved from Lincoln County, North Carolina to Polk County, Tennessee",
+          "source_text": "prob. Polk Co., TN"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-87",
+      "name": "Kisiah (McConnell) Stiles",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1796,
+          "place_id": "nc",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Kisiah (McConnell) Stiles born",
+          "source_text": "NC"
+        },
+        {
+          "kind": "married",
+          "year": 1813,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "Kisiah (McConnell) Stiles married",
+          "source_text": "Charles Middleton Stiles 24 Apr 1813 Haywood Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1880,
+          "place_id": "jackson-co",
+          "label": "Jackson County, North Carolina",
+          "lat": 35.28,
+          "lng": -83.14,
+          "detail": "Kisiah (McConnell) Stiles died",
+          "source_text": "Jackson Co., NC"
+        },
+        {
+          "kind": "lived",
+          "year": 1880,
+          "place_id": "jackson-co",
+          "label": "Jackson County, North Carolina",
+          "lat": 35.28,
+          "lng": -83.14,
+          "detail": "Later residence: Jackson County, North Carolina",
+          "source_text": "Jackson Co., NC"
+        },
+        {
+          "kind": "traveled",
+          "year": 1880,
+          "place_id": "jackson-co",
+          "label": "Jackson County, North Carolina",
+          "lat": 35.28,
+          "lng": -83.14,
+          "detail": "Moved from North Carolina to Jackson County, North Carolina",
+          "source_text": "Jackson Co., NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-172",
+      "name": "John Stiles Sr. (DAR Patriot #A204398)",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1757,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "John Stiles Sr. (DAR Patriot #A204398) born",
+          "source_text": "Virginia (enlisted Savannah, GA)"
+        },
+        {
+          "kind": "military",
+          "year": 1757,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "American Revolution — Private, Georgia Militia; Sergeant, Continental Army; DAR Patriot Ancestor #A204398 (90% [Confirmed])",
+          "source_text": "American Revolution — Private, Georgia Militia; Sergeant, Continental Army; DAR Patriot Ancestor #A204398 (90% [Confirmed])"
+        },
+        {
+          "kind": "died",
+          "year": 1833,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "John Stiles Sr. (DAR Patriot #A204398) died",
+          "source_text": "Haywood/Jackson Co., NC"
+        },
+        {
+          "kind": "lived",
+          "year": 1833,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "Later residence: Haywood County, North Carolina",
+          "source_text": "Haywood/Jackson Co., NC"
+        },
+        {
+          "kind": "traveled",
+          "year": 1833,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "Moved from Virginia to Haywood County, North Carolina",
+          "source_text": "Haywood/Jackson Co., NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-114",
+      "name": "Thomas Biddle",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1805,
+          "place_id": "walsall",
+          "label": "Walsall, Staffordshire, England",
+          "lat": 52.586,
+          "lng": -1.982,
+          "detail": "Thomas Biddle born",
+          "source_text": "Walsall, Staffordshire, England"
+        },
+        {
+          "kind": "died",
+          "year": 1865,
+          "place_id": "missouri",
+          "label": "American Plains near Missouri",
+          "lat": 38.5767,
+          "lng": -92.1735,
+          "detail": "Thomas Biddle died",
+          "source_text": "crossing the American Plains near Missouri"
+        },
+        {
+          "kind": "lived",
+          "year": 1865,
+          "place_id": "missouri",
+          "label": "American Plains near Missouri",
+          "lat": 38.5767,
+          "lng": -92.1735,
+          "detail": "Later residence: American Plains near Missouri",
+          "source_text": "crossing the American Plains near Missouri"
+        },
+        {
+          "kind": "traveled",
+          "year": 1865,
+          "place_id": "missouri",
+          "label": "American Plains near Missouri",
+          "lat": 38.5767,
+          "lng": -92.1735,
+          "detail": "Moved from Walsall, Staffordshire, England to American Plains near Missouri",
+          "source_text": "crossing the American Plains near Missouri"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-256",
+      "name": "Joannes Franciscus Donckers (Physician)",
+      "branch": "donckers",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1704,
+          "place_id": "malines",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Joannes Franciscus Donckers (Physician) born",
+          "source_text": "Malines (Mechelen), Spanish Netherlands"
+        },
+        {
+          "kind": "worked",
+          "year": 1704,
+          "place_id": "malines",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Médecin (Physician)",
+          "source_text": "Malines (Mechelen), Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1775,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Joannes Franciscus Donckers (Physician) died",
+          "source_text": "Melsbroek, Austrian Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1775,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Later residence: Melsbroek, Belgium",
+          "source_text": "Melsbroek, Austrian Netherlands"
+        },
+        {
+          "kind": "traveled",
+          "year": 1775,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Moved from Mechelen, Belgium to Melsbroek, Belgium",
+          "source_text": "Melsbroek, Austrian Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-512",
+      "name": "Joannes Franciscus Donckers Sr.",
+      "branch": "donckers",
+      "generation": 9,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1653,
+          "place_id": "malines",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Joannes Franciscus Donckers Sr. born",
+          "source_text": "Malines, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1653,
+          "place_id": "malines",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Documented residence: Mechelen, Belgium",
+          "source_text": "Malines, Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1732,
+          "place_id": "malines",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Joannes Franciscus Donckers Sr. died",
+          "source_text": "Malines"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-528",
+      "name": "Laurentius (Laurent) de Roover",
+      "branch": "donckers",
+      "generation": 9,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1663,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Laurentius (Laurent) de Roover born",
+          "source_text": "Lokeren"
+        },
+        {
+          "kind": "lived",
+          "year": 1663,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Documented residence: Lokeren, Belgium",
+          "source_text": "Lokeren"
+        },
+        {
+          "kind": "died",
+          "year": 1716,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Laurentius (Laurent) de Roover died",
+          "source_text": "Lokeren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-1056",
+      "name": "Livinius de Roover",
+      "branch": "donckers",
+      "generation": 10,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1629,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Livinius de Roover born",
+          "source_text": "Lokeren"
+        },
+        {
+          "kind": "lived",
+          "year": 1629,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Documented residence: Lokeren, Belgium",
+          "source_text": "Lokeren"
+        },
+        {
+          "kind": "died",
+          "year": 1702,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Livinius de Roover died",
+          "source_text": "Lokeren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-2112",
+      "name": "Jan de Roover",
+      "branch": "donckers",
+      "generation": 11,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1587,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Jan de Roover born",
+          "source_text": "Lokeren, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1587,
+          "place_id": "lokeren",
+          "label": "Lokeren, Belgium",
+          "lat": 51.1036,
+          "lng": 3.9934,
+          "detail": "Documented residence: Lokeren, Belgium",
+          "source_text": "Lokeren, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-144",
+      "name": "Joannes Jacobus Impens",
+      "branch": "donckers",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1736,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Joannes Jacobus Impens born",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1736,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "worked",
+          "year": 1736,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Wever (weaver)",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "died",
+          "year": 1799,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Joannes Jacobus Impens died",
+          "source_text": "Beveren"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-152",
+      "name": "Josephus Emmanuel Van Broeck",
+      "branch": "donckers",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1758,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Josephus Emmanuel Van Broeck born",
+          "source_text": "1 Jan 1759 Beveren"
+        },
+        {
+          "kind": "lived",
+          "year": 1758,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Documented residence: Beveren, Belgium",
+          "source_text": "1 Jan 1759 Beveren"
+        },
+        {
+          "kind": "worked",
+          "year": 1758,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Hovenier (gardener)",
+          "source_text": "1 Jan 1759 Beveren"
+        },
+        {
+          "kind": "died",
+          "year": 1849,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Josephus Emmanuel Van Broeck died",
+          "source_text": "Beveren (age 90)"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-174",
+      "name": "William McConnell",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "died",
+          "year": 1837,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "William McConnell died",
+          "source_text": "Macon Co., NC"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-175",
+      "name": "Rachel (Unknown) McConnell",
+      "branch": "stover",
+      "generation": 7,
+      "events": []
+    }
+  ],
+  "routes": [
+    {
+      "id": "flanders",
+      "name": "Belgian Flanders 1587–1907",
+      "years": [
+        1587,
+        1907
+      ],
+      "branch": "donckers",
+      "summary": "Lokeren, Mechelen, Beveren-Waas, Kieldrecht and Kallo — from Jan de Roover (1587) through the Donckers, Impens, Cavens, De Roover and Van Broeck households.",
+      "stops": [
+        {
+          "label": "Lokeren",
+          "place_id": "lokeren",
+          "lat": 51.1036,
+          "lng": 3.9934
+        },
+        {
+          "label": "Mechelen",
+          "place_id": "mechelen",
+          "lat": 51.0259,
+          "lng": 4.4776
+        },
+        {
+          "label": "Beveren-Waas",
+          "place_id": "beveren-waas",
+          "lat": 51.2119,
+          "lng": 4.2564
+        },
+        {
+          "label": "Kieldrecht",
+          "place_id": "kieldrecht",
+          "lat": 51.289,
+          "lng": 4.175
+        },
+        {
+          "label": "Kallo",
+          "place_id": "kallo",
+          "lat": 51.252,
+          "lng": 4.275
+        },
+        {
+          "label": "Superior, WI",
+          "place_id": "superior",
+          "lat": 46.7208,
+          "lng": -92.1041
+        },
+        {
+          "label": "Chicago",
+          "place_id": "chicago",
+          "lat": 41.8781,
+          "lng": -87.6298
+        }
+      ]
+    },
+    {
+      "id": "appalachia",
+      "name": "Appalachian & Revolutionary War 1757–1956",
+      "years": [
+        1757,
+        1956
+      ],
+      "branch": "stover",
+      "summary": "DAR Patriot John Stiles Sr. (#A204398), the 1837 Macon County McConnell deed, Cowee and Fannin County, and the Stover–Holden mountain families of north Georgia.",
+      "stops": [
+        {
+          "label": "Virginia",
+          "place_id": "virginia",
+          "lat": 37.4316,
+          "lng": -78.6569
+        },
+        {
+          "label": "Savannah, GA",
+          "place_id": "savannah",
+          "lat": 32.0809,
+          "lng": -81.0912
+        },
+        {
+          "label": "Haywood Co., NC",
+          "place_id": "haywood",
+          "lat": 35.55,
+          "lng": -82.98
+        },
+        {
+          "label": "Macon Co., NC",
+          "place_id": "macon-co",
+          "lat": 35.15,
+          "lng": -83.42
+        },
+        {
+          "label": "Ellijay, GA",
+          "place_id": "ellijay",
+          "lat": 34.6948,
+          "lng": -84.4821
+        }
+      ]
+    },
+    {
+      "id": "german-russian",
+      "name": "German-Russian Württemberg → Odessa → North Dakota 1804–1922",
+      "years": [
+        1804,
+        1922
+      ],
+      "branch": "stover",
+      "summary": "Black Sea German colonists after the 1804 manifesto: Ulm to Güldendorf near Odessa, then Campbell and Corson Counties, South Dakota, and later California.",
+      "stops": [
+        {
+          "label": "Württemberg",
+          "place_id": "württemberg",
+          "lat": 48.6616,
+          "lng": 9.3501
+        },
+        {
+          "label": "Ulm",
+          "place_id": "ulm",
+          "lat": 48.4011,
+          "lng": 9.9876
+        },
+        {
+          "label": "Güldendorf / Odessa",
+          "place_id": "güldendorf",
+          "lat": 46.55,
+          "lng": 30.55
+        },
+        {
+          "label": "Campbell Co., SD",
+          "place_id": "campbell-co",
+          "lat": 45.77,
+          "lng": -100.05
+        },
+        {
+          "label": "McLaughlin, SD",
+          "place_id": "mclaughlin",
+          "lat": 45.813,
+          "lng": -100.811
+        },
+        {
+          "label": "Lodi / Manteca, CA",
+          "place_id": "lodi",
+          "lat": 38.1341,
+          "lng": -121.2722
+        }
+      ]
+    },
+    {
+      "id": "overland",
+      "name": "Overland Trail Biddle Line",
+      "years": [
+        1805,
+        1892
+      ],
+      "branch": "stover",
+      "summary": "Thomas Biddle of Walsall died crossing the plains in August 1865; Harriet Westley continued to Ogden, Utah, where the Stone family later appears.",
+      "stops": [
+        {
+          "label": "Walsall, England",
+          "place_id": "walsall",
+          "lat": 52.586,
+          "lng": -1.982
+        },
+        {
+          "label": "Ogden, UT",
+          "place_id": "ogden",
+          "lat": 41.223,
+          "lng": -111.9738
+        },
+        {
+          "label": "San Diego, CA",
+          "place_id": "san-diego",
+          "lat": 32.7157,
+          "lng": -117.1611
+        }
+      ]
+    },
+    {
+      "id": "sicily",
+      "name": "Carlentini → Omaha Little Italy",
+      "years": [
+        1889,
+        1990
+      ],
+      "branch": "donckers",
+      "summary": "Nigro and Finocchiaro emigrants from Carlentini, Siracusa, who settled Omaha’s Little Italy.",
+      "stops": [
+        {
+          "label": "Carlentini, Sicily",
+          "place_id": "carlentini",
+          "lat": 37.274,
+          "lng": 15.016
+        },
+        {
+          "label": "Omaha, NE",
+          "place_id": "omaha",
+          "lat": 41.2565,
+          "lng": -95.9345
+        }
+      ]
+    },
+    {
+      "id": "scotland-ireland",
+      "name": "Scotland, Ireland & the Chicago Browns",
+      "years": [
+        1884,
+        1978
+      ],
+      "branch": "donckers",
+      "summary": "Gallagher, Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
+      "stops": [
+        {
+          "label": "Motherwell",
+          "place_id": "motherwell",
+          "lat": 55.789,
+          "lng": -3.991
+        },
+        {
+          "label": "Toronto",
+          "place_id": "toronto",
+          "lat": 43.6532,
+          "lng": -79.3832
+        },
+        {
+          "label": "Chicago",
+          "place_id": "chicago",
+          "lat": 41.8781,
+          "lng": -87.6298
+        }
+      ]
+    },
+    {
+      "id": "donckers-atlantic",
+      "name": "Kallo / Beveren → Superior → Chicago",
+      "years": [
+        1920,
+        1938
+      ],
+      "branch": "donckers",
+      "summary": "Honore and Hortense Donckers emigrated in 1920, worked the Superior ore docks, then settled in Chicago.",
+      "stops": [
+        {
+          "label": "Kallo",
+          "place_id": "kallo",
+          "lat": 51.252,
+          "lng": 4.275
+        },
+        {
+          "label": "Beveren",
+          "place_id": "beveren",
+          "lat": 51.2119,
+          "lng": 4.2564
+        },
+        {
+          "label": "Superior, WI",
+          "place_id": "superior",
+          "lat": 46.7208,
+          "lng": -92.1041
+        },
+        {
+          "label": "Chicago",
+          "place_id": "chicago",
+          "lat": 41.8781,
+          "lng": -87.6298
+        }
+      ]
+    },
+    {
+      "id": "overland-1865",
+      "name": "Walsall → 1865 Plains → Ogden",
+      "years": [
+        1805,
+        1892
+      ],
+      "branch": "stover",
+      "summary": "Thomas Biddle died crossing the plains in 1865; the Stone line later appears in Ogden, Utah.",
+      "stops": [
+        {
+          "label": "Walsall",
+          "place_id": "walsall",
+          "lat": 52.586,
+          "lng": -1.982
+        },
+        {
+          "label": "Plains near Missouri",
+          "place_id": "missouri",
+          "lat": 38.5767,
+          "lng": -92.1735
+        },
+        {
+          "label": "Ogden, UT",
+          "place_id": "ogden",
+          "lat": 41.223,
+          "lng": -111.9738
+        },
+        {
+          "label": "San Diego",
+          "place_id": "san-diego",
+          "lat": 32.7157,
+          "lng": -117.1611
+        }
+      ]
+    }
+  ]
+}

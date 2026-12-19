@@ -8,6 +8,8 @@ const DATA_FILES = [
   "lineages.json",
   "timeline.json",
   "pruned-branches.json",
+  "locations.json",
+  "migrations.json",
 ];
 
 function familyDataPlugin(): Plugin {

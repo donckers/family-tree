@@ -1,5 +1,18 @@
 export type Branch = "donckers" | "stover" | "both";
-export type ViewId = "tree" | "timeline" | "search" | "audit" | "journeys";
+export type ViewId =
+  | "tree"
+  | "fan"
+  | "map"
+  | "alive"
+  | "analytics"
+  | "stories"
+  | "timeline"
+  | "search"
+  | "audit"
+  | "journeys";
+export type MapMode = "journey" | "dispersal" | "timelapse";
+export type FanColor = "branch" | "heritage" | "confidence" | "century";
+export type LifeEventKind = "born" | "lived" | "married" | "traveled" | "worked" | "military" | "died";
 export type ConfidenceTag = "[Confirmed]" | "[Likely]" | "[Unverified]";
 
 export interface DateValue {
@@ -170,12 +183,62 @@ export interface PrunedDoc {
   confidence_legend: Record<string, string>;
 }
 
+export interface Place {
+  id: string;
+  label: string;
+  lat: number;
+  lng: number;
+  country: string;
+  region: string;
+}
+
+export interface LifeEvent {
+  kind: LifeEventKind;
+  year: number | null;
+  place_id: string;
+  label: string;
+  lat: number;
+  lng: number;
+  detail: string;
+  source_text: string;
+}
+
+export interface PersonPath {
+  person_id: string;
+  name: string;
+  branch: string;
+  generation: number;
+  events: LifeEvent[];
+}
+
+export interface MigrationRoute {
+  id: string;
+  name: string;
+  years: [number, number];
+  branch: string;
+  summary: string;
+  stops: { label: string; place_id: string; lat: number; lng: number }[];
+}
+
+export interface LocationsDoc {
+  places: Place[];
+}
+
+export interface MigrationsDoc {
+  event_kinds: LifeEventKind[];
+  people: PersonPath[];
+  routes: MigrationRoute[];
+}
+
 export interface Archive {
   people: PeopleDoc;
   lineages: LineagesDoc;
   timeline: TimelineDoc;
   pruned: PrunedDoc;
+  locations: LocationsDoc;
+  migrations: MigrationsDoc;
   byId: Map<string, Person>;
+  pathById: Map<string, PersonPath>;
 }
 
 export interface Filters {

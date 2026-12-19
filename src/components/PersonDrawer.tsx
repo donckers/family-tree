@@ -25,6 +25,7 @@ export function PersonDrawer({ archive, person, onClose, onJump }: Props) {
 
   const occupation = person.occupations[0]?.detail;
   const citations = useMemo(() => person.citations, [person]);
+  const lifePath = archive.pathById.get(person.id)?.events ?? [];
 
   return (
     <>
@@ -41,6 +42,13 @@ export function PersonDrawer({ archive, person, onClose, onJump }: Props) {
           <div className="muted">{lifespanText(person)}</div>
           {placeLine(person) ? <div className="muted">{placeLine(person)}</div> : null}
           {occupation ? <div>{occupation}</div> : null}
+          {lifePath.length ? (
+            <div className="mini-path">
+              {lifePath.map((event, index) => (
+                <span key={`${event.kind}-${index}`}>{event.kind} · {event.label}</span>
+              ))}
+            </div>
+          ) : null}
           <div style={{ marginTop: 12 }}>
             <div className="muted">Confidence {person.confidence_score}%</div>
             <div className="meter" aria-hidden="true">

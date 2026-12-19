@@ -1,4 +1,14 @@
-import type { Archive, LineagesDoc, PeopleDoc, Person, PrunedDoc, TimelineDoc } from "../types";
+import type {
+  Archive,
+  LineagesDoc,
+  LocationsDoc,
+  MigrationsDoc,
+  PeopleDoc,
+  Person,
+  PersonPath,
+  PrunedDoc,
+  TimelineDoc,
+} from "../types";
 
 async function loadJson<T>(file: string): Promise<T> {
   const url = `${import.meta.env.BASE_URL}data/${file}`;
@@ -10,11 +20,13 @@ async function loadJson<T>(file: string): Promise<T> {
 }
 
 export async function loadArchive(): Promise<Archive> {
-  const [people, lineages, timeline, pruned] = await Promise.all([
+  const [people, lineages, timeline, pruned, locations, migrations] = await Promise.all([
     loadJson<PeopleDoc>("people.json"),
     loadJson<LineagesDoc>("lineages.json"),
     loadJson<TimelineDoc>("timeline.json"),
     loadJson<PrunedDoc>("pruned-branches.json"),
+    loadJson<LocationsDoc>("locations.json"),
+    loadJson<MigrationsDoc>("migrations.json"),
   ]);
 
   const living = people.people.filter(
@@ -25,5 +37,6 @@ export async function loadArchive(): Promise<Archive> {
   }
 
   const byId = new Map<string, Person>(people.people.map((person) => [person.id, person]));
-  return { people, lineages, timeline, pruned, byId };
+  const pathById = new Map<string, PersonPath>(migrations.people.map((row) => [row.person_id, row]));
+  return { people, lineages, timeline, pruned, locations, migrations, byId, pathById };
 }

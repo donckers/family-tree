@@ -1,0 +1,556 @@
+{
+  "schema_version": "1.0",
+  "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
+  "note": "Coordinates are town or county centroids for documented places. Living people are excluded.",
+  "places": [
+    {
+      "id": "acworth",
+      "label": "Acworth, Georgia",
+      "lat": 34.066,
+      "lng": -84.678,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "alsip",
+      "label": "Alsip, Illinois",
+      "lat": 41.6689,
+      "lng": -87.7387,
+      "country": "United States",
+      "region": "Illinois"
+    },
+    {
+      "id": "missouri",
+      "label": "American Plains near Missouri",
+      "lat": 38.5767,
+      "lng": -92.1735,
+      "country": "United States",
+      "region": "Missouri"
+    },
+    {
+      "id": "bartow-co",
+      "label": "Bartow County, Georgia",
+      "lat": 34.24,
+      "lng": -84.84,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "beveren",
+      "label": "Beveren, Belgium",
+      "lat": 51.2119,
+      "lng": 4.2564,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "beveren-waas",
+      "label": "Beveren-Waas, Belgium",
+      "lat": 51.2119,
+      "lng": 4.2564,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "russia",
+      "label": "Black Sea German colonies, South Russia",
+      "lat": 46.55,
+      "lng": 30.55,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "campbell-co",
+      "label": "Campbell County, South Dakota",
+      "lat": 45.77,
+      "lng": -100.05,
+      "country": "United States",
+      "region": "South Dakota"
+    },
+    {
+      "id": "carlentini",
+      "label": "Carlentini, Sicily",
+      "lat": 37.274,
+      "lng": 15.016,
+      "country": "Italy",
+      "region": "Sicily"
+    },
+    {
+      "id": "cherokee-co",
+      "label": "Cherokee County, North Carolina",
+      "lat": 35.14,
+      "lng": -84.06,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "chicago",
+      "label": "Chicago, Illinois",
+      "lat": 41.8781,
+      "lng": -87.6298,
+      "country": "United States",
+      "region": "Illinois"
+    },
+    {
+      "id": "cobb-co",
+      "label": "Cobb County, Georgia",
+      "lat": 33.94,
+      "lng": -84.58,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "corson-co",
+      "label": "Corson County, South Dakota",
+      "lat": 45.85,
+      "lng": -101.2,
+      "country": "United States",
+      "region": "South Dakota"
+    },
+    {
+      "id": "cowee",
+      "label": "Cowee, Macon County, North Carolina",
+      "lat": 35.27,
+      "lng": -83.43,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "eden-erie",
+      "label": "Eden, Erie County, New York",
+      "lat": 42.652,
+      "lng": -78.896,
+      "country": "United States",
+      "region": "New York"
+    },
+    {
+      "id": "ellijay",
+      "label": "Ellijay, Georgia",
+      "lat": 34.6948,
+      "lng": -84.4821,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "evergreen-park",
+      "label": "Evergreen Park, Illinois",
+      "lat": 41.7206,
+      "lng": -87.7017,
+      "country": "United States",
+      "region": "Illinois"
+    },
+    {
+      "id": "georgia",
+      "label": "Georgia",
+      "lat": 32.1656,
+      "lng": -82.9001,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "gilmer-co",
+      "label": "Gilmer County, Georgia",
+      "lat": 34.69,
+      "lng": -84.46,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "güldendorf",
+      "label": "Güldendorf / Gueldendorf, near Odessa",
+      "lat": 46.55,
+      "lng": 30.55,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "gueldendorf",
+      "label": "Güldendorf / Gueldendorf, near Odessa",
+      "lat": 46.55,
+      "lng": 30.55,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "haywood",
+      "label": "Haywood County, North Carolina",
+      "lat": 35.55,
+      "lng": -82.98,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "herreid",
+      "label": "Herreid, South Dakota",
+      "lat": 45.838,
+      "lng": -100.072,
+      "country": "United States",
+      "region": "South Dakota"
+    },
+    {
+      "id": "indiana",
+      "label": "Indiana",
+      "lat": 39.7684,
+      "lng": -86.1581,
+      "country": "United States",
+      "region": "Indiana"
+    },
+    {
+      "id": "jackson-co",
+      "label": "Jackson County, North Carolina",
+      "lat": 35.28,
+      "lng": -83.14,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "kallo",
+      "label": "Kallo, Belgium",
+      "lat": 51.252,
+      "lng": 4.275,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "kieldrecht",
+      "label": "Kieldrecht, Belgium",
+      "lat": 51.289,
+      "lng": 4.175,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "lincoln-co.-nc",
+      "label": "Lincoln County, North Carolina",
+      "lat": 35.48,
+      "lng": -81.22,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "lodi",
+      "label": "Lodi, California",
+      "lat": 38.1341,
+      "lng": -121.2722,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "lokeren",
+      "label": "Lokeren, Belgium",
+      "lat": 51.1036,
+      "lng": 3.9934,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "macon-co",
+      "label": "Macon County, North Carolina",
+      "lat": 35.15,
+      "lng": -83.42,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "manteca",
+      "label": "Manteca, California",
+      "lat": 37.7974,
+      "lng": -121.2161,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "mclaughlin",
+      "label": "McLaughlin, South Dakota",
+      "lat": 45.813,
+      "lng": -100.811,
+      "country": "United States",
+      "region": "South Dakota"
+    },
+    {
+      "id": "mechelen",
+      "label": "Mechelen, Belgium",
+      "lat": 51.0259,
+      "lng": 4.4776,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "malines",
+      "label": "Mechelen, Belgium",
+      "lat": 51.0259,
+      "lng": 4.4776,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "melsbroek",
+      "label": "Melsbroek, Belgium",
+      "lat": 50.914,
+      "lng": 4.478,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "melsele",
+      "label": "Melsele, Belgium",
+      "lat": 51.241,
+      "lng": 4.282,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "motherwell",
+      "label": "Motherwell, Scotland",
+      "lat": 55.789,
+      "lng": -3.991,
+      "country": "United Kingdom",
+      "region": "Scotland"
+    },
+    {
+      "id": "national-city",
+      "label": "National City, California",
+      "lat": 32.6781,
+      "lng": -117.0992,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "nc",
+      "label": "North Carolina",
+      "lat": 35.7596,
+      "lng": -79.0193,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "northbrook",
+      "label": "Northbrook, Illinois",
+      "lat": 42.1275,
+      "lng": -87.829,
+      "country": "United States",
+      "region": "Illinois"
+    },
+    {
+      "id": "odessa",
+      "label": "Odessa",
+      "lat": 46.4825,
+      "lng": 30.7233,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "ogden",
+      "label": "Ogden, Utah",
+      "lat": 41.223,
+      "lng": -111.9738,
+      "country": "United States",
+      "region": "Utah"
+    },
+    {
+      "id": "omaha",
+      "label": "Omaha, Nebraska",
+      "lat": 41.2565,
+      "lng": -95.9345,
+      "country": "United States",
+      "region": "Nebraska"
+    },
+    {
+      "id": "pickens-sc",
+      "label": "Pickens County, South Carolina",
+      "lat": 34.883,
+      "lng": -82.707,
+      "country": "United States",
+      "region": "South Carolina"
+    },
+    {
+      "id": "polk-co",
+      "label": "Polk County, Tennessee",
+      "lat": 35.12,
+      "lng": -84.52,
+      "country": "United States",
+      "region": "Tennessee"
+    },
+    {
+      "id": "san-diego",
+      "label": "San Diego, California",
+      "lat": 32.7157,
+      "lng": -117.1611,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "san-francisco",
+      "label": "San Francisco, California",
+      "lat": 37.7749,
+      "lng": -122.4194,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "savannah",
+      "label": "Savannah, Georgia",
+      "lat": 32.0809,
+      "lng": -81.0912,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "scotland",
+      "label": "Scotland",
+      "lat": 56.4907,
+      "lng": -4.2026,
+      "country": "United Kingdom",
+      "region": "Scotland"
+    },
+    {
+      "id": "sicily",
+      "label": "Sicily, Italy",
+      "lat": 37.5,
+      "lng": 14.0,
+      "country": "Italy",
+      "region": "Sicily"
+    },
+    {
+      "id": "south-carolina",
+      "label": "South Carolina",
+      "lat": 33.8361,
+      "lng": -81.1637,
+      "country": "United States",
+      "region": "South Carolina"
+    },
+    {
+      "id": "south-russia",
+      "label": "South Russia / Black Sea colonies",
+      "lat": 46.48,
+      "lng": 30.73,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "spokane",
+      "label": "Spokane, Washington",
+      "lat": 47.6588,
+      "lng": -117.426,
+      "country": "United States",
+      "region": "Washington"
+    },
+    {
+      "id": "staffordshire",
+      "label": "Staffordshire, England",
+      "lat": 52.8,
+      "lng": -2.0,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "stockton",
+      "label": "Stockton, California",
+      "lat": 37.9577,
+      "lng": -121.2908,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "superior",
+      "label": "Superior, Wisconsin",
+      "lat": 46.7208,
+      "lng": -92.1041,
+      "country": "United States",
+      "region": "Wisconsin"
+    },
+    {
+      "id": "toronto",
+      "label": "Toronto, Ontario",
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "country": "Canada",
+      "region": "Ontario"
+    },
+    {
+      "id": "trier",
+      "label": "Trier, Germany",
+      "lat": 49.749,
+      "lng": 6.6371,
+      "country": "Germany",
+      "region": "Rhineland"
+    },
+    {
+      "id": "ulm",
+      "label": "Ulm, Württemberg",
+      "lat": 48.4011,
+      "lng": 9.9876,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "vallejo",
+      "label": "Vallejo, California",
+      "lat": 38.1041,
+      "lng": -122.2566,
+      "country": "United States",
+      "region": "California"
+    },
+    {
+      "id": "verrebroek",
+      "label": "Verrebroek, Belgium",
+      "lat": 51.27,
+      "lng": 4.193,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "virginia",
+      "label": "Virginia",
+      "lat": 37.4316,
+      "lng": -78.6569,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "walsall",
+      "label": "Walsall, Staffordshire, England",
+      "lat": 52.586,
+      "lng": -1.982,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "wheaton",
+      "label": "Wheaton, Illinois",
+      "lat": 41.8661,
+      "lng": -88.107,
+      "country": "United States",
+      "region": "Illinois"
+    },
+    {
+      "id": "winamac",
+      "label": "Winamac, Indiana",
+      "lat": 41.0514,
+      "lng": -86.6031,
+      "country": "United States",
+      "region": "Indiana"
+    },
+    {
+      "id": "württemberg",
+      "label": "Württemberg, Germany",
+      "lat": 48.6616,
+      "lng": 9.3501,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "yakima",
+      "label": "Yakima, Washington",
+      "lat": 46.6021,
+      "lng": -120.5059,
+      "country": "United States",
+      "region": "Washington"
+    }
+  ],
+  "unresolved_place_strings": [
+    "donckers-12 death_place: recorded",
+    "donckers-19 death_place: tree 18 Jun 1914",
+    "donckers-26 death_place: tree 29 May 1901"
+  ]
+}

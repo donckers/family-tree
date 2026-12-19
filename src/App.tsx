@@ -1,28 +1,41 @@
 import { useEffect, useMemo, useState } from "react";
+import { AliveView } from "./components/AliveView";
+import { AnalyticsView } from "./components/AnalyticsView";
 import { AuditView } from "./components/AuditView";
+import { CommandPalette } from "./components/CommandPalette";
+import { FanChart } from "./components/FanChart";
 import { JourneysView } from "./components/JourneysView";
+import { MapView } from "./components/MapView";
 import { PedigreeView } from "./components/PedigreeView";
 import { PersonDrawer } from "./components/PersonDrawer";
 import { SearchView } from "./components/SearchView";
+import { StoriesView } from "./components/StoriesView";
 import { TimelineView } from "./components/TimelineView";
 import { loadArchive } from "./lib/data";
+import { centuryOf, occupationBucket } from "./lib/life";
 import { searchPeople } from "./lib/search";
 import type { Archive, Filters, ViewId } from "./types";
 
 const VIEWS: { id: ViewId; label: string }[] = [
+  { id: "map", label: "Map" },
   { id: "tree", label: "Pedigree" },
+  { id: "fan", label: "Fan" },
+  { id: "alive", label: "Alive" },
+  { id: "analytics", label: "Analytics" },
+  { id: "stories", label: "Stories" },
   { id: "timeline", label: "Timeline" },
-  { id: "journeys", label: "Journeys" },
   { id: "search", label: "Search" },
-  { id: "audit", label: "Audit Log" },
+  { id: "audit", label: "Audit" },
 ];
+
+const MOBILE_VIEWS = VIEWS;
 
 function readHash(): { view: ViewId; person: string | null } {
   const raw = window.location.hash.replace(/^#\/?/, "");
   const [view, person] = raw.split("/");
   const allowed = VIEWS.map((item) => item.id);
   return {
-    view: allowed.includes(view as ViewId) ? (view as ViewId) : "tree",
+    view: allowed.includes(view as ViewId) ? (view as ViewId) : "map",
     person: person || null,
   };
 }
@@ -41,8 +54,9 @@ export default function App() {
     heritage: "all",
   });
   const [highlightIds, setHighlightIds] = useState<Set<string> | null>(null);
+  const [paletteOpen, setPaletteOpen] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark">(
-    () => (localStorage.getItem("ft-theme") as "light" | "dark") || "light",
+    () => (localStorage.getItem("ft-theme") as "light" | "dark") || "dark",
   );
 
   useEffect(() => {
@@ -69,25 +83,31 @@ export default function App() {
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === "/" && !(event.target instanceof HTMLInputElement) && !(event.target instanceof HTMLTextAreaElement)) {
+      const meta = event.metaKey || event.ctrlKey;
+      if ((event.key === "/" || (meta && event.key.toLowerCase() === "k")) && !(event.target instanceof HTMLInputElement && !paletteOpen)) {
+        if (event.target instanceof HTMLInputElement && event.key === "/") return;
         event.preventDefault();
-        setView("search");
-        window.location.hash = "#/search";
+        setPaletteOpen(true);
       }
-      if (event.key === "Escape") setSelectedId(null);
+      if (event.key === "Escape") {
+        setPaletteOpen(false);
+        setSelectedId(null);
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [paletteOpen]);
 
   const go = (next: ViewId) => {
     setView(next);
+    setPaletteOpen(false);
     if (next !== "timeline") setHighlightIds(null);
     window.location.hash = selectedId ? `#/${next}/${selectedId}` : `#/${next}`;
   };
 
   const openPerson = (id: string) => {
     setSelectedId(id);
+    setPaletteOpen(false);
     const person = archive?.byId.get(id);
     if (person?.branch === "donckers" || person?.branch === "stover") {
       setBranch(person.branch);
@@ -97,11 +117,20 @@ export default function App() {
 
   const results = useMemo(() => {
     if (!archive) return [];
-    return searchPeople(
+    let rows = searchPeople(
       archive.people.people.filter((person) => !person.is_anchor),
       query,
       filters,
     );
+    if (query.startsWith("occupation:")) {
+      const bucket = query.slice("occupation:".length);
+      rows = rows.filter((person) => person.occupations.some((job) => occupationBucket(job.detail || "") === bucket));
+    }
+    if (query.startsWith("century:")) {
+      const century = query.slice("century:".length);
+      rows = rows.filter((person) => centuryOf(person) === century);
+    }
+    return rows;
   }, [archive, query, filters]);
 
   if (error) {
@@ -119,7 +148,7 @@ export default function App() {
     return (
       <div className="loading">
         <div>
-          <h1>Opening the family archive</h1>
+          <h1>Opening the family atlas</h1>
           <p>Loading verified Donckers & Stover records…</p>
         </div>
       </div>
@@ -133,10 +162,10 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <strong>Donckers & Stover</strong>
-          <span>Verified archive · 1587–2013</span>
+          <span>Family history atlas · 1587–2013</span>
         </div>
-        <button className="ghost search-launch" onClick={() => go("search")}>
-          Search <kbd>/</kbd>
+        <button className="search-launch" onClick={() => setPaletteOpen(true)}>
+          Search
         </button>
         <nav className="nav">
           {VIEWS.map((item) => (
@@ -154,6 +183,7 @@ export default function App() {
       </header>
 
       <main className="stage">
+        {view === "map" && <MapView archive={archive} selectedId={selectedId} onSelect={openPerson} />}
         {view === "tree" && (
           <PedigreeView
             archive={archive}
@@ -164,13 +194,35 @@ export default function App() {
             onBranch={setBranch}
           />
         )}
-        {view === "timeline" && (
-          <TimelineView
+        {view === "fan" && (
+          <FanChart archive={archive} branch={branch} selectedId={selectedId} onSelect={openPerson} onBranch={setBranch} />
+        )}
+        {view === "alive" && <AliveView archive={archive} selectedId={selectedId} onSelect={openPerson} />}
+        {view === "analytics" && (
+          <AnalyticsView
             archive={archive}
-            branch={branch}
             onSelect={openPerson}
-            onHighlight={setHighlightIds}
+            onFilter={(kind, value) => {
+              if (kind === "heritage") setFilters((prev) => ({ ...prev, heritage: value }));
+              if (kind === "confidence") setFilters((prev) => ({ ...prev, confidence: value as Filters["confidence"] }));
+              if (kind === "occupation") setQuery(`occupation:${value}`);
+              if (kind === "century") setQuery(`century:${value}`);
+              go("search");
+            }}
           />
+        )}
+        {view === "stories" && (
+          <StoriesView
+            archive={archive}
+            onOpen={(personId, next) => {
+              setSelectedId(personId);
+              go(next);
+              window.location.hash = `#/${next}/${personId}`;
+            }}
+          />
+        )}
+        {view === "timeline" && (
+          <TimelineView archive={archive} branch={branch} onSelect={openPerson} onHighlight={setHighlightIds} />
         )}
         {view === "journeys" && (
           <JourneysView
@@ -197,7 +249,7 @@ export default function App() {
       <p className="footer-note">{archive.people.privacy_note}</p>
 
       <nav className="mobile-nav">
-        {VIEWS.map((item) => (
+        {MOBILE_VIEWS.map((item) => (
           <button key={item.id} className={view === item.id ? "active" : ""} onClick={() => go(item.id)}>
             {item.label}
           </button>
@@ -213,6 +265,16 @@ export default function App() {
             window.location.hash = `#/${view}`;
           }}
           onJump={openPerson}
+        />
+      ) : null}
+
+      {paletteOpen ? (
+        <CommandPalette
+          people={archive.people.people.filter((person) => !person.is_anchor)}
+          views={VIEWS}
+          onClose={() => setPaletteOpen(false)}
+          onView={go}
+          onPerson={openPerson}
         />
       ) : null}
     </div>

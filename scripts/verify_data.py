@@ -4,13 +4,19 @@
 from __future__ import annotations
 
 import json
-import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
-REQUIRED = ["people.json", "lineages.json", "timeline.json", "pruned-branches.json"]
+REQUIRED = [
+    "people.json",
+    "lineages.json",
+    "timeline.json",
+    "pruned-branches.json",
+    "locations.json",
+    "migrations.json",
+]
 
 
 def load(name: str):
@@ -20,11 +26,17 @@ def load(name: str):
     return json.loads(path.read_text())
 
 
+def valid_coord(lat: float, lng: float) -> bool:
+    return -90 <= lat <= 90 and -180 <= lng <= 180
+
+
 def main() -> None:
     people_doc = load("people.json")
     lineages = load("lineages.json")
     timeline = load("timeline.json")
     pruned = load("pruned-branches.json")
+    locations = load("locations.json")
+    migrations = load("migrations.json")
 
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
@@ -40,6 +52,7 @@ def main() -> None:
         raise SystemExit(f"Living or unknown-status people present: {living}")
 
     ids = {p["id"] for p in people}
+    ancestor_ids = {p["id"] for p in ancestors}
     for edge in lineages["parent_child"]:
         if edge["parent"] not in ids or edge["child"] not in ids:
             raise SystemExit(f"Broken parent-child edge: {edge}")
@@ -55,9 +68,37 @@ def main() -> None:
     if timeline["span"]["start"] != 1587 or timeline["span"]["end"] != 2013:
         raise SystemExit("Timeline span must be 1587–2013")
 
+    place_ids = set()
+    for place in locations["places"]:
+        if not valid_coord(place["lat"], place["lng"]):
+            raise SystemExit(f"Invalid coordinates for {place}")
+        place_ids.add(place["id"])
+
+    kinds = {"born", "lived", "married", "traveled", "worked", "military", "died"}
+    mapped = {row["person_id"] for row in migrations["people"]}
+    if mapped != ancestor_ids:
+        raise SystemExit("migrations.json must cover every verified ancestor and no extras")
+
+    for row in migrations["people"]:
+        if row["person_id"] not in ancestor_ids:
+            raise SystemExit(f"Unknown person in migrations: {row['person_id']}")
+        for event in row["events"]:
+            if event["kind"] not in kinds:
+                raise SystemExit(f"Unknown event kind: {event}")
+            if event["place_id"] not in place_ids:
+                raise SystemExit(f"Unknown place_id: {event}")
+            if not valid_coord(event["lat"], event["lng"]):
+                raise SystemExit(f"Invalid event coordinates: {event}")
+
+    for route in migrations["routes"]:
+        for stop in route["stops"]:
+            if not valid_coord(stop["lat"], stop["lng"]):
+                raise SystemExit(f"Invalid route stop: {stop}")
+
     for name in REQUIRED:
         print(f"OK {name}")
     print("Privacy check passed: no living individuals.")
+    print(f"Geo check passed: {len(locations['places'])} places, {len(migrations['people'])} person paths.")
 
 
 if __name__ == "__main__":

@@ -142,6 +142,59 @@ a { color: var(--cyan); }
 .edge { fill: none; stroke: rgba(148, 163, 184, 0.28); stroke-width: 1.4; }
 .edge.path { stroke: var(--violet); stroke-width: 2.4; }
 .edge.spouse { stroke-dasharray: 4 4; stroke: color-mix(in srgb, var(--coral) 70%, transparent); }
+.edge.dim { opacity: 0.18; }
+.pedi-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.pedi-edges { position: absolute; inset: 0; pointer-events: none; overflow: visible; }
+.pedi-crumbs {
+  position: absolute; top: 12px; left: 12px; right: 120px; z-index: 3;
+  display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; pointer-events: none;
+}
+.pedi-crumbs .chip { pointer-events: auto; max-width: 280px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pedi-card {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px 8px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg-2) 88%, #1e293b);
+  box-shadow: 0 10px 30px rgba(0,0,0,.22);
+  cursor: pointer;
+  overflow: visible;
+}
+[data-theme="light"] .pedi-card { background: #fff; }
+.pedi-card.donckers { box-shadow: inset 3px 0 0 var(--cyan); }
+.pedi-card.stover { box-shadow: inset 3px 0 0 var(--amber); }
+.pedi-card.selected, .pedi-card.path { border-color: var(--violet); }
+.pedi-card.dim { opacity: 0.28; }
+.pedi-card-top { display: flex; justify-content: space-between; gap: 8px; align-items: start; }
+.pedi-card-top strong { font-size: 0.92rem; line-height: 1.15; }
+.pedi-card-meta { color: var(--muted); font-size: 0.75rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pedi-card-tags { display: flex; gap: 4px; flex-wrap: wrap; }
+.pedi-actions {
+  display: none;
+  gap: 4px;
+  margin-top: auto;
+}
+.pedi-card:hover .pedi-actions, .pedi-card.selected .pedi-actions, .pedi-card:focus-within .pedi-actions { display: flex; flex-wrap: wrap; }
+.pedi-toolbar {
+  position: relative;
+  z-index: 5;
+  background: var(--bg);
+  padding-bottom: 8px;
+}
+.pedi-actions button {
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 0.68rem;
+}
+.wall-stub path { fill: none; stroke: rgba(148,163,184,.45); stroke-dasharray: 4 4; }
+.wall-stub text { fill: var(--muted); font-size: 10px; }
+.minimap-toggle { position: absolute; right: 14px; top: 56px; z-index: 3; }
+.zoom-stack .icon-btn { width: auto; min-width: 40px; padding: 0 8px; font-size: 0.75rem; }
 .minimap {
   position: absolute; right: 14px; bottom: 14px; width: 168px; height: 108px;
   border-radius: 12px; overflow: hidden; border: 1px solid var(--line);
@@ -266,7 +319,6 @@ a { color: var(--cyan); }
 .mini-path span { font-family: var(--mono); font-size: 0.75rem; border: 1px solid var(--line); border-radius: 999px; padding: 3px 8px; }
 
 @media (max-width: 1100px) {
-  .minimap { display: none; }
   .map-layout, .fan-layout { grid-template-columns: 1fr; height: auto; }
   .map-canvas, .fan-canvas { height: 62vh; }
   .map-layout .map-canvas { order: -1; }
@@ -280,6 +332,21 @@ a { color: var(--cyan); }
   .brand span { display: none; }
   .topbar { gap: 8px; }
   .tree-layout { height: calc(100vh - 168px); }
+  .pedi-card { height: auto !important; min-height: 108px; }
+  .pedi-actions { display: none; }
+  .pedi-card.selected .pedi-actions { display: flex; flex-wrap: wrap; }
+  .minimap { width: 120px; height: 78px; }
+  .minimap-toggle { right: 10px; bottom: auto; top: 52px; }
+  .pedi-toolbar {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-height: none;
+    gap: 8px;
+    padding-bottom: 8px;
+  }
+  .pedi-toolbar .chip-row { flex-wrap: nowrap; }
+  .pedi-toolbar .chip { white-space: nowrap; }
   .footer-note { display: none; }
   .life-row { grid-template-columns: 1fr; }
   .drawer { width: 100vw; }

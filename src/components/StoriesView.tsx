@@ -1,12 +1,15 @@
 import type { Archive } from "../types";
 import { LINEAGE_STORIES } from "../lib/stories";
+import { categoryLabel } from "../lib/media";
+import { MediaImage } from "./MediaImage";
 
 interface Props {
   archive: Archive;
   onOpen: (personId: string, view: "map" | "fan" | "timeline") => void;
+  onOpenMedia: (id: string) => void;
 }
 
-export function StoriesView({ archive, onOpen }: Props) {
+export function StoriesView({ archive, onOpen, onOpenMedia }: Props) {
   return (
     <div className="page">
       <div className="hero">
@@ -21,6 +24,23 @@ export function StoriesView({ archive, onOpen }: Props) {
               <div className="mono muted">{story.year}</div>
               <h2>{story.title}</h2>
               <p>{story.summary}</p>
+              {story.mediaIds?.length ? (
+                <div className="story-media">
+                  {story.mediaIds.map((mediaId) => {
+                    const asset = archive.mediaById.get(mediaId);
+                    if (!asset) return null;
+                    return (
+                      <button key={mediaId} className="story-media-card" onClick={() => onOpenMedia(mediaId)}>
+                        <MediaImage asset={asset} />
+                        <span className={`badge ${asset.category === "civic_arms" ? "civic" : ""}`}>
+                          {categoryLabel(asset.category)}
+                        </span>
+                        <strong>{asset.title}</strong>
+                      </button>
+                    );
+                  })}
+                </div>
+              ) : null}
               {story.href ? (
                 <p>
                   <a href={story.href} target="_blank" rel="noreferrer">{story.hrefLabel ?? story.href}</a>

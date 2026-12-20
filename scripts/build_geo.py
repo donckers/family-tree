@@ -11,6 +11,9 @@ DATA = ROOT / "data"
 
 # Documented family places. Coordinates are town or county centroids.
 GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
+    ("antwerp", "Antwerp, Belgium", 51.2194, 4.4025, "Belgium", "Flanders"),
+    ("anvers", "Antwerp, Belgium", 51.2194, 4.4025, "Belgium", "Flanders"),
+    ("sint-jacobskerk", "Sint-Jacobskerk, Antwerp, Belgium", 51.2194, 4.4025, "Belgium", "Flanders"),
     ("lokeren", "Lokeren, Belgium", 51.1036, 3.9934, "Belgium", "Flanders"),
     ("mechelen", "Mechelen, Belgium", 51.0259, 4.4776, "Belgium", "Flanders"),
     ("malines", "Mechelen, Belgium", 51.0259, 4.4776, "Belgium", "Flanders"),
@@ -21,6 +24,8 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
     ("melsele", "Melsele, Belgium", 51.2410, 4.2820, "Belgium", "Flanders"),
     ("verrebroek", "Verrebroek, Belgium", 51.2700, 4.1930, "Belgium", "Flanders"),
     ("melsbroek", "Melsbroek, Belgium", 50.9140, 4.4780, "Belgium", "Flanders"),
+    ("beigem", "Beigem, Belgium", 50.9530, 4.3650, "Belgium", "Flanders"),
+    ("grimbergen", "Grimbergen, Belgium", 50.9340, 4.3720, "Belgium", "Flanders"),
     ("carlentini", "Carlentini, Sicily", 37.2740, 15.0160, "Italy", "Sicily"),
     ("sicily", "Sicily, Italy", 37.5000, 14.0000, "Italy", "Sicily"),
     ("omaha", "Omaha, Nebraska", 41.2565, -95.9345, "United States", "Nebraska"),
@@ -157,6 +162,8 @@ PLACE_ID_ALIASES = {
     "horton-d.-haight": "florence",
     "haight": "florence",
     "florence-ne": "florence",
+    "anvers": "antwerp",
+    "sint-jacobskerk": "antwerp",
 }
 
 
@@ -288,6 +295,7 @@ def main() -> None:
                 "immigration": "traveled",
                 "marriage": "married",
                 "military": "military",
+                "memorial": "lived",
                 "burial": "died",
                 "death": "died",
             }.get(kind_raw, "lived")
@@ -404,6 +412,24 @@ def main() -> None:
 
     # Extra documented migration legs.
     routes.extend([
+        {
+            "id": "donckers-paternal-1530",
+            "name": "Antwerp → Mechelen → Waasland → Chicago",
+            "years": [1530, 2013],
+            "branch": "donckers",
+            "summary": "Direct paternal Donckers chain: Joannes (Jan) Doncker(s) and Magdalena Hockaert in Antwerp (ca. 1530), Franciscus Donckers from Antwerp to Mechelen, the Mechelen physician household and Melsbroek, then Beveren, Verrebroek, Kieldrecht, and Kallo before the 20th-century move to Superior and Chicago.",
+            "stops": [
+                {"label": "Antwerp", "place_id": "antwerp", "lat": 51.2194, "lng": 4.4025},
+                {"label": "Mechelen", "place_id": "mechelen", "lat": 51.0259, "lng": 4.4776},
+                {"label": "Melsbroek", "place_id": "melsbroek", "lat": 50.9140, "lng": 4.4780},
+                {"label": "Beveren", "place_id": "beveren", "lat": 51.2119, "lng": 4.2564},
+                {"label": "Verrebroek", "place_id": "verrebroek", "lat": 51.2700, "lng": 4.1930},
+                {"label": "Kieldrecht", "place_id": "kieldrecht", "lat": 51.2890, "lng": 4.1750},
+                {"label": "Kallo", "place_id": "kallo", "lat": 51.2520, "lng": 4.2750},
+                {"label": "Superior, WI", "place_id": "superior", "lat": 46.7208, "lng": -92.1041},
+                {"label": "Chicago", "place_id": "chicago", "lat": 41.8781, "lng": -87.6298},
+            ],
+        },
         {
             "id": "donckers-atlantic",
             "name": "Kallo / Beveren → Superior → Chicago",

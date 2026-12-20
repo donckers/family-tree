@@ -736,6 +736,12 @@
       "relation": "father"
     },
     {
+      "id": "pc-donckers-257-donckers-128",
+      "parent": "donckers-257",
+      "child": "donckers-128",
+      "relation": "mother"
+    },
+    {
       "id": "pc-donckers-132-donckers-66",
       "parent": "donckers-132",
       "child": "donckers-66",
@@ -788,6 +794,24 @@
       "parent": "donckers-512",
       "child": "donckers-256",
       "relation": "father"
+    },
+    {
+      "id": "pc-donckers-513-donckers-256",
+      "parent": "donckers-513",
+      "child": "donckers-256",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-1024-donckers-512",
+      "parent": "donckers-1024",
+      "child": "donckers-512",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-1025-donckers-512",
+      "parent": "donckers-1025",
+      "child": "donckers-512",
+      "relation": "mother"
     },
     {
       "id": "pc-donckers-1056-donckers-528",
@@ -907,6 +931,42 @@
       "id": "pc-stover-233-stover-116",
       "parent": "stover-233",
       "child": "stover-116",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-2048-donckers-1024",
+      "parent": "donckers-2048",
+      "child": "donckers-1024",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-2049-donckers-1024",
+      "parent": "donckers-2049",
+      "child": "donckers-1024",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-4096-donckers-2048",
+      "parent": "donckers-4096",
+      "child": "donckers-2048",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-4097-donckers-2048",
+      "parent": "donckers-4097",
+      "child": "donckers-2048",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-donckers-8192-donckers-4096",
+      "parent": "donckers-8192",
+      "child": "donckers-4096",
+      "relation": "father"
+    },
+    {
+      "id": "pc-donckers-8193-donckers-4096",
+      "parent": "donckers-8193",
+      "child": "donckers-4096",
       "relation": "mother"
     }
   ],
@@ -1346,6 +1406,32 @@
       }
     },
     {
+      "id": "sp-donckers-256-donckers-257",
+      "a": "donckers-256",
+      "b": "donckers-257",
+      "marriage": {
+        "year": 1726,
+        "month": null,
+        "day": null,
+        "iso": "1726",
+        "display": "1726",
+        "precision": "year"
+      }
+    },
+    {
+      "id": "sp-donckers-512-donckers-513",
+      "a": "donckers-512",
+      "b": "donckers-513",
+      "marriage": {
+        "year": 1690,
+        "month": 1,
+        "day": 24,
+        "iso": "1690-01-24",
+        "display": "24 Jan 1690",
+        "precision": "day"
+      }
+    },
+    {
       "id": "sp-stover-174-stover-175",
       "a": "stover-174",
       "b": "stover-175",
@@ -1476,22 +1562,62 @@
       "a": "stover-232",
       "b": "stover-233",
       "marriage": null
+    },
+    {
+      "id": "sp-donckers-1024-donckers-1025",
+      "a": "donckers-1024",
+      "b": "donckers-1025",
+      "marriage": {
+        "year": 1643,
+        "month": 3,
+        "day": 25,
+        "iso": "1643-03-25",
+        "display": "25 Mar 1643",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-donckers-2048-donckers-2049",
+      "a": "donckers-2048",
+      "b": "donckers-2049",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-4096-donckers-4097",
+      "a": "donckers-4096",
+      "b": "donckers-4097",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-8192-donckers-8193",
+      "a": "donckers-8192",
+      "b": "donckers-8193",
+      "marriage": {
+        "year": 1551,
+        "month": 8,
+        "day": 18,
+        "iso": "1551-08-18",
+        "display": "18 Aug 1551",
+        "precision": "day"
+      }
     }
   ],
   "heritage_lineages": [
     {
       "id": "flanders",
-      "name": "Belgian Flanders 1587–1907",
+      "name": "Belgian Flanders 1530–1907",
       "years": [
-        1587,
+        1530,
         1907
       ],
       "branch": "donckers",
-      "summary": "Lokeren, Mechelen, Beveren-Waas, Kieldrecht and Kallo — from Jan de Roover (1587) through the Donckers, Impens, Cavens, De Roover and Van Broeck households.",
+      "summary": "A 500-year, 13-generation paternal Donckers chain from Joannes (Jan) Doncker(s) and Magdalena Hockaert (ca. 1530, Antwerp) through Mechelen, Melsbroek, and Waasland (Beveren, Verrebroek, Kieldrecht, Kallo) to Chicago. The 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). Jan de Roover (1587, Lokeren) remains the deepest verified de Roover ancestor.",
       "path": [
-        "Lokeren",
+        "Antwerp",
         "Mechelen",
+        "Melsbroek",
         "Beveren-Waas",
+        "Verrebroek",
         "Kieldrecht",
         "Kallo",
         "Superior, WI",

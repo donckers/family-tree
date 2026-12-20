@@ -7,7 +7,7 @@ export function lifespanBounds(person: Person, archive: Archive): { start: numbe
   const death = person.death?.year;
   if (birth && death) return { start: birth, end: death };
   if (birth) return { start: birth, end: Math.min(birth + 78, 2013) };
-  if (death) return { start: Math.max(death - 72, 1587), end: death };
+  if (death) return { start: Math.max(death - 72, 1530), end: death };
   return null;
 }
 
@@ -31,6 +31,7 @@ export function eventsInYear(archive: Archive, year: number) {
 export function occupationBucket(detail: string): string {
   const text = detail.toLowerCase();
   if (text.includes("médecin") || text.includes("physician")) return "Physician";
+  if (text.includes("silk") || text.includes("zijdelaken") || text.includes("falconer") || text.includes("valkenier")) return "Merchant / falconer";
   if (text.includes("innkeeper") || text.includes("aubergiste")) return "Innkeeper";
   if (text.includes("clog") || text.includes("blokmaker")) return "Clog maker";
   if (text.includes("lace") || text.includes("kant")) return "Lacemaker";

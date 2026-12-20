@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize the Phase 10 public family-tree archive into app JSON files."""
+"""Normalize the Phase 11 public family-tree archive into app JSON files."""
 
 from __future__ import annotations
 
@@ -24,6 +24,8 @@ HERITAGE_RULES = [
         "donckers", "de roover", "impens", "cavens", "van broeck", "beeldens",
         "moenssens", "hey", "van damme", "deckers", "kieldrecht", "beveren",
         "lokeren", "mechelen", "malines", "kallo", "melsele", "verrebroek",
+        "melsbroek", "antwerp", "anvers", "hockaert", "greyns", "verhoeven",
+        "viers", "woensel", "beigem", "grimbergen", "sint-jacobskerk",
     ]),
     ("sicily", "Sicily & Omaha Little Italy", [
         "nigro", "finocchiaro", "failla", "inno", "carlentini", "sicily", "omaha",
@@ -264,14 +266,18 @@ def parse_structured_date_place(obj: object) -> tuple[dict | None, str | None]:
 
 
 def marriage_from_notes(notes: list) -> tuple[dict | None, str | None]:
-    blob = " ".join(str(n) for n in notes or [])
-    match = re.search(
-        r"[Mm]arried\s+.+?\s+(\d{1,2}\s+[A-Za-z]+\s+\d{4})(?:\s+in\s+([^.;]+))?",
-        blob,
-    )
-    if not match:
-        return None, None
-    return parse_full_date(match.group(1)), (match.group(2).strip(" ,") if match.group(2) else None)
+    for note in notes or []:
+        text = str(note)
+        # Ignore sibling or other-relative marriages copied into biographical notes.
+        if re.search(r"\b(sister|brother|daughter|son|mother|father)\b.+\bmarried\b", text, re.I):
+            continue
+        match = re.search(
+            r"[Mm]arried\s+.+?\s+(\d{1,2}\s+[A-Za-z]+\s+\d{4})(?:\s+in\s+([^.;]+))?",
+            text,
+        )
+        if match:
+            return parse_full_date(match.group(1)), (match.group(2).strip(" ,") if match.group(2) else None)
+    return None, None
 
 
 def vitals_from_record(rec: dict) -> dict:
@@ -374,6 +380,21 @@ def synthesized_facts(rec: dict, vitals: dict) -> list[dict]:
             "sources": rec.get("sources") or [],
         })
     return facts
+
+
+def synthesized_occupations(rec: dict) -> list[dict]:
+    occupations = list(rec.get("occupations") or [])
+    if occupations:
+        return occupations
+    for note in rec.get("notes") or []:
+        text = str(note).strip()
+        if text.lower().startswith("occupation:"):
+            occupations.append({
+                "detail": text.split(":", 1)[1].strip(),
+                "confidence": rec.get("confidence") or confidence_tag(rec.get("confidence_score")),
+                "sources": rec.get("sources") or [],
+            })
+    return occupations
 
 
 def synthesized_military(rec: dict) -> list[dict]:
@@ -495,7 +516,7 @@ def lifespan_years(person: dict) -> tuple[int | None, int | None]:
     if birth and not death:
         death = min(birth + 78, 2018)
     if death and not birth:
-        birth = max(death - 72, 1587)
+        birth = max(death - 72, 1530)
     return birth, death
 
 
@@ -524,7 +545,7 @@ def main() -> None:
             "confidence_score": score,
             "confidence_tag": rec.get("confidence") or confidence_tag(score),
             "confidence_rationale": rec.get("confidence_rationale"),
-            "occupations": rec.get("occupations") or [],
+            "occupations": synthesized_occupations(rec),
             "stories": stories,
             "corrections": rec.get("corrections") or [],
             "conflicts": rec.get("conflicts") or [],
@@ -546,7 +567,7 @@ def main() -> None:
             key = (person["branch"], person["ahnentafel"])
             if key in by_branch_ahn:
                 raise SystemExit(
-                    f"Ahnentafel collision in Phase 10 archive: {key} "
+                    f"Ahnentafel collision in Phase 11 archive: {key} "
                     f"{by_branch_ahn[key]['name']} vs {person['name']}"
                 )
             by_branch_ahn[key] = person
@@ -567,7 +588,7 @@ def main() -> None:
             "confidence_rationale": "Visual archive root. Living generations are omitted for privacy.",
             "occupations": [],
             "stories": [{
-                "detail": "Public historical archive of 146 deceased verified Donckers and Stover ancestors, 1587–2013. Both lines are complete through Generation 4. Generation 1 parents remain private.",
+                "detail": "Public historical archive of 156 deceased verified Donckers and Stover ancestors, 1530–2013. The direct paternal Donckers line spans 13 generations from ca. 1530 Antwerp to Chicago. Both lines are complete through Generation 4. Generation 1 parents remain private.",
                 "confidence": "[Confirmed]",
                 "sources": [],
             }],
@@ -587,7 +608,7 @@ def main() -> None:
             "death_place": None,
             "marriage_place": None,
             "burial_place": None,
-            "vital_summary": "Verified family archive, 1587–2013",
+            "vital_summary": "Verified family archive, 1530–2013",
             "heritage": ["flanders", "appalachia"],
             "citations": [],
             "is_anchor": True,
@@ -735,11 +756,11 @@ def main() -> None:
         "heritage_lineages": [
             {
                 "id": "flanders",
-                "name": "Belgian Flanders 1587–1907",
-                "years": [1587, 1907],
+                "name": "Belgian Flanders 1530–1907",
+                "years": [1530, 1907],
                 "branch": "donckers",
-                "summary": "Lokeren, Mechelen, Beveren-Waas, Kieldrecht and Kallo — from Jan de Roover (1587) through the Donckers, Impens, Cavens, De Roover and Van Broeck households.",
-                "path": ["Lokeren", "Mechelen", "Beveren-Waas", "Kieldrecht", "Kallo", "Superior, WI", "Chicago"],
+                "summary": "A 500-year, 13-generation paternal Donckers chain from Joannes (Jan) Doncker(s) and Magdalena Hockaert (ca. 1530, Antwerp) through Mechelen, Melsbroek, and Waasland (Beveren, Verrebroek, Kieldrecht, Kallo) to Chicago. The 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). Jan de Roover (1587, Lokeren) remains the deepest verified de Roover ancestor.",
+                "path": ["Antwerp", "Mechelen", "Melsbroek", "Beveren-Waas", "Verrebroek", "Kieldrecht", "Kallo", "Superior, WI", "Chicago"],
                 "people_heritage": "flanders",
             },
             {
@@ -793,34 +814,74 @@ def main() -> None:
     # Timeline
     events = [
         {
+            "id": "evt-1530",
+            "year": 1530,
+            "end_year": 1530,
+            "title": "Joannes Doncker(s) born in Antwerp",
+            "era": "1530–1700s Flanders",
+            "kind": "life",
+            "summary": "Deepest verified paternal Donckers ancestor: Joannes (Jan) Doncker(s), Antwerp silk merchant and Imperial Chief Falconer, born ca. 1530 in Antwerp, Duchy of Brabant. Wife Magdalena Hockaert was also born ca. 1530.",
+            "people": ["donckers-8192", "donckers-8193"],
+        },
+        {
+            "id": "evt-1551",
+            "year": 1551,
+            "end_year": 1551,
+            "title": "Doncker–Hockaert marriage in Antwerp",
+            "era": "1530–1700s Flanders",
+            "kind": "life",
+            "summary": "Joannes (Jan) Doncker(s) and Magdalena Hockaert married 18 Aug 1551 in Antwerp, opening the 13-generation paternal chain.",
+            "people": ["donckers-8192", "donckers-8193"],
+        },
+        {
             "id": "evt-1587",
             "year": 1587,
             "end_year": 1587,
             "title": "Jan de Roover born in Lokeren",
-            "era": "1587–1700s Flanders",
+            "era": "1530–1700s Flanders",
             "kind": "life",
-            "summary": "Deepest verified Donckers-line root: Jan de Roover, born 1587 in Lokeren, Spanish Netherlands.",
+            "summary": "Deepest verified de Roover ancestor on the Donckers line: Jan de Roover, born 1587 in Lokeren, Spanish Netherlands.",
             "people": ["donckers-2112"],
+        },
+        {
+            "id": "evt-1591",
+            "year": 1591,
+            "end_year": 1611,
+            "title": "1591 Sint-Jacobskerk portrait diptych",
+            "era": "1530–1700s Flanders",
+            "kind": "life",
+            "summary": "Joannes Doncker died 7 May 1591 and Magdalena Hockaert died 8 Jun 1611, both buried at Sint-Jacobskerk, Antwerp. They commissioned Abraham de Rijckere's 1591 oil-on-panel portrait diptych (KIK-IRPA BALaT #61414: https://balat.kikirpa.be/en/object/61414/).",
+            "people": ["donckers-8192", "donckers-8193", "donckers-4096"],
         },
         {
             "id": "evt-80-years",
             "year": 1568,
             "end_year": 1648,
             "title": "Eighty Years' War & the Spanish Netherlands",
-            "era": "1587–1700s Flanders",
+            "era": "1530–1700s Flanders",
             "kind": "era",
-            "summary": "The de Roover and later Donckers households lived in the Spanish Netherlands during and after the Eighty Years' War.",
-            "people": ["donckers-2112", "donckers-1056", "donckers-528", "donckers-512"],
+            "summary": "The Antwerp Donckers, de Roover, and later Mechelen households lived in the Spanish Netherlands during and after the Eighty Years' War.",
+            "people": ["donckers-8192", "donckers-4096", "donckers-2048", "donckers-1024", "donckers-2112", "donckers-1056", "donckers-528", "donckers-512"],
+        },
+        {
+            "id": "evt-1613",
+            "year": 1613,
+            "end_year": 1697,
+            "title": "Antwerp to Mechelen: Franciscus Donckers",
+            "era": "1530–1700s Flanders",
+            "kind": "life",
+            "summary": "Franciscus Donckers, born 23 Nov 1613 in Antwerp, married Catharina Verhoeven in Mechelen on 25 Mar 1643 and died in Mechelen on 24 Dec 1697, bridging the Antwerp silk-merchant household to the later Mechelen physician line.",
+            "people": ["donckers-1024", "donckers-1025", "donckers-512"],
         },
         {
             "id": "evt-1653",
             "year": 1653,
             "end_year": 1653,
             "title": "Physician line begins in Mechelen",
-            "era": "1587–1700s Flanders",
+            "era": "1530–1700s Flanders",
             "kind": "life",
             "summary": "Joannes Franciscus Donckers Sr. born 4 Nov 1653 in Malines (Mechelen).",
-            "people": ["donckers-512"],
+            "people": ["donckers-512", "donckers-513"],
         },
         {
             "id": "evt-1720",
@@ -989,9 +1050,9 @@ def main() -> None:
 
     timeline = {
         "schema_version": "1.0",
-        "span": {"start": 1587, "end": 2013},
+        "span": {"start": 1530, "end": 2013},
         "eras": [
-            {"id": "flanders", "label": "1587–1700s Flanders", "start": 1587, "end": 1749},
+            {"id": "flanders", "label": "1530–1700s Flanders", "start": 1530, "end": 1749},
             {"id": "revolution", "label": "1750s–1830s Revolution & Frontier", "start": 1750, "end": 1839},
             {"id": "migrations", "label": "1817–1865 Migrations & Civil War", "start": 1817, "end": 1865},
             {"id": "immigration", "label": "1880–1945 Immigration & WWII", "start": 1880, "end": 1945},

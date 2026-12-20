@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "span": {
-    "start": 1587,
+    "start": 1530,
     "end": 2013
   },
   "eras": [
     {
       "id": "flanders",
-      "label": "1587–1700s Flanders",
-      "start": 1587,
+      "label": "1530–1700s Flanders",
+      "start": 1530,
       "end": 1749
     },
     {
@@ -38,15 +38,55 @@
   ],
   "events": [
     {
+      "id": "evt-1530",
+      "year": 1530,
+      "end_year": 1530,
+      "title": "Joannes Doncker(s) born in Antwerp",
+      "era": "1530–1700s Flanders",
+      "kind": "life",
+      "summary": "Deepest verified paternal Donckers ancestor: Joannes (Jan) Doncker(s), Antwerp silk merchant and Imperial Chief Falconer, born ca. 1530 in Antwerp, Duchy of Brabant. Wife Magdalena Hockaert was also born ca. 1530.",
+      "people": [
+        "donckers-8192",
+        "donckers-8193"
+      ]
+    },
+    {
+      "id": "evt-1551",
+      "year": 1551,
+      "end_year": 1551,
+      "title": "Doncker–Hockaert marriage in Antwerp",
+      "era": "1530–1700s Flanders",
+      "kind": "life",
+      "summary": "Joannes (Jan) Doncker(s) and Magdalena Hockaert married 18 Aug 1551 in Antwerp, opening the 13-generation paternal chain.",
+      "people": [
+        "donckers-8192",
+        "donckers-8193"
+      ]
+    },
+    {
       "id": "evt-1587",
       "year": 1587,
       "end_year": 1587,
       "title": "Jan de Roover born in Lokeren",
-      "era": "1587–1700s Flanders",
+      "era": "1530–1700s Flanders",
       "kind": "life",
-      "summary": "Deepest verified Donckers-line root: Jan de Roover, born 1587 in Lokeren, Spanish Netherlands.",
+      "summary": "Deepest verified de Roover ancestor on the Donckers line: Jan de Roover, born 1587 in Lokeren, Spanish Netherlands.",
       "people": [
         "donckers-2112"
+      ]
+    },
+    {
+      "id": "evt-1591",
+      "year": 1591,
+      "end_year": 1611,
+      "title": "1591 Sint-Jacobskerk portrait diptych",
+      "era": "1530–1700s Flanders",
+      "kind": "life",
+      "summary": "Joannes Doncker died 7 May 1591 and Magdalena Hockaert died 8 Jun 1611, both buried at Sint-Jacobskerk, Antwerp. They commissioned Abraham de Rijckere's 1591 oil-on-panel portrait diptych (KIK-IRPA BALaT #61414: https://balat.kikirpa.be/en/object/61414/).",
+      "people": [
+        "donckers-8192",
+        "donckers-8193",
+        "donckers-4096"
       ]
     },
     {
@@ -54,13 +94,31 @@
       "year": 1568,
       "end_year": 1648,
       "title": "Eighty Years' War & the Spanish Netherlands",
-      "era": "1587–1700s Flanders",
+      "era": "1530–1700s Flanders",
       "kind": "era",
-      "summary": "The de Roover and later Donckers households lived in the Spanish Netherlands during and after the Eighty Years' War.",
+      "summary": "The Antwerp Donckers, de Roover, and later Mechelen households lived in the Spanish Netherlands during and after the Eighty Years' War.",
       "people": [
+        "donckers-8192",
+        "donckers-4096",
+        "donckers-2048",
+        "donckers-1024",
         "donckers-2112",
         "donckers-1056",
         "donckers-528",
+        "donckers-512"
+      ]
+    },
+    {
+      "id": "evt-1613",
+      "year": 1613,
+      "end_year": 1697,
+      "title": "Antwerp to Mechelen: Franciscus Donckers",
+      "era": "1530–1700s Flanders",
+      "kind": "life",
+      "summary": "Franciscus Donckers, born 23 Nov 1613 in Antwerp, married Catharina Verhoeven in Mechelen on 25 Mar 1643 and died in Mechelen on 24 Dec 1697, bridging the Antwerp silk-merchant household to the later Mechelen physician line.",
+      "people": [
+        "donckers-1024",
+        "donckers-1025",
         "donckers-512"
       ]
     },
@@ -69,11 +127,12 @@
       "year": 1653,
       "end_year": 1653,
       "title": "Physician line begins in Mechelen",
-      "era": "1587–1700s Flanders",
+      "era": "1530–1700s Flanders",
       "kind": "life",
       "summary": "Joannes Franciscus Donckers Sr. born 4 Nov 1653 in Malines (Mechelen).",
       "people": [
-        "donckers-512"
+        "donckers-512",
+        "donckers-513"
       ]
     },
     {
@@ -285,12 +344,108 @@
   ],
   "milestones": [
     {
+      "id": "ms-b-donckers-8192",
+      "year": 1530,
+      "person_id": "donckers-8192",
+      "kind": "birth",
+      "title": "Joannes (Jan) Doncker(s) born",
+      "place": "Antwerp / Brabant, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-8193",
+      "year": 1530,
+      "person_id": "donckers-8193",
+      "kind": "birth",
+      "title": "Magdalena (Hockaert) Doncker(s) born",
+      "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4096",
+      "year": 1553,
+      "person_id": "donckers-4096",
+      "kind": "birth",
+      "title": "Franciscus Donckers born",
+      "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4097",
+      "year": 1560,
+      "person_id": "donckers-4097",
+      "kind": "birth",
+      "title": "Maria (van Woensel) Donckers born",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2049",
+      "year": 1580,
+      "person_id": "donckers-2049",
+      "kind": "birth",
+      "title": "Susanna (Greyns) Donckers born",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2048",
+      "year": 1582,
+      "person_id": "donckers-2048",
+      "kind": "birth",
+      "title": "Joannes Donckers born",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
       "id": "ms-b-donckers-2112",
       "year": 1587,
       "person_id": "donckers-2112",
       "kind": "birth",
       "title": "Jan de Roover born",
       "place": "Lokeren, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-8192",
+      "year": 1591,
+      "person_id": "donckers-8192",
+      "kind": "death",
+      "title": "Joannes (Jan) Doncker(s) died",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)"
+    },
+    {
+      "id": "ms-d-donckers-8193",
+      "year": 1611,
+      "person_id": "donckers-8193",
+      "kind": "death",
+      "title": "Magdalena (Hockaert) Doncker(s) died",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)"
+    },
+    {
+      "id": "ms-b-donckers-1024",
+      "year": 1613,
+      "person_id": "donckers-1024",
+      "kind": "birth",
+      "title": "Franciscus Donckers born",
+      "place": "Antwerp (Anvers), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-4096",
+      "year": 1622,
+      "person_id": "donckers-4096",
+      "kind": "death",
+      "title": "Franciscus Donckers died",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-1025",
+      "year": 1623,
+      "person_id": "donckers-1025",
+      "kind": "birth",
+      "title": "Catharina (Verhoeven) Donckers born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-4097",
+      "year": 1626,
+      "person_id": "donckers-4097",
+      "kind": "death",
+      "title": "Maria (van Woensel) Donckers died",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
     },
     {
       "id": "ms-b-donckers-1056",
@@ -301,12 +456,20 @@
       "place": "Lokeren"
     },
     {
+      "id": "ms-d-donckers-2048",
+      "year": 1650,
+      "person_id": "donckers-2048",
+      "kind": "death",
+      "title": "Joannes Donckers died",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
       "id": "ms-b-donckers-512",
       "year": 1653,
       "person_id": "donckers-512",
       "kind": "birth",
       "title": "Joannes Franciscus Donckers Sr. born",
-      "place": "Malines, Spanish Netherlands"
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
       "id": "ms-b-donckers-528",
@@ -315,6 +478,30 @@
       "kind": "birth",
       "title": "Laurentius (Laurent) de Roover born",
       "place": "Lokeren"
+    },
+    {
+      "id": "ms-b-donckers-513",
+      "year": 1670,
+      "person_id": "donckers-513",
+      "kind": "birth",
+      "title": "Theresia Elisabeth (Viers) Donckers born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-1024",
+      "year": 1697,
+      "person_id": "donckers-1024",
+      "kind": "death",
+      "title": "Franciscus Donckers died",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-1025",
+      "year": 1701,
+      "person_id": "donckers-1025",
+      "kind": "death",
+      "title": "Catharina (Verhoeven) Donckers died",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
       "id": "ms-d-donckers-1056",
@@ -330,7 +517,7 @@
       "person_id": "donckers-256",
       "kind": "birth",
       "title": "Joannes Franciscus Donckers (Physician) born",
-      "place": "Malines (Mechelen), Spanish Netherlands"
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
       "id": "ms-b-donckers-264",
@@ -339,6 +526,14 @@
       "kind": "birth",
       "title": "Judocus (Jodokus) De Roover born",
       "place": "Lokeren"
+    },
+    {
+      "id": "ms-d-donckers-513",
+      "year": 1706,
+      "person_id": "donckers-513",
+      "kind": "death",
+      "title": "Theresia Elisabeth (Viers) Donckers died",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
       "id": "ms-d-donckers-528",
@@ -386,7 +581,7 @@
       "person_id": "donckers-512",
       "kind": "death",
       "title": "Joannes Franciscus Donckers Sr. died",
-      "place": "Malines"
+      "place": "Mechelen (Malines), Austrian Netherlands"
     },
     {
       "id": "ms-b-donckers-144",
@@ -395,6 +590,14 @@
       "kind": "birth",
       "title": "Joannes Jacobus Impens born",
       "place": "Beveren"
+    },
+    {
+      "id": "ms-b-donckers-257",
+      "year": 1737,
+      "person_id": "donckers-257",
+      "kind": "birth",
+      "title": "Anna Maria (De Doncker) Donckers born",
+      "place": "Beigem, Duchy of Brabant, Austrian Netherlands"
     },
     {
       "id": "ms-b-stover-348",
@@ -675,6 +878,14 @@
       "kind": "death",
       "title": "Joannes Jacobus Impens died",
       "place": "Beveren"
+    },
+    {
+      "id": "ms-d-donckers-257",
+      "year": 1799,
+      "person_id": "donckers-257",
+      "kind": "death",
+      "title": "Anna Maria (De Doncker) Donckers died",
+      "place": "Grimbergen, Département de la Dyle, French Republic"
     },
     {
       "id": "ms-b-stover-52",
@@ -2199,6 +2410,15 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-257",
+      "name": "Anna Maria (De Doncker) Donckers",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1737,
+      "end": 1799,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-512",
       "name": "Joannes Franciscus Donckers Sr.",
       "branch": "donckers",
@@ -2217,12 +2437,57 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-513",
+      "name": "Theresia Elisabeth (Viers) Donckers",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1670,
+      "end": 1706,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1024",
+      "name": "Franciscus Donckers",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1613,
+      "end": 1697,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1025",
+      "name": "Catharina (Verhoeven) Donckers",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1623,
+      "end": 1701,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-1056",
       "name": "Livinius de Roover",
       "branch": "donckers",
       "generation": 10,
       "start": 1629,
       "end": 1702,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-2049",
+      "name": "Susanna (Greyns) Donckers",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1580,
+      "end": 1658,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2048",
+      "name": "Joannes Donckers",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1582,
+      "end": 1650,
       "estimated": false
     },
     {
@@ -2233,6 +2498,42 @@
       "start": 1587,
       "end": 1665,
       "estimated": true
+    },
+    {
+      "person_id": "donckers-4096",
+      "name": "Franciscus Donckers",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1553,
+      "end": 1622,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-4097",
+      "name": "Maria (van Woensel) Donckers",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1560,
+      "end": 1626,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-8192",
+      "name": "Joannes (Jan) Doncker(s)",
+      "branch": "donckers",
+      "generation": 13,
+      "start": 1530,
+      "end": 1591,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-8193",
+      "name": "Magdalena (Hockaert) Doncker(s)",
+      "branch": "donckers",
+      "generation": 13,
+      "start": 1530,
+      "end": 1611,
+      "estimated": false
     },
     {
       "person_id": "stover-4",
@@ -2832,17 +3133,19 @@
   "journeys": [
     {
       "id": "flanders",
-      "name": "Belgian Flanders 1587–1907",
+      "name": "Belgian Flanders 1530–1907",
       "years": [
-        1587,
+        1530,
         1907
       ],
       "branch": "donckers",
-      "summary": "Lokeren, Mechelen, Beveren-Waas, Kieldrecht and Kallo — from Jan de Roover (1587) through the Donckers, Impens, Cavens, De Roover and Van Broeck households.",
+      "summary": "A 500-year, 13-generation paternal Donckers chain from Joannes (Jan) Doncker(s) and Magdalena Hockaert (ca. 1530, Antwerp) through Mechelen, Melsbroek, and Waasland (Beveren, Verrebroek, Kieldrecht, Kallo) to Chicago. The 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). Jan de Roover (1587, Lokeren) remains the deepest verified de Roover ancestor.",
       "path": [
-        "Lokeren",
+        "Antwerp",
         "Mechelen",
+        "Melsbroek",
         "Beveren-Waas",
+        "Verrebroek",
         "Kieldrecht",
         "Kallo",
         "Superior, WI",

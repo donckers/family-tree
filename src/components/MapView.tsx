@@ -12,6 +12,7 @@ interface Props {
 }
 
 const FEATURED = [
+  { id: "donckers-8192", label: "Jan Doncker, Antwerp" },
   { id: "donckers-2112", label: "Jan de Roover" },
   { id: "donckers-256", label: "Mechelen physician" },
   { id: "stover-172", label: "John Stiles Sr." },
@@ -39,7 +40,7 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
   const [personId, setPersonId] = useState(selectedId && archive.pathById.has(selectedId) ? selectedId : "donckers-8");
   const [step, setStep] = useState(0);
   const [playing, setPlaying] = useState(false);
-  const [year, setYear] = useState(1587);
+  const [year, setYear] = useState(archive.timeline.span.start);
   const [depth, setDepth] = useState(6);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
   const [activeEvent, setActiveEvent] = useState<LifeEvent | null>(null);
@@ -184,7 +185,7 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
           {mode === "dispersal" && (
             <div style={{ marginTop: 12 }}>
               <label className="muted">Generation depth {depth}</label>
-              <input type="range" min={1} max={10} value={depth} onChange={(e) => setDepth(Number(e.target.value))} />
+              <input type="range" min={1} max={13} value={depth} onChange={(e) => setDepth(Number(e.target.value))} />
               <p className="muted">{dispersal.length} documented descendant locations toward the living generation, which remains private.</p>
             </div>
           )}
@@ -192,7 +193,7 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
             <div style={{ marginTop: 12 }}>
               <div className="year-readout">{year}</div>
               <button className="ghost" onClick={() => setPlaying((v) => !v)}>{playing ? "Pause" : "Play"}</button>
-              <input className="scrubber" type="range" min={1587} max={2013} value={year} onChange={(e) => { setPlaying(false); setYear(Number(e.target.value)); }} />
+              <input className="scrubber" type="range" min={archive.timeline.span.start} max={archive.timeline.span.end} value={year} onChange={(e) => { setPlaying(false); setYear(Number(e.target.value)); }} />
               <p className="muted">{footprint.length} ancestors with a mapped place in {year}</p>
             </div>
           )}

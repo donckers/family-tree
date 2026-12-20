@@ -163,7 +163,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <strong>Donckers & Stover</strong>
-          <span>Family history atlas · {archive.people.counts.verified_ancestors} deceased ancestors · Gen 4 complete · 1587–2013</span>
+          <span>Family history atlas · {archive.people.counts.verified_ancestors} deceased ancestors · 13-generation Donckers line · 1530–2013</span>
         </div>
         <button className="search-launch" onClick={() => setPaletteOpen(true)}>
           Search

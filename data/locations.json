@@ -28,6 +28,22 @@
       "region": "Missouri"
     },
     {
+      "id": "antwerp",
+      "label": "Antwerp, Belgium",
+      "lat": 51.2194,
+      "lng": 4.4025,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "anvers",
+      "label": "Antwerp, Belgium",
+      "lat": 51.2194,
+      "lng": 4.4025,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
       "id": "baden",
       "label": "Baden, Germany",
       "lat": 48.999,
@@ -50,6 +66,14 @@
       "lng": -84.84,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "beigem",
+      "label": "Beigem, Belgium",
+      "lat": 50.953,
+      "lng": 4.365,
+      "country": "Belgium",
+      "region": "Flanders"
     },
     {
       "id": "berks",
@@ -386,6 +410,14 @@
       "lng": -3.64,
       "country": "United Kingdom",
       "region": "Wales"
+    },
+    {
+      "id": "grimbergen",
+      "label": "Grimbergen, Belgium",
+      "lat": 50.934,
+      "lng": 4.372,
+      "country": "Belgium",
+      "region": "Flanders"
     },
     {
       "id": "güldendorf",
@@ -820,6 +852,14 @@
       "region": "Baden"
     },
     {
+      "id": "sint-jacobskerk",
+      "label": "Sint-Jacobskerk, Antwerp, Belgium",
+      "lat": 51.2194,
+      "lng": 4.4025,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
       "id": "somerset-province-of-pennsylvania",
       "label": "Somerset, Pennsylvania",
       "lat": 40.0084,
@@ -1107,8 +1147,6 @@
     "donckers-64 marriage_place: Petronella Hey 27 Apr 1825",
     "donckers-132 marriage_place: Maria Theresia Peirsman 24 Apr 1781",
     "stover-172 marriage_place: 1st Sarah (ca. 1754–1818), 2nd Lucy Beasley (1820)",
-    "donckers-256 marriage_place: 1st Joanna Isabella Rottiers (1726), 2nd Anna Maria De Doncker (25 Jan 1763)",
-    "donckers-512 marriage_place: Theresia Elisabeth Viers 24 Jan 1690",
     "donckers-528 marriage_place: Anna van Acker 15 Jul 1699",
     "donckers-1056 marriage_place: Elisabeth Van Assel 7 Jan 1657 (7 children)",
     "donckers-144 marriage_place: Amelberga Cleys 3 May 1774",

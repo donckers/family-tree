@@ -129,6 +129,16 @@
       "reason": "WikiTree attaches Abraham Stover (1720–1787) to Jacob Stover & Sarah Boone, but both Hazel Spraker (The Boone Family, p. 23) and The Boone Society, Inc. explicitly state 'No known children of Sarah Boone & Jacob Stover' (Stauffer-910 likewise marks the children unconfirmed).",
       "replaced_by": "Abraham Stover (1720–1787, Oley Twp., Berks Co., PA) retained at 70% [Likely] with parents left open pending primary Berks/Botetourt probate proof.",
       "sources": []
+    },
+    {
+      "label": "Olivier Nicolas Donckers (ca. 1450) & Olivier Donckers T'Sallart de T'Serroloffs (ca. 1425) as Gen 15–16 ancestors of Joannes Doncker (1530–1591)",
+      "gedcom_ids": [],
+      "branch": "donckers",
+      "generations": "Gen 15–16 (1425–1450 Brabant)",
+      "confidence_score": 15,
+      "reason": "Geneanet dcarole10 attaches Joannes Doncker (ca 1530–1591) via Guisbert (d. 1553) to Olivier de Donckere (1450) & T'Sallart de T'Serroloffs (1425), but scholarly monograph Familie_Donckers.pdf explains this is heraldic/occupational speculation (shared falconer coat of arms & Charles the Bold's chief falconer), not a proven father-to-son pedigree, and spans an implausible 80 years across 2 generations.",
+      "replaced_by": "Paternal Donckers chain stops honestly at Gen 13 Joannes Doncker (ca. 1530–1591) & Magdalena Hockaert (60% Likely, 1591 Sint-Jacobskerk diptych); Gen 14 Guisbert Donckers (d. 1553) noted as unverified (40%).",
+      "sources": []
     }
   ],
   "non_tree_spouses": [

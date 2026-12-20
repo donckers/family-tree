@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import type { Archive, Person } from "../types";
 import { childrenOf, parentsOf, spousesOf } from "../lib/graph";
 import { isExternal, lifespanText, placeLine } from "../lib/format";
+import { PersonMedia } from "./PersonMedia";
 
 type Tab = "story" | "context" | "sources" | "audit";
 
@@ -10,9 +11,10 @@ interface Props {
   person: Person;
   onClose: () => void;
   onJump: (id: string) => void;
+  onOpenMedia: (id: string) => void;
 }
 
-export function PersonDrawer({ archive, person, onClose, onJump }: Props) {
+export function PersonDrawer({ archive, person, onClose, onJump, onOpenMedia }: Props) {
   const [tab, setTab] = useState<Tab>("story");
   const parents = parentsOf(archive, person.id);
   const spouses = spousesOf(archive, person.id);
@@ -59,6 +61,7 @@ export function PersonDrawer({ archive, person, onClose, onJump }: Props) {
           <button className="ghost" onClick={onClose}>Close</button>
         </header>
         <div className="body">
+          <PersonMedia assets={archive.mediaByPerson.get(person.id) ?? []} onOpenMedia={onOpenMedia} />
           <section>
             <h3>Family</h3>
             <div className="rel-grid">

@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent, type TouchEvent, type WheelEvent } from "react";
 import type { Archive } from "../types";
 import { lineagePath, yearsLabel } from "../lib/graph";
+import { preferredMedia } from "../lib/media";
+import { MediaImage } from "./MediaImage";
 import {
   CARD_H,
   CARD_W,
@@ -25,9 +27,10 @@ interface Props {
   onSelect: (id: string) => void;
   onBranch: (branch: "all" | "donckers" | "stover") => void;
   onOpenMap: (id: string) => void;
+  onOpenMedia: (id: string) => void;
 }
 
-export function PedigreeView({ archive, branch, selectedId, highlightIds, onSelect, onBranch, onOpenMap }: Props) {
+export function PedigreeView({ archive, branch, selectedId, highlightIds, onSelect, onBranch, onOpenMap, onOpenMedia }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const [rootId, setRootId] = useState(defaultRoot(branch));
   const [depth, setDepth] = useState(4);
@@ -344,16 +347,29 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
             const dim = Boolean(path && highlightMode === "lineage" && !path.has(person.id));
             const tint = cardTint(person, highlightMode, archive);
             const tag = notableTag(person);
+            const media = preferredMedia(archive.mediaByPerson.get(person.id) ?? []);
             return (
               <article
                 key={person.id}
-                className={`pedi-card ${person.branch} ${focusId === person.id || selectedId === person.id ? "selected" : ""} ${path?.has(person.id) ? "path" : ""} ${dim ? "dim" : ""}`}
+                className={`pedi-card ${person.branch} ${focusId === person.id || selectedId === person.id ? "selected" : ""} ${path?.has(person.id) ? "path" : ""} ${dim ? "dim" : ""} ${media ? "has-media" : ""}`}
                 style={{ left: node.x, top: node.y, width: CARD_W, height: CARD_H, borderColor: tint ?? undefined }}
                 onMouseEnter={() => setHoverId(person.id)}
                 onMouseLeave={() => setHoverId(null)}
                 onClick={() => selectCard(person.id)}
               >
                 <div className="pedi-card-top">
+                  {media ? (
+                    <button
+                      className="pedi-media-thumb"
+                      title={media.category === "civic_arms" ? "Ancestral Town Arms (civic)" : media.title}
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        onOpenMedia(media.id);
+                      }}
+                    >
+                      <MediaImage asset={media} />
+                    </button>
+                  ) : null}
                   <strong>{person.name}</strong>
                   <span className="mono">{person.confidence_score}%</span>
                 </div>

@@ -10,6 +10,7 @@ const DATA_FILES = [
   "pruned-branches.json",
   "locations.json",
   "migrations.json",
+  "media-manifest.json",
 ];
 
 function familyDataPlugin(): Plugin {

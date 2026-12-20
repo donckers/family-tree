@@ -4,8 +4,10 @@ import { AnalyticsView } from "./components/AnalyticsView";
 import { AuditView } from "./components/AuditView";
 import { CommandPalette } from "./components/CommandPalette";
 import { FanChart } from "./components/FanChart";
+import { GalleryView } from "./components/GalleryView";
 import { JourneysView } from "./components/JourneysView";
 import { MapView } from "./components/MapView";
+import { MediaLightbox } from "./components/MediaLightbox";
 import { PedigreeView } from "./components/PedigreeView";
 import { PersonDrawer } from "./components/PersonDrawer";
 import { SearchView } from "./components/SearchView";
@@ -23,6 +25,7 @@ const VIEWS: { id: ViewId; label: string }[] = [
   { id: "alive", label: "Alive" },
   { id: "analytics", label: "Analytics" },
   { id: "stories", label: "Stories" },
+  { id: "gallery", label: "Portraits" },
   { id: "journeys", label: "Journeys" },
   { id: "timeline", label: "Timeline" },
   { id: "search", label: "Search" },
@@ -56,6 +59,7 @@ export default function App() {
   });
   const [highlightIds, setHighlightIds] = useState<Set<string> | null>(null);
   const [paletteOpen, setPaletteOpen] = useState(false);
+  const [mediaId, setMediaId] = useState<string | null>(null);
   const [theme, setTheme] = useState<"light" | "dark">(
     () => (localStorage.getItem("ft-theme") as "light" | "dark") || "dark",
   );
@@ -91,13 +95,17 @@ export default function App() {
         setPaletteOpen(true);
       }
       if (event.key === "Escape") {
+        if (mediaId) {
+          setMediaId(null);
+          return;
+        }
         setPaletteOpen(false);
         setSelectedId(null);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [paletteOpen]);
+  }, [paletteOpen, mediaId]);
 
   const go = (next: ViewId) => {
     setView(next);
@@ -198,6 +206,7 @@ export default function App() {
               go("map");
               window.location.hash = `#/map/${id}`;
             }}
+            onOpenMedia={setMediaId}
           />
         )}
         {view === "fan" && (
@@ -225,8 +234,10 @@ export default function App() {
               go(next);
               window.location.hash = `#/${next}/${personId}`;
             }}
+            onOpenMedia={setMediaId}
           />
         )}
+        {view === "gallery" && <GalleryView archive={archive} onOpenMedia={setMediaId} />}
         {view === "timeline" && (
           <TimelineView archive={archive} branch={branch} onSelect={openPerson} onHighlight={setHighlightIds} />
         )}
@@ -271,6 +282,15 @@ export default function App() {
             window.location.hash = `#/${view}`;
           }}
           onJump={openPerson}
+          onOpenMedia={setMediaId}
+        />
+      ) : null}
+
+      {mediaId && archive.mediaById.get(mediaId) ? (
+        <MediaLightbox
+          asset={archive.mediaById.get(mediaId)!}
+          onClose={() => setMediaId(null)}
+          onPerson={openPerson}
         />
       ) : null}
 

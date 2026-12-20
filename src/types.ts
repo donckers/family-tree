@@ -6,10 +6,14 @@ export type ViewId =
   | "alive"
   | "analytics"
   | "stories"
+  | "gallery"
   | "timeline"
   | "search"
   | "audit"
   | "journeys";
+export type MediaCategory = "portrait" | "photo" | "monument" | "family_arms" | "civic_arms";
+export type MediaGalleryFilter = "portraits" | "family_arms" | "civic_arms";
+export type MediaConfidence = "Confirmed" | "Likely";
 export type MapMode = "journey" | "dispersal" | "timelapse";
 export type FanColor = "branch" | "heritage" | "confidence" | "century";
 export type LifeEventKind = "born" | "lived" | "married" | "traveled" | "worked" | "military" | "died";
@@ -232,6 +236,52 @@ export interface MigrationsDoc {
   routes: MigrationRoute[];
 }
 
+export interface MediaIntegrity {
+  bytes: number;
+  width: number;
+  height: number;
+  format: string;
+  sha256: string;
+  integrity: string;
+}
+
+export interface MediaAsset {
+  id: string;
+  category: MediaCategory;
+  file: string;
+  title: string;
+  caption: string;
+  person_ids: string[];
+  surname: string | null;
+  branch: string;
+  date_label: string;
+  blazon: string | null;
+  source_name: string;
+  source_url: string;
+  license: string;
+  confidence: MediaConfidence;
+  confidence_score: number;
+  notes: string;
+  integrity_check?: MediaIntegrity;
+}
+
+export interface MediaManifest {
+  schema: string;
+  generated: string;
+  tree_source: string;
+  privacy: string;
+  category_legend: Record<string, string>;
+  counts: Record<string, number>;
+  assets: MediaAsset[];
+  excluded_or_held?: { item: string; reason: string; person_ids?: string[] }[];
+  gaps?: string[];
+}
+
+export interface ResolvedMedia extends MediaAsset {
+  app_person_ids: string[];
+  people: Person[];
+}
+
 export interface Archive {
   people: PeopleDoc;
   lineages: LineagesDoc;
@@ -239,6 +289,9 @@ export interface Archive {
   pruned: PrunedDoc;
   locations: LocationsDoc;
   migrations: MigrationsDoc;
+  media: MediaManifest;
+  mediaById: Map<string, ResolvedMedia>;
+  mediaByPerson: Map<string, ResolvedMedia[]>;
   byId: Map<string, Person>;
   pathById: Map<string, PersonPath>;
 }

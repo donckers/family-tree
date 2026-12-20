@@ -1203,6 +1203,37 @@ def main() -> None:
     print(f"living_or_unknown={living}")
     missing_birth = [p["name"] for p in people if not p.get("birth")]
     print(f"missing birth ({len(missing_birth)}): {missing_birth[:12]}...")
+    normalize_media(people_out)
+
+
+def normalize_media(people: list[dict]) -> None:
+    """Confirm the committed media manifest still maps onto deceased archive IDs."""
+    manifest_path = OUT / "media-manifest.json"
+    media_root = ROOT / "public" / "media"
+    if not manifest_path.exists():
+        raise SystemExit(f"Missing {manifest_path}")
+    manifest = json.loads(manifest_path.read_text())
+    by_gedcom = {person.get("gedcom_id"): person for person in people if person.get("gedcom_id")}
+    unresolved = []
+    missing_files = []
+    for asset in manifest.get("assets") or []:
+        rel = asset.get("file") or ""
+        if not (media_root / rel).is_file():
+            missing_files.append(rel)
+        for gedcom_id in asset.get("person_ids") or []:
+            person = by_gedcom.get(gedcom_id)
+            if not person:
+                unresolved.append((asset.get("id"), gedcom_id))
+            elif person.get("living_status") not in {"deceased", "anchor"}:
+                raise SystemExit(f"Media {asset.get('id')} links non-deceased person {gedcom_id}")
+    if missing_files:
+        raise SystemExit(f"Media files missing: {missing_files}")
+    if unresolved:
+        raise SystemExit(f"Media person_ids could not be mapped: {unresolved[:8]}")
+    print(
+        f"Media manifest OK: {len(manifest.get('assets') or [])} assets, "
+        f"{len({asset.get('file') for asset in manifest.get('assets') or []})} files"
+    )
 
 
 if __name__ == "__main__":

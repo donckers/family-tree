@@ -3,11 +3,13 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
+MEDIA = ROOT / "public" / "media"
 
 REQUIRED = [
     "people.json",
@@ -17,7 +19,11 @@ REQUIRED = [
     "locations.json",
     "migrations.json",
     "source-public-family-tree.json",
+    "media-manifest.json",
 ]
+
+MEDIA_CATEGORIES = {"portrait", "photo", "monument", "family_arms", "civic_arms"}
+MEDIA_CONFIDENCE = {"Confirmed", "Likely"}
 
 
 def load(name: str):
@@ -219,10 +225,97 @@ def main() -> None:
             if stop.get("place_id") and stop["place_id"] not in place_ids:
                 raise SystemExit(f"Unknown route place_id: {stop}")
 
+    verify_media(people)
+
     for name in REQUIRED:
         print(f"OK {name}")
     print("Privacy check passed: no living individuals.")
     print(f"Geo check passed: {len(locations['places'])} places, {len(migrations['people'])} person paths.")
+
+
+def verify_media(people: list) -> None:
+    manifest = load("media-manifest.json")
+    assets = manifest.get("assets") or []
+    if len(assets) != 30:
+        raise SystemExit(f"Expected 30 media assets, found {len(assets)}")
+    if manifest.get("counts", {}).get("total_assets") != 30:
+        raise SystemExit("media-manifest.json counts.total_assets must be 30")
+
+    gedcom_ids = {p.get("gedcom_id") for p in people if p.get("gedcom_id")}
+    living_gedcom = {
+        p.get("gedcom_id")
+        for p in people
+        if str(p.get("living_status", "")).lower() not in {"deceased", "anchor"}
+    }
+    files = []
+    seen_ids = set()
+    category_counts = {key: 0 for key in MEDIA_CATEGORIES}
+
+    for asset in assets:
+        asset_id = asset.get("id")
+        if not asset_id or asset_id in seen_ids:
+            raise SystemExit(f"Duplicate or missing media id: {asset_id}")
+        seen_ids.add(asset_id)
+        category = asset.get("category")
+        if category not in MEDIA_CATEGORIES:
+            raise SystemExit(f"Unknown media category for {asset_id}: {category}")
+        category_counts[category] += 1
+        if asset.get("confidence") not in MEDIA_CONFIDENCE:
+            raise SystemExit(f"Media {asset_id} must be Confirmed or Likely")
+        rel = asset.get("file") or ""
+        if not rel or rel.startswith("/") or ".." in Path(rel).parts:
+            raise SystemExit(f"Unsafe media path for {asset_id}: {rel}")
+        path = MEDIA / rel
+        if not path.is_file():
+            raise SystemExit(f"Missing media file for {asset_id}: {path}")
+        files.append(rel)
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        expected = (asset.get("integrity_check") or {}).get("sha256")
+        if expected and digest != expected:
+            raise SystemExit(f"SHA-256 mismatch for {asset_id}: {digest} != {expected}")
+        expected_bytes = (asset.get("integrity_check") or {}).get("bytes")
+        if expected_bytes is not None and path.stat().st_size != expected_bytes:
+            raise SystemExit(f"Byte-size mismatch for {asset_id}")
+        for person_id in asset.get("person_ids") or []:
+            if person_id not in gedcom_ids:
+                raise SystemExit(f"Media {asset_id} links unknown person {person_id}")
+            if person_id in living_gedcom:
+                raise SystemExit(f"Media {asset_id} links a living person {person_id}")
+        if category == "civic_arms":
+            blob = " ".join(
+                str(asset.get(key) or "")
+                for key in ("title", "caption", "notes")
+            ).lower()
+            if "ancestral town arms" not in blob and "civic" not in blob:
+                raise SystemExit(f"Civic arms {asset_id} must be labelled as ancestral town arms")
+            if "never" not in blob and "not a personal" not in blob:
+                raise SystemExit(f"Civic arms {asset_id} must state they are not personal crests")
+
+    unique_files = set(files)
+    if len(unique_files) != 29:
+        raise SystemExit(f"Expected 29 unique media files, found {len(unique_files)}")
+    disk_files = {str(path.relative_to(MEDIA)).replace("\\", "/") for path in MEDIA.rglob("*") if path.is_file()}
+    missing_on_disk = unique_files - disk_files
+    extra_on_disk = disk_files - unique_files
+    if missing_on_disk:
+        raise SystemExit(f"Manifest files missing on disk: {sorted(missing_on_disk)}")
+    if extra_on_disk:
+        raise SystemExit(f"Unlisted files in public/media: {sorted(extra_on_disk)}")
+
+    expected_counts = {
+        "portrait": 3,
+        "photo": 0,
+        "monument": 5,
+        "family_arms": 5,
+        "civic_arms": 17,
+    }
+    for key, value in expected_counts.items():
+        if category_counts[key] != value:
+            raise SystemExit(f"Expected {value} {key} assets, found {category_counts[key]}")
+        if manifest.get("counts", {}).get(key) != value:
+            raise SystemExit(f"Manifest counts.{key} must be {value}")
+
+    print(f"Media check passed: {len(assets)} assets, {len(unique_files)} files, 0 living links.")
 
 
 if __name__ == "__main__":

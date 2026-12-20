@@ -7,7 +7,7 @@ export function AuditView({ archive }: { archive: Archive }) {
       <div className="hero">
         <h1>Pruned branches & audit log</h1>
         <p className="muted">
-          Eight disproved or conflated lines were removed during the Phase 1–8 audit, including the Richard Estill Oldham / Uriah Holden surname conflation. Four historical spouses remain documented because they are part of the record, not the bloodline pedigree.
+          Nine disproved or conflated lines were removed during the Phase 1–9 audit, including the Richard Estill Oldham / Uriah Holden surname conflation and the Jacob Stover & Sarah Boone (Daniel Boone’s aunt) famous-person attachment. Four historical spouses remain documented because they are part of the record, not the bloodline pedigree.
         </p>
       </div>
       <h2>Pruned branches</h2>

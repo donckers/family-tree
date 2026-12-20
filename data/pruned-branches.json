@@ -119,6 +119,16 @@
       "reason": "Online webtrees tree (bohsys.com P11346) conflates Oldham and Holden surnames, attaching Uriah Holden (1793–1866) to Richard Estill Oldham.",
       "replaced_by": "Richard Holden Sr. (1742 VA – 1833 SC) & Jane B. Langston (1770–1860 Pickens, SC) confirmed across WikiTree Holden-413 & Holden-3462 (70% Likely).",
       "sources": []
+    },
+    {
+      "label": "Jacob (Stauffer) Stover Sr. (1688–1741) & Sarah Adeline Boone (1692–1743, Daniel Boone's aunt) as parents of Abraham Stover (1720–1787)",
+      "gedcom_ids": [],
+      "branch": "stover",
+      "generations": "Gen 8–9 (PA/VA)",
+      "confidence_score": 15,
+      "reason": "WikiTree attaches Abraham Stover (1720–1787) to Jacob Stover & Sarah Boone, but both Hazel Spraker (The Boone Family, p. 23) and The Boone Society, Inc. explicitly state 'No known children of Sarah Boone & Jacob Stover' (Stauffer-910 likewise marks the children unconfirmed).",
+      "replaced_by": "Abraham Stover (1720–1787, Oley Twp., Berks Co., PA) retained at 70% [Likely] with parents left open pending primary Berks/Botetourt probate proof.",
+      "sources": []
     }
   ],
   "non_tree_spouses": [

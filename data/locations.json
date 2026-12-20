@@ -84,6 +84,22 @@
       "region": "Black Sea German colonies"
     },
     {
+      "id": "bladen-county",
+      "label": "Bladen County, North Carolina",
+      "lat": 34.614,
+      "lng": -78.563,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "bladen-co",
+      "label": "Bladen County, North Carolina",
+      "lat": 34.614,
+      "lng": -78.563,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
       "id": "bonlanden",
       "label": "Bonlanden, Stuttgart, Württemberg, Germany",
       "lat": 48.6667,
@@ -114,6 +130,38 @@
       "lng": 15.016,
       "country": "Italy",
       "region": "Sicily"
+    },
+    {
+      "id": "chartier's-landing",
+      "label": "Chartier's Landing, Cumberland County, Pennsylvania",
+      "lat": 40.465,
+      "lng": -80.063,
+      "country": "United States",
+      "region": "Pennsylvania"
+    },
+    {
+      "id": "chartiers-landing",
+      "label": "Chartier's Landing, Cumberland County, Pennsylvania",
+      "lat": 40.465,
+      "lng": -80.063,
+      "country": "United States",
+      "region": "Pennsylvania"
+    },
+    {
+      "id": "chartier's-landing-pa",
+      "label": "Chartier's Landing, Cumberland County, Pennsylvania",
+      "lat": 40.465,
+      "lng": -80.063,
+      "country": "United States",
+      "region": "Pennsylvania"
+    },
+    {
+      "id": "cherokee-county",
+      "label": "Cherokee County, North Carolina",
+      "lat": 35.14,
+      "lng": -84.06,
+      "country": "United States",
+      "region": "North Carolina"
     },
     {
       "id": "cherokee-co",
@@ -180,6 +228,14 @@
       "region": "North Carolina"
     },
     {
+      "id": "cumberland-province-of-pennsylvania",
+      "label": "Cumberland County, Pennsylvania",
+      "lat": 40.163,
+      "lng": -77.265,
+      "country": "United States",
+      "region": "Pennsylvania"
+    },
+    {
       "id": "dills-cemetery",
       "label": "Dills Cemetery, Sylva, North Carolina",
       "lat": 35.3737,
@@ -218,6 +274,22 @@
       "lng": -84.14,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "franklin-macon",
+      "label": "Franklin, Macon County, North Carolina",
+      "lat": 35.1823,
+      "lng": -83.3815,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "franklin-macon-co",
+      "label": "Franklin, Macon County, North Carolina",
+      "lat": 35.1823,
+      "lng": -83.3815,
+      "country": "United States",
+      "region": "North Carolina"
     },
     {
       "id": "gauangelloch",
@@ -300,12 +372,36 @@
       "region": "Baden"
     },
     {
+      "id": "hunting-creek",
+      "label": "Hunting Creek / Wilkesboro, Wilkes County, North Carolina",
+      "lat": 36.1457,
+      "lng": -81.1606,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
       "id": "indiana",
       "label": "Indiana",
       "lat": 39.7684,
       "lng": -86.1581,
       "country": "United States",
       "region": "Indiana"
+    },
+    {
+      "id": "iredell-county",
+      "label": "Iredell County, North Carolina",
+      "lat": 35.807,
+      "lng": -80.887,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "iredell-co",
+      "label": "Iredell County, North Carolina",
+      "lat": 35.807,
+      "lng": -80.887,
+      "country": "United States",
+      "region": "North Carolina"
     },
     {
       "id": "jackson-co",
@@ -556,6 +652,22 @@
       "region": "Tennessee"
     },
     {
+      "id": "rowan-county",
+      "label": "Rowan County, North Carolina",
+      "lat": 35.6394,
+      "lng": -80.5246,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "rowan-co",
+      "label": "Rowan County, North Carolina",
+      "lat": 35.6394,
+      "lng": -80.5246,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
       "id": "salt-lake",
       "label": "Salt Lake City, Utah",
       "lat": 40.7608,
@@ -610,6 +722,22 @@
       "lng": 8.8786,
       "country": "Germany",
       "region": "Baden"
+    },
+    {
+      "id": "somerset-province-of-pennsylvania",
+      "label": "Somerset, Pennsylvania",
+      "lat": 40.0084,
+      "lng": -79.0781,
+      "country": "United States",
+      "region": "Pennsylvania"
+    },
+    {
+      "id": "somerset",
+      "label": "Somerset, Pennsylvania",
+      "lat": 40.0084,
+      "lng": -79.0781,
+      "country": "United States",
+      "region": "Pennsylvania"
     },
     {
       "id": "south-carolina",
@@ -762,6 +890,30 @@
       "lng": -83.747,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "wilkes-county",
+      "label": "Wilkes County, North Carolina",
+      "lat": 36.206,
+      "lng": -81.163,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "wilkes-co",
+      "label": "Wilkes County, North Carolina",
+      "lat": 36.206,
+      "lng": -81.163,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "wilkesboro",
+      "label": "Wilkesboro, Wilkes County, North Carolina",
+      "lat": 36.1457,
+      "lng": -81.1606,
+      "country": "United States",
+      "region": "North Carolina"
     },
     {
       "id": "winamac",

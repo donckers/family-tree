@@ -83,26 +83,59 @@
       "title": "Abraham Stover born in Oley Township, Berks County, PA",
       "era": "1750s–1830s Revolution & Frontier",
       "kind": "life",
-      "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer.",
+      "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer. The same year William McConnell is documented at Chartier's Landing, Cumberland County, Pennsylvania. The Jacob Stover & Sarah Boone famous-person attachment is pruned.",
       "people": [
         "stover-256",
         "stover-257",
         "stover-128",
-        "stover-64"
+        "stover-64",
+        "stover-696",
+        "stover-697"
+      ]
+    },
+    {
+      "id": "evt-1763",
+      "year": 1763,
+      "end_year": 1763,
+      "title": "Rowan County, NC McConnell marriage",
+      "era": "1750s–1830s Revolution & Frontier",
+      "kind": "life",
+      "summary": "Philip McConnell and Sarah McClelland married 18 Feb 1763 in Rowan County, North Carolina (FamilySearch Q28R-QY27), extending the McConnell line two generations to 1720 Pennsylvania.",
+      "people": [
+        "stover-348",
+        "stover-349",
+        "stover-174",
+        "stover-175"
       ]
     },
     {
       "id": "evt-revolution",
       "year": 1776,
       "end_year": 1783,
-      "title": "American Revolution — DAR Patriot John Stiles Sr.",
+      "title": "American Revolution — two confirmed Patriots",
       "era": "1750s–1830s Revolution & Frontier",
       "kind": "era",
-      "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA, in Capt. John Green's 6th Company, Lt. Col. Joseph Habersham's Georgia Battalion.",
+      "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA. Jeremiah Jacob Stover Sr., NSSAR Patriot Ancestor #351359, is confirmed for Patriotic Service in Virginia, documented by the 1785 Botetourt tax list and 1807 Wilkes County, NC will.",
       "people": [
         "stover-172",
         "stover-86",
-        "stover-87"
+        "stover-87",
+        "stover-128",
+        "stover-64"
+      ]
+    },
+    {
+      "id": "evt-1807",
+      "year": 1807,
+      "end_year": 1807,
+      "title": "Jeremiah Jacob Stover Sr. will, Hunting Creek, Wilkes Co., NC",
+      "era": "1750s–1830s Revolution & Frontier",
+      "kind": "life",
+      "summary": "NSSAR Patriot Jeremiah Jacob Stover Sr. died in 1807; the Wilkes County probate will and Old Hunting Creek Cemetery burial at Wilkesboro confirm the Botetourt-to-North Carolina move.",
+      "people": [
+        "stover-128",
+        "stover-129",
+        "stover-64"
       ]
     },
     {
@@ -317,6 +350,22 @@
       "place": "Oley, Berks County, Province of Pennsylvania"
     },
     {
+      "id": "ms-b-stover-696",
+      "year": 1720,
+      "person_id": "stover-696",
+      "kind": "birth",
+      "title": "William McConnell born",
+      "place": "Pennsylvania / Scotland"
+    },
+    {
+      "id": "ms-b-stover-697",
+      "year": 1721,
+      "person_id": "stover-697",
+      "kind": "birth",
+      "title": "Nancy Jane (Coles) McConnell born",
+      "place": "Province of Pennsylvania"
+    },
+    {
       "id": "ms-d-donckers-512",
       "year": 1732,
       "person_id": "donckers-512",
@@ -333,12 +382,28 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-b-stover-348",
+      "year": 1738,
+      "person_id": "stover-348",
+      "kind": "birth",
+      "title": "Philip McConnell born",
+      "place": "Rowan County, North Carolina Colony"
+    },
+    {
       "id": "ms-b-stover-144",
       "year": 1742,
       "person_id": "stover-144",
       "kind": "birth",
       "title": "Richard Holden Sr. born",
       "place": "Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-349",
+      "year": 1742,
+      "person_id": "stover-349",
+      "kind": "birth",
+      "title": "Sarah (McClelland) McConnell born",
+      "place": "Bladen County, North Carolina Colony"
     },
     {
       "id": "ms-b-stover-129",
@@ -405,6 +470,14 @@
       "place": "North Carolina Colony"
     },
     {
+      "id": "ms-b-stover-174",
+      "year": 1764,
+      "person_id": "stover-174",
+      "kind": "birth",
+      "title": "William Philip McConnell Sr. born",
+      "place": "Rowan County, North Carolina Colony"
+    },
+    {
       "id": "ms-b-stover-64",
       "year": 1768,
       "person_id": "stover-64",
@@ -421,12 +494,28 @@
       "place": "South Carolina Colony"
     },
     {
+      "id": "ms-d-stover-696",
+      "year": 1772,
+      "person_id": "stover-696",
+      "kind": "death",
+      "title": "William McConnell died",
+      "place": "Chartier's Landing, Cumberland, Province of Pennsylvania"
+    },
+    {
       "id": "ms-b-donckers-68",
       "year": 1773,
       "person_id": "donckers-68",
       "kind": "birth",
       "title": "Petrus Dominicus Cavens born",
       "place": "Kallo (Austrian Netherlands)"
+    },
+    {
+      "id": "ms-b-stover-175",
+      "year": 1773,
+      "person_id": "stover-175",
+      "kind": "birth",
+      "title": "Rachel (Adams) McConnell born",
+      "place": null
     },
     {
       "id": "ms-d-donckers-264",
@@ -443,6 +532,14 @@
       "kind": "death",
       "title": "Joannes Franciscus Donckers (Physician) died",
       "place": "Melsbroek, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-348",
+      "year": 1778,
+      "person_id": "stover-348",
+      "kind": "death",
+      "title": "Philip McConnell died",
+      "place": "North Carolina, USA"
     },
     {
       "id": "ms-b-donckers-66",
@@ -467,6 +564,14 @@
       "kind": "death",
       "title": "Abraham Stover died",
       "place": "Virginia / Pennsylvania"
+    },
+    {
+      "id": "ms-d-stover-697",
+      "year": 1787,
+      "person_id": "stover-697",
+      "kind": "death",
+      "title": "Nancy Jane (Coles) McConnell died",
+      "place": "Somerset, Province of Pennsylvania"
     },
     {
       "id": "ms-b-stover-74",
@@ -578,7 +683,7 @@
       "person_id": "stover-128",
       "kind": "death",
       "title": "Jeremiah Jacob Stover Sr. died",
-      "place": "Botetourt County, Virginia, USA"
+      "place": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)"
     },
     {
       "id": "ms-d-stover-129",
@@ -777,7 +882,7 @@
       "year": 1837,
       "person_id": "stover-174",
       "kind": "death",
-      "title": "William McConnell died",
+      "title": "William Philip McConnell Sr. died",
       "place": "Macon Co., NC"
     },
     {
@@ -827,6 +932,14 @@
       "kind": "death",
       "title": "Charles Middleton Stiles died",
       "place": "prob. Polk Co., TN"
+    },
+    {
+      "id": "ms-d-stover-175",
+      "year": 1850,
+      "person_id": "stover-175",
+      "kind": "death",
+      "title": "Rachel (Adams) McConnell died",
+      "place": "Cherokee County, North Carolina"
     },
     {
       "id": "ms-d-stover-33",
@@ -2403,12 +2516,12 @@
     },
     {
       "person_id": "stover-174",
-      "name": "William McConnell",
+      "name": "William Philip McConnell Sr.",
       "branch": "stover",
       "generation": 7,
-      "start": 1765,
+      "start": 1764,
       "end": 1837,
-      "estimated": true
+      "estimated": false
     },
     {
       "person_id": "stover-145",
@@ -2417,6 +2530,15 @@
       "generation": 7,
       "start": 1770,
       "end": 1860,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-175",
+      "name": "Rachel (Adams) McConnell",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1773,
+      "end": 1850,
       "estimated": false
     },
     {
@@ -2435,6 +2557,42 @@
       "generation": 8,
       "start": 1720,
       "end": 1753,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-348",
+      "name": "Philip McConnell",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1738,
+      "end": 1778,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-349",
+      "name": "Sarah (McClelland) McConnell",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1742,
+      "end": 1820,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-696",
+      "name": "William McConnell",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1720,
+      "end": 1772,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-697",
+      "name": "Nancy Jane (Coles) McConnell",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1721,
+      "end": 1787,
       "estimated": false
     }
   ],
@@ -2467,15 +2625,19 @@
         1956
       ],
       "branch": "stover",
-      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
       "path": [
+        "Chartier's Landing, PA",
         "Oley Twp., Berks Co., PA",
         "Botetourt Co., VA",
+        "Hunting Creek, Wilkes Co., NC",
+        "Rowan Co., NC",
         "Savannah, GA",
         "South Carolina",
         "White Co., GA",
         "Gilmer Co., GA",
         "Macon Co., NC",
+        "Cherokee Co., NC",
         "Ellijay, GA"
       ],
       "people_heritage": "appalachia"
@@ -2488,7 +2650,7 @@
         1922
       ],
       "branch": "stover",
-      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
+      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg), with 1700s village pioneer context, to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
       "path": [
         "Hoffenheim, Baden",
         "Gauangelloch, Baden",
@@ -2509,7 +2671,7 @@
         1892
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
       "path": [
         "Wednesbury, England",
         "Wyoming, Otoe Co., NE",

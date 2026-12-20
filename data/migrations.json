@@ -3642,10 +3642,60 @@
     },
     {
       "person_id": "stover-174",
-      "name": "William McConnell",
+      "name": "William Philip McConnell Sr.",
       "branch": "stover",
       "generation": 7,
       "events": [
+        {
+          "kind": "born",
+          "year": 1764,
+          "place_id": "rowan-county",
+          "label": "Rowan County, North Carolina",
+          "lat": 35.6394,
+          "lng": -80.5246,
+          "detail": "William Philip McConnell Sr. born",
+          "source_text": "Rowan County, North Carolina Colony"
+        },
+        {
+          "kind": "married",
+          "year": 1789,
+          "place_id": "iredell-county",
+          "label": "Iredell County, North Carolina",
+          "lat": 35.807,
+          "lng": -80.887,
+          "detail": "William Philip McConnell Sr. married",
+          "source_text": "Iredell County, North Carolina"
+        },
+        {
+          "kind": "lived",
+          "year": 1837,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Later residence: Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "traveled",
+          "year": 1837,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Moved from Rowan County, North Carolina to Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1837,
+          "place_id": "franklin-macon",
+          "label": "Franklin, Macon County, North Carolina",
+          "lat": 35.1823,
+          "lng": -83.3815,
+          "detail": "Documented death at Franklin, Macon Co., NC",
+          "source_text": "Franklin, Macon"
+        },
         {
           "kind": "died",
           "year": 1837,
@@ -3653,17 +3703,48 @@
           "label": "Macon County, North Carolina",
           "lat": 35.15,
           "lng": -83.42,
-          "detail": "William McConnell died",
+          "detail": "William Philip McConnell Sr. died",
           "source_text": "Macon Co., NC"
         }
       ]
     },
     {
       "person_id": "stover-175",
-      "name": "Rachel (Unknown) McConnell",
+      "name": "Rachel (Adams) McConnell",
       "branch": "stover",
       "generation": 7,
-      "events": []
+      "events": [
+        {
+          "kind": "married",
+          "year": 1789,
+          "place_id": "iredell-co",
+          "label": "Iredell County, North Carolina",
+          "lat": 35.807,
+          "lng": -80.887,
+          "detail": "Rachel (Adams) McConnell married",
+          "source_text": "Iredell Co., NC"
+        },
+        {
+          "kind": "married",
+          "year": 1789,
+          "place_id": "iredell-county",
+          "label": "Iredell County, North Carolina",
+          "lat": 35.807,
+          "lng": -80.887,
+          "detail": "Marriage in Iredell County, NC",
+          "source_text": "Iredell County"
+        },
+        {
+          "kind": "died",
+          "year": 1850,
+          "place_id": "cherokee-county",
+          "label": "Cherokee County, North Carolina",
+          "lat": 35.14,
+          "lng": -84.06,
+          "detail": "Cherokee County, North Carolina",
+          "source_text": "Cherokee County, North Carolina"
+        }
+      ]
     },
     {
       "person_id": "stover-32",
@@ -3894,34 +3975,64 @@
           "source_text": "Virginia / Pennsylvania"
         },
         {
+          "kind": "military",
+          "year": 1745,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "1775–1783 — Virginia (NSSAR Patriot #351359, Patriotic Service)",
+          "source_text": "1775–1783 — Virginia (NSSAR Patriot #351359, Patriotic Service)"
+        },
+        {
+          "kind": "military",
+          "year": 1775,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "Virginia (NSSAR Patriot #351359, Patriotic Service)",
+          "source_text": "Virginia (NSSAR Patriot #351359, Patriotic Service)"
+        },
+        {
           "kind": "lived",
-          "year": 1807,
+          "year": 1785,
           "place_id": "botetourt",
           "label": "Botetourt County, Virginia",
           "lat": 37.55,
           "lng": -79.81,
-          "detail": "Later residence: Botetourt County, Virginia",
-          "source_text": "Botetourt County, Virginia, USA"
+          "detail": "Martins District, Botetourt County, Virginia",
+          "source_text": "Martins District, Botetourt County, Virginia"
+        },
+        {
+          "kind": "lived",
+          "year": 1807,
+          "place_id": "hunting-creek",
+          "label": "Hunting Creek / Wilkesboro, Wilkes County, North Carolina",
+          "lat": 36.1457,
+          "lng": -81.1606,
+          "detail": "Later residence: Hunting Creek / Wilkesboro, Wilkes County, North Carolina",
+          "source_text": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)"
         },
         {
           "kind": "traveled",
           "year": 1807,
-          "place_id": "botetourt",
-          "label": "Botetourt County, Virginia",
-          "lat": 37.55,
-          "lng": -79.81,
-          "detail": "Moved from Virginia to Botetourt County, Virginia",
-          "source_text": "Botetourt County, Virginia, USA"
+          "place_id": "hunting-creek",
+          "label": "Hunting Creek / Wilkesboro, Wilkes County, North Carolina",
+          "lat": 36.1457,
+          "lng": -81.1606,
+          "detail": "Moved from Virginia to Hunting Creek / Wilkesboro, Wilkes County, North Carolina",
+          "source_text": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)"
         },
         {
           "kind": "died",
           "year": 1807,
-          "place_id": "botetourt",
-          "label": "Botetourt County, Virginia",
-          "lat": 37.55,
-          "lng": -79.81,
-          "detail": "Jeremiah Jacob Stover Sr. died",
-          "source_text": "Botetourt County, Virginia, USA"
+          "place_id": "hunting-creek",
+          "label": "Hunting Creek / Wilkesboro, Wilkes County, North Carolina",
+          "lat": 36.1457,
+          "lng": -81.1606,
+          "detail": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)",
+          "source_text": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)"
         }
       ]
     },
@@ -4412,6 +4523,218 @@
           "source_text": "Gilmer County, Georgia, USA"
         }
       ]
+    },
+    {
+      "person_id": "stover-348",
+      "name": "Philip McConnell",
+      "branch": "stover",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1738,
+          "place_id": "rowan-county",
+          "label": "Rowan County, North Carolina",
+          "lat": 35.6394,
+          "lng": -80.5246,
+          "detail": "Philip McConnell born",
+          "source_text": "Rowan County, North Carolina Colony"
+        },
+        {
+          "kind": "married",
+          "year": 1763,
+          "place_id": "rowan-county",
+          "label": "Rowan County, North Carolina",
+          "lat": 35.6394,
+          "lng": -80.5246,
+          "detail": "Philip McConnell married",
+          "source_text": "Rowan County, North Carolina (primary county marriage record)"
+        },
+        {
+          "kind": "lived",
+          "year": 1778,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Later residence: North Carolina",
+          "source_text": "North Carolina, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1778,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Moved from Rowan County, North Carolina to North Carolina",
+          "source_text": "North Carolina, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1778,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Philip McConnell died",
+          "source_text": "North Carolina, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-349",
+      "name": "Sarah (McClelland) McConnell",
+      "branch": "stover",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1742,
+          "place_id": "bladen-county",
+          "label": "Bladen County, North Carolina",
+          "lat": 34.614,
+          "lng": -78.563,
+          "detail": "Sarah (McClelland) McConnell born",
+          "source_text": "Bladen County, North Carolina Colony"
+        },
+        {
+          "kind": "married",
+          "year": 1763,
+          "place_id": "rowan-county",
+          "label": "Rowan County, North Carolina",
+          "lat": 35.6394,
+          "lng": -80.5246,
+          "detail": "Sarah (McClelland) McConnell married",
+          "source_text": "Rowan County, North Carolina"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Later residence: North Carolina",
+          "source_text": "North Carolina, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Moved from Bladen County, North Carolina to North Carolina",
+          "source_text": "North Carolina, USA"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Sarah (McClelland) McConnell died",
+          "source_text": "North Carolina, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-696",
+      "name": "William McConnell",
+      "branch": "stover",
+      "generation": 9,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1720,
+          "place_id": "pennsylvania",
+          "label": "Pennsylvania",
+          "lat": 41.2033,
+          "lng": -77.1945,
+          "detail": "William McConnell born",
+          "source_text": "Pennsylvania / Scotland"
+        },
+        {
+          "kind": "lived",
+          "year": 1772,
+          "place_id": "chartier's-landing",
+          "label": "Chartier's Landing, Cumberland County, Pennsylvania",
+          "lat": 40.465,
+          "lng": -80.063,
+          "detail": "Later residence: Chartier's Landing, Cumberland County, Pennsylvania",
+          "source_text": "Chartier's Landing, Cumberland, Province of Pennsylvania"
+        },
+        {
+          "kind": "traveled",
+          "year": 1772,
+          "place_id": "chartier's-landing",
+          "label": "Chartier's Landing, Cumberland County, Pennsylvania",
+          "lat": 40.465,
+          "lng": -80.063,
+          "detail": "Moved from Pennsylvania to Chartier's Landing, Cumberland County, Pennsylvania",
+          "source_text": "Chartier's Landing, Cumberland, Province of Pennsylvania"
+        },
+        {
+          "kind": "died",
+          "year": 1772,
+          "place_id": "chartier's-landing",
+          "label": "Chartier's Landing, Cumberland County, Pennsylvania",
+          "lat": 40.465,
+          "lng": -80.063,
+          "detail": "Chartier's Landing, Cumberland, Province of Pennsylvania",
+          "source_text": "Chartier's Landing, Cumberland, Province of Pennsylvania"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-697",
+      "name": "Nancy Jane (Coles) McConnell",
+      "branch": "stover",
+      "generation": 9,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1721,
+          "place_id": "pennsylvania",
+          "label": "Pennsylvania",
+          "lat": 41.2033,
+          "lng": -77.1945,
+          "detail": "Nancy Jane (Coles) McConnell born",
+          "source_text": "Province of Pennsylvania"
+        },
+        {
+          "kind": "lived",
+          "year": 1787,
+          "place_id": "somerset-province-of-pennsylvania",
+          "label": "Somerset, Pennsylvania",
+          "lat": 40.0084,
+          "lng": -79.0781,
+          "detail": "Later residence: Somerset, Pennsylvania",
+          "source_text": "Somerset, Province of Pennsylvania"
+        },
+        {
+          "kind": "traveled",
+          "year": 1787,
+          "place_id": "somerset-province-of-pennsylvania",
+          "label": "Somerset, Pennsylvania",
+          "lat": 40.0084,
+          "lng": -79.0781,
+          "detail": "Moved from Pennsylvania to Somerset, Pennsylvania",
+          "source_text": "Somerset, Province of Pennsylvania"
+        },
+        {
+          "kind": "died",
+          "year": 1787,
+          "place_id": "somerset-province-of-pennsylvania",
+          "label": "Somerset, Pennsylvania",
+          "lat": 40.0084,
+          "lng": -79.0781,
+          "detail": "Nancy Jane (Coles) McConnell died",
+          "source_text": "Somerset, Province of Pennsylvania"
+        }
+      ]
     }
   ],
   "routes": [
@@ -4477,8 +4800,14 @@
         1956
       ],
       "branch": "stover",
-      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
       "stops": [
+        {
+          "label": "Chartier's Landing, PA",
+          "place_id": "chartier's-landing-pa",
+          "lat": 40.465,
+          "lng": -80.063
+        },
         {
           "label": "Oley Twp., Berks Co., PA",
           "place_id": "oley",
@@ -4490,6 +4819,18 @@
           "place_id": "botetourt",
           "lat": 37.55,
           "lng": -79.81
+        },
+        {
+          "label": "Hunting Creek, Wilkes Co., NC",
+          "place_id": "hunting-creek",
+          "lat": 36.1457,
+          "lng": -81.1606
+        },
+        {
+          "label": "Rowan Co., NC",
+          "place_id": "rowan-co",
+          "lat": 35.6394,
+          "lng": -80.5246
         },
         {
           "label": "Savannah, GA",
@@ -4522,6 +4863,12 @@
           "lng": -83.42
         },
         {
+          "label": "Cherokee Co., NC",
+          "place_id": "cherokee-co",
+          "lat": 35.14,
+          "lng": -84.06
+        },
+        {
           "label": "Ellijay, GA",
           "place_id": "ellijay",
           "lat": 34.6948,
@@ -4537,7 +4884,7 @@
         1922
       ],
       "branch": "stover",
-      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
+      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg), with 1700s village pioneer context, to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
       "stops": [
         {
           "label": "Hoffenheim, Baden",
@@ -4597,7 +4944,7 @@
         1892
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
       "stops": [
         {
           "label": "Wednesbury, England",
@@ -4885,7 +5232,7 @@
         1901
       ],
       "branch": "stover",
-      "summary": "Direct paternal Stover trail: Abraham Stover in Oley Township, Berks Co., PA; Jeremiah and Jacob in Botetourt Co., VA; Jacob and Elisha into White and Gilmer Counties, Georgia.",
+      "summary": "Direct paternal Stover trail: Abraham Stover in Oley Township, Berks Co., PA; Jeremiah in Botetourt Co., VA and Hunting Creek, Wilkes Co., NC; Jacob and Elisha into White and Gilmer Counties, Georgia.",
       "stops": [
         {
           "label": "Oley Twp., PA",
@@ -4900,6 +5247,12 @@
           "lng": -79.81
         },
         {
+          "label": "Hunting Creek / Wilkesboro, NC",
+          "place_id": "hunting-creek",
+          "lat": 36.1457,
+          "lng": -81.1606
+        },
+        {
           "label": "White Co., GA",
           "place_id": "white-county",
           "lat": 34.646,
@@ -4910,6 +5263,60 @@
           "place_id": "gilmer",
           "lat": 34.69,
           "lng": -84.46
+        }
+      ]
+    },
+    {
+      "id": "mcconnell-pa-nc",
+      "name": "Chartier's Landing, PA → Rowan / Bladen, NC → Macon / Cherokee, NC",
+      "years": [
+        1720,
+        1850
+      ],
+      "branch": "stover",
+      "summary": "McConnell line: William McConnell (abt 1720) at Chartier's Landing, Cumberland Co., PA; Nancy Jane Coles later in Somerset, PA; Philip McConnell and Sarah McClelland married 18 Feb 1763 in Rowan Co., NC; William Philip McConnell Sr. and Rachel Adams in Iredell, Macon/Franklin, and Cherokee Counties, NC.",
+      "stops": [
+        {
+          "label": "Chartier's Landing, PA",
+          "place_id": "chartier's-landing",
+          "lat": 40.465,
+          "lng": -80.063
+        },
+        {
+          "label": "Somerset, PA",
+          "place_id": "somerset",
+          "lat": 40.0084,
+          "lng": -79.0781
+        },
+        {
+          "label": "Bladen Co., NC",
+          "place_id": "bladen-county",
+          "lat": 34.614,
+          "lng": -78.563
+        },
+        {
+          "label": "Rowan Co., NC",
+          "place_id": "rowan-county",
+          "lat": 35.6394,
+          "lng": -80.5246
+        },
+        {
+          "label": "Iredell Co., NC",
+          "place_id": "iredell-county",
+          "lat": 35.807,
+          "lng": -80.887
+        },
+        {
+          "label": "Franklin, Macon Co., NC",
+          "place_id": "franklin-macon",
+          "lat": 35.1823,
+          "lng": -83.3815
+        },
+        {
+          "label": "Cherokee Co., NC",
+          "place_id": "cherokee-county",
+          "lat": 35.14,
+          "lng": -84.06
         }
       ]
     },

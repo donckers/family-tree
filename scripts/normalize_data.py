@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize the Phase 8 public family-tree archive into app JSON files."""
+"""Normalize the Phase 9 public family-tree archive into app JSON files."""
 
 from __future__ import annotations
 
@@ -55,7 +55,7 @@ HERITAGE_RULES = [
     ]),
 ]
 
-# Phase 8 source records stored the child's Ahnentafel on newly added parents.
+# Phase 8/9 source records stored the child's Ahnentafel on newly added parents.
 # Restore standard numbering so pedigree IDs stay unique and parent edges resolve.
 AHNENTEFEL_OVERRIDES = {
     "@NEW_STOVER_16@": 32,   # Elisha, father of Samuel Messer Stover (16)
@@ -322,7 +322,18 @@ def vitals_from_record(rec: dict) -> dict:
         place = str(event.get("place") or "").strip() or None
         date_text = str(event.get("date") or "").strip()
         parsed = None if _unknown(date_text) or date_text.lower().startswith("pre-") else parse_full_date(date_text)
-        if kind == "marriage":
+        if kind == "birth":
+            if parsed and not vitals.get("birth"):
+                vitals["birth"] = parsed
+            if place and not vitals.get("birth_place"):
+                vitals["birth_place"] = place
+        elif kind == "death":
+            if parsed:
+                vitals["death"] = vitals.get("death") or parsed
+            if place:
+                # Prefer the documented death/burial locality over a broader structured place.
+                vitals["death_place"] = place
+        elif kind == "marriage":
             vitals["marriage"] = vitals.get("marriage") or parsed
             if place:
                 vitals["marriage_place"] = place
@@ -330,6 +341,35 @@ def vitals_from_record(rec: dict) -> dict:
             vitals["burial_place"] = place
         elif kind in {"migration", "immigration"} and place and not vitals.get("birth_place"):
             vitals["birth_place"] = place.split("->")[0].strip()
+
+    # Compact personal vital notes such as "b. ca. 1773, d. aft. 1850 in Cherokee Co., NC".
+    # Require a b./d. pair so another person's parenthetical dates are ignored.
+    for note in notes or []:
+        text = str(note)
+        compact = re.search(
+            r"(?<!\()b\.\s+((?:abt\.?|ca\.?|about)?\s*\d[^;]{0,40}?),\s*d\.\s+([^;]+?)(?=,\s*m\.|\s*;|$)",
+            text,
+            re.I,
+        )
+        if not compact:
+            continue
+        if not vitals.get("birth"):
+            vitals["birth"] = parse_full_date(compact.group(1))
+            place = extract_place(compact.group(1))
+            if place and not re.match(r"^(?:d\.|m\.)", place, re.I):
+                vitals["birth_place"] = vitals.get("birth_place") or place
+        if not vitals.get("death"):
+            vitals["death"] = parse_full_date(compact.group(2))
+            vitals["death_place"] = vitals.get("death_place") or extract_place(compact.group(2))
+        if not vitals.get("marriage"):
+            married = re.search(
+                r"(?<!\()m\.\s+((?:abt\.?|ca\.?|about)?\s*\d[^;]*)",
+                text,
+                re.I,
+            )
+            if married:
+                vitals["marriage"] = parse_full_date(married.group(1))
+                vitals["marriage_place"] = vitals.get("marriage_place") or extract_place(married.group(1))
 
     if not vitals.get("vital_summary"):
         parts = []
@@ -354,6 +394,27 @@ def synthesized_facts(rec: dict, vitals: dict) -> list[dict]:
             "sources": rec.get("sources") or [],
         })
     return facts
+
+
+def synthesized_military(rec: dict) -> list[dict]:
+    military = list(rec.get("military") or [])
+    if military:
+        return military
+    for event in rec.get("life_events") or []:
+        if not isinstance(event, dict):
+            continue
+        if str(event.get("event") or "").lower() != "military":
+            continue
+        detail = " — ".join(
+            part for part in (str(event.get("date") or "").strip(), str(event.get("place") or "").strip()) if part
+        )
+        military.append({
+            "detail": detail or "Military service",
+            "confidence": rec.get("confidence") or confidence_tag(rec.get("confidence_score")),
+            "confidence_score": rec.get("confidence_score"),
+            "sources": rec.get("sources") or [],
+        })
+    return military
 
 
 def synthesized_stories(rec: dict) -> list[dict]:
@@ -489,7 +550,7 @@ def main() -> None:
             "conflicts": rec.get("conflicts") or [],
             "verified_facts": facts,
             "historical_links": rec.get("historical_links") or [],
-            "military": rec.get("military") or [],
+            "military": synthesized_military(rec),
             "missing_relatives": rec.get("missing_relatives") or [],
             "open_leads": rec.get("open_leads") or [],
             "media_leads": rec.get("media_leads") or [],
@@ -505,7 +566,7 @@ def main() -> None:
             key = (person["branch"], person["ahnentafel"])
             if key in by_branch_ahn:
                 raise SystemExit(
-                    f"Ahnentafel collision after Phase 8 correction: {key} "
+                    f"Ahnentafel collision after Phase 9 correction: {key} "
                     f"{by_branch_ahn[key]['name']} vs {person['name']}"
                 )
             by_branch_ahn[key] = person
@@ -526,7 +587,7 @@ def main() -> None:
             "confidence_rationale": "Visual archive root. Living generations are omitted for privacy.",
             "occupations": [],
             "stories": [{
-                "detail": "Public historical archive of 132 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
+                "detail": "Public historical archive of 136 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
                 "confidence": "[Confirmed]",
                 "sources": [],
             }],
@@ -706,8 +767,8 @@ def main() -> None:
                 "name": "Appalachian & Revolutionary War 1720–1956",
                 "years": [1720, 1956],
                 "branch": "stover",
-                "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
-                "path": ["Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Savannah, GA", "South Carolina", "White Co., GA", "Gilmer Co., GA", "Macon Co., NC", "Ellijay, GA"],
+                "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
+                "path": ["Chartier's Landing, PA", "Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Hunting Creek, Wilkes Co., NC", "Rowan Co., NC", "Savannah, GA", "South Carolina", "White Co., GA", "Gilmer Co., GA", "Macon Co., NC", "Cherokee Co., NC", "Ellijay, GA"],
                 "people_heritage": "appalachia",
             },
             {
@@ -715,7 +776,7 @@ def main() -> None:
                 "name": "German-Russian Württemberg → Odessa → North Dakota 1804–1922",
                 "years": [1804, 1922],
                 "branch": "stover",
-                "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
+                "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg), with 1700s village pioneer context, to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
                 "path": ["Hoffenheim, Baden", "Gauangelloch, Baden", "Bonlanden, Württemberg", "Oberstenfeld, Württemberg", "Güldendorf / Odessa", "Campbell Co., SD", "McLaughlin, SD", "Lodi / Manteca, CA"],
                 "people_heritage": "german-russian",
             },
@@ -724,7 +785,7 @@ def main() -> None:
                 "name": "Overland Trail Biddle Line",
                 "years": [1805, 1892],
                 "branch": "stover",
-                "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+                "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
                 "path": ["Wednesbury, England", "Wyoming, Otoe Co., NE", "Salt Lake City, UT", "Ogden, UT", "San Diego, CA"],
                 "people_heritage": "overland",
             },
@@ -788,18 +849,38 @@ def main() -> None:
             "title": "Abraham Stover born in Oley Township, Berks County, PA",
             "era": "1750s–1830s Revolution & Frontier",
             "kind": "life",
-            "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer.",
-            "people": ["stover-256", "stover-257", "stover-128", "stover-64"],
+            "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer. The same year William McConnell is documented at Chartier's Landing, Cumberland County, Pennsylvania. The Jacob Stover & Sarah Boone famous-person attachment is pruned.",
+            "people": ["stover-256", "stover-257", "stover-128", "stover-64", "stover-696", "stover-697"],
+        },
+        {
+            "id": "evt-1763",
+            "year": 1763,
+            "end_year": 1763,
+            "title": "Rowan County, NC McConnell marriage",
+            "era": "1750s–1830s Revolution & Frontier",
+            "kind": "life",
+            "summary": "Philip McConnell and Sarah McClelland married 18 Feb 1763 in Rowan County, North Carolina (FamilySearch Q28R-QY27), extending the McConnell line two generations to 1720 Pennsylvania.",
+            "people": ["stover-348", "stover-349", "stover-174", "stover-175"],
         },
         {
             "id": "evt-revolution",
             "year": 1776,
             "end_year": 1783,
-            "title": "American Revolution — DAR Patriot John Stiles Sr.",
+            "title": "American Revolution — two confirmed Patriots",
             "era": "1750s–1830s Revolution & Frontier",
             "kind": "era",
-            "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA, in Capt. John Green's 6th Company, Lt. Col. Joseph Habersham's Georgia Battalion.",
-            "people": ["stover-172", "stover-86", "stover-87"],
+            "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA. Jeremiah Jacob Stover Sr., NSSAR Patriot Ancestor #351359, is confirmed for Patriotic Service in Virginia, documented by the 1785 Botetourt tax list and 1807 Wilkes County, NC will.",
+            "people": ["stover-172", "stover-86", "stover-87", "stover-128", "stover-64"],
+        },
+        {
+            "id": "evt-1807",
+            "year": 1807,
+            "end_year": 1807,
+            "title": "Jeremiah Jacob Stover Sr. will, Hunting Creek, Wilkes Co., NC",
+            "era": "1750s–1830s Revolution & Frontier",
+            "kind": "life",
+            "summary": "NSSAR Patriot Jeremiah Jacob Stover Sr. died in 1807; the Wilkes County probate will and Old Hunting Creek Cemetery burial at Wilkesboro confirm the Botetourt-to-North Carolina move.",
+            "people": ["stover-128", "stover-129", "stover-64"],
         },
         {
             "id": "evt-1804",

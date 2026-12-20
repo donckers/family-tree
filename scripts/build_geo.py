@@ -42,7 +42,20 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
     ("haywood", "Haywood County, North Carolina", 35.5500, -82.9800, "United States", "North Carolina"),
     ("jackson co", "Jackson County, North Carolina", 35.2800, -83.1400, "United States", "North Carolina"),
     ("lincoln co., nc", "Lincoln County, North Carolina", 35.4800, -81.2200, "United States", "North Carolina"),
+    ("cherokee county", "Cherokee County, North Carolina", 35.1400, -84.0600, "United States", "North Carolina"),
     ("cherokee co", "Cherokee County, North Carolina", 35.1400, -84.0600, "United States", "North Carolina"),
+    ("hunting creek", "Hunting Creek / Wilkesboro, Wilkes County, North Carolina", 36.1457, -81.1606, "United States", "North Carolina"),
+    ("wilkesboro", "Wilkesboro, Wilkes County, North Carolina", 36.1457, -81.1606, "United States", "North Carolina"),
+    ("wilkes county", "Wilkes County, North Carolina", 36.2060, -81.1630, "United States", "North Carolina"),
+    ("wilkes co", "Wilkes County, North Carolina", 36.2060, -81.1630, "United States", "North Carolina"),
+    ("rowan county", "Rowan County, North Carolina", 35.6394, -80.5246, "United States", "North Carolina"),
+    ("rowan co", "Rowan County, North Carolina", 35.6394, -80.5246, "United States", "North Carolina"),
+    ("bladen county", "Bladen County, North Carolina", 34.6140, -78.5630, "United States", "North Carolina"),
+    ("bladen co", "Bladen County, North Carolina", 34.6140, -78.5630, "United States", "North Carolina"),
+    ("iredell county", "Iredell County, North Carolina", 35.8070, -80.8870, "United States", "North Carolina"),
+    ("iredell co", "Iredell County, North Carolina", 35.8070, -80.8870, "United States", "North Carolina"),
+    ("franklin, macon", "Franklin, Macon County, North Carolina", 35.1823, -83.3815, "United States", "North Carolina"),
+    ("franklin, macon co", "Franklin, Macon County, North Carolina", 35.1823, -83.3815, "United States", "North Carolina"),
     ("ellijay", "Ellijay, Georgia", 34.6948, -84.4821, "United States", "Georgia"),
     ("gilmer co", "Gilmer County, Georgia", 34.6900, -84.4600, "United States", "Georgia"),
     ("cobb co", "Cobb County, Georgia", 33.9400, -84.5800, "United States", "Georgia"),
@@ -92,6 +105,12 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
     ("baden", "Baden, Germany", 48.9990, 8.4000, "Germany", "Baden"),
     ("oley", "Oley Township, Berks County, Pennsylvania", 40.3865, -75.7899, "United States", "Pennsylvania"),
     ("berks", "Berks County, Pennsylvania", 40.4160, -75.9260, "United States", "Pennsylvania"),
+    ("chartier's landing", "Chartier's Landing, Cumberland County, Pennsylvania", 40.4650, -80.0630, "United States", "Pennsylvania"),
+    ("chartiers landing", "Chartier's Landing, Cumberland County, Pennsylvania", 40.4650, -80.0630, "United States", "Pennsylvania"),
+    ("chartier's landing, pa", "Chartier's Landing, Cumberland County, Pennsylvania", 40.4650, -80.0630, "United States", "Pennsylvania"),
+    ("somerset, province of pennsylvania", "Somerset, Pennsylvania", 40.0084, -79.0781, "United States", "Pennsylvania"),
+    ("somerset", "Somerset, Pennsylvania", 40.0084, -79.0781, "United States", "Pennsylvania"),
+    ("cumberland, province of pennsylvania", "Cumberland County, Pennsylvania", 40.1630, -77.2650, "United States", "Pennsylvania"),
     ("pennsylvania", "Pennsylvania", 41.2033, -77.1945, "United States", "Pennsylvania"),
     ("botetourt", "Botetourt County, Virginia", 37.5500, -79.8100, "United States", "Virginia"),
     ("lumpkin", "Lumpkin County, Georgia", 34.5720, -84.0030, "United States", "Georgia"),
@@ -235,11 +254,14 @@ def main() -> None:
             year = year_from_text(str(life.get("date") or "")) or year_of(person, "birth")
             mapped = {
                 "origin": "lived",
+                "birth": "born",
+                "residence": "lived",
                 "migration": "traveled",
                 "immigration": "traveled",
                 "marriage": "married",
                 "military": "military",
                 "burial": "died",
+                "death": "died",
             }.get(kind_raw, "lived")
             for place in places_from_text(life.get("place")):
                 add_event(events, mapped, year, place, life.get("place") or person["name"])
@@ -262,6 +284,16 @@ def main() -> None:
                 add_event(events, "lived", 1819 if village != "Oberstenfeld" else 1820, resolve_place(village), f"Documented origin village: {village}")
         if "dills cemetery" in notes_blob or "sylva, jackson" in notes_blob or "sylva, nc" in notes_blob:
             add_event(events, "died", year_of(person, "death"), resolve_place("Sylva"), "Burial at Dills Cemetery, Sylva, NC")
+        if "hunting creek" in notes_blob or "wilkesboro" in notes_blob or "wilkes co" in notes_blob:
+            add_event(events, "died", year_of(person, "death") or 1807, resolve_place("Hunting Creek"), "Wilkes County probate / Old Hunting Creek Cemetery, Wilkesboro, NC")
+        if "franklin, macon" in notes_blob:
+            add_event(events, "died", year_of(person, "death"), resolve_place("Franklin, Macon"), "Documented death at Franklin, Macon Co., NC")
+        if "cherokee co" in notes_blob:
+            add_event(events, "died", year_of(person, "death"), resolve_place("Cherokee County"), "Later residence / death in Cherokee County, NC")
+        if "chartier" in notes_blob:
+            add_event(events, "died", year_of(person, "death"), resolve_place("Chartier's Landing"), "Chartier's Landing, Cumberland County, Pennsylvania")
+        if "iredell" in notes_blob:
+            add_event(events, "married", year_of(person, "marriage"), resolve_place("Iredell County"), "Marriage in Iredell County, NC")
         for job in person.get("occupations") or []:
             job_place = resolve_place(job.get("detail"))
             if not job_place and "superior" in (job.get("detail") or "").lower():
@@ -276,6 +308,8 @@ def main() -> None:
             mil_place = resolve_place(mil.get("detail"))
             if "savannah" in (mil.get("detail") or "").lower() or "georgia" in (mil.get("detail") or "").lower():
                 mil_place = mil_place or resolve_place("Savannah")
+            if "virginia" in (mil.get("detail") or "").lower() or "botetourt" in (mil.get("detail") or "").lower():
+                mil_place = mil_place or resolve_place("Virginia")
             if "omaha" in (mil.get("detail") or "").lower():
                 mil_place = mil_place or resolve_place("Omaha")
             if mil_place:
@@ -415,12 +449,29 @@ def main() -> None:
             "name": "Oley, PA → Botetourt, VA → White / Gilmer, GA",
             "years": [1720, 1901],
             "branch": "stover",
-            "summary": "Direct paternal Stover trail: Abraham Stover in Oley Township, Berks Co., PA; Jeremiah and Jacob in Botetourt Co., VA; Jacob and Elisha into White and Gilmer Counties, Georgia.",
+            "summary": "Direct paternal Stover trail: Abraham Stover in Oley Township, Berks Co., PA; Jeremiah in Botetourt Co., VA and Hunting Creek, Wilkes Co., NC; Jacob and Elisha into White and Gilmer Counties, Georgia.",
             "stops": [
                 {"label": "Oley Twp., PA", "place_id": "oley", "lat": 40.3865, "lng": -75.7899},
                 {"label": "Botetourt Co., VA", "place_id": "botetourt", "lat": 37.5500, "lng": -79.8100},
+                {"label": "Hunting Creek / Wilkesboro, NC", "place_id": "hunting-creek", "lat": 36.1457, "lng": -81.1606},
                 {"label": "White Co., GA", "place_id": "white-county", "lat": 34.6460, "lng": -83.7470},
                 {"label": "Gilmer Co., GA", "place_id": "gilmer", "lat": 34.6900, "lng": -84.4600},
+            ],
+        },
+        {
+            "id": "mcconnell-pa-nc",
+            "name": "Chartier's Landing, PA → Rowan / Bladen, NC → Macon / Cherokee, NC",
+            "years": [1720, 1850],
+            "branch": "stover",
+            "summary": "McConnell line: William McConnell (abt 1720) at Chartier's Landing, Cumberland Co., PA; Nancy Jane Coles later in Somerset, PA; Philip McConnell and Sarah McClelland married 18 Feb 1763 in Rowan Co., NC; William Philip McConnell Sr. and Rachel Adams in Iredell, Macon/Franklin, and Cherokee Counties, NC.",
+            "stops": [
+                {"label": "Chartier's Landing, PA", "place_id": "chartier's-landing", "lat": 40.4650, "lng": -80.0630},
+                {"label": "Somerset, PA", "place_id": "somerset", "lat": 40.0084, "lng": -79.0781},
+                {"label": "Bladen Co., NC", "place_id": "bladen-county", "lat": 34.6140, "lng": -78.5630},
+                {"label": "Rowan Co., NC", "place_id": "rowan-county", "lat": 35.6394, "lng": -80.5246},
+                {"label": "Iredell Co., NC", "place_id": "iredell-county", "lat": 35.8070, "lng": -80.8870},
+                {"label": "Franklin, Macon Co., NC", "place_id": "franklin-macon", "lat": 35.1823, "lng": -83.3815},
+                {"label": "Cherokee Co., NC", "place_id": "cherokee-county", "lat": 35.1400, "lng": -84.0600},
             ],
         },
         {

@@ -15,6 +15,8 @@ const FEATURED = [
   { id: "donckers-2112", label: "Jan de Roover" },
   { id: "donckers-256", label: "Mechelen physician" },
   { id: "stover-172", label: "John Stiles Sr." },
+  { id: "stover-128", label: "Jeremiah Stover Sr." },
+  { id: "stover-696", label: "William McConnell" },
   { id: "stover-24", label: "Georg Quenzer" },
   { id: "stover-48", label: "Adam Quenzer" },
   { id: "stover-256", label: "Abraham Stover" },

@@ -1,6 +1,21 @@
-import { useEffect, useMemo, useRef, useState, type PointerEvent, type WheelEvent } from "react";
-import type { Archive, Person } from "../types";
+import { useEffect, useMemo, useRef, useState, type PointerEvent, type TouchEvent, type WheelEvent } from "react";
+import type { Archive } from "../types";
 import { lineagePath, yearsLabel } from "../lib/graph";
+import {
+  CARD_H,
+  CARD_W,
+  cardTint,
+  deeperOf,
+  defaultRoot,
+  layoutPedigree,
+  neighborId,
+  notableTag,
+  pathFromRoot,
+  relationshipLabel,
+  visiblePedigreeIds,
+  type HighlightMode,
+  type Orientation,
+} from "../lib/pedigree";
 
 interface Props {
   archive: Archive;
@@ -9,143 +24,169 @@ interface Props {
   highlightIds: Set<string> | null;
   onSelect: (id: string) => void;
   onBranch: (branch: "all" | "donckers" | "stover") => void;
+  onOpenMap: (id: string) => void;
 }
 
-interface NodePos {
-  person: Person;
-  x: number;
-  y: number;
-}
-
-const NODE_W = 176;
-const NODE_H = 62;
-const COL_W = 220;
-const ROW_H = 78;
-
-function maxCount(people: Person[]): number {
-  const counts = new Map<number, number>();
-  for (const person of people) {
-    counts.set(person.generation, (counts.get(person.generation) ?? 0) + 1);
-  }
-  return Math.max(1, ...counts.values());
-}
-
-function layoutPeople(people: Person[], branch: "all" | "donckers" | "stover"): { nodes: NodePos[]; width: number; height: number } {
-  const visible = people.filter((person) => {
-    if (person.id === "root-family") return branch === "all";
-    if (person.is_anchor) {
-      if (branch === "all") return true;
-      return person.branch === branch;
-    }
-    if (branch === "all") return true;
-    return person.branch === branch;
-  });
-
-  const groups = new Map<string, Person[]>();
-  for (const person of visible) {
-    const key = `${person.branch}-${person.generation}`;
-    const list = groups.get(key) ?? [];
-    list.push(person);
-    groups.set(key, list);
-  }
-  for (const list of groups.values()) {
-    list.sort((a, b) => (a.ahnentafel ?? 0) - (b.ahnentafel ?? 0) || a.name.localeCompare(b.name));
-  }
-
-  const nodes: NodePos[] = [];
-  const branchOffset = { both: 78, donckers: 78, stover: 78 };
-  if (branch === "all") {
-    const donckersMax = maxCount(visible.filter((p) => p.branch === "donckers"));
-    branchOffset.stover = 78 + donckersMax * ROW_H + 96;
-  }
-
-  for (const person of visible) {
-    const key = `${person.branch}-${person.generation}`;
-    const list = groups.get(key) ?? [person];
-    const index = Math.max(0, list.findIndex((item) => item.id === person.id));
-    const x = 48 + person.generation * COL_W;
-    const y = branchOffset[person.branch] + index * ROW_H;
-    nodes.push({ person, x, y });
-  }
-
-  const width = Math.max(960, ...nodes.map((n) => n.x + NODE_W + 80));
-  const height = Math.max(640, ...nodes.map((n) => n.y + NODE_H + 80));
-  return { nodes, width, height };
-}
-
-export function PedigreeView({ archive, branch, selectedId, highlightIds, onSelect, onBranch }: Props) {
+export function PedigreeView({ archive, branch, selectedId, highlightIds, onSelect, onBranch, onOpenMap }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
-  const [view, setView] = useState({ x: 24, y: 24, k: 0.92 });
-  const drag = useRef<{ x: number; y: number; vx: number; vy: number; moved: boolean } | null>(null);
-  const layout = useMemo(() => layoutPeople(archive.people.people, branch), [archive, branch]);
-  const nodeMap = useMemo(() => new Map(layout.nodes.map((node) => [node.person.id, node])), [layout]);
-  const path = selectedId ? lineagePath(archive, selectedId) : highlightIds;
+  const [rootId, setRootId] = useState(defaultRoot(branch));
+  const [depth, setDepth] = useState(4);
+  const [expandAll, setExpandAll] = useState(false);
+  const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  const [orientation, setOrientation] = useState<Orientation>("horizontal");
+  const [highlightMode, setHighlightMode] = useState<HighlightMode>("lineage");
+  const [showWalls, setShowWalls] = useState(true);
+  const [minimapOpen, setMinimapOpen] = useState(() => typeof window === "undefined" || window.innerWidth >= 700);
+  const [hoverId, setHoverId] = useState<string | null>(null);
+  const [focusId, setFocusId] = useState<string | null>(selectedId);
+  const [view, setView] = useState({ x: 24, y: 24, k: 0.9 });
+  const [animate, setAnimate] = useState(true);
+  const drag = useRef<{ x: number; y: number; vx: number; vy: number } | null>(null);
+  const pinch = useRef<{ dist: number; k: number } | null>(null);
 
-  const readableHome = () => {
+  useEffect(() => {
+    setRootId(defaultRoot(branch));
+    setExpandAll(false);
+    setExpanded(new Set());
+    setDepth(4);
+  }, [branch]);
+
+  useEffect(() => {
+    if (!selectedId) return;
+    setFocusId(selectedId);
+    const needed = pathFromRoot(archive, rootId, selectedId);
+    if (needed.length > 1) {
+      setExpanded((prev) => {
+        const next = new Set(prev);
+        for (const person of needed) next.add(person.id);
+        return next;
+      });
+    }
+  }, [selectedId, archive, rootId]);
+
+  const visible = useMemo(
+    () => visiblePedigreeIds(archive, rootId, depth, expanded, expandAll),
+    [archive, rootId, depth, expanded, expandAll],
+  );
+  const layout = useMemo(() => layoutPedigree(archive, rootId, visible, orientation), [archive, rootId, visible, orientation]);
+  const nodeMap = useMemo(() => new Map(layout.nodes.map((node) => [node.person.id, node])), [layout]);
+  const activeId = hoverId ?? focusId ?? selectedId;
+  const path = activeId ? lineagePath(archive, activeId) : highlightIds;
+  const crumbs = focusId ? pathFromRoot(archive, rootId, focusId) : pathFromRoot(archive, rootId, rootId);
+  const rootPerson = archive.byId.get(rootId);
+
+  const flyTo = (id: string, zoom = 1) => {
+    const node = nodeMap.get(id);
     const el = wrapRef.current;
-    if (!el) return;
-    const homeId = branch === "stover" ? "root-stover" : branch === "donckers" ? "root-donckers" : "root-family";
-    const node = nodeMap.get(homeId) ?? layout.nodes[0];
-    const k = el.clientWidth < 700 ? 0.58 : 0.92;
+    if (!node || !el) return;
+    const k = Math.max(view.k, el.clientWidth < 700 ? 0.78 : zoom);
+    setAnimate(true);
     setView({
       k,
-      x: 20 - (node?.x ?? 0) * k,
-      y: 52 - (node?.y ?? 0) * k,
+      x: el.clientWidth / 2 - (node.x + CARD_W / 2) * k,
+      y: el.clientHeight / 2 - (node.y + CARD_H / 2) * k,
+    });
+  };
+
+  const frameWindow = () => {
+    const node = nodeMap.get(rootId) ?? layout.nodes[0];
+    const el = wrapRef.current;
+    if (!node || !el) return;
+    if (!layout.nodes.length || el.clientWidth < 40 || el.clientHeight < 40) return;
+    const focusNode =
+      rootId === "root-family" || rootId === "root-donckers"
+        ? (nodeMap.get("donckers-4") ?? nodeMap.get("root-donckers") ?? node)
+        : rootId === "root-stover"
+          ? (nodeMap.get("stover-4") ?? node)
+          : node;
+    const k = el.clientWidth < 700 ? 0.64 : 0.82;
+    setAnimate(true);
+    setView({
+      k,
+      x: 18 - focusNode.x * k,
+      y: el.clientHeight / 2 - (focusNode.y + CARD_H / 2) * k,
     });
   };
 
   const fit = () => {
     const el = wrapRef.current;
     if (!el) return;
-    const k = Math.min(el.clientWidth / layout.width, el.clientHeight / layout.height, 1) * 0.9;
+    const fitK = Math.min(el.clientWidth / layout.width, el.clientHeight / layout.height, 1) * 0.92;
+    const k = Math.max(0.55, fitK);
+    setAnimate(true);
+    if (fitK < 0.55) {
+      frameWindow();
+      return;
+    }
     setView({
-      k: Math.max(0.22, k),
+      k,
       x: (el.clientWidth - layout.width * k) / 2,
       y: (el.clientHeight - layout.height * k) / 2,
     });
   };
 
-  const focusPerson = (id: string) => {
-    const node = nodeMap.get(id);
-    const el = wrapRef.current;
-    if (!node || !el) return;
-    const k = Math.max(view.k, el.clientWidth < 700 ? 0.82 : 0.95);
-    setView({
-      k,
-      x: el.clientWidth / 2 - (node.x + NODE_W / 2) * k,
-      y: el.clientHeight / 2 - (node.y + NODE_H / 2) * k,
-    });
+  const frameFour = () => {
+    setExpandAll(false);
+    setExpanded(new Set());
+    setDepth(4);
+    window.setTimeout(() => frameWindow(), 40);
   };
 
   useEffect(() => {
-    readableHome();
+    frameWindow();
+    const el = wrapRef.current;
+    if (!el) return;
+    const observer = new ResizeObserver(() => frameWindow());
+    observer.observe(el);
+    return () => observer.disconnect();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [branch, layout.width, layout.height]);
+  }, [rootId, orientation, branch, layout.width, layout.height]);
 
   useEffect(() => {
-    if (selectedId) focusPerson(selectedId);
+    if (selectedId && nodeMap.has(selectedId)) flyTo(selectedId);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedId]);
+  }, [selectedId, layout.width, layout.height]);
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.target instanceof HTMLInputElement || event.target instanceof HTMLTextAreaElement) return;
+      if (event.key === "f" || event.key === "F") {
+        event.preventDefault();
+        fit();
+      }
+      if (event.key === "Enter" && focusId) {
+        event.preventDefault();
+        onSelect(focusId);
+      }
+      if (event.key.startsWith("Arrow") && focusId) {
+        const next = neighborId(archive, focusId, event.key, visible, layout.nodes);
+        if (next) {
+          event.preventDefault();
+          setFocusId(next);
+          flyTo(next);
+        }
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
 
   const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
-    if ((event.target as Element).closest(".node-card, .zoom-stack, .breadcrumb, .minimap")) return;
+    if ((event.target as Element).closest(".pedi-card, .zoom-stack, .pedi-crumbs, .minimap, .minimap-toggle, .pedi-toolbar")) return;
     event.currentTarget.setPointerCapture(event.pointerId);
-    drag.current = { x: event.clientX, y: event.clientY, vx: view.x, vy: view.y, moved: false };
+    setAnimate(false);
+    drag.current = { x: event.clientX, y: event.clientY, vx: view.x, vy: view.y };
   };
+
   const onPointerMove = (event: PointerEvent<HTMLDivElement>) => {
     if (!drag.current) return;
-    const dx = event.clientX - drag.current.x;
-    const dy = event.clientY - drag.current.y;
-    if (Math.abs(dx) + Math.abs(dy) > 3) drag.current.moved = true;
     setView((prev) => ({
       ...prev,
-      x: drag.current!.vx + dx,
-      y: drag.current!.vy + dy,
+      x: drag.current!.vx + (event.clientX - drag.current!.x),
+      y: drag.current!.vy + (event.clientY - drag.current!.y),
     }));
   };
-  const onPointerUp = () => {
-    drag.current = null;
-  };
+
   const onWheel = (event: WheelEvent<HTMLDivElement>) => {
     event.preventDefault();
     const el = wrapRef.current;
@@ -153,120 +194,250 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
     const rect = el.getBoundingClientRect();
     const mx = event.clientX - rect.left;
     const my = event.clientY - rect.top;
-    const nextK = Math.min(2.2, Math.max(0.28, view.k * (event.deltaY > 0 ? 0.92 : 1.08)));
+    const nextK = Math.min(2.4, Math.max(0.28, view.k * (event.deltaY > 0 ? 0.92 : 1.08)));
     const wx = (mx - view.x) / view.k;
     const wy = (my - view.y) / view.k;
+    setAnimate(false);
     setView({ k: nextK, x: mx - wx * nextK, y: my - wy * nextK });
   };
 
-  const selected = selectedId ? archive.byId.get(selectedId) : null;
+  const onTouchMove = (event: TouchEvent<HTMLDivElement>) => {
+    if (event.touches.length !== 2) return;
+    const dx = event.touches[0].clientX - event.touches[1].clientX;
+    const dy = event.touches[0].clientY - event.touches[1].clientY;
+    const dist = Math.hypot(dx, dy);
+    if (!pinch.current) {
+      pinch.current = { dist, k: view.k };
+      return;
+    }
+    const nextK = Math.min(2.4, Math.max(0.28, pinch.current.k * (dist / pinch.current.dist)));
+    setAnimate(false);
+    setView((prev) => ({ ...prev, k: nextK }));
+  };
+
+  const selectCard = (id: string) => {
+    setFocusId(id);
+    flyTo(id);
+  };
+
+  const centerHere = (id: string) => {
+    setRootId(id);
+    setFocusId(id);
+    setExpandAll(false);
+    setExpanded(new Set());
+    setDepth(4);
+  };
 
   return (
     <div className="tree-layout">
-      <div className="toolbar">
+      <div className="toolbar pedi-toolbar">
         <div className="chip-row">
           {(["all", "donckers", "stover"] as const).map((id) => (
             <button key={id} className={`chip ${branch === id ? "active" : ""}`} onClick={() => onBranch(id)}>
-              {id === "all" ? "All lines" : id === "donckers" ? "Donckers Line" : "Stover Line"}
+              {id === "all" ? "All" : id === "donckers" ? "Donckers" : "Stover"}
             </button>
           ))}
         </div>
-        <button className="ghost" onClick={readableHome}>Home view</button>
-        <button className="ghost" onClick={fit}>Fit to view</button>
-        <span className="muted">Drag to pan · scroll to zoom · click a card to open the profile</span>
+        <div className="chip-row">
+          {([
+            ["lineage", "Lineage Path"],
+            ["confidence", "Confidence"],
+            ["heritage", "Heritage Origin"],
+            ["century", "Century"],
+            ["journey", "Has Map Journey"],
+          ] as const).map(([id, label]) => (
+            <button key={id} className={`chip ${highlightMode === id ? "active" : ""}`} onClick={() => setHighlightMode(id)}>
+              {label}
+            </button>
+          ))}
+        </div>
+        <div className="chip-row">
+          <button className={`chip ${orientation === "horizontal" ? "active" : ""}`} onClick={() => setOrientation("horizontal")}>Left → Right</button>
+          <button className={`chip ${orientation === "vertical" ? "active" : ""}`} onClick={() => setOrientation("vertical")}>Top → Down</button>
+          <button className="chip" onClick={() => { setExpandAll(true); setDepth(12); }}>Expand All</button>
+          <button className="chip" onClick={frameFour}>Focus 4 Gen</button>
+          <button className={`chip ${showWalls ? "active" : ""}`} onClick={() => setShowWalls((value) => !value)}>Research walls</button>
+        </div>
       </div>
+
       <div
         className="canvas-wrap"
         ref={wrapRef}
+        tabIndex={0}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
-        onPointerUp={onPointerUp}
+        onPointerUp={() => { drag.current = null; }}
         onWheel={onWheel}
+        onTouchMove={onTouchMove}
+        onTouchEnd={() => { pinch.current = null; }}
       >
-        <div className="breadcrumb">
-          <span className="chip">{branch === "all" ? "Both lines" : branch === "donckers" ? "Donckers Line" : "Stover Line"}</span>
-          {selected ? <span className="chip active">{selected.name}</span> : <span className="chip">Select an ancestor</span>}
+        <div className="pedi-crumbs">
+          {crumbs.map((person, index) => (
+            <button
+              key={person.id}
+              className={`chip ${person.id === focusId ? "active" : ""}`}
+              onClick={() => {
+                setFocusId(person.id);
+                flyTo(person.id);
+              }}
+            >
+              {index > 0 ? "→ " : ""}
+              {person.name}
+              <span className="muted"> · {relationshipLabel(rootPerson, person)}</span>
+            </button>
+          ))}
         </div>
-        <svg className="tree-svg">
-          <g transform={`translate(${view.x} ${view.y}) scale(${view.k})`}>
-            {archive.lineages.parent_child.map((edge) => {
-              const from = nodeMap.get(edge.parent);
-              const to = nodeMap.get(edge.child);
-              if (!from || !to) return null;
-              const x1 = from.x + NODE_W;
-              const y1 = from.y + NODE_H / 2;
-              const x2 = to.x;
-              const y2 = to.y + NODE_H / 2;
-              const mid = (x1 + x2) / 2;
-              const onPath = path?.has(edge.parent) && path?.has(edge.child);
+
+        <div
+          className="pedi-world"
+          style={{
+            transform: `translate(${view.x}px, ${view.y}px) scale(${view.k})`,
+            transition: animate ? "transform 420ms cubic-bezier(.2,.8,.2,1)" : "none",
+            width: layout.width,
+            height: layout.height,
+          }}
+        >
+          <svg className="pedi-edges" width={layout.width} height={layout.height}>
+            {layout.nodes.flatMap((node) =>
+              deeperOf(archive, node.person.id)
+                .filter((person) => nodeMap.has(person.id))
+                .map((person) => {
+                  const deeper = nodeMap.get(person.id)!;
+                  const onPath = Boolean(path?.has(node.person.id) && path?.has(person.id));
+                  if (orientation === "horizontal") {
+                    const x1 = node.x + CARD_W;
+                    const y1 = node.y + CARD_H / 2;
+                    const x2 = deeper.x;
+                    const y2 = deeper.y + CARD_H / 2;
+                    const mid = (x1 + x2) / 2;
+                    return <path key={`${node.person.id}-${person.id}`} className={`edge ${onPath ? "path" : ""} ${path && !onPath ? "dim" : ""}`} d={`M ${x1} ${y1} C ${mid} ${y1}, ${mid} ${y2}, ${x2} ${y2}`} />;
+                  }
+                  const x1 = node.x + CARD_W / 2;
+                  const y1 = node.y + CARD_H;
+                  const x2 = deeper.x + CARD_W / 2;
+                  const y2 = deeper.y;
+                  const mid = (y1 + y2) / 2;
+                  return <path key={`${node.person.id}-${person.id}`} className={`edge ${onPath ? "path" : ""} ${path && !onPath ? "dim" : ""}`} d={`M ${x1} ${y1} C ${x1} ${mid}, ${x2} ${mid}, ${x2} ${y2}`} />;
+                }),
+            )}
+            {showWalls && layout.nodes.map((node) => {
+              if (!node.wallCount) return null;
+              const x = orientation === "horizontal" ? node.x + CARD_W : node.x + CARD_W / 2;
+              const y = orientation === "horizontal" ? node.y + CARD_H / 2 : node.y + CARD_H;
               return (
-                <path
-                  key={edge.id}
-                  className={`edge ${onPath ? "path" : ""}`}
-                  d={`M ${x1} ${y1} C ${mid} ${y1}, ${mid} ${y2}, ${x2} ${y2}`}
-                />
-              );
-            })}
-            {archive.lineages.spouses.map((edge) => {
-              const a = nodeMap.get(edge.a);
-              const b = nodeMap.get(edge.b);
-              if (!a || !b) return null;
-              return (
-                <line
-                  key={edge.id}
-                  className="edge spouse"
-                  x1={a.x + NODE_W / 2}
-                  y1={a.y + NODE_H}
-                  x2={b.x + NODE_W / 2}
-                  y2={b.y}
-                />
-              );
-            })}
-            {layout.nodes.map((node) => {
-              const dim = path ? !path.has(node.person.id) : false;
-              const selectedNode = selectedId === node.person.id;
-              return (
-                <g
-                  key={node.person.id}
-                  className={`node-card ${node.person.branch} ${selectedNode ? "selected" : ""} ${path?.has(node.person.id) ? "path" : ""} ${dim ? "dim" : ""}`}
-                  transform={`translate(${node.x} ${node.y})`}
-                  onPointerDown={(event) => event.stopPropagation()}
-                  onClick={(event) => {
-                    event.stopPropagation();
-                    onSelect(node.person.id);
-                  }}
-                >
-                  <rect width={NODE_W} height={NODE_H} rx={12} />
-                  <text className="node-name" x={12} y={26}>
-                    {node.person.name.length > 24 ? `${node.person.name.slice(0, 23)}…` : node.person.name}
-                  </text>
-                  <text className="node-meta" x={12} y={44}>
-                    {yearsLabel(node.person)} · {node.person.confidence_score}%
+                <g key={`wall-${node.person.id}`} className="wall-stub">
+                  {orientation === "horizontal" ? (
+                    <path d={`M ${x} ${y} h 36`} />
+                  ) : (
+                    <path d={`M ${x} ${y} v 28`} />
+                  )}
+                  <text x={orientation === "horizontal" ? x + 40 : x + 8} y={orientation === "horizontal" ? y + 4 : y + 42}>
+                    Open research wall
                   </text>
                 </g>
               );
             })}
-          </g>
-        </svg>
-        <div className="zoom-stack">
-          <button className="icon-btn" onClick={() => setView((v) => ({ ...v, k: Math.min(2.2, v.k * 1.15) }))}>+</button>
-          <button className="icon-btn" onClick={() => setView((v) => ({ ...v, k: Math.max(0.28, v.k / 1.15) }))}>−</button>
-          <button className="icon-btn" onClick={readableHome}>⌂</button>
+          </svg>
+
+          {layout.nodes.map((node) => {
+            const person = node.person;
+            const dim = Boolean(path && highlightMode === "lineage" && !path.has(person.id));
+            const tint = cardTint(person, highlightMode, archive);
+            const tag = notableTag(person);
+            return (
+              <article
+                key={person.id}
+                className={`pedi-card ${person.branch} ${focusId === person.id || selectedId === person.id ? "selected" : ""} ${path?.has(person.id) ? "path" : ""} ${dim ? "dim" : ""}`}
+                style={{ left: node.x, top: node.y, width: CARD_W, height: CARD_H, borderColor: tint ?? undefined }}
+                onMouseEnter={() => setHoverId(person.id)}
+                onMouseLeave={() => setHoverId(null)}
+                onClick={() => selectCard(person.id)}
+              >
+                <div className="pedi-card-top">
+                  <strong>{person.name}</strong>
+                  <span className="mono">{person.confidence_score}%</span>
+                </div>
+                <div className="pedi-card-meta mono">{yearsLabel(person)}</div>
+                <div className="pedi-card-meta">{person.birth_place || person.death_place || person.burial_place || "Place unrecorded"}</div>
+                <div className="pedi-card-tags">
+                  {tag ? <span className="badge">{tag}</span> : null}
+                  <span className={`badge ${person.confidence_tag.includes("Confirmed") ? "confirmed" : person.confidence_tag.includes("Likely") ? "likely" : "unverified"}`}>
+                    {person.confidence_tag}
+                  </span>
+                </div>
+                <div className="pedi-actions">
+                  <button onClick={(event) => { event.stopPropagation(); onSelect(person.id); }}>Profile</button>
+                  <button onClick={(event) => { event.stopPropagation(); centerHere(person.id); }}>Center Here</button>
+                  {!person.is_anchor ? (
+                    <button onClick={(event) => { event.stopPropagation(); onOpenMap(person.id); }}>Map</button>
+                  ) : null}
+                  {node.hiddenAncestors > 0 ? (
+                    <button
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        setExpanded((prev) => {
+                          const next = new Set(prev);
+                          const stack = [person.id];
+                          while (stack.length) {
+                            const current = stack.pop()!;
+                            next.add(current);
+                            for (const deeper of deeperOf(archive, current)) {
+                              if (visible.has(deeper.id)) stack.push(deeper.id);
+                            }
+                          }
+                          return next;
+                        });
+                      }}
+                    >
+                      +{node.hiddenAncestors}
+                    </button>
+                  ) : expanded.has(person.id) ? (
+                    <button
+                      onClick={(event) => {
+                        event.stopPropagation();
+                        setExpanded((prev) => {
+                          const next = new Set(prev);
+                          next.delete(person.id);
+                          return next;
+                        });
+                      }}
+                    >
+                      −
+                    </button>
+                  ) : null}
+                </div>
+              </article>
+            );
+          })}
         </div>
-        <svg className="minimap" viewBox={`0 0 ${layout.width} ${layout.height}`}>
-          {layout.nodes.map((node) => (
-            <rect
-              key={node.person.id}
-              x={node.x}
-              y={node.y}
-              width={NODE_W}
-              height={NODE_H}
-              rx={8}
-              fill={node.person.branch === "stover" ? "#2f5d4a" : node.person.branch === "donckers" ? "#8a5a2b" : "#a67c2d"}
-              opacity={selectedId === node.person.id ? 1 : 0.55}
-            />
-          ))}
-        </svg>
+
+        <div className="zoom-stack">
+          <button className="icon-btn" onClick={() => setView((v) => ({ ...v, k: Math.min(2.4, v.k * 1.15) }))}>+</button>
+          <button className="icon-btn" onClick={() => setView((v) => ({ ...v, k: Math.max(0.28, v.k / 1.15) }))}>−</button>
+          <button className="icon-btn" onClick={fit} title="Fit to screen">Fit</button>
+          <button className="icon-btn" onClick={() => { setRootId(defaultRoot(branch)); setFocusId(defaultRoot(branch)); }} title="Reset root">⌂</button>
+          <button className="icon-btn" onClick={() => setOrientation((value) => (value === "horizontal" ? "vertical" : "horizontal"))} title="Toggle orientation">⇄</button>
+        </div>
+
+        <button className="ghost minimap-toggle" onClick={() => setMinimapOpen((value) => !value)}>
+          {minimapOpen ? "Hide minimap" : "Minimap"}
+        </button>
+        {minimapOpen ? (
+          <svg className="minimap" viewBox={`0 0 ${layout.width} ${layout.height}`}>
+            {layout.nodes.map((node) => (
+              <rect
+                key={node.person.id}
+                x={node.x}
+                y={node.y}
+                width={CARD_W}
+                height={CARD_H}
+                rx={10}
+                fill={node.person.branch === "stover" ? "#f59e0b" : node.person.branch === "donckers" ? "#22d3ee" : "#a78bfa"}
+                opacity={focusId === node.person.id ? 1 : 0.55}
+              />
+            ))}
+          </svg>
+        ) : null}
       </div>
     </div>
   );

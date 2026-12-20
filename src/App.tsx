@@ -109,7 +109,7 @@ export default function App() {
     setSelectedId(id);
     setPaletteOpen(false);
     const person = archive?.byId.get(id);
-    if (person?.branch === "donckers" || person?.branch === "stover") {
+    if (view !== "tree" && (person?.branch === "donckers" || person?.branch === "stover")) {
       setBranch(person.branch);
     }
     window.location.hash = `#/${view}/${id}`;
@@ -192,6 +192,11 @@ export default function App() {
             highlightIds={highlightIds}
             onSelect={openPerson}
             onBranch={setBranch}
+            onOpenMap={(id) => {
+              setSelectedId(id);
+              go("map");
+              window.location.hash = `#/map/${id}`;
+            }}
           />
         )}
         {view === "fan" && (

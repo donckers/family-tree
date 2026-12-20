@@ -8,7 +8,7 @@ interface Props {
   onSelect: (id: string) => void;
 }
 
-const PRESETS = [1776, 1830, 1861, 1918, 1944];
+const PRESETS = [1530, 1591, 1776, 1830, 1861, 1918, 1944];
 
 export function AliveView({ archive, selectedId, onSelect }: Props) {
   const selected = selectedId ? archive.byId.get(selectedId) : null;
@@ -26,7 +26,7 @@ export function AliveView({ archive, selectedId, onSelect }: Props) {
       <div className="panel" style={{ padding: 16, marginBottom: 16 }}>
         <div className="scrubber-row">
           <div className="year-readout">{year}</div>
-          <input className="scrubber" type="range" min={1587} max={2013} value={year} onChange={(e) => setYear(Number(e.target.value))} />
+          <input className="scrubber" type="range" min={archive.timeline.span.start} max={archive.timeline.span.end} value={year} onChange={(e) => setYear(Number(e.target.value))} />
         </div>
         <div className="chip-row" style={{ marginTop: 10 }}>
           {PRESETS.map((preset) => (

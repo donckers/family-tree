@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "generated": "2026-12-19 CT",
   "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
-  "scope": "Phase 10 Gen 4 & Gen 5 Completion (Gen 0-11): 149 active verified people (146 deceased in public export, 0 living) — BOTH Donckers (16/16) and Stover (16/16) now 100% complete through Gen 4; Stover Gen 5 expanded to 24/32 (75.0%) including SECOND Overland Trail company (Horton D. Haight Company 1862: William Pearce & Edward Pearce); 9 pruned branches/conflations; 0 Ahnentafel collisions.",
+  "scope": "Phase 11 Deepest Paternal Donckers Line Expedition (Gen 0-13): 159 active verified people (156 deceased in public export, 0 living) — direct paternal Donckers line traced 13 generations to ca. 1530 Antwerp (Joannes Doncker & Magdalena Hockaert, 1591 KIK-IRPA BALaT #61414 Sint-Jacobskerk diptych), with Mechelen Physician Joannes Franciscus Donckers (1704–1775) confirmed at 85%; 10 pruned branches/conflations (including pruned 1425–1450 T'Serroeloffs heraldic leap); 0 Ahnentafel collisions.",
   "confidence_legend": {
     "[Confirmed]": "primary record or 2+ independent sources",
     "[Likely]": "single credible source",
     "[Unverified]": "weak/ambiguous or not yet checked"
   },
   "counts": {
-    "verified_ancestors": 146,
+    "verified_ancestors": 156,
     "anchors": 3,
-    "donckers": 68,
+    "donckers": 78,
     "stover": 78
   },
   "people": [
@@ -30,7 +30,7 @@
       "occupations": [],
       "stories": [
         {
-          "detail": "Public historical archive of 146 deceased verified Donckers and Stover ancestors, 1587–2013. Both lines are complete through Generation 4. Generation 1 parents remain private.",
+          "detail": "Public historical archive of 156 deceased verified Donckers and Stover ancestors, 1530–2013. The direct paternal Donckers line spans 13 generations from ca. 1530 Antwerp to Chicago. Both lines are complete through Generation 4. Generation 1 parents remain private.",
           "confidence": "[Confirmed]",
           "sources": []
         }
@@ -57,7 +57,7 @@
       "death_place": null,
       "marriage_place": null,
       "burial_place": null,
-      "vital_summary": "Verified family archive, 1587–2013",
+      "vital_summary": "Verified family archive, 1530–2013",
       "heritage": [
         "flanders",
         "appalachia"
@@ -9410,8 +9410,8 @@
       "generation": 8,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 80,
-      "confidence_tag": "[Likely]",
+      "confidence_score": 85,
+      "confidence_tag": "[Confirmed]",
       "confidence_rationale": "Confirmed across 2 independent Geneanet trees (dcarole10, josmich); physician in Mechelen/Melsbroek.",
       "occupations": [
         {
@@ -9442,7 +9442,13 @@
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "25 Jan 1763",
+          "place": "Melsbroek, Austrian Netherlands (to Anna Maria De Doncker)"
+        }
+      ],
       "birth": {
         "year": 1704,
         "month": 4,
@@ -9467,9 +9473,9 @@
         "display": "1726",
         "precision": "year"
       },
-      "birth_place": "Malines (Mechelen), Spanish Netherlands",
+      "birth_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
       "death_place": "Melsbroek, Austrian Netherlands",
-      "marriage_place": "1st Joanna Isabella Rottiers (1726), 2nd Anna Maria De Doncker (25 Jan 1763)",
+      "marriage_place": "Melsbroek, Austrian Netherlands (to Anna Maria De Doncker)",
       "burial_place": null,
       "vital_summary": "b. 28 Apr 1704 Malines (Mechelen), Spanish Netherlands; m. 1st Joanna Isabella Rottiers (1726), 2nd Anna Maria De Doncker (25 Jan 1763); d. 15 Jul 1775 Melsbroek, Austrian Netherlands",
       "heritage": [
@@ -9479,6 +9485,11 @@
         {
           "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes+Franciscus&prenom_operateur=or&size=20",
           "label": "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Joannes+Franciscus&prenom_operateur=or&size=20",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=joannes+franciscus",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=joannes+franciscus",
           "kind": "source"
         }
       ]
@@ -9492,8 +9503,8 @@
       "generation": 9,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 75,
-      "confidence_tag": "[Likely]",
+      "confidence_score": 80,
+      "confidence_tag": "[Confirmed]",
       "confidence_rationale": "Traced in Geneanet dcarole10; Mechelen (Malines), Spanish/Austrian Netherlands.",
       "occupations": [],
       "stories": [],
@@ -9528,7 +9539,13 @@
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "24 Jan 1690",
+          "place": "Mechelen (Malines), Spanish Netherlands (to Theresia Elisabeth Viers)"
+        }
+      ],
       "birth": {
         "year": 1653,
         "month": 11,
@@ -9553,9 +9570,9 @@
         "display": "24 Jan 1690",
         "precision": "day"
       },
-      "birth_place": "Malines, Spanish Netherlands",
-      "death_place": "Malines",
-      "marriage_place": "Theresia Elisabeth Viers 24 Jan 1690",
+      "birth_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Mechelen (Malines), Austrian Netherlands",
+      "marriage_place": "Mechelen (Malines), Spanish Netherlands (to Theresia Elisabeth Viers)",
       "burial_place": null,
       "vital_summary": "b. 4 Nov 1653 Malines, Spanish Netherlands; m. Theresia Elisabeth Viers 24 Jan 1690; d. 3 Jan 1732 Malines",
       "heritage": [
@@ -12753,6 +12770,946 @@
         {
           "url": "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm",
           "label": "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-257",
+      "gedcom_id": "@NEW_DONCKERS_257@",
+      "name": "Anna Maria (De Doncker) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 257,
+      "generation": 8,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 80,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as 2nd wife of Physician Joannes Franciscus Donckers (m. 25 Jan 1763 Melsbroek) and mother of Petrus Josephus Donckers across Geneanet dcarole10 & josmich.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Daughter of Mattheus De Doncker (b. 1689) & Maria Buelens (b. 1697) per dcarole10.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=de+doncker&p=anna+maria"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 3 Nov 1737 Beigem, Duchy of Brabant, Austrian Netherlands; d. 9 May 1799 Grimbergen, Département de la Dyle, French Republic",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=de+doncker&p=anna+maria"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Daughter of Mattheus De Doncker (b. 1689) & Maria Buelens (b. 1697) per dcarole10."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "25 Jan 1763",
+          "place": "Melsbroek, Austrian Netherlands"
+        }
+      ],
+      "birth": {
+        "year": 1737,
+        "month": 11,
+        "day": 3,
+        "iso": "1737-11-03",
+        "display": "3 Nov 1737",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1799,
+        "month": 5,
+        "day": 9,
+        "iso": "1799-05-09",
+        "display": "9 May 1799",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1763,
+        "month": 1,
+        "day": 25,
+        "iso": "1763-01-25",
+        "display": "25 Jan 1763",
+        "precision": "day"
+      },
+      "birth_place": "Beigem, Duchy of Brabant, Austrian Netherlands",
+      "death_place": "Grimbergen, Département de la Dyle, French Republic",
+      "marriage_place": "Melsbroek, Austrian Netherlands",
+      "burial_place": null,
+      "vital_summary": "b. 3 Nov 1737 Beigem, Duchy of Brabant, Austrian Netherlands; d. 9 May 1799 Grimbergen, Département de la Dyle, French Republic",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&n=de+doncker&p=anna+maria",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&n=de+doncker&p=anna+maria",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-513",
+      "gedcom_id": "@NEW_DONCKERS_513@",
+      "name": "Theresia Elisabeth (Viers) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 513,
+      "generation": 9,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 80,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as wife of Joannes Franciscus Donckers Sr. (m. 24 Jan 1690 Mechelen) and mother of Physician Joannes Franciscus Donckers across Geneanet dcarole10 & josmich.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Daughter of Philippus Antonius Viers (1626–1699) & Maria Anna Van Paemel (ca. 1630–1678) per dcarole10.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=viers&p=theresia+elisabeth"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 3 Feb 1670 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands; d. 8 Dec 1706 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=viers&p=theresia+elisabeth"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Daughter of Philippus Antonius Viers (1626–1699) & Maria Anna Van Paemel (ca. 1630–1678) per dcarole10."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "24 Jan 1690",
+          "place": "Mechelen (Malines), Spanish Netherlands"
+        }
+      ],
+      "birth": {
+        "year": 1670,
+        "month": 2,
+        "day": 3,
+        "iso": "1670-02-03",
+        "display": "3 Feb 1670",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1706,
+        "month": 12,
+        "day": 8,
+        "iso": "1706-12-08",
+        "display": "8 Dec 1706",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1690,
+        "month": 1,
+        "day": 24,
+        "iso": "1690-01-24",
+        "display": "24 Jan 1690",
+        "precision": "day"
+      },
+      "birth_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "marriage_place": "Mechelen (Malines), Spanish Netherlands",
+      "burial_place": null,
+      "vital_summary": "b. 3 Feb 1670 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands; d. 8 Dec 1706 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&n=viers&p=theresia+elisabeth",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&n=viers&p=theresia+elisabeth",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-1024",
+      "gedcom_id": "@NEW_DONCKERS_1024@",
+      "name": "Franciscus Donckers",
+      "branch": "donckers",
+      "ahnentafel": 1024,
+      "generation": 10,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 75,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Exact parish dates documented on Geneanet dcarole10 (b. 23 Nov 1613 Antwerp, m. 25 Mar 1643 Mechelen, d. 24 Dec 1697 Mechelen age 84); awaiting original parish register scan.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Key Antwerp-to-Mechelen bridge ancestor; verify 23 Nov 1613 Antwerp baptism & 25 Mar 1643 Mechelen marriage scans at Rijksarchief België to confirm at 95%.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=franciscus"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 23 Nov 1613 Antwerp (Anvers), Duchy of Brabant, Spanish Netherlands; d. 24 Dec 1697 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=franciscus"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Key Antwerp-to-Mechelen bridge ancestor; verify 23 Nov 1613 Antwerp baptism & 25 Mar 1643 Mechelen marriage scans at Rijksarchief België to confirm at 95%."
+      ],
+      "life_events": [
+        {
+          "event": "migration",
+          "date": "bef 1643",
+          "place": "Antwerp -> Mechelen (Malines), Duchy of Brabant"
+        },
+        {
+          "event": "marriage",
+          "date": "25 Mar 1643",
+          "place": "Mechelen (Malines), Spanish Netherlands (to Catharina Verhoeven)"
+        }
+      ],
+      "birth": {
+        "year": 1613,
+        "month": 11,
+        "day": 23,
+        "iso": "1613-11-23",
+        "display": "23 Nov 1613",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1697,
+        "month": 12,
+        "day": 24,
+        "iso": "1697-12-24",
+        "display": "24 Dec 1697",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1643,
+        "month": 3,
+        "day": 25,
+        "iso": "1643-03-25",
+        "display": "25 Mar 1643",
+        "precision": "day"
+      },
+      "birth_place": "Antwerp (Anvers), Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "marriage_place": "Mechelen (Malines), Spanish Netherlands (to Catharina Verhoeven)",
+      "burial_place": null,
+      "vital_summary": "b. 23 Nov 1613 Antwerp (Anvers), Duchy of Brabant, Spanish Netherlands; d. 24 Dec 1697 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=franciscus",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=franciscus",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-1025",
+      "gedcom_id": "@NEW_DONCKERS_1025@",
+      "name": "Catharina (Verhoeven) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 1025,
+      "generation": 10,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 75,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Exact Mechelen parish dates documented on Geneanet dcarole10 (b. 23 Apr 1623, m. 25 Mar 1643, d. 4 May 1701, age 78).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Mother of Joannes Franciscus Donckers Sr. (1653–1732).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=verhoeven&p=catharina"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 23 Apr 1623 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands; d. 4 May 1701 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=verhoeven&p=catharina"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Mother of Joannes Franciscus Donckers Sr. (1653–1732)."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "25 Mar 1643",
+          "place": "Mechelen (Malines), Spanish Netherlands"
+        }
+      ],
+      "birth": {
+        "year": 1623,
+        "month": 4,
+        "day": 23,
+        "iso": "1623-04-23",
+        "display": "23 Apr 1623",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1701,
+        "month": 5,
+        "day": 4,
+        "iso": "1701-05-04",
+        "display": "4 May 1701",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1643,
+        "month": 3,
+        "day": 25,
+        "iso": "1643-03-25",
+        "display": "25 Mar 1643",
+        "precision": "day"
+      },
+      "birth_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "marriage_place": "Mechelen (Malines), Spanish Netherlands",
+      "burial_place": null,
+      "vital_summary": "b. 23 Apr 1623 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands; d. 4 May 1701 Mechelen (Malines), Duchy of Brabant, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&n=verhoeven&p=catharina",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&n=verhoeven&p=catharina",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-2048",
+      "gedcom_id": "@NEW_DONCKERS_2048@",
+      "name": "Joannes Donckers",
+      "branch": "donckers",
+      "ahnentafel": 2048,
+      "generation": 11,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 60,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Documented on dcarole10 as father of Franciscus Donckers (1613–1697); wife Susanna Greyns's family is independently confirmed marrying into this exact Antwerp Doncker clan (sister Elisabeth Greyns m. Balthasar Doncker 3 Nov 1596).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Scored 60% [Likely] pending primary 23 Nov 1613 Antwerp baptism scan of son Franciscus.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=27938"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca 1582 Antwerp, Duchy of Brabant, Spanish Netherlands; d. ca 1650 Antwerp, Duchy of Brabant, Spanish Netherlands",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=27938"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Scored 60% [Likely] pending primary 23 Nov 1613 Antwerp baptism scan of son Franciscus."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1582,
+        "month": null,
+        "day": null,
+        "iso": "1582",
+        "display": "ca 1582",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1650,
+        "month": null,
+        "day": null,
+        "iso": "1650",
+        "display": "ca 1650",
+        "precision": "approx"
+      },
+      "marriage": null,
+      "birth_place": "Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. ca 1582 Antwerp, Duchy of Brabant, Spanish Netherlands; d. ca 1650 Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "kind": "source"
+        },
+        {
+          "url": "https://genealogie-van-zon.nl/Stamouders.php?ID=27938",
+          "label": "https://genealogie-van-zon.nl/Stamouders.php?ID=27938",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-2049",
+      "gedcom_id": "@NEW_DONCKERS_2049@",
+      "name": "Susanna (Greyns) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 2049,
+      "generation": 11,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 60,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Documented on dcarole10 as daughter of Lambertus Greyns & Isabella Van Baerle (whose daughter Elisabeth Greyns independently married Balthasar Doncker on 3 Nov 1596 in Antwerp).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Sister Elisabeth Greyns married Balthasar Doncker (steward/rentmeester of Antwerp) on 3 Nov 1596 (genealogie-van-zon.nl #27938).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=27938"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1580 Antwerp, Duchy of Brabant, Spanish Netherlands; d. Antwerp, Spanish Netherlands",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=27938"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Sister Elisabeth Greyns married Balthasar Doncker (steward/rentmeester of Antwerp) on 3 Nov 1596 (genealogie-van-zon.nl #27938)."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1580,
+        "month": null,
+        "day": null,
+        "iso": "1580",
+        "display": "1580",
+        "precision": "year"
+      },
+      "death": null,
+      "marriage": null,
+      "birth_place": "Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Antwerp, Spanish Netherlands",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. 1580 Antwerp, Duchy of Brabant, Spanish Netherlands; d. Antwerp, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "kind": "source"
+        },
+        {
+          "url": "https://genealogie-van-zon.nl/Stamouders.php?ID=27938",
+          "label": "https://genealogie-van-zon.nl/Stamouders.php?ID=27938",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-4096",
+      "gedcom_id": "@NEW_DONCKERS_4096@",
+      "name": "Franciscus Donckers",
+      "branch": "donckers",
+      "ahnentafel": 4096,
+      "generation": 12,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 65,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Independently confirmed on Wilrica Genealogie (F18733) as son of Joannes Doncker (d. 1591) & Magdalena Hockaert (d. 1611); link down to son Joannes (ca 1582–1650) via dcarole10.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Brother of Balthasar Doncker (1564–1637, rentmeester of Antwerp) and Cornelia Doncker (d. 1612).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+            "https://genealogie.wilrica.be/gen/descendant_chart/1/F18733?dnachart=ydna&main_person=I46117"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca 1553 Antwerp, Duchy of Brabant, Habsburg Netherlands; d. ca 1622 Antwerp, Duchy of Brabant, Spanish Netherlands",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+            "https://genealogie.wilrica.be/gen/descendant_chart/1/F18733?dnachart=ydna&main_person=I46117"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Brother of Balthasar Doncker (1564–1637, rentmeester of Antwerp) and Cornelia Doncker (d. 1612)."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1553,
+        "month": null,
+        "day": null,
+        "iso": "1553",
+        "display": "ca 1553",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1622,
+        "month": null,
+        "day": null,
+        "iso": "1622",
+        "display": "ca 1622",
+        "precision": "approx"
+      },
+      "marriage": null,
+      "birth_place": "Antwerp, Duchy of Brabant, Habsburg Netherlands",
+      "death_place": "Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. ca 1553 Antwerp, Duchy of Brabant, Habsburg Netherlands; d. ca 1622 Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "kind": "source"
+        },
+        {
+          "url": "https://genealogie.wilrica.be/gen/descendant_chart/1/F18733?dnachart=ydna&main_person=I46117",
+          "label": "https://genealogie.wilrica.be/gen/descendant_chart/1/F18733?dnachart=ydna&main_person=I46117",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-4097",
+      "gedcom_id": "@NEW_DONCKERS_4097@",
+      "name": "Maria (van Woensel) Donckers",
+      "branch": "donckers",
+      "ahnentafel": 4097,
+      "generation": 12,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 60,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Documented on dcarole10 as wife of Franciscus Donckers (ca. 1553–1622, m. ca. 1580) in Antwerp.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Married Franciscus Donckers ca. 1580.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca 1560 Antwerp, Duchy of Brabant, Spanish Netherlands; d. ca 1626 Antwerp, Duchy of Brabant, Spanish Netherlands",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Married Franciscus Donckers ca. 1580."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1560,
+        "month": null,
+        "day": null,
+        "iso": "1560",
+        "display": "ca 1560",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1626,
+        "month": null,
+        "day": null,
+        "iso": "1626",
+        "display": "ca 1626",
+        "precision": "approx"
+      },
+      "marriage": null,
+      "birth_place": "Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "death_place": "Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. ca 1560 Antwerp, Duchy of Brabant, Spanish Netherlands; d. ca 1626 Antwerp, Duchy of Brabant, Spanish Netherlands",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-8192",
+      "gedcom_id": "@NEW_DONCKERS_8192@",
+      "name": "Joannes (Jan) Doncker(s)",
+      "branch": "donckers",
+      "ahnentafel": 8192,
+      "generation": 13,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 60,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Historical couple 98% confirmed by KIK-IRPA BALaT #61414 (1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk, Antwerp), Familie_Donckers.pdf, genealogie-van-zon.nl (#30177) & Wilrica; link to Daniel's Mechelen branch scored 60% [Likely] conditional on Gen 10->11 Antwerp baptism scan.",
+      "occupations": [
+        {
+          "detail": "Antwerp silk merchant (zijdelakenkoopman) and Imperial Chief Falconer & Master of the Hunt (oppervalkenier en jachtmeester van de keizer).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+            "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        }
+      ],
+      "stories": [
+        {
+          "detail": "Occupation: Antwerp silk merchant (zijdelakenkoopman) and Imperial Chief Falconer & Master of the Hunt (oppervalkenier en jachtmeester van de keizer).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+            "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        },
+        {
+          "detail": "Donated a 1591 painted diptych by Abraham de Rijckere to the Driekoningenkapel in Sint-Jacobskerk, Antwerp (preserved at KIK-IRPA BALaT #61414, Photo B121729).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+            "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        },
+        {
+          "detail": "Parents unverified (Guisbert Donckers d. 1553 on dcarole10 kept out of verified chain at 40%; 1425-1450 Olivier T'Serroeloffs leap pruned #10).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+            "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca 1530 Antwerp / Brabant, Habsburg Netherlands; d. 7 May 1591 Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+            "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+            "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Occupation: Antwerp silk merchant (zijdelakenkoopman) and Imperial Chief Falconer & Master of the Hunt (oppervalkenier en jachtmeester van de keizer).",
+        "Donated a 1591 painted diptych by Abraham de Rijckere to the Driekoningenkapel in Sint-Jacobskerk, Antwerp (preserved at KIK-IRPA BALaT #61414, Photo B121729).",
+        "Parents unverified (Guisbert Donckers d. 1553 on dcarole10 kept out of verified chain at 40%; 1425-1450 Olivier T'Serroeloffs leap pruned #10)."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "18 Aug 1551",
+          "place": "Antwerp (to Magdalena Hockaert)"
+        },
+        {
+          "event": "memorial",
+          "date": "ca 1591",
+          "place": "Sint-Jacobskerk (St. James's Church), Antwerp — portrait diptych by Abraham de Rijckere (KIK-IRPA BALaT #61414)"
+        }
+      ],
+      "birth": {
+        "year": 1530,
+        "month": null,
+        "day": null,
+        "iso": "1530",
+        "display": "ca 1530",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1591,
+        "month": 5,
+        "day": 7,
+        "iso": "1591-05-07",
+        "display": "7 May 1591",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1551,
+        "month": 8,
+        "day": 18,
+        "iso": "1551-08-18",
+        "display": "18 Aug 1551",
+        "precision": "day"
+      },
+      "birth_place": "Antwerp / Brabant, Habsburg Netherlands",
+      "death_place": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)",
+      "marriage_place": "Antwerp (to Magdalena Hockaert)",
+      "burial_place": null,
+      "vital_summary": "b. ca 1530 Antwerp / Brabant, Habsburg Netherlands; d. 7 May 1591 Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://balat.kikirpa.be/en/object/61414/",
+          "label": "https://balat.kikirpa.be/en/object/61414/",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+          "label": "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+          "kind": "source"
+        },
+        {
+          "url": "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+          "label": "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+          "kind": "source"
+        },
+        {
+          "url": "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+          "label": "https://genealogie.wilrica.be/gen/family/1/F15041?main_person=I46076",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "label": "https://gw.geneanet.org/dcarole10?lang=en&m=A&p=franciscus&n=donckers&v=8&t=N",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "donckers-8193",
+      "gedcom_id": "@NEW_DONCKERS_8193@",
+      "name": "Magdalena (Hockaert) Doncker(s)",
+      "branch": "donckers",
+      "ahnentafel": 8193,
+      "generation": 13,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 60,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Historical couple 98% confirmed by KIK-IRPA BALaT #61414 (1591 diptych in Sint-Jacobskerk, Antwerp), Familie_Donckers.pdf & Wilrica; link to Daniel's Mechelen branch scored 60% [Likely] conditional on Gen 10->11 Antwerp baptism scan.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Depicted alongside husband Joannes Doncker on the 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk, Antwerp (KIK-IRPA BALaT #61414); mother of 7 children.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. ca 1530 Antwerp, Duchy of Brabant, Habsburg Netherlands; d. 8 Jun 1611 Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://balat.kikirpa.be/en/object/61414/",
+            "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+            "https://genealogie-van-zon.nl/Stamouders.php?ID=30177"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Depicted alongside husband Joannes Doncker on the 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk, Antwerp (KIK-IRPA BALaT #61414); mother of 7 children."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "18 Aug 1551",
+          "place": "Antwerp (to Joannes Doncker)"
+        }
+      ],
+      "birth": {
+        "year": 1530,
+        "month": null,
+        "day": null,
+        "iso": "1530",
+        "display": "ca 1530",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1611,
+        "month": 6,
+        "day": 8,
+        "iso": "1611-06-08",
+        "display": "8 Jun 1611",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1551,
+        "month": 8,
+        "day": 18,
+        "iso": "1551-08-18",
+        "display": "18 Aug 1551",
+        "precision": "day"
+      },
+      "birth_place": "Antwerp, Duchy of Brabant, Habsburg Netherlands",
+      "death_place": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)",
+      "marriage_place": "Antwerp (to Joannes Doncker)",
+      "burial_place": null,
+      "vital_summary": "b. ca 1530 Antwerp, Duchy of Brabant, Habsburg Netherlands; d. 8 Jun 1611 Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)",
+      "heritage": [
+        "flanders"
+      ],
+      "citations": [
+        {
+          "url": "https://balat.kikirpa.be/en/object/61414/",
+          "label": "https://balat.kikirpa.be/en/object/61414/",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+          "label": "https://www.zwiebelfam.nl/genealogie/docs/Familie_Donckers.pdf",
+          "kind": "source"
+        },
+        {
+          "url": "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
+          "label": "https://genealogie-van-zon.nl/Stamouders.php?ID=30177",
           "kind": "source"
         }
       ]

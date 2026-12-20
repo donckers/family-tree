@@ -7,7 +7,7 @@ export function AuditView({ archive }: { archive: Archive }) {
       <div className="hero">
         <h1>Pruned branches & audit log</h1>
         <p className="muted">
-          Nine disproved or conflated lines were removed during the Phase 1–10 audit, including the Richard Estill Oldham / Uriah Holden surname conflation and the Jacob Stover & Sarah Boone (Daniel Boone’s aunt) famous-person attachment. The Phase 10 v7.0 archive holds 146 deceased ancestors, with both Donckers and Stover complete through Generation 4. Four historical spouses remain documented because they are part of the record, not the bloodline pedigree.
+          Ten disproved or conflated lines were removed during the Phase 1–11 audit, including the Richard Estill Oldham / Uriah Holden surname conflation, the Jacob Stover & Sarah Boone (Daniel Boone’s aunt) famous-person attachment, and the medieval 1425/1450 Olivier Nicolas Donckers / Olivier Donckers T'Sallart de T'Serroloffs heraldic graft. The Phase 11 v8.0 archive holds 156 deceased ancestors. The direct paternal Donckers line now spans 13 generations from ca. 1530 Antwerp (Joannes Doncker and Magdalena Hockaert; 1591 Sint-Jacobskerk diptych, KIK-IRPA BALaT #61414) through Mechelen and Waasland to Chicago. Both Donckers and Stover remain complete through Generation 4. Four historical spouses remain documented because they are part of the record, not the bloodline pedigree.
         </p>
       </div>
       <h2>Pruned branches</h2>

@@ -3394,22 +3394,42 @@
         {
           "kind": "born",
           "year": 1704,
-          "place_id": "malines",
+          "place_id": "mechelen",
           "label": "Mechelen, Belgium",
           "lat": 51.0259,
           "lng": 4.4776,
           "detail": "Joannes Franciscus Donckers (Physician) born",
-          "source_text": "Malines (Mechelen), Spanish Netherlands"
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
         },
         {
           "kind": "worked",
           "year": 1704,
-          "place_id": "malines",
+          "place_id": "mechelen",
           "label": "Mechelen, Belgium",
           "lat": 51.0259,
           "lng": 4.4776,
           "detail": "Médecin (Physician)",
-          "source_text": "Malines (Mechelen), Spanish Netherlands"
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1726,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Joannes Franciscus Donckers (Physician) married",
+          "source_text": "Melsbroek, Austrian Netherlands (to Anna Maria De Doncker)"
+        },
+        {
+          "kind": "married",
+          "year": 1763,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Melsbroek, Austrian Netherlands (to Anna Maria De Doncker)",
+          "source_text": "Melsbroek, Austrian Netherlands (to Anna Maria De Doncker)"
         },
         {
           "kind": "lived",
@@ -3452,32 +3472,42 @@
         {
           "kind": "born",
           "year": 1653,
-          "place_id": "malines",
+          "place_id": "mechelen",
           "label": "Mechelen, Belgium",
           "lat": 51.0259,
           "lng": 4.4776,
           "detail": "Joannes Franciscus Donckers Sr. born",
-          "source_text": "Malines, Spanish Netherlands"
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
         },
         {
           "kind": "lived",
           "year": 1653,
-          "place_id": "malines",
+          "place_id": "mechelen",
           "label": "Mechelen, Belgium",
           "lat": 51.0259,
           "lng": 4.4776,
           "detail": "Documented residence: Mechelen, Belgium",
-          "source_text": "Malines, Spanish Netherlands"
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1690,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Joannes Franciscus Donckers Sr. married",
+          "source_text": "Mechelen (Malines), Spanish Netherlands (to Theresia Elisabeth Viers)"
         },
         {
           "kind": "died",
           "year": 1732,
-          "place_id": "malines",
+          "place_id": "mechelen",
           "label": "Mechelen, Belgium",
           "lat": 51.0259,
           "lng": 4.4776,
           "detail": "Joannes Franciscus Donckers Sr. died",
-          "source_text": "Malines"
+          "source_text": "Mechelen (Malines), Austrian Netherlands"
         }
       ]
     },
@@ -5436,24 +5466,524 @@
           "source_text": "Georgia / South Carolina"
         }
       ]
+    },
+    {
+      "person_id": "donckers-257",
+      "name": "Anna Maria (De Doncker) Donckers",
+      "branch": "donckers",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1737,
+          "place_id": "beigem",
+          "label": "Beigem, Belgium",
+          "lat": 50.953,
+          "lng": 4.365,
+          "detail": "Anna Maria (De Doncker) Donckers born",
+          "source_text": "Beigem, Duchy of Brabant, Austrian Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1763,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Anna Maria (De Doncker) Donckers married",
+          "source_text": "Melsbroek, Austrian Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1799,
+          "place_id": "grimbergen",
+          "label": "Grimbergen, Belgium",
+          "lat": 50.934,
+          "lng": 4.372,
+          "detail": "Later residence: Grimbergen, Belgium",
+          "source_text": "Grimbergen, Département de la Dyle, French Republic"
+        },
+        {
+          "kind": "traveled",
+          "year": 1799,
+          "place_id": "grimbergen",
+          "label": "Grimbergen, Belgium",
+          "lat": 50.934,
+          "lng": 4.372,
+          "detail": "Moved from Beigem, Belgium to Grimbergen, Belgium",
+          "source_text": "Grimbergen, Département de la Dyle, French Republic"
+        },
+        {
+          "kind": "died",
+          "year": 1799,
+          "place_id": "grimbergen",
+          "label": "Grimbergen, Belgium",
+          "lat": 50.934,
+          "lng": 4.372,
+          "detail": "Anna Maria (De Doncker) Donckers died",
+          "source_text": "Grimbergen, Département de la Dyle, French Republic"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-513",
+      "name": "Theresia Elisabeth (Viers) Donckers",
+      "branch": "donckers",
+      "generation": 9,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1670,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Theresia Elisabeth (Viers) Donckers born",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1670,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Documented residence: Mechelen, Belgium",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1690,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Theresia Elisabeth (Viers) Donckers married",
+          "source_text": "Mechelen (Malines), Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1706,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Theresia Elisabeth (Viers) Donckers died",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-1024",
+      "name": "Franciscus Donckers",
+      "branch": "donckers",
+      "generation": 10,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1613,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Franciscus Donckers born",
+          "source_text": "Antwerp (Anvers), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1643,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Franciscus Donckers married",
+          "source_text": "Mechelen (Malines), Spanish Netherlands (to Catharina Verhoeven)"
+        },
+        {
+          "kind": "traveled",
+          "year": 1643,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Antwerp -> Mechelen (Malines), Duchy of Brabant",
+          "source_text": "Antwerp"
+        },
+        {
+          "kind": "traveled",
+          "year": 1643,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Antwerp -> Mechelen (Malines), Duchy of Brabant",
+          "source_text": "Mechelen (Malines), Duchy of Brabant"
+        },
+        {
+          "kind": "lived",
+          "year": 1697,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Later residence: Mechelen, Belgium",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "traveled",
+          "year": 1697,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Moved from Antwerp, Belgium to Mechelen, Belgium",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1697,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Franciscus Donckers died",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-1025",
+      "name": "Catharina (Verhoeven) Donckers",
+      "branch": "donckers",
+      "generation": 10,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1623,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Catharina (Verhoeven) Donckers born",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1623,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Documented residence: Mechelen, Belgium",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1643,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Catharina (Verhoeven) Donckers married",
+          "source_text": "Mechelen (Malines), Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1701,
+          "place_id": "mechelen",
+          "label": "Mechelen, Belgium",
+          "lat": 51.0259,
+          "lng": 4.4776,
+          "detail": "Catharina (Verhoeven) Donckers died",
+          "source_text": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-2048",
+      "name": "Joannes Donckers",
+      "branch": "donckers",
+      "generation": 11,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1582,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Joannes Donckers born",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1582,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Documented residence: Antwerp, Belgium",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1650,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Joannes Donckers died",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-2049",
+      "name": "Susanna (Greyns) Donckers",
+      "branch": "donckers",
+      "generation": 11,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1580,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Susanna (Greyns) Donckers born",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1580,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Documented residence: Antwerp, Belgium",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Susanna (Greyns) Donckers died",
+          "source_text": "Antwerp, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-4096",
+      "name": "Franciscus Donckers",
+      "branch": "donckers",
+      "generation": 12,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1553,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Franciscus Donckers born",
+          "source_text": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1553,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Documented residence: Antwerp, Belgium",
+          "source_text": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1622,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Franciscus Donckers died",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-4097",
+      "name": "Maria (van Woensel) Donckers",
+      "branch": "donckers",
+      "generation": 12,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1560,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Maria (van Woensel) Donckers born",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1560,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Documented residence: Antwerp, Belgium",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1626,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Maria (van Woensel) Donckers died",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-8192",
+      "name": "Joannes (Jan) Doncker(s)",
+      "branch": "donckers",
+      "generation": 13,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1530,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Joannes (Jan) Doncker(s) born",
+          "source_text": "Antwerp / Brabant, Habsburg Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1530,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Documented residence: Antwerp, Belgium",
+          "source_text": "Antwerp / Brabant, Habsburg Netherlands"
+        },
+        {
+          "kind": "worked",
+          "year": 1530,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Antwerp silk merchant (zijdelakenkoopman) and Imperial Chief Falconer & Master of the Hunt (oppervalkenier en jachtmeester van de keizer).",
+          "source_text": "Antwerp silk merchant (zijdelakenkoopman) and Imperial Chief Falconer & Master of the Hunt (oppervalkenier en jachtmeester van de keizer)."
+        },
+        {
+          "kind": "married",
+          "year": 1551,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Joannes (Jan) Doncker(s) married",
+          "source_text": "Antwerp (to Magdalena Hockaert)"
+        },
+        {
+          "kind": "lived",
+          "year": 1591,
+          "place_id": "antwerp",
+          "label": "Sint-Jacobskerk, Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Sint-Jacobskerk (St. James's Church), Antwerp — portrait diptych by Abraham de Rijckere (KIK-IRPA BALaT #61414)",
+          "source_text": "Sint-Jacobskerk (St. James's Church), Antwerp — portrait diptych by Abraham de Rijckere (KIK-IRPA BALaT #61414)"
+        },
+        {
+          "kind": "died",
+          "year": 1591,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Joannes (Jan) Doncker(s) died",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-8193",
+      "name": "Magdalena (Hockaert) Doncker(s)",
+      "branch": "donckers",
+      "generation": 13,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1530,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Magdalena (Hockaert) Doncker(s) born",
+          "source_text": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+        },
+        {
+          "kind": "lived",
+          "year": 1530,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Documented residence: Antwerp, Belgium",
+          "source_text": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+        },
+        {
+          "kind": "married",
+          "year": 1551,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Magdalena (Hockaert) Doncker(s) married",
+          "source_text": "Antwerp (to Joannes Doncker)"
+        },
+        {
+          "kind": "died",
+          "year": 1611,
+          "place_id": "antwerp",
+          "label": "Antwerp, Belgium",
+          "lat": 51.2194,
+          "lng": 4.4025,
+          "detail": "Magdalena (Hockaert) Doncker(s) died",
+          "source_text": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)"
+        }
+      ]
     }
   ],
   "routes": [
     {
       "id": "flanders",
-      "name": "Belgian Flanders 1587–1907",
+      "name": "Belgian Flanders 1530–1907",
       "years": [
-        1587,
+        1530,
         1907
       ],
       "branch": "donckers",
-      "summary": "Lokeren, Mechelen, Beveren-Waas, Kieldrecht and Kallo — from Jan de Roover (1587) through the Donckers, Impens, Cavens, De Roover and Van Broeck households.",
+      "summary": "A 500-year, 13-generation paternal Donckers chain from Joannes (Jan) Doncker(s) and Magdalena Hockaert (ca. 1530, Antwerp) through Mechelen, Melsbroek, and Waasland (Beveren, Verrebroek, Kieldrecht, Kallo) to Chicago. The 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). Jan de Roover (1587, Lokeren) remains the deepest verified de Roover ancestor.",
       "stops": [
         {
-          "label": "Lokeren",
-          "place_id": "lokeren",
-          "lat": 51.1036,
-          "lng": 3.9934
+          "label": "Antwerp",
+          "place_id": "antwerp",
+          "lat": 51.2194,
+          "lng": 4.4025
         },
         {
           "label": "Mechelen",
@@ -5462,10 +5992,22 @@
           "lng": 4.4776
         },
         {
+          "label": "Melsbroek",
+          "place_id": "melsbroek",
+          "lat": 50.914,
+          "lng": 4.478
+        },
+        {
           "label": "Beveren-Waas",
           "place_id": "beveren-waas",
           "lat": 51.2119,
           "lng": 4.2564
+        },
+        {
+          "label": "Verrebroek",
+          "place_id": "verrebroek",
+          "lat": 51.27,
+          "lng": 4.193
         },
         {
           "label": "Kieldrecht",
@@ -5760,6 +6302,72 @@
           "place_id": "toronto",
           "lat": 43.6532,
           "lng": -79.3832
+        },
+        {
+          "label": "Chicago",
+          "place_id": "chicago",
+          "lat": 41.8781,
+          "lng": -87.6298
+        }
+      ]
+    },
+    {
+      "id": "donckers-paternal-1530",
+      "name": "Antwerp → Mechelen → Waasland → Chicago",
+      "years": [
+        1530,
+        2013
+      ],
+      "branch": "donckers",
+      "summary": "Direct paternal Donckers chain: Joannes (Jan) Doncker(s) and Magdalena Hockaert in Antwerp (ca. 1530), Franciscus Donckers from Antwerp to Mechelen, the Mechelen physician household and Melsbroek, then Beveren, Verrebroek, Kieldrecht, and Kallo before the 20th-century move to Superior and Chicago.",
+      "stops": [
+        {
+          "label": "Antwerp",
+          "place_id": "antwerp",
+          "lat": 51.2194,
+          "lng": 4.4025
+        },
+        {
+          "label": "Mechelen",
+          "place_id": "mechelen",
+          "lat": 51.0259,
+          "lng": 4.4776
+        },
+        {
+          "label": "Melsbroek",
+          "place_id": "melsbroek",
+          "lat": 50.914,
+          "lng": 4.478
+        },
+        {
+          "label": "Beveren",
+          "place_id": "beveren",
+          "lat": 51.2119,
+          "lng": 4.2564
+        },
+        {
+          "label": "Verrebroek",
+          "place_id": "verrebroek",
+          "lat": 51.27,
+          "lng": 4.193
+        },
+        {
+          "label": "Kieldrecht",
+          "place_id": "kieldrecht",
+          "lat": 51.289,
+          "lng": 4.175
+        },
+        {
+          "label": "Kallo",
+          "place_id": "kallo",
+          "lat": 51.252,
+          "lng": 4.275
+        },
+        {
+          "label": "Superior, WI",
+          "place_id": "superior",
+          "lat": 46.7208,
+          "lng": -92.1041
         },
         {
           "label": "Chicago",

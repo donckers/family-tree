@@ -19,7 +19,7 @@ function colorFor(person: Person, mode: FanColor): string {
   }
   if (mode === "century") {
     const year = person.birth?.year ?? 1800;
-    const hue = Math.max(190, Math.min(40, 220 - (year - 1587) * 0.4));
+    const hue = Math.max(190, Math.min(40, 220 - (year - 1530) * 0.4));
     return `hsl(${hue} 80% 58%)`;
   }
   const heritage = person.heritage[0] ?? "flanders";
@@ -44,8 +44,8 @@ export function FanChart({ archive, branch, selectedId, onSelect, onBranch }: Pr
   });
 
   const slices = useMemo(() => {
-    const cx = 360;
-    const cy = 360;
+    const cx = 420;
+    const cy = 420;
     const inner = 54;
     const ring = 28;
     return people.map((person) => {
@@ -75,7 +75,7 @@ export function FanChart({ archive, branch, selectedId, onSelect, onBranch }: Pr
     <div className="fan-shell">
       <div className="hero">
         <h1>Radial fan chart</h1>
-        <p className="muted">Concentric generations from the grandparents outward to the 1587 roots. Click a slice to inspect or recenter the archive on that life.</p>
+        <p className="muted">Concentric generations from the grandparents outward to the ca. 1530 Antwerp Donckers roots. Click a slice to inspect or recenter the archive on that life.</p>
       </div>
       <div className="fan-layout">
         <aside className="panel fan-side">
@@ -97,10 +97,10 @@ export function FanChart({ archive, branch, selectedId, onSelect, onBranch }: Pr
           ) : null}
         </aside>
         <div className="fan-canvas">
-          <svg className="fan-svg" viewBox="0 0 720 720">
-            <circle cx="360" cy="360" r="46" fill="rgba(59,130,246,0.18)" stroke="rgba(148,163,184,0.3)" />
-            <text x="360" y="356" textAnchor="middle" fill="currentColor" fontSize="13">Gen 2</text>
-            <text x="360" y="374" textAnchor="middle" fill="#94a3b8" fontSize="11">roots outward</text>
+          <svg className="fan-svg" viewBox="0 0 840 840">
+            <circle cx="420" cy="420" r="46" fill="rgba(59,130,246,0.18)" stroke="rgba(148,163,184,0.3)" />
+            <text x="420" y="416" textAnchor="middle" fill="currentColor" fontSize="13">Gen 2</text>
+            <text x="420" y="434" textAnchor="middle" fill="#94a3b8" fontSize="11">roots outward</text>
             {slices.map((slice) => (
               <path
                 key={slice.person.id}

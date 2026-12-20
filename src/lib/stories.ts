@@ -5,15 +5,27 @@ export interface LineageStory {
   personId: string;
   summary: string;
   mapMode: "journey" | "dispersal" | "timelapse";
+  href?: string;
+  hrefLabel?: string;
 }
 
 export const LINEAGE_STORIES: LineageStory[] = [
   {
+    id: "antwerp-1530",
+    title: "1530 Antwerp: 13-generation Donckers chain",
+    year: 1530,
+    personId: "donckers-8192",
+    summary: "Joannes (Jan) Doncker(s) and Magdalena Hockaert, both born ca. 1530 in Antwerp, open a 500-year paternal Donckers chain across 13 generations: Antwerp silk merchant and Imperial Chief Falconer, then Mechelen, Waasland, and Chicago. They married 18 Aug 1551. The couple is the historical pair on the 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk (KIK-IRPA BALaT #61414). The 1425/1450 Olivier T'Serroloffs heraldic graft is pruned.",
+    mapMode: "journey",
+    href: "https://balat.kikirpa.be/en/object/61414/",
+    hrefLabel: "1591 Sint-Jacobskerk portrait diptych (KIK-IRPA BALaT #61414)",
+  },
+  {
     id: "lokeren-1587",
-    title: "1587 Lokeren roots",
+    title: "1587 Lokeren de Roover roots",
     year: 1587,
     personId: "donckers-2112",
-    summary: "Jan de Roover, born in Lokeren in the Spanish Netherlands, is the deepest verified root on the Donckers line.",
+    summary: "Jan de Roover, born in Lokeren in the Spanish Netherlands, is the deepest verified de Roover ancestor on the Donckers line.",
     mapMode: "dispersal",
   },
   {
@@ -21,7 +33,7 @@ export const LINEAGE_STORIES: LineageStory[] = [
     title: "1704 Mechelen physician",
     year: 1704,
     personId: "donckers-256",
-    summary: "Joannes Franciscus Donckers, a physician born in Malines (Mechelen), links the urban medical household to later Beveren and Melsbroek lives.",
+    summary: "Joannes Franciscus Donckers, a physician born in Malines (Mechelen) and confirmed at 85%, links the Antwerp–Mechelen Donckers household to later Melsbroek, Beveren, and Waasland lives. His wife Anna Maria De Doncker is confirmed at 80%.",
     mapMode: "journey",
   },
   {

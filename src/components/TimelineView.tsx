@@ -11,7 +11,7 @@ interface Props {
 export function TimelineView({ archive, branch, onSelect, onHighlight }: Props) {
   const start = archive.timeline.span.start;
   const end = archive.timeline.span.end;
-  const [year, setYear] = useState(1587);
+  const [year, setYear] = useState(start);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
   const [activeEvent, setActiveEvent] = useState<string | null>(null);
@@ -51,7 +51,7 @@ export function TimelineView({ archive, branch, onSelect, onHighlight }: Props) 
     <div className="timeline-shell">
       <div className="hero">
         <h1>Animated navigation timeline</h1>
-        <p className="muted">Step through 1587–2013. Lifespan bars and historical markers stay in sync with the ancestors who lived through each year.</p>
+        <p className="muted">Step through {start}–{end}. Lifespan bars and historical markers stay in sync with the ancestors who lived through each year.</p>
       </div>
       <div className="panel" style={{ padding: 16 }}>
         <div className="scrubber-row">

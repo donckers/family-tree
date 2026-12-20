@@ -47,13 +47,13 @@ def main() -> None:
     ]
     if source_living:
         raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
-    if len(source.get("people") or {}) != 146:
-        raise SystemExit(f"Expected 146 source people, found {len(source.get('people') or {})}")
+    if len(source.get("people") or {}) != 156:
+        raise SystemExit(f"Expected 156 source people, found {len(source.get('people') or {})}")
 
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
-    if len(ancestors) != 146:
-        raise SystemExit(f"Expected 146 verified ancestors, found {len(ancestors)}")
+    if len(ancestors) != 156:
+        raise SystemExit(f"Expected 156 verified ancestors, found {len(ancestors)}")
 
     for branch in ("donckers", "stover"):
         gen4 = [p for p in ancestors if p.get("branch") == branch and p.get("generation") == 4]
@@ -78,19 +78,42 @@ def main() -> None:
         if edge["a"] not in ids or edge["b"] not in ids:
             raise SystemExit(f"Broken spouse edge: {edge}")
 
-    if len(pruned["pruned_branches"]) != 9:
-        raise SystemExit("Expected 9 pruned branches")
+    if len(pruned["pruned_branches"]) != 10:
+        raise SystemExit("Expected 10 pruned branches")
     if len(pruned["non_tree_spouses"]) != 4:
         raise SystemExit("Expected 4 historical non-tree spouses")
 
-    if timeline["span"]["start"] != 1587 or timeline["span"]["end"] != 2013:
-        raise SystemExit("Timeline span must be 1587–2013")
+    if timeline["span"]["start"] != 1530 or timeline["span"]["end"] != 2013:
+        raise SystemExit("Timeline span must be 1530–2013")
+
+    ahn_donckers = {(p.get("ahnentafel"), p.get("generation")) for p in ancestors if p.get("branch") == "donckers"}
+    for ahn, gen in ((8192, 13), (8193, 13), (4096, 12), (4097, 12), (2048, 11), (2049, 11), (1024, 10), (1025, 10), (512, 9), (513, 9), (256, 8), (257, 8)):
+        if (ahn, gen) not in ahn_donckers:
+            raise SystemExit(f"Expected Donckers Ahnentafel {ahn} in generation {gen}")
 
     place_ids = set()
+    places_by_id = {}
     for place in locations["places"]:
         if not valid_coord(place["lat"], place["lng"]):
             raise SystemExit(f"Invalid coordinates for {place}")
         place_ids.add(place["id"])
+        places_by_id[place["id"]] = place
+
+    required_flemish = {
+        "antwerp": (51.2194, 4.4025),
+        "mechelen": (51.0259, 4.4776),
+        "melsbroek": (50.9140, 4.4780),
+        "beveren": (51.2119, 4.2564),
+        "verrebroek": (51.2700, 4.1930),
+        "kieldrecht": (51.2890, 4.1750),
+        "kallo": (51.2520, 4.2750),
+    }
+    for place_id, (lat, lng) in required_flemish.items():
+        place = places_by_id.get(place_id)
+        if not place:
+            raise SystemExit(f"Missing Flemish location: {place_id}")
+        if abs(place["lat"] - lat) > 0.02 or abs(place["lng"] - lng) > 0.02:
+            raise SystemExit(f"Unexpected coordinates for {place_id}: {place}")
 
     kinds = {"born", "lived", "married", "traveled", "worked", "military", "died"}
     mapped = {row["person_id"] for row in migrations["people"]}
@@ -111,6 +134,13 @@ def main() -> None:
     route_ids = {route["id"] for route in migrations["routes"]}
     if "overland-1862" not in route_ids or "overland-1865" not in route_ids:
         raise SystemExit("Expected both 1862 Horton D. Haight and 1865 Henson Walker overland routes")
+    if "donckers-paternal-1530" not in route_ids:
+        raise SystemExit("Expected Antwerp → Mechelen → Waasland → Chicago paternal Donckers route")
+    paternal = next(route for route in migrations["routes"] if route["id"] == "donckers-paternal-1530")
+    paternal_stops = [stop["place_id"] for stop in paternal["stops"]]
+    for place_id in ("antwerp", "mechelen", "melsbroek", "beveren", "verrebroek", "kieldrecht", "kallo"):
+        if place_id not in paternal_stops:
+            raise SystemExit(f"Paternal Donckers route missing {place_id}")
 
     for route in migrations["routes"]:
         for stop in route["stops"]:

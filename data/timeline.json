@@ -203,6 +203,21 @@
       ]
     },
     {
+      "id": "evt-1862",
+      "year": 1862,
+      "end_year": 1862,
+      "title": "Overland Trail — Horton D. Haight Company, 1862",
+      "era": "1817–1865 Migrations & Civil War",
+      "kind": "era",
+      "summary": "The 24 Sep 1862 Deseret News roster (p. 2) lists William Pearce (20), Edward Pearce (60), and Elizabeth Bennett (56) in the Horton D. Haight Company, which left 10 Aug 1862 and arrived 19 Oct 1862. The family settled in Ogden, Utah.",
+      "people": [
+        "stover-58",
+        "stover-116",
+        "stover-117",
+        "stover-59"
+      ]
+    },
+    {
       "id": "evt-1865",
       "year": 1865,
       "end_year": 1865,
@@ -526,12 +541,28 @@
       "place": "Kieldrecht"
     },
     {
+      "id": "ms-b-stover-232",
+      "year": 1775,
+      "person_id": "stover-232",
+      "kind": "birth",
+      "title": "Edward Pearce Sr. born",
+      "place": "London, England"
+    },
+    {
       "id": "ms-d-donckers-256",
       "year": 1775,
       "person_id": "donckers-256",
       "kind": "death",
       "title": "Joannes Franciscus Donckers (Physician) died",
       "place": "Melsbroek, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-233",
+      "year": 1778,
+      "person_id": "stover-233",
+      "kind": "birth",
+      "title": "Esther (Chidark) Pearce born",
+      "place": "London, England"
     },
     {
       "id": "ms-d-stover-348",
@@ -654,6 +685,14 @@
       "place": null
     },
     {
+      "id": "ms-b-stover-116",
+      "year": 1801,
+      "person_id": "stover-116",
+      "kind": "birth",
+      "title": "Edward Pearce born",
+      "place": "Stepney, London, Middlesex, England"
+    },
+    {
       "id": "ms-d-donckers-132",
       "year": 1803,
       "person_id": "donckers-132",
@@ -676,6 +715,14 @@
       "kind": "birth",
       "title": "Thomas Biddle born",
       "place": "Walsall, Staffordshire, England"
+    },
+    {
+      "id": "ms-b-stover-117",
+      "year": 1806,
+      "person_id": "stover-117",
+      "kind": "birth",
+      "title": "Elizabeth (Bennett) Pearce born",
+      "place": "London, Middlesex, England"
     },
     {
       "id": "ms-d-stover-128",
@@ -790,6 +837,22 @@
       "place": "Kallo"
     },
     {
+      "id": "ms-b-stover-37",
+      "year": 1825,
+      "person_id": "stover-37",
+      "kind": "birth",
+      "title": "Lydia (Bearden) Holden born",
+      "place": "Georgia, USA"
+    },
+    {
+      "id": "ms-b-stover-44",
+      "year": 1825,
+      "person_id": "stover-44",
+      "kind": "birth",
+      "title": "Humphrey Posey Cloer / Clore born",
+      "place": "Haywood / Macon County, North Carolina, USA"
+    },
+    {
       "id": "ms-b-donckers-37",
       "year": 1826,
       "person_id": "donckers-37",
@@ -838,6 +901,14 @@
       "place": "South Carolina, USA"
     },
     {
+      "id": "ms-b-stover-45",
+      "year": 1830,
+      "person_id": "stover-45",
+      "kind": "birth",
+      "title": "Elizabeth (McGaughey) Cloer / Clore born",
+      "place": "Macon County, North Carolina, USA"
+    },
+    {
       "id": "ms-d-donckers-128",
       "year": 1831,
       "person_id": "donckers-128",
@@ -884,6 +955,22 @@
       "kind": "death",
       "title": "William Philip McConnell Sr. died",
       "place": "Macon Co., NC"
+    },
+    {
+      "id": "ms-b-stover-58",
+      "year": 1841,
+      "person_id": "stover-58",
+      "kind": "birth",
+      "title": "William Pearce born",
+      "place": "Limehouse, London, Middlesex, England"
+    },
+    {
+      "id": "ms-b-stover-59",
+      "year": 1841,
+      "person_id": "stover-59",
+      "kind": "birth",
+      "title": "Margaret (Jenkins) Pearce born",
+      "place": "Llangynwyd, Glamorganshire, South Wales"
     },
     {
       "id": "ms-b-stover-24",
@@ -990,6 +1077,14 @@
       "place": "Macon Co., NC"
     },
     {
+      "id": "ms-b-stover-23",
+      "year": 1855,
+      "person_id": "stover-23",
+      "kind": "birth",
+      "title": "Sarah Louise \"Louisa\" (Matthews) Clore born",
+      "place": "North Carolina / Georgia, USA"
+    },
+    {
       "id": "ms-b-stover-18",
       "year": 1856,
       "person_id": "stover-18",
@@ -1046,20 +1141,20 @@
       "place": null
     },
     {
-      "id": "ms-d-stover-73",
-      "year": 1860,
-      "person_id": "stover-73",
-      "kind": "death",
-      "title": "Rhoda (Wallace) Holden died",
-      "place": "Georgia / South Carolina"
-    },
-    {
       "id": "ms-d-stover-145",
       "year": 1860,
       "person_id": "stover-145",
       "kind": "death",
       "title": "Jane B. (Langston) Holden died",
       "place": "Pickens County, South Carolina, USA"
+    },
+    {
+      "id": "ms-d-stover-73",
+      "year": 1860,
+      "person_id": "stover-73",
+      "kind": "death",
+      "title": "Rhoda (Wallace) Holden died",
+      "place": "Georgia / South Carolina"
     },
     {
       "id": "ms-b-donckers-17",
@@ -1108,6 +1203,22 @@
       "kind": "birth",
       "title": "Leona (Leonia) Van Broeck born",
       "place": "Beveren"
+    },
+    {
+      "id": "ms-d-stover-117",
+      "year": 1862,
+      "person_id": "stover-117",
+      "kind": "death",
+      "title": "Elizabeth (Bennett) Pearce died",
+      "place": "Utah, USA"
+    },
+    {
+      "id": "ms-d-stover-116",
+      "year": 1864,
+      "person_id": "stover-116",
+      "kind": "death",
+      "title": "Edward Pearce died",
+      "place": "Ogden, Weber County, Utah, USA"
     },
     {
       "id": "ms-d-donckers-34",
@@ -1230,6 +1341,14 @@
       "place": "Ogden, UT"
     },
     {
+      "id": "ms-d-stover-59",
+      "year": 1893,
+      "person_id": "stover-59",
+      "kind": "death",
+      "title": "Margaret (Jenkins) Pearce died",
+      "place": "Ogden, Weber County, Utah, USA"
+    },
+    {
       "id": "ms-b-donckers-8",
       "year": 1894,
       "person_id": "donckers-8",
@@ -1286,6 +1405,14 @@
       "place": null
     },
     {
+      "id": "ms-d-stover-23",
+      "year": 1897,
+      "person_id": "stover-23",
+      "kind": "death",
+      "title": "Sarah Louise \"Louisa\" (Matthews) Clore died",
+      "place": "Georgia / North Carolina, USA"
+    },
+    {
       "id": "ms-d-stover-43",
       "year": 1898,
       "person_id": "stover-43",
@@ -1300,6 +1427,14 @@
       "kind": "death",
       "title": "Victoria De Roover died",
       "place": "Verrebroek"
+    },
+    {
+      "id": "ms-d-stover-37",
+      "year": 1900,
+      "person_id": "stover-37",
+      "kind": "death",
+      "title": "Lydia (Bearden) Holden died",
+      "place": "Gilmer County, Georgia, USA"
     },
     {
       "id": "ms-b-donckers-11",
@@ -1436,6 +1571,14 @@
       "kind": "birth",
       "title": "Lucille Margaret (Stone) Quenzer born",
       "place": "National City, CA"
+    },
+    {
+      "id": "ms-d-stover-58",
+      "year": 1923,
+      "person_id": "stover-58",
+      "kind": "death",
+      "title": "William Pearce died",
+      "place": "Ogden, Weber County, Utah, USA"
     },
     {
       "id": "ms-b-donckers-5",
@@ -2263,6 +2406,15 @@
       "estimated": false
     },
     {
+      "person_id": "stover-23",
+      "name": "Sarah Louise \"Louisa\" (Matthews) Clore",
+      "branch": "stover",
+      "generation": 4,
+      "start": 1855,
+      "end": 1897,
+      "estimated": false
+    },
+    {
       "person_id": "stover-18",
       "name": "Andrew Jackson Holden",
       "branch": "stover",
@@ -2380,6 +2532,24 @@
       "estimated": false
     },
     {
+      "person_id": "stover-37",
+      "name": "Lydia (Bearden) Holden",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1825,
+      "end": 1900,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-44",
+      "name": "Humphrey Posey Cloer / Clore",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1825,
+      "end": 1903,
+      "estimated": true
+    },
+    {
       "person_id": "stover-34",
       "name": "Amos Johnson",
       "branch": "stover",
@@ -2396,6 +2566,33 @@
       "start": 1830,
       "end": 1908,
       "estimated": true
+    },
+    {
+      "person_id": "stover-45",
+      "name": "Elizabeth (McGaughey) Cloer / Clore",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1830,
+      "end": 1908,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-58",
+      "name": "William Pearce",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1841,
+      "end": 1923,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-59",
+      "name": "Margaret (Jenkins) Pearce",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1841,
+      "end": 1893,
+      "estimated": false
     },
     {
       "person_id": "stover-65",
@@ -2461,6 +2658,15 @@
       "estimated": false
     },
     {
+      "person_id": "stover-116",
+      "name": "Edward Pearce",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1801,
+      "end": 1864,
+      "estimated": false
+    },
+    {
       "person_id": "stover-75",
       "name": "Rice (Hulsey) Bearden",
       "branch": "stover",
@@ -2476,6 +2682,15 @@
       "generation": 6,
       "start": 1805,
       "end": 1865,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-117",
+      "name": "Elizabeth (Bennett) Pearce",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1806,
+      "end": 1862,
       "estimated": false
     },
     {
@@ -2540,6 +2755,24 @@
       "start": 1773,
       "end": 1850,
       "estimated": false
+    },
+    {
+      "person_id": "stover-232",
+      "name": "Edward Pearce Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1775,
+      "end": 1853,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-233",
+      "name": "Esther (Chidark) Pearce",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1778,
+      "end": 1856,
+      "estimated": true
     },
     {
       "person_id": "stover-256",
@@ -2625,7 +2858,7 @@
         1956
       ],
       "branch": "stover",
-      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families; Clore/Cloer parents Humphrey Posey Cloer and Elizabeth McGaughey of Haywood and Macon Counties, NC.",
       "path": [
         "Chartier's Landing, PA",
         "Oley Twp., Berks Co., PA",
@@ -2636,6 +2869,7 @@
         "South Carolina",
         "White Co., GA",
         "Gilmer Co., GA",
+        "Haywood Co., NC",
         "Macon Co., NC",
         "Cherokee Co., NC",
         "Ellijay, GA"
@@ -2665,14 +2899,19 @@
     },
     {
       "id": "overland",
-      "name": "Overland Trail Biddle Line",
+      "name": "Overland Trail Biddle & Pearce Lines",
       "years": [
-        1805,
-        1892
+        1801,
+        1923
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+      "summary": "Two confirmed pioneer companies reached Utah. William Pearce, Edward Pearce, and Elizabeth Bennett crossed in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862) from Limehouse and Stepney, London, and settled in Ogden. Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. Margaret Jenkins of Llangynwyd, South Wales, married William Pearce in Ogden in 1863.",
       "path": [
+        "Limehouse, London",
+        "Stepney, London",
+        "Hackney, London",
+        "Llangynwyd, South Wales",
+        "Florence, NE",
         "Wednesbury, England",
         "Wyoming, Otoe Co., NE",
         "Salt Lake City, UT",

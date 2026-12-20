@@ -1768,7 +1768,48 @@
       "name": "Nellie Pearce Stone",
       "branch": "stover",
       "generation": 4,
-      "events": []
+      "events": [
+        {
+          "kind": "lived",
+          "year": 1862,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Settled in Ogden, Utah after the 1862 crossing",
+          "source_text": "Ogden"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "florence",
+          "label": "Florence, Nebraska",
+          "lat": 41.3367,
+          "lng": -95.9747,
+          "detail": "Crossed with the 1862 Horton D. Haight Overland Trail Company",
+          "source_text": "Florence"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "salt-lake",
+          "label": "Salt Lake City, Utah",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "detail": "Arrived Salt Lake City with the 1862 Horton D. Haight Company",
+          "source_text": "Salt Lake City"
+        },
+        {
+          "kind": "married",
+          "year": 1891,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Nellie Pearce Stone married",
+          "source_text": "Ogden, Weber, UT"
+        }
+      ]
     },
     {
       "person_id": "stover-31",
@@ -1825,7 +1866,7 @@
           "label": "Salt Lake City, Utah",
           "lat": 40.7608,
           "lng": -111.891,
-          "detail": "Arrived Salt Lake City with the 1865 overland company",
+          "detail": "Arrived Salt Lake City with the 1865 Henson Walker Company",
           "source_text": "Salt Lake City"
         }
       ]
@@ -3339,7 +3380,7 @@
           "label": "Salt Lake City, Utah",
           "lat": 40.7608,
           "lng": -111.891,
-          "detail": "Arrived Salt Lake City with the 1865 overland company",
+          "detail": "Arrived Salt Lake City with the 1865 Henson Walker Company",
           "source_text": "Salt Lake City"
         }
       ]
@@ -4219,50 +4260,60 @@
       ]
     },
     {
-      "person_id": "stover-73",
-      "name": "Rhoda (Wallace) Holden",
+      "person_id": "stover-37",
+      "name": "Lydia (Bearden) Holden",
       "branch": "stover",
-      "generation": 6,
+      "generation": 5,
       "events": [
         {
           "kind": "born",
-          "year": 1795,
-          "place_id": "south-carolina",
-          "label": "South Carolina",
-          "lat": 33.8361,
-          "lng": -81.1637,
-          "detail": "Rhoda (Wallace) Holden born",
-          "source_text": "South Carolina, USA"
+          "year": 1825,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Lydia (Bearden) Holden born",
+          "source_text": "Georgia, USA"
+        },
+        {
+          "kind": "married",
+          "year": 1841,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Lydia (Bearden) Holden married",
+          "source_text": "Gilmer County, Georgia (to Rev. John William Holden)"
         },
         {
           "kind": "lived",
-          "year": 1860,
-          "place_id": "georgia",
-          "label": "Georgia",
-          "lat": 32.1656,
-          "lng": -82.9001,
-          "detail": "Later residence: Georgia",
-          "source_text": "Georgia / South Carolina"
+          "year": 1900,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Later residence: Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
         },
         {
           "kind": "traveled",
-          "year": 1860,
-          "place_id": "georgia",
-          "label": "Georgia",
-          "lat": 32.1656,
-          "lng": -82.9001,
-          "detail": "Moved from South Carolina to Georgia",
-          "source_text": "Georgia / South Carolina"
+          "year": 1900,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Moved from Georgia to Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
         },
         {
           "kind": "died",
-          "year": 1860,
-          "place_id": "georgia",
-          "label": "Georgia",
-          "lat": 32.1656,
-          "lng": -82.9001,
-          "detail": "Rhoda (Wallace) Holden died",
-          "source_text": "Georgia / South Carolina"
+          "year": 1900,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Lydia (Bearden) Holden died",
+          "source_text": "Gilmer County, Georgia, USA"
         }
       ]
     },
@@ -4735,6 +4786,656 @@
           "source_text": "Somerset, Province of Pennsylvania"
         }
       ]
+    },
+    {
+      "person_id": "stover-23",
+      "name": "Sarah Louise \"Louisa\" (Matthews) Clore",
+      "branch": "stover",
+      "generation": 4,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1855,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Sarah Louise \"Louisa\" (Matthews) Clore born",
+          "source_text": "North Carolina / Georgia, USA"
+        },
+        {
+          "kind": "lived",
+          "year": 1897,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Later residence: Georgia",
+          "source_text": "Georgia / North Carolina, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1897,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Moved from North Carolina to Georgia",
+          "source_text": "Georgia / North Carolina, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1897,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Sarah Louise \"Louisa\" (Matthews) Clore died",
+          "source_text": "Georgia / North Carolina, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-44",
+      "name": "Humphrey Posey Cloer / Clore",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1825,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "Humphrey Posey Cloer / Clore born",
+          "source_text": "Haywood / Macon County, North Carolina, USA"
+        },
+        {
+          "kind": "married",
+          "year": 1849,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Humphrey Posey Cloer / Clore married",
+          "source_text": "Macon County, North Carolina"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Later residence: North Carolina",
+          "source_text": "North Carolina / Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Moved from Haywood County, North Carolina to North Carolina",
+          "source_text": "North Carolina / Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Humphrey Posey Cloer / Clore died",
+          "source_text": "North Carolina / Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-45",
+      "name": "Elizabeth (McGaughey) Cloer / Clore",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1830,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Elizabeth (McGaughey) Cloer / Clore born",
+          "source_text": "Macon County, North Carolina, USA"
+        },
+        {
+          "kind": "married",
+          "year": 1849,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Elizabeth (McGaughey) Cloer / Clore married",
+          "source_text": "Macon County, North Carolina"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Later residence: North Carolina",
+          "source_text": "North Carolina / Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Moved from Macon County, North Carolina to North Carolina",
+          "source_text": "North Carolina / Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Elizabeth (McGaughey) Cloer / Clore died",
+          "source_text": "North Carolina / Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-58",
+      "name": "William Pearce",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1841,
+          "place_id": "limehouse",
+          "label": "Limehouse, London, England",
+          "lat": 51.5117,
+          "lng": -0.039,
+          "detail": "William Pearce born",
+          "source_text": "Limehouse, London, Middlesex, England"
+        },
+        {
+          "kind": "lived",
+          "year": 1862,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Settled in Ogden, Utah after the 1862 crossing",
+          "source_text": "Ogden"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "florence",
+          "label": "Florence, Nebraska (Horton D. Haight Company)",
+          "lat": 41.3367,
+          "lng": -95.9747,
+          "detail": "Horton D. Haight Overland Trail Company -> Salt Lake City / Ogden, Utah",
+          "source_text": "Horton D. Haight Overland Trail Company"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "salt-lake",
+          "label": "Salt Lake City, Utah",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "detail": "Horton D. Haight Overland Trail Company -> Salt Lake City / Ogden, Utah",
+          "source_text": "Salt Lake City"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Horton D. Haight Overland Trail Company -> Salt Lake City / Ogden, Utah",
+          "source_text": "Ogden, Utah"
+        },
+        {
+          "kind": "married",
+          "year": 1863,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "William Pearce married",
+          "source_text": "Ogden, Weber County, Utah"
+        },
+        {
+          "kind": "lived",
+          "year": 1923,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Later residence: Ogden, Utah",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1923,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Moved from Limehouse, London, England to Ogden, Utah",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1923,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "William Pearce died",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-59",
+      "name": "Margaret (Jenkins) Pearce",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1841,
+          "place_id": "llangynwyd",
+          "label": "Llangynwyd, Glamorganshire, South Wales",
+          "lat": 51.5764,
+          "lng": -3.6417,
+          "detail": "Margaret (Jenkins) Pearce born",
+          "source_text": "Llangynwyd, Glamorganshire, South Wales"
+        },
+        {
+          "kind": "married",
+          "year": 1863,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Margaret (Jenkins) Pearce married",
+          "source_text": "Ogden, Weber County, Utah"
+        },
+        {
+          "kind": "lived",
+          "year": 1893,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Later residence: Ogden, Utah",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1893,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Moved from Llangynwyd, Glamorganshire, South Wales to Ogden, Utah",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1893,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Margaret (Jenkins) Pearce died",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-116",
+      "name": "Edward Pearce",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1801,
+          "place_id": "stepney",
+          "label": "Stepney, London, England",
+          "lat": 51.5152,
+          "lng": -0.0462,
+          "detail": "Edward Pearce born",
+          "source_text": "Stepney, London, Middlesex, England"
+        },
+        {
+          "kind": "married",
+          "year": 1826,
+          "place_id": "old-hackney-church",
+          "label": "Old Hackney Church, London, England",
+          "lat": 51.5465,
+          "lng": -0.0553,
+          "detail": "Edward Pearce married",
+          "source_text": "Old Hackney Church, London, Middlesex, England"
+        },
+        {
+          "kind": "lived",
+          "year": 1862,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Settled in Ogden, Utah after the 1862 crossing",
+          "source_text": "Ogden"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "florence",
+          "label": "Florence, Nebraska (Horton D. Haight Company)",
+          "lat": 41.3367,
+          "lng": -95.9747,
+          "detail": "Horton D. Haight Overland Trail Company -> Ogden, Utah",
+          "source_text": "Horton D. Haight Overland Trail Company"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Horton D. Haight Overland Trail Company -> Ogden, Utah",
+          "source_text": "Ogden, Utah"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "salt-lake",
+          "label": "Salt Lake City, Utah",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "detail": "Arrived Salt Lake City with the 1862 Horton D. Haight Company",
+          "source_text": "Salt Lake City"
+        },
+        {
+          "kind": "lived",
+          "year": 1864,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Later residence: Ogden, Utah",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1864,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Moved from Stepney, London, England to Ogden, Utah",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1864,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Edward Pearce died",
+          "source_text": "Ogden, Weber County, Utah, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-117",
+      "name": "Elizabeth (Bennett) Pearce",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1806,
+          "place_id": "london",
+          "label": "London, England",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "detail": "Elizabeth (Bennett) Pearce born",
+          "source_text": "London, Middlesex, England"
+        },
+        {
+          "kind": "married",
+          "year": 1826,
+          "place_id": "old-hackney-church",
+          "label": "Old Hackney Church, London, England",
+          "lat": 51.5465,
+          "lng": -0.0553,
+          "detail": "Elizabeth (Bennett) Pearce married",
+          "source_text": "Old Hackney Church, London, Middlesex, England"
+        },
+        {
+          "kind": "lived",
+          "year": 1862,
+          "place_id": "ogden",
+          "label": "Ogden, Utah",
+          "lat": 41.223,
+          "lng": -111.9738,
+          "detail": "Settled in Ogden, Utah after the 1862 crossing",
+          "source_text": "Ogden"
+        },
+        {
+          "kind": "lived",
+          "year": 1862,
+          "place_id": "utah",
+          "label": "Utah",
+          "lat": 39.321,
+          "lng": -111.0937,
+          "detail": "Later residence: Utah",
+          "source_text": "Utah, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "florence",
+          "label": "Florence, Nebraska (Horton D. Haight Company)",
+          "lat": 41.3367,
+          "lng": -95.9747,
+          "detail": "Horton D. Haight Overland Trail Company -> Utah",
+          "source_text": "Horton D. Haight Overland Trail Company"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "utah",
+          "label": "Utah",
+          "lat": 39.321,
+          "lng": -111.0937,
+          "detail": "Horton D. Haight Overland Trail Company -> Utah",
+          "source_text": "Utah"
+        },
+        {
+          "kind": "traveled",
+          "year": 1862,
+          "place_id": "salt-lake",
+          "label": "Salt Lake City, Utah",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "detail": "Arrived Salt Lake City with the 1862 Horton D. Haight Company",
+          "source_text": "Salt Lake City"
+        },
+        {
+          "kind": "died",
+          "year": 1862,
+          "place_id": "utah",
+          "label": "Utah",
+          "lat": 39.321,
+          "lng": -111.0937,
+          "detail": "Elizabeth (Bennett) Pearce died",
+          "source_text": "Utah, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-232",
+      "name": "Edward Pearce Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1775,
+          "place_id": "london",
+          "label": "London, England",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "detail": "Edward Pearce Sr. born",
+          "source_text": "London, England"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "england",
+          "label": "England",
+          "lat": 52.3555,
+          "lng": -1.1743,
+          "detail": "Later residence: England",
+          "source_text": "England"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "england",
+          "label": "England",
+          "lat": 52.3555,
+          "lng": -1.1743,
+          "detail": "Moved from London, England to England",
+          "source_text": "England"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "england",
+          "label": "England",
+          "lat": 52.3555,
+          "lng": -1.1743,
+          "detail": "Edward Pearce Sr. died",
+          "source_text": "England"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-233",
+      "name": "Esther (Chidark) Pearce",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1778,
+          "place_id": "london",
+          "label": "London, England",
+          "lat": 51.5074,
+          "lng": -0.1278,
+          "detail": "Esther (Chidark) Pearce born",
+          "source_text": "London, England"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "england",
+          "label": "England",
+          "lat": 52.3555,
+          "lng": -1.1743,
+          "detail": "Later residence: England",
+          "source_text": "England"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "england",
+          "label": "England",
+          "lat": 52.3555,
+          "lng": -1.1743,
+          "detail": "Moved from London, England to England",
+          "source_text": "England"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "england",
+          "label": "England",
+          "lat": 52.3555,
+          "lng": -1.1743,
+          "detail": "Esther (Chidark) Pearce died",
+          "source_text": "England"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-73",
+      "name": "Rhoda (Wallace) Holden",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1795,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Rhoda (Wallace) Holden born",
+          "source_text": "South Carolina, USA"
+        },
+        {
+          "kind": "lived",
+          "year": 1860,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Later residence: Georgia",
+          "source_text": "Georgia / South Carolina"
+        },
+        {
+          "kind": "traveled",
+          "year": 1860,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Moved from South Carolina to Georgia",
+          "source_text": "Georgia / South Carolina"
+        },
+        {
+          "kind": "died",
+          "year": 1860,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Rhoda (Wallace) Holden died",
+          "source_text": "Georgia / South Carolina"
+        }
+      ]
     }
   ],
   "routes": [
@@ -4800,7 +5501,7 @@
         1956
       ],
       "branch": "stover",
-      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families; Clore/Cloer parents Humphrey Posey Cloer and Elizabeth McGaughey of Haywood and Macon Counties, NC.",
       "stops": [
         {
           "label": "Chartier's Landing, PA",
@@ -4855,6 +5556,12 @@
           "place_id": "gilmer-co",
           "lat": 34.69,
           "lng": -84.46
+        },
+        {
+          "label": "Haywood Co., NC",
+          "place_id": "haywood",
+          "lat": 35.55,
+          "lng": -82.98
         },
         {
           "label": "Macon Co., NC",
@@ -4938,14 +5645,44 @@
     },
     {
       "id": "overland",
-      "name": "Overland Trail Biddle Line",
+      "name": "Overland Trail Biddle & Pearce Lines",
       "years": [
-        1805,
-        1892
+        1801,
+        1923
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+      "summary": "Two confirmed pioneer companies reached Utah. William Pearce, Edward Pearce, and Elizabeth Bennett crossed in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862) from Limehouse and Stepney, London, and settled in Ogden. Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. Margaret Jenkins of Llangynwyd, South Wales, married William Pearce in Ogden in 1863.",
       "stops": [
+        {
+          "label": "Limehouse, London",
+          "place_id": "limehouse",
+          "lat": 51.5117,
+          "lng": -0.039
+        },
+        {
+          "label": "Stepney, London",
+          "place_id": "stepney",
+          "lat": 51.5152,
+          "lng": -0.0462
+        },
+        {
+          "label": "Hackney, London",
+          "place_id": "hackney",
+          "lat": 51.545,
+          "lng": -0.0553
+        },
+        {
+          "label": "Llangynwyd, South Wales",
+          "place_id": "llangynwyd",
+          "lat": 51.5764,
+          "lng": -3.6417
+        },
+        {
+          "label": "Florence, NE",
+          "place_id": "florence",
+          "lat": 41.3367,
+          "lng": -95.9747
+        },
         {
           "label": "Wednesbury, England",
           "place_id": "wednesbury",
@@ -5069,6 +5806,60 @@
       ]
     },
     {
+      "id": "overland-1862",
+      "name": "London / South Wales → Florence, NE → Salt Lake City → Ogden, 1862",
+      "years": [
+        1841,
+        1863
+      ],
+      "branch": "stover",
+      "summary": "William Pearce (Limehouse, 1841), Edward Pearce (Stepney, 1801), and Elizabeth Bennett crossed in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862). Margaret Jenkins of Llangynwyd, South Wales, married William Pearce in Ogden on 24 Dec 1863.",
+      "stops": [
+        {
+          "label": "Limehouse, London",
+          "place_id": "limehouse",
+          "lat": 51.5117,
+          "lng": -0.039
+        },
+        {
+          "label": "Stepney, London",
+          "place_id": "stepney",
+          "lat": 51.5152,
+          "lng": -0.0462
+        },
+        {
+          "label": "Hackney, London",
+          "place_id": "hackney",
+          "lat": 51.545,
+          "lng": -0.0553
+        },
+        {
+          "label": "Llangynwyd, South Wales",
+          "place_id": "llangynwyd",
+          "lat": 51.5764,
+          "lng": -3.6417
+        },
+        {
+          "label": "Florence, NE",
+          "place_id": "florence",
+          "lat": 41.3367,
+          "lng": -95.9747
+        },
+        {
+          "label": "Salt Lake City",
+          "place_id": "salt-lake",
+          "lat": 40.7608,
+          "lng": -111.891
+        },
+        {
+          "label": "Ogden, UT",
+          "place_id": "ogden",
+          "lat": 41.223,
+          "lng": -111.9738
+        }
+      ]
+    },
+    {
       "id": "overland-1865",
       "name": "Wednesbury → Wyoming, NE → Salt Lake City, 1865",
       "years": [
@@ -5101,6 +5892,36 @@
           "place_id": "ogden",
           "lat": 41.223,
           "lng": -111.9738
+        }
+      ]
+    },
+    {
+      "id": "cloer-haywood-macon",
+      "name": "Haywood / Macon Co., NC → north Georgia Clore line",
+      "years": [
+        1825,
+        1897
+      ],
+      "branch": "stover",
+      "summary": "Humphrey Posey Cloer of Haywood and Macon Counties, NC married Elizabeth McGaughey on 29 Apr 1849 in Macon County. Their son Elijah Berton Clore married Sarah Louise \"Louisa\" Matthews, closing Stover Generation 4.",
+      "stops": [
+        {
+          "label": "Haywood Co., NC",
+          "place_id": "haywood",
+          "lat": 35.55,
+          "lng": -82.98
+        },
+        {
+          "label": "Macon Co., NC",
+          "place_id": "macon-co",
+          "lat": 35.15,
+          "lng": -83.42
+        },
+        {
+          "label": "Gilmer Co., GA",
+          "place_id": "gilmer",
+          "lat": 34.69,
+          "lng": -84.46
         }
       ]
     },

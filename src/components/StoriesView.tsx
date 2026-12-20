@@ -11,7 +11,7 @@ export function StoriesView({ archive, onOpen }: Props) {
     <div className="page">
       <div className="hero">
         <h1>Lineage stories</h1>
-        <p className="muted">Guided exhibits from the verified archive. Each card opens the person and can jump into the map, fan chart, or timeline.</p>
+        <p className="muted">Guided exhibits from the verified Phase 10 archive of 146 deceased ancestors. Both lines are complete through Generation 4. Each card opens the person and can jump into the map, fan chart, or timeline.</p>
       </div>
       <div className="story-grid">
         {LINEAGE_STORIES.map((story) => {

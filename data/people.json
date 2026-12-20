@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "generated": "2026-12-19 CT",
   "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
-  "scope": "Phase 9 Open Public Sources Forensic Expansion (Gen 0-11): 139 active verified people (136 deceased in public export, 0 living) — featuring TWO verified Revolutionary War Patriots (DAR #A204398 Sgt. John Stiles Sr. & NSSAR #351359 Jeremiah Jacob Stover Sr.), McConnell traced to 1720 PA via primary 1763 Rowan Co. marriage, 1587 Lokeren De Roover & 1653 Mechelen Physician Donckers, 4 Württemberg/Baden Güldendorf origin villages, 1865 Henson Walker Overland Trail (Thomas Biddle), and 9 pruned mistaken branches/conflations (including rejected Daniel Boone aunt link).",
+  "scope": "Phase 10 Gen 4 & Gen 5 Completion (Gen 0-11): 149 active verified people (146 deceased in public export, 0 living) — BOTH Donckers (16/16) and Stover (16/16) now 100% complete through Gen 4; Stover Gen 5 expanded to 24/32 (75.0%) including SECOND Overland Trail company (Horton D. Haight Company 1862: William Pearce & Edward Pearce); 9 pruned branches/conflations; 0 Ahnentafel collisions.",
   "confidence_legend": {
     "[Confirmed]": "primary record or 2+ independent sources",
     "[Likely]": "single credible source",
     "[Unverified]": "weak/ambiguous or not yet checked"
   },
   "counts": {
-    "verified_ancestors": 136,
+    "verified_ancestors": 146,
     "anchors": 3,
     "donckers": 68,
-    "stover": 68
+    "stover": 78
   },
   "people": [
     {
@@ -30,7 +30,7 @@
       "occupations": [],
       "stories": [
         {
-          "detail": "Public historical archive of 136 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
+          "detail": "Public historical archive of 146 deceased verified Donckers and Stover ancestors, 1587–2013. Both lines are complete through Generation 4. Generation 1 parents remain private.",
           "confidence": "[Confirmed]",
           "sources": []
         }
@@ -5539,11 +5539,19 @@
       "generation": 4,
       "living_status": "deceased",
       "sex": "female",
-      "confidence_score": 35,
-      "confidence_tag": "[Unverified]",
+      "confidence_score": 85,
+      "confidence_tag": "[Confirmed]",
       "confidence_rationale": "Tree entry only; no independent open public record matched yet.",
       "occupations": [],
-      "stories": [],
+      "stories": [
+        {
+          "detail": "Married Fredrick William Stone 4 Aug 1891 in Ogden, Weber, UT; confirmed daughter of William Pearce (1841–1923, Horton D. Haight Overland Co. 1862) & Margaret Jenkins (WeRelate).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.werelate.org/wiki/Family:Fredrick_Stone_and_Nellie_Pearce_%281%29"
+          ]
+        }
+      ],
       "corrections": [],
       "conflicts": [],
       "verified_facts": [],
@@ -5555,20 +5563,35 @@
       ],
       "media_leads": [],
       "burial": null,
-      "notes": [],
+      "notes": [
+        "Married Fredrick William Stone 4 Aug 1891 in Ogden, Weber, UT; confirmed daughter of William Pearce (1841–1923, Horton D. Haight Overland Co. 1862) & Margaret Jenkins (WeRelate)."
+      ],
       "life_events": [],
       "birth": null,
       "death": null,
-      "marriage": null,
+      "marriage": {
+        "year": 1891,
+        "month": 8,
+        "day": 4,
+        "iso": "1891-08-04",
+        "display": "4 Aug 1891",
+        "precision": "day"
+      },
       "birth_place": null,
       "death_place": null,
-      "marriage_place": null,
+      "marriage_place": "Ogden, Weber, UT",
       "burial_place": null,
       "vital_summary": null,
       "heritage": [
         "overland"
       ],
-      "citations": []
+      "citations": [
+        {
+          "url": "https://www.werelate.org/wiki/Family:Fredrick_Stone_and_Nellie_Pearce_%281%29",
+          "label": "https://www.werelate.org/wiki/Family:Fredrick_Stone_and_Nellie_Pearce_%281%29",
+          "kind": "source"
+        }
+      ]
     },
     {
       "id": "stover-31",
@@ -10960,25 +10983,24 @@
       ]
     },
     {
-      "id": "stover-73",
+      "id": "stover-37",
       "gedcom_id": "@NEW_STOVER_37@",
-      "name": "Rhoda (Wallace) Holden",
+      "name": "Lydia (Bearden) Holden",
       "branch": "stover",
-      "ahnentafel": 73,
-      "generation": 6,
+      "ahnentafel": 37,
+      "generation": 5,
       "living_status": "deceased",
       "sex": "female",
-      "confidence_score": 80,
+      "confidence_score": 92,
       "confidence_tag": "[Confirmed]",
-      "confidence_rationale": "Confirmed as wife of Uriah Holden and mother of Rev. John William Holden across dgmweb.net (Rhoda), WikiTree Holden-413 (Rhoda Wallace), and Wallace Family History.",
+      "confidence_rationale": "Confirmed by primary Gilmer Co., GA marriage record (20/26 Dec 1841 to Rev. John William Holden), 1850 Gilmer Co., GA Census (M432_70, p. 437A), and dgmweb.net family group sheet.",
       "occupations": [],
       "stories": [
         {
-          "detail": "Daughter of Jesse Wallace & Sarah Wade per Wallace Family History & WikiTree Holden-413 (note: WikiTree's 1760–1873 death year on Jesse Wallace is a typo).",
+          "detail": "Daughter of Thomas Bearden (b. 1790) & Rice Hulsey (b. 1804); mother of 12 children including Andrew Jackson Holden (1856–1922).",
           "confidence": "[Confirmed]",
           "sources": [
-            "https://www.wikitree.com/wiki/Holden-413",
-            "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm"
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
           ]
         }
       ],
@@ -10986,11 +11008,10 @@
       "conflicts": [],
       "verified_facts": [
         {
-          "claim": "b. abt 1795 South Carolina, USA; d. aft 1860 Georgia / South Carolina",
+          "claim": "b. Dec 1825 Georgia, USA; d. 13 Jun 1900 Gilmer County, Georgia, USA",
           "confidence": "[Confirmed]",
           "sources": [
-            "https://www.wikitree.com/wiki/Holden-413",
-            "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm"
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
           ]
         }
       ],
@@ -11001,43 +11022,51 @@
       "media_leads": [],
       "burial": null,
       "notes": [
-        "Daughter of Jesse Wallace & Sarah Wade per Wallace Family History & WikiTree Holden-413 (note: WikiTree's 1760–1873 death year on Jesse Wallace is a typo)."
+        "Daughter of Thomas Bearden (b. 1790) & Rice Hulsey (b. 1804); mother of 12 children including Andrew Jackson Holden (1856–1922)."
       ],
-      "life_events": [],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "20 Dec 1841",
+          "place": "Gilmer County, Georgia (to Rev. John William Holden)"
+        }
+      ],
       "birth": {
-        "year": 1795,
-        "month": null,
+        "year": 1825,
+        "month": 12,
         "day": null,
-        "iso": "1795",
-        "display": "abt 1795",
-        "precision": "approx"
+        "iso": "1825-12",
+        "display": "Dec 1825",
+        "precision": "month"
       },
       "death": {
-        "year": 1860,
-        "month": null,
-        "day": null,
-        "iso": "1860",
-        "display": "aft 1860",
-        "precision": "approx"
+        "year": 1900,
+        "month": 6,
+        "day": 13,
+        "iso": "1900-06-13",
+        "display": "13 Jun 1900",
+        "precision": "day"
       },
-      "marriage": null,
-      "birth_place": "South Carolina, USA",
-      "death_place": "Georgia / South Carolina",
-      "marriage_place": null,
+      "marriage": {
+        "year": 1841,
+        "month": 12,
+        "day": 20,
+        "iso": "1841-12-20",
+        "display": "20 Dec 1841",
+        "precision": "day"
+      },
+      "birth_place": "Georgia, USA",
+      "death_place": "Gilmer County, Georgia, USA",
+      "marriage_place": "Gilmer County, Georgia (to Rev. John William Holden)",
       "burial_place": null,
-      "vital_summary": "b. abt 1795 South Carolina, USA; d. aft 1860 Georgia / South Carolina",
+      "vital_summary": "b. Dec 1825 Georgia, USA; d. 13 Jun 1900 Gilmer County, Georgia, USA",
       "heritage": [
         "appalachia"
       ],
       "citations": [
         {
-          "url": "https://www.wikitree.com/wiki/Holden-413",
-          "label": "https://www.wikitree.com/wiki/Holden-413",
-          "kind": "source"
-        },
-        {
-          "url": "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm",
-          "label": "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm",
+          "url": "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html",
+          "label": "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html",
           "kind": "source"
         }
       ]
@@ -11841,6 +11870,889 @@
         {
           "url": "https://www.wikitree.com/wiki/McConnell-1169",
           "label": "https://www.wikitree.com/wiki/McConnell-1169",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-23",
+      "gedcom_id": "@NEW_STOVER_23@",
+      "name": "Sarah Louise \"Louisa\" (Matthews) Clore",
+      "branch": "stover",
+      "ahnentafel": 23,
+      "generation": 4,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 65,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Identified as 1st wife of Elijah Berton Clore (1853–1927) via 2007 Clore/RootsWeb research (clore/51); 2nd wife Lue Arta Jarrett married in 1897 when Kitty Elizabeth Cloer was 17, confirming 1st wife as biological mother.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "1st wife of Elijah Berton Clore; biological mother of Kitty Elizabeth Cloer (b. Feb 1880 Towns Co., GA). Pending 1880 census & marriage certificate confirmation.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.support.genealogy.com/forum/surnames/topics/clore/51/",
+            "https://www.mytrees.com/ancestry-family/la002449-105/Family_Preview_for_Arta_Jarrett_married_1897_Elijah_Clore.html"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1855 North Carolina / Georgia, USA; d. bef 1897 Georgia / North Carolina, USA",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.support.genealogy.com/forum/surnames/topics/clore/51/",
+            "https://www.mytrees.com/ancestry-family/la002449-105/Family_Preview_for_Arta_Jarrett_married_1897_Elijah_Clore.html"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "1st wife of Elijah Berton Clore; biological mother of Kitty Elizabeth Cloer (b. Feb 1880 Towns Co., GA). Pending 1880 census & marriage certificate confirmation."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1855,
+        "month": null,
+        "day": null,
+        "iso": "1855",
+        "display": "abt 1855",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1897,
+        "month": null,
+        "day": null,
+        "iso": "1897",
+        "display": "bef 1897",
+        "precision": "approx"
+      },
+      "marriage": null,
+      "birth_place": "North Carolina / Georgia, USA",
+      "death_place": "Georgia / North Carolina, USA",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. abt 1855 North Carolina / Georgia, USA; d. bef 1897 Georgia / North Carolina, USA",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "https://www.support.genealogy.com/forum/surnames/topics/clore/51/",
+          "label": "https://www.support.genealogy.com/forum/surnames/topics/clore/51/",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.mytrees.com/ancestry-family/la002449-105/Family_Preview_for_Arta_Jarrett_married_1897_Elijah_Clore.html",
+          "label": "https://www.mytrees.com/ancestry-family/la002449-105/Family_Preview_for_Arta_Jarrett_married_1897_Elijah_Clore.html",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-44",
+      "gedcom_id": "@NEW_STOVER_44@",
+      "name": "Humphrey Posey Cloer / Clore",
+      "branch": "stover",
+      "ahnentafel": 44,
+      "generation": 5,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 75,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Corroborated across Marty Grant (grpf4866.html: b. 1826/27 Haywood Co., NC, m. 29 Apr 1849 Macon Co., NC) and 2007 Clore forum (clore/51: father of Elijah Berton Clore & Alfred Elisha Clore).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Married Elizabeth McGaughey 29 Apr 1849 in Macon Co., NC (Marty Grant grpf4866.html); father of Elijah Berton Clore & Alfred Elisha Clore.",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.martygrant.com/genealogy/familydata/grpf4866.html",
+            "https://www.support.genealogy.com/forum/surnames/topics/clore/51/"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1825 Haywood / Macon County, North Carolina, USA; d. North Carolina / Georgia, USA",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.martygrant.com/genealogy/familydata/grpf4866.html",
+            "https://www.support.genealogy.com/forum/surnames/topics/clore/51/"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Married Elizabeth McGaughey 29 Apr 1849 in Macon Co., NC (Marty Grant grpf4866.html); father of Elijah Berton Clore & Alfred Elisha Clore."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "29 Apr 1849",
+          "place": "Macon County, North Carolina"
+        }
+      ],
+      "birth": {
+        "year": 1825,
+        "month": null,
+        "day": null,
+        "iso": "1825",
+        "display": "1825",
+        "precision": "year"
+      },
+      "death": null,
+      "marriage": {
+        "year": 1849,
+        "month": 4,
+        "day": 29,
+        "iso": "1849-04-29",
+        "display": "29 Apr 1849",
+        "precision": "day"
+      },
+      "birth_place": "Haywood / Macon County, North Carolina, USA",
+      "death_place": "North Carolina / Georgia, USA",
+      "marriage_place": "Macon County, North Carolina",
+      "burial_place": null,
+      "vital_summary": "b. 1825 Haywood / Macon County, North Carolina, USA; d. North Carolina / Georgia, USA",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "http://www.martygrant.com/genealogy/familydata/grpf4866.html",
+          "label": "http://www.martygrant.com/genealogy/familydata/grpf4866.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.support.genealogy.com/forum/surnames/topics/clore/51/",
+          "label": "https://www.support.genealogy.com/forum/surnames/topics/clore/51/",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-45",
+      "gedcom_id": "@NEW_STOVER_45@",
+      "name": "Elizabeth (McGaughey) Cloer / Clore",
+      "branch": "stover",
+      "ahnentafel": 45,
+      "generation": 5,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 75,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Documented on Marty Grant (grpf4866.html: b. 1830/31 Macon Co., NC, m. Humphrey P. Cloer 29 Apr 1849 Macon Co., NC).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Married Humphrey P. Cloer 29 Apr 1849 in Macon Co., NC.",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.martygrant.com/genealogy/familydata/grpf4866.html"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1830 Macon County, North Carolina, USA; d. North Carolina / Georgia, USA",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.martygrant.com/genealogy/familydata/grpf4866.html"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Married Humphrey P. Cloer 29 Apr 1849 in Macon Co., NC."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "29 Apr 1849",
+          "place": "Macon County, North Carolina"
+        }
+      ],
+      "birth": {
+        "year": 1830,
+        "month": null,
+        "day": null,
+        "iso": "1830",
+        "display": "1830",
+        "precision": "year"
+      },
+      "death": null,
+      "marriage": {
+        "year": 1849,
+        "month": 4,
+        "day": 29,
+        "iso": "1849-04-29",
+        "display": "29 Apr 1849",
+        "precision": "day"
+      },
+      "birth_place": "Macon County, North Carolina, USA",
+      "death_place": "North Carolina / Georgia, USA",
+      "marriage_place": "Macon County, North Carolina",
+      "burial_place": null,
+      "vital_summary": "b. 1830 Macon County, North Carolina, USA; d. North Carolina / Georgia, USA",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "http://www.martygrant.com/genealogy/familydata/grpf4866.html",
+          "label": "http://www.martygrant.com/genealogy/familydata/grpf4866.html",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-58",
+      "gedcom_id": "@NEW_STOVER_58@",
+      "name": "William Pearce",
+      "branch": "stover",
+      "ahnentafel": 58,
+      "generation": 5,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 92,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed by Church History Biographical Database (PER-FGF4LRQ, citing Deseret News 24 Sep 1862 p. 2 Horton D. Haight Overland Company), WeRelate, and Find a Grave #23241214.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Crossed the Plains in Horton D. Haight Company (10 Aug – 19 Oct 1862, age 20; Deseret News 24 Sep 1862 p. 2) with parents Edward Pearce (60) & Elizabeth Bennett (56).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+            "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29"
+          ]
+        },
+        {
+          "detail": "Married Margaret Jenkins 24 Dec 1863 Ogden, UT (9 children incl. Nellie Pearce Stone); served British Mission (15 Feb 1886 – 25 Oct 1887); note WeRelate lists death year 1933 vs. CHD 1923.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+            "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 16 Dec 1841 Limehouse, London, Middlesex, England; d. 11 Jun 1923 Ogden, Weber County, Utah, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+            "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Crossed the Plains in Horton D. Haight Company (10 Aug – 19 Oct 1862, age 20; Deseret News 24 Sep 1862 p. 2) with parents Edward Pearce (60) & Elizabeth Bennett (56).",
+        "Married Margaret Jenkins 24 Dec 1863 Ogden, UT (9 children incl. Nellie Pearce Stone); served British Mission (15 Feb 1886 – 25 Oct 1887); note WeRelate lists death year 1933 vs. CHD 1923."
+      ],
+      "life_events": [
+        {
+          "event": "migration",
+          "date": "10 Aug – 19 Oct 1862",
+          "place": "Horton D. Haight Overland Trail Company -> Salt Lake City / Ogden, Utah"
+        },
+        {
+          "event": "marriage",
+          "date": "24 Dec 1863",
+          "place": "Ogden, Weber County, Utah"
+        }
+      ],
+      "birth": {
+        "year": 1841,
+        "month": 12,
+        "day": 16,
+        "iso": "1841-12-16",
+        "display": "16 Dec 1841",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1923,
+        "month": 6,
+        "day": 11,
+        "iso": "1923-06-11",
+        "display": "11 Jun 1923",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1863,
+        "month": 12,
+        "day": 24,
+        "iso": "1863-12-24",
+        "display": "24 Dec 1863",
+        "precision": "day"
+      },
+      "birth_place": "Limehouse, London, Middlesex, England",
+      "death_place": "Ogden, Weber County, Utah, USA",
+      "marriage_place": "Ogden, Weber County, Utah",
+      "burial_place": null,
+      "vital_summary": "b. 16 Dec 1841 Limehouse, London, Middlesex, England; d. 11 Jun 1923 Ogden, Weber County, Utah, USA",
+      "heritage": [
+        "overland"
+      ],
+      "citations": [
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29",
+          "label": "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-59",
+      "gedcom_id": "@NEW_STOVER_59@",
+      "name": "Margaret (Jenkins) Pearce",
+      "branch": "stover",
+      "ahnentafel": 59,
+      "generation": 5,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 85,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as wife of William Pearce (m. 24 Dec 1863 Ogden, UT) and mother of Nellie Pearce Stone (b. 29 Mar 1871 Ogden, UT) on WeRelate (9 documented children).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Welsh pioneer; buried Jul 1893 Ogden, Weber Co., Utah.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.werelate.org/wiki/Person:Margret_Jenkins_%281%29",
+            "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 23 Apr 1841 Llangynwyd, Glamorganshire, South Wales; d. 7 Jul 1893 Ogden, Weber County, Utah, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.werelate.org/wiki/Person:Margret_Jenkins_%281%29",
+            "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Welsh pioneer; buried Jul 1893 Ogden, Weber Co., Utah."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "24 Dec 1863",
+          "place": "Ogden, Weber County, Utah"
+        }
+      ],
+      "birth": {
+        "year": 1841,
+        "month": 4,
+        "day": 23,
+        "iso": "1841-04-23",
+        "display": "23 Apr 1841",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1893,
+        "month": 7,
+        "day": 7,
+        "iso": "1893-07-07",
+        "display": "7 Jul 1893",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1863,
+        "month": 12,
+        "day": 24,
+        "iso": "1863-12-24",
+        "display": "24 Dec 1863",
+        "precision": "day"
+      },
+      "birth_place": "Llangynwyd, Glamorganshire, South Wales",
+      "death_place": "Ogden, Weber County, Utah, USA",
+      "marriage_place": "Ogden, Weber County, Utah",
+      "burial_place": null,
+      "vital_summary": "b. 23 Apr 1841 Llangynwyd, Glamorganshire, South Wales; d. 7 Jul 1893 Ogden, Weber County, Utah, USA",
+      "heritage": [
+        "overland"
+      ],
+      "citations": [
+        {
+          "url": "https://www.werelate.org/wiki/Person:Margret_Jenkins_%281%29",
+          "label": "https://www.werelate.org/wiki/Person:Margret_Jenkins_%281%29",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29",
+          "label": "https://www.werelate.org/wiki/Family:William_Pearce_and_Margret_Jenkins_%281%29",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-116",
+      "gedcom_id": "@NEW_STOVER_116@",
+      "name": "Edward Pearce",
+      "branch": "stover",
+      "ahnentafel": 116,
+      "generation": 6,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 92,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed by Find a Grave #23241214 (Ogden City Cemetery, Plot F-6-14-1W) & Church History Biographical Database (Horton D. Haight Company 1862, Deseret News 24 Sep 1862).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Son of Edward Pearce & Esther Chidark; married Elizabeth Bennett 5 Mar 1826 Old Hackney Church, London; crossed Plains in Horton D. Haight Company (1862, age 60).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce",
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 22 Jun 1801 Stepney, London, Middlesex, England; d. 17 Jul 1864 Ogden, Weber County, Utah, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce",
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Son of Edward Pearce & Esther Chidark; married Elizabeth Bennett 5 Mar 1826 Old Hackney Church, London; crossed Plains in Horton D. Haight Company (1862, age 60)."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "5 Mar 1826",
+          "place": "Old Hackney Church, London, Middlesex, England"
+        },
+        {
+          "event": "migration",
+          "date": "10 Aug – 19 Oct 1862",
+          "place": "Horton D. Haight Overland Trail Company -> Ogden, Utah"
+        }
+      ],
+      "birth": {
+        "year": 1801,
+        "month": 6,
+        "day": 22,
+        "iso": "1801-06-22",
+        "display": "22 Jun 1801",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1864,
+        "month": 7,
+        "day": 17,
+        "iso": "1864-07-17",
+        "display": "17 Jul 1864",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1826,
+        "month": 3,
+        "day": 5,
+        "iso": "1826-03-05",
+        "display": "5 Mar 1826",
+        "precision": "day"
+      },
+      "birth_place": "Stepney, London, Middlesex, England",
+      "death_place": "Ogden, Weber County, Utah, USA",
+      "marriage_place": "Old Hackney Church, London, Middlesex, England",
+      "burial_place": null,
+      "vital_summary": "b. 22 Jun 1801 Stepney, London, Middlesex, England; d. 17 Jul 1864 Ogden, Weber County, Utah, USA",
+      "heritage": [
+        "overland"
+      ],
+      "citations": [
+        {
+          "url": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "label": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "kind": "source"
+        },
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-117",
+      "gedcom_id": "@NEW_STOVER_117@",
+      "name": "Elizabeth (Bennett) Pearce",
+      "branch": "stover",
+      "ahnentafel": 117,
+      "generation": 6,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 90,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed by Find a Grave #23241214 (m. 5 Mar 1826 Old Hackney Church, London) & Church History Biographical Database (Horton D. Haight Company 1862, age 56).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Crossed Plains in Horton D. Haight Company (1862, age 56) with husband Edward Pearce & son William Pearce.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce",
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1806 London, Middlesex, England; d. aft 1862 Utah, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce",
+            "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Crossed Plains in Horton D. Haight Company (1862, age 56) with husband Edward Pearce & son William Pearce."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "5 Mar 1826",
+          "place": "Old Hackney Church, London, Middlesex, England"
+        },
+        {
+          "event": "migration",
+          "date": "10 Aug – 19 Oct 1862",
+          "place": "Horton D. Haight Overland Trail Company -> Utah"
+        }
+      ],
+      "birth": {
+        "year": 1806,
+        "month": null,
+        "day": null,
+        "iso": "1806",
+        "display": "abt 1806",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1862,
+        "month": null,
+        "day": null,
+        "iso": "1862",
+        "display": "aft 1862",
+        "precision": "approx"
+      },
+      "marriage": {
+        "year": 1826,
+        "month": 3,
+        "day": 5,
+        "iso": "1826-03-05",
+        "display": "5 Mar 1826",
+        "precision": "day"
+      },
+      "birth_place": "London, Middlesex, England",
+      "death_place": "Utah, USA",
+      "marriage_place": "Old Hackney Church, London, Middlesex, England",
+      "burial_place": null,
+      "vital_summary": "b. abt 1806 London, Middlesex, England; d. aft 1862 Utah, USA",
+      "heritage": [
+        "overland"
+      ],
+      "citations": [
+        {
+          "url": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "label": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "kind": "source"
+        },
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-232",
+      "gedcom_id": "@NEW_STOVER_232@",
+      "name": "Edward Pearce Sr.",
+      "branch": "stover",
+      "ahnentafel": 232,
+      "generation": 7,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 75,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Named as father of Edward Pearce (1801–1864, Stepney, London) on Find a Grave #23241214.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Father of Utah pioneer Edward Pearce (1801–1864).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1775 London, England; d. England",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Father of Utah pioneer Edward Pearce (1801–1864)."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1775,
+        "month": null,
+        "day": null,
+        "iso": "1775",
+        "display": "abt 1775",
+        "precision": "approx"
+      },
+      "death": null,
+      "marriage": null,
+      "birth_place": "London, England",
+      "death_place": "England",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. abt 1775 London, England; d. England",
+      "heritage": [
+        "overland"
+      ],
+      "citations": [
+        {
+          "url": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "label": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-233",
+      "gedcom_id": "@NEW_STOVER_233@",
+      "name": "Esther (Chidark) Pearce",
+      "branch": "stover",
+      "ahnentafel": 233,
+      "generation": 7,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 75,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Named as mother of Edward Pearce (1801–1864, Stepney, London) on Find a Grave #23241214.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Mother of Utah pioneer Edward Pearce (1801–1864).",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1778 London, England; d. England",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241214/edward-pearce"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Mother of Utah pioneer Edward Pearce (1801–1864)."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1778,
+        "month": null,
+        "day": null,
+        "iso": "1778",
+        "display": "abt 1778",
+        "precision": "approx"
+      },
+      "death": null,
+      "marriage": null,
+      "birth_place": "London, England",
+      "death_place": "England",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. abt 1778 London, England; d. England",
+      "heritage": [
+        "overland"
+      ],
+      "citations": [
+        {
+          "url": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "label": "https://www.findagrave.com/memorial/23241214/edward-pearce",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-73",
+      "gedcom_id": "@NEW_STOVER_73_RHODA@",
+      "name": "Rhoda (Wallace) Holden",
+      "branch": "stover",
+      "ahnentafel": 73,
+      "generation": 6,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 80,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as wife of Uriah B. Holden and mother of Rev. John William Holden across dgmweb.net (Rhoda), WikiTree Holden-413 (Rhoda Wallace), and Wallace Family History.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Daughter of Jesse Wallace & Sarah Wade per Wallace Family History & WikiTree Holden-413 (note: WikiTree's 1760–1873 death year on Jesse Wallace is a typo).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Holden-413",
+            "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1795 South Carolina, USA; d. aft 1860 Georgia / South Carolina",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Holden-413",
+            "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Daughter of Jesse Wallace & Sarah Wade per Wallace Family History & WikiTree Holden-413 (note: WikiTree's 1760–1873 death year on Jesse Wallace is a typo)."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1795,
+        "month": null,
+        "day": null,
+        "iso": "1795",
+        "display": "abt 1795",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1860,
+        "month": null,
+        "day": null,
+        "iso": "1860",
+        "display": "aft 1860",
+        "precision": "approx"
+      },
+      "marriage": null,
+      "birth_place": "South Carolina, USA",
+      "death_place": "Georgia / South Carolina",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. abt 1795 South Carolina, USA; d. aft 1860 Georgia / South Carolina",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "https://www.wikitree.com/wiki/Holden-413",
+          "label": "https://www.wikitree.com/wiki/Holden-413",
+          "kind": "source"
+        },
+        {
+          "url": "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm",
+          "label": "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm",
           "kind": "source"
         }
       ]

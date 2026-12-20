@@ -260,12 +260,52 @@
       "region": "Georgia"
     },
     {
+      "id": "england",
+      "label": "England",
+      "lat": 52.3555,
+      "lng": -1.1743,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
       "id": "evergreen-park",
       "label": "Evergreen Park, Illinois",
       "lat": 41.7206,
       "lng": -87.7017,
       "country": "United States",
       "region": "Illinois"
+    },
+    {
+      "id": "florence-ne",
+      "label": "Florence, Nebraska",
+      "lat": 41.3367,
+      "lng": -95.9747,
+      "country": "United States",
+      "region": "Nebraska"
+    },
+    {
+      "id": "florence",
+      "label": "Florence, Nebraska",
+      "lat": 41.3367,
+      "lng": -95.9747,
+      "country": "United States",
+      "region": "Nebraska"
+    },
+    {
+      "id": "horton-d.-haight",
+      "label": "Florence, Nebraska (Horton D. Haight Company)",
+      "lat": 41.3367,
+      "lng": -95.9747,
+      "country": "United States",
+      "region": "Nebraska"
+    },
+    {
+      "id": "haight",
+      "label": "Florence, Nebraska (Horton D. Haight Company)",
+      "lat": 41.3367,
+      "lng": -95.9747,
+      "country": "United States",
+      "region": "Nebraska"
     },
     {
       "id": "forsyth",
@@ -332,6 +372,22 @@
       "region": "Georgia"
     },
     {
+      "id": "glamorganshire",
+      "label": "Glamorganshire, South Wales",
+      "lat": 51.58,
+      "lng": -3.64,
+      "country": "United Kingdom",
+      "region": "Wales"
+    },
+    {
+      "id": "glamorgan",
+      "label": "Glamorganshire, South Wales",
+      "lat": 51.58,
+      "lng": -3.64,
+      "country": "United Kingdom",
+      "region": "Wales"
+    },
+    {
       "id": "güldendorf",
       "label": "Güldendorf / Gueldendorf, near Odessa",
       "lat": 46.55,
@@ -346,6 +402,14 @@
       "lng": 30.55,
       "country": "Ukraine",
       "region": "Black Sea German colonies"
+    },
+    {
+      "id": "hackney",
+      "label": "Hackney, London, England",
+      "lat": 51.545,
+      "lng": -0.0553,
+      "country": "United Kingdom",
+      "region": "England"
     },
     {
       "id": "haywood",
@@ -428,6 +492,14 @@
       "region": "Flanders"
     },
     {
+      "id": "limehouse",
+      "label": "Limehouse, London, England",
+      "lat": 51.5117,
+      "lng": -0.039,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
       "id": "lincoln-co.-nc",
       "label": "Lincoln County, North Carolina",
       "lat": 35.48,
@@ -444,6 +516,14 @@
       "region": "Connecticut"
     },
     {
+      "id": "llangynwyd",
+      "label": "Llangynwyd, Glamorganshire, South Wales",
+      "lat": 51.5764,
+      "lng": -3.6417,
+      "country": "United Kingdom",
+      "region": "Wales"
+    },
+    {
       "id": "lodi",
       "label": "Lodi, California",
       "lat": 38.1341,
@@ -458,6 +538,14 @@
       "lng": 3.9934,
       "country": "Belgium",
       "region": "Flanders"
+    },
+    {
+      "id": "london",
+      "label": "London, England",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "country": "United Kingdom",
+      "region": "England"
     },
     {
       "id": "ludwigsburg",
@@ -602,6 +690,14 @@
       "lng": -111.9738,
       "country": "United States",
       "region": "Utah"
+    },
+    {
+      "id": "old-hackney-church",
+      "label": "Old Hackney Church, London, England",
+      "lat": 51.5465,
+      "lng": -0.0553,
+      "country": "United Kingdom",
+      "region": "England"
     },
     {
       "id": "oley",
@@ -756,6 +852,14 @@
       "region": "Black Sea German colonies"
     },
     {
+      "id": "south-wales",
+      "label": "South Wales",
+      "lat": 51.65,
+      "lng": -3.7,
+      "country": "United Kingdom",
+      "region": "Wales"
+    },
+    {
       "id": "spokane",
       "label": "Spokane, Washington",
       "lat": 47.6588,
@@ -768,6 +872,14 @@
       "label": "Staffordshire, England",
       "lat": 52.8,
       "lng": -2.0,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "stepney",
+      "label": "Stepney, London, England",
+      "lat": 51.5152,
+      "lng": -0.0462,
       "country": "United Kingdom",
       "region": "England"
     },
@@ -828,6 +940,14 @@
       "region": "Württemberg"
     },
     {
+      "id": "utah",
+      "label": "Utah",
+      "lat": 39.321,
+      "lng": -111.0937,
+      "country": "United States",
+      "region": "Utah"
+    },
+    {
       "id": "vallejo",
       "label": "Vallejo, California",
       "lat": 38.1041,
@@ -852,12 +972,36 @@
       "region": "Virginia"
     },
     {
+      "id": "wales",
+      "label": "Wales",
+      "lat": 52.1307,
+      "lng": -3.7837,
+      "country": "United Kingdom",
+      "region": "Wales"
+    },
+    {
       "id": "walsall",
       "label": "Walsall, Staffordshire, England",
       "lat": 52.586,
       "lng": -1.982,
       "country": "United Kingdom",
       "region": "England"
+    },
+    {
+      "id": "weber-county",
+      "label": "Weber County, Utah",
+      "lat": 41.269,
+      "lng": -111.912,
+      "country": "United States",
+      "region": "Utah"
+    },
+    {
+      "id": "weber-co",
+      "label": "Weber County, Utah",
+      "lat": 41.269,
+      "lng": -111.912,
+      "country": "United States",
+      "region": "Utah"
     },
     {
       "id": "wednesbury",

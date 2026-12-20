@@ -37,7 +37,7 @@ export const LINEAGE_STORIES: LineageStory[] = [
     title: "Holden, Bearden, and Johnson lines",
     year: 1742,
     personId: "stover-144",
-    summary: "Richard Holden Sr. and Jane B. Langston replace the pruned Richard Estill Oldham conflation. Uriah B. Holden, Thomas Bearden, Rice Hulsey, Amos Johnson, and Elizabeth Ann “Betty” Jones extend the north Georgia mountain families.",
+    summary: "Richard Holden Sr. and Jane B. Langston replace the pruned Richard Estill Oldham conflation. Lydia (Bearden) Holden, 92% [Confirmed], married Rev. John William Holden on 20 Dec 1841 in Gilmer County, Georgia. Uriah B. Holden, Thomas Bearden, Rice Hulsey, Amos Johnson, and Elizabeth Ann “Betty” Jones extend the north Georgia mountain families.",
     mapMode: "journey",
   },
   {
@@ -81,11 +81,27 @@ export const LINEAGE_STORIES: LineageStory[] = [
     mapMode: "journey",
   },
   {
+    id: "clore-gen4",
+    title: "Stover Generation 4 completed: Clore and Cloer",
+    year: 1849,
+    personId: "stover-23",
+    summary: "Sarah Louise “Louisa” (Matthews) Clore, 65% [Likely], is the first wife of Elijah Berton Clore and closes the last Stover Generation 4 slot. Humphrey Posey Cloer and Elizabeth (McGaughey) Cloer, both 75% [Likely], married 29 Apr 1849 in Macon County, North Carolina, after Humphrey’s Haywood County origins.",
+    mapMode: "journey",
+  },
+  {
+    id: "overland-1862",
+    title: "1862 Horton D. Haight Overland Trail",
+    year: 1862,
+    personId: "stover-58",
+    summary: "William Pearce of Limehouse, London, crossed with his parents Edward Pearce and Elizabeth Bennett in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862). Margaret Jenkins of Llangynwyd, South Wales, married William in Ogden on 24 Dec 1863. This is the second confirmed pioneer company, alongside the 1865 Henson Walker Company.",
+    mapMode: "journey",
+  },
+  {
     id: "overland-1865",
     title: "1865 Henson Walker Overland Trail",
     year: 1865,
     personId: "stover-114",
-    summary: "Thomas Biddle married Harriet Westley in Wednesbury in 1832. FamilySearch LZF6-89X retains William Biddle and Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places the family in Capt. Henson Walker’s Company from Wyoming, Otoe Co., NE to Salt Lake City.",
+    summary: "Thomas Biddle married Harriet Westley in Wednesbury in 1832. FamilySearch LZF6-89X retains William Biddle and Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places the family in Capt. Henson Walker’s Company from Wyoming, Otoe Co., NE to Salt Lake City. Together with the 1862 Horton D. Haight Company, two Overland Trail pioneer companies are now confirmed.",
     mapMode: "journey",
   },
   {

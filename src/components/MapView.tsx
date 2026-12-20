@@ -22,6 +22,8 @@ const FEATURED = [
   { id: "stover-256", label: "Abraham Stover" },
   { id: "stover-20", label: "William Hughes" },
   { id: "stover-114", label: "Thomas Biddle" },
+  { id: "stover-58", label: "William Pearce" },
+  { id: "stover-23", label: "Louisa Clore" },
   { id: "donckers-8", label: "Honore Donckers" },
 ];
 

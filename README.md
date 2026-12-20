@@ -34,13 +34,13 @@ GITHUB_PAGES=1 npm run preview
 
 | File | Contents |
 | --- | --- |
-| `data/people.json` | 136 deceased ancestors plus visual anchors |
+| `data/people.json` | 146 deceased ancestors plus visual anchors |
 | `data/lineages.json` | Parent-child and spouse edges, heritage lineages |
 | `data/timeline.json` | Lifespans, milestones, historical events |
 | `data/pruned-branches.json` | 9 pruned branches and 4 historical non-tree spouses |
 | `data/locations.json` | Gazetteer of documented places with lat/lng |
 | `data/migrations.json` | Per-person life-event waypoints and named routes |
-| `data/source-public-family-tree.json` | Phase 9 v6.0 source archive |
+| `data/source-public-family-tree.json` | Phase 10 v7.0 source archive |
 
 ### `locations.json`
 
@@ -60,7 +60,7 @@ python3 scripts/verify_data.py
 
 ## Privacy
 
-The public archive contains **136 deceased verified ancestors** and **0 living people**. Do not add living relatives.
+The public archive contains **146 deceased verified ancestors** and **0 living people**. Both Donckers and Stover are complete through Generation 4. Do not add living relatives.
 
 ## GitHub Pages
 

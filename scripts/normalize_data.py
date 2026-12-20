@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize the Phase 9 public family-tree archive into app JSON files."""
+"""Normalize the Phase 10 public family-tree archive into app JSON files."""
 
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ HERITAGE_RULES = [
     ]),
     (        "appalachia", "Appalachian & Revolutionary War", [
         "stover", "holden", "hughes", "lindsay", "stiles", "mcconnell", "clore",
-        "cloer", "johnson", "mathis", "mason", "macon", "fannin", "ellijay",
+        "cloer", "mcgaughey", "matthews", "johnson", "mathis", "mason", "macon", "fannin", "ellijay",
         "haywood", "cowee", "gilmer", "bearden", "hulsey", "ralston", "rolston",
         "jewell", "fulmer", "oley", "berks", "botetourt", "lumpkin", "forsyth",
         "white county", "white co",
@@ -48,33 +48,13 @@ HERITAGE_RULES = [
         "güldendorf", "gueldendorf", "odessa", "russia", "campbell", "herreid",
         "hoffenheim", "gauangelloch", "bonlanden", "oberstenfeld", "hepperle",
     ]),
-    ("overland", "Overland Trail & Biddle Line", [
+    ("overland", "Overland Trail & Biddle / Pearce Lines", [
         "biddle", "stone", "stonehouse", "pruitt", "maxfield", "vanlandingham",
-        "luce", "pearce", "ogden", "walsall", "wednesbury", "henson walker",
-        "salt lake", "otoe",
+        "luce", "pearce", "jenkins", "bennett", "chidark", "ogden", "walsall",
+        "wednesbury", "henson walker", "horton", "haight", "limehouse", "stepney",
+        "hackney", "llangynwyd", "glamorgan", "salt lake", "otoe",
     ]),
 ]
-
-# Phase 8/9 source records stored the child's Ahnentafel on newly added parents.
-# Restore standard numbering so pedigree IDs stay unique and parent edges resolve.
-AHNENTEFEL_OVERRIDES = {
-    "@NEW_STOVER_16@": 32,   # Elisha, father of Samuel Messer Stover (16)
-    "@NEW_STOVER_17@": 33,   # Rutha, mother of Samuel Messer Stover
-    "@NEW_STOVER_32@": 64,   # Jacob L. Stover, father of Elisha
-    "@NEW_STOVER_33@": 65,
-    "@NEW_STOVER_64@": 128,  # Jeremiah Jacob Stover Sr.
-    "@NEW_STOVER_65@": 129,
-    "@NEW_STOVER_128@": 256,  # Abraham Stover, 1720 Oley Twp.
-    "@NEW_STOVER_129@": 257,
-    "@NEW_STOVER_18@": 34,   # Amos Johnson, father of Mary Melissa (17)
-    "@NEW_STOVER_19@": 35,
-    "@NEW_STOVER_36@": 72,   # Uriah B. Holden, father of Rev. John William Holden (36)
-    "@NEW_STOVER_37@": 73,
-    "@NEW_STOVER_72@": 144,  # Richard Holden Sr.
-    "@NEW_STOVER_73@": 145,
-    "@NEW_STOVER_38@": 74,   # Thomas Bearden, father of Lydia Bearden (37, not in archive)
-    "@NEW_STOVER_39@": 75,
-}
 
 
 def slug_id(branch: str, ahnentafel: int | None, gedcom: str) -> str:
@@ -527,7 +507,7 @@ def main() -> None:
     by_branch_ahn: dict[tuple[str, int], dict] = {}
 
     for gedcom, rec in raw_people.items():
-        ahnentafel = AHNENTEFEL_OVERRIDES.get(gedcom, rec.get("ahnentafel"))
+        ahnentafel = rec.get("ahnentafel")
         vitals = vitals_from_record(rec)
         score = rec.get("confidence_score")
         stories = synthesized_stories(rec)
@@ -566,7 +546,7 @@ def main() -> None:
             key = (person["branch"], person["ahnentafel"])
             if key in by_branch_ahn:
                 raise SystemExit(
-                    f"Ahnentafel collision after Phase 9 correction: {key} "
+                    f"Ahnentafel collision in Phase 10 archive: {key} "
                     f"{by_branch_ahn[key]['name']} vs {person['name']}"
                 )
             by_branch_ahn[key] = person
@@ -587,7 +567,7 @@ def main() -> None:
             "confidence_rationale": "Visual archive root. Living generations are omitted for privacy.",
             "occupations": [],
             "stories": [{
-                "detail": "Public historical archive of 136 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
+                "detail": "Public historical archive of 146 deceased verified Donckers and Stover ancestors, 1587–2013. Both lines are complete through Generation 4. Generation 1 parents remain private.",
                 "confidence": "[Confirmed]",
                 "sources": [],
             }],
@@ -767,8 +747,8 @@ def main() -> None:
                 "name": "Appalachian & Revolutionary War 1720–1956",
                 "years": [1720, 1956],
                 "branch": "stover",
-                "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
-                "path": ["Chartier's Landing, PA", "Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Hunting Creek, Wilkes Co., NC", "Rowan Co., NC", "Savannah, GA", "South Carolina", "White Co., GA", "Gilmer Co., GA", "Macon Co., NC", "Cherokee Co., NC", "Ellijay, GA"],
+                "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families; Clore/Cloer parents Humphrey Posey Cloer and Elizabeth McGaughey of Haywood and Macon Counties, NC.",
+                "path": ["Chartier's Landing, PA", "Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Hunting Creek, Wilkes Co., NC", "Rowan Co., NC", "Savannah, GA", "South Carolina", "White Co., GA", "Gilmer Co., GA", "Haywood Co., NC", "Macon Co., NC", "Cherokee Co., NC", "Ellijay, GA"],
                 "people_heritage": "appalachia",
             },
             {
@@ -782,11 +762,11 @@ def main() -> None:
             },
             {
                 "id": "overland",
-                "name": "Overland Trail Biddle Line",
-                "years": [1805, 1892],
+                "name": "Overland Trail Biddle & Pearce Lines",
+                "years": [1801, 1923],
                 "branch": "stover",
-                "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
-                "path": ["Wednesbury, England", "Wyoming, Otoe Co., NE", "Salt Lake City, UT", "Ogden, UT", "San Diego, CA"],
+                "summary": "Two confirmed pioneer companies reached Utah. William Pearce, Edward Pearce, and Elizabeth Bennett crossed in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862) from Limehouse and Stepney, London, and settled in Ogden. Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. Margaret Jenkins of Llangynwyd, South Wales, married William Pearce in Ogden in 1863.",
+                "path": ["Limehouse, London", "Stepney, London", "Hackney, London", "Llangynwyd, South Wales", "Florence, NE", "Wednesbury, England", "Wyoming, Otoe Co., NE", "Salt Lake City, UT", "Ogden, UT", "San Diego, CA"],
                 "people_heritage": "overland",
             },
             {
@@ -921,6 +901,16 @@ def main() -> None:
             "kind": "era",
             "summary": "Appalachian families lived through the war years. A Lindsay son, George J. Lindsay, died in Staunton, VA in December 1861.",
             "people": ["stover-42", "stover-43", "stover-40", "stover-20", "stover-16", "stover-18"],
+        },
+        {
+            "id": "evt-1862",
+            "year": 1862,
+            "end_year": 1862,
+            "title": "Overland Trail — Horton D. Haight Company, 1862",
+            "era": "1817–1865 Migrations & Civil War",
+            "kind": "era",
+            "summary": "The 24 Sep 1862 Deseret News roster (p. 2) lists William Pearce (20), Edward Pearce (60), and Elizabeth Bennett (56) in the Horton D. Haight Company, which left 10 Aug 1862 and arrived 19 Oct 1862. The family settled in Ogden, Utah.",
+            "people": ["stover-58", "stover-116", "stover-117", "stover-59"],
         },
         {
             "id": "evt-1865",

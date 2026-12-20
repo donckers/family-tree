@@ -86,10 +86,28 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
     ("vallejo", "Vallejo, California", 38.1041, -122.2566, "United States", "California"),
     ("san francisco", "San Francisco, California", 37.7749, -122.4194, "United States", "California"),
     ("ogden", "Ogden, Utah", 41.2230, -111.9738, "United States", "Utah"),
+    ("weber county", "Weber County, Utah", 41.2690, -111.9120, "United States", "Utah"),
+    ("weber co", "Weber County, Utah", 41.2690, -111.9120, "United States", "Utah"),
+    ("utah", "Utah", 39.3210, -111.0937, "United States", "Utah"),
     ("walsall", "Walsall, Staffordshire, England", 52.5860, -1.9820, "United Kingdom", "England"),
     ("wednesbury", "Wednesbury, Staffordshire, England", 52.5514, -2.0236, "United Kingdom", "England"),
     ("staffordshire", "Staffordshire, England", 52.8000, -2.0000, "United Kingdom", "England"),
+    ("limehouse", "Limehouse, London, England", 51.5117, -0.0390, "United Kingdom", "England"),
+    ("stepney", "Stepney, London, England", 51.5152, -0.0462, "United Kingdom", "England"),
+    ("old hackney church", "Old Hackney Church, London, England", 51.5465, -0.0553, "United Kingdom", "England"),
+    ("hackney", "Hackney, London, England", 51.5450, -0.0553, "United Kingdom", "England"),
+    ("london", "London, England", 51.5074, -0.1278, "United Kingdom", "England"),
+    ("llangynwyd", "Llangynwyd, Glamorganshire, South Wales", 51.5764, -3.6417, "United Kingdom", "Wales"),
+    ("glamorganshire", "Glamorganshire, South Wales", 51.5800, -3.6400, "United Kingdom", "Wales"),
+    ("glamorgan", "Glamorganshire, South Wales", 51.5800, -3.6400, "United Kingdom", "Wales"),
+    ("south wales", "South Wales", 51.6500, -3.7000, "United Kingdom", "Wales"),
+    ("wales", "Wales", 52.1307, -3.7837, "United Kingdom", "Wales"),
+    ("england", "England", 52.3555, -1.1743, "United Kingdom", "England"),
     ("missouri", "American Plains near Missouri", 38.5767, -92.1735, "United States", "Missouri"),
+    ("florence, ne", "Florence, Nebraska", 41.3367, -95.9747, "United States", "Nebraska"),
+    ("florence", "Florence, Nebraska", 41.3367, -95.9747, "United States", "Nebraska"),
+    ("horton d. haight", "Florence, Nebraska (Horton D. Haight Company)", 41.3367, -95.9747, "United States", "Nebraska"),
+    ("haight", "Florence, Nebraska (Horton D. Haight Company)", 41.3367, -95.9747, "United States", "Nebraska"),
     ("wyoming, otoe", "Wyoming, Otoe County, Nebraska", 40.6672, -95.7389, "United States", "Nebraska"),
     ("otoe", "Otoe County, Nebraska", 40.6500, -95.8500, "United States", "Nebraska"),
     ("salt lake", "Salt Lake City, Utah", 40.7608, -111.8910, "United States", "Utah"),
@@ -134,6 +152,13 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
 # Longer / more specific needles first.
 NEEDLES = sorted(GAZETTEER, key=lambda row: len(row[0]), reverse=True)
 
+# Keep company/outfitting aliases on the same map point as the town centroid.
+PLACE_ID_ALIASES = {
+    "horton-d.-haight": "florence",
+    "haight": "florence",
+    "florence-ne": "florence",
+}
+
 
 def resolve_place(text: str | None) -> dict | None:
     if not text:
@@ -162,8 +187,10 @@ def resolve_place(text: str | None) -> dict | None:
     if not best:
         return None
     _, _, needle, label, lat, lng, country, region = best
+    place_id = needle.replace(" ", "-").replace(",", "")
+    place_id = PLACE_ID_ALIASES.get(place_id, place_id)
     return {
-        "id": needle.replace(" ", "-").replace(",", ""),
+        "id": place_id,
         "label": label,
         "lat": lat,
         "lng": lng,
@@ -204,7 +231,8 @@ def year_from_text(text: str | None) -> int | None:
 def places_from_text(text: str | None) -> list[dict]:
     if not text:
         return []
-    parts = [part.strip() for part in text.replace("→", "->").split("->") if part.strip()]
+    normalized = text.replace("→", "->").replace(" / ", "->")
+    parts = [part.strip() for part in normalized.split("->") if part.strip()]
     found = []
     for part in parts or [text]:
         place = resolve_place(part)
@@ -271,7 +299,13 @@ def main() -> None:
             + [person.get("confidence_rationale") or ""]
             + [h.get("detail", "") if isinstance(h, dict) else str(h) for h in person.get("historical_links") or []]
         ).lower()
-        if "salt lake" in notes_blob:
+        if "haight" in notes_blob or "horton" in notes_blob:
+            add_event(events, "traveled", 1862, resolve_place("Florence"), "Crossed with the 1862 Horton D. Haight Overland Trail Company")
+            add_event(events, "traveled", 1862, resolve_place("Salt Lake City"), "Arrived Salt Lake City with the 1862 Horton D. Haight Company")
+            add_event(events, "lived", 1862, resolve_place("Ogden"), "Settled in Ogden, Utah after the 1862 crossing")
+        elif "henson walker" in notes_blob or ("salt lake" in notes_blob and "1865" in notes_blob):
+            add_event(events, "traveled", 1865, resolve_place("Salt Lake City"), "Arrived Salt Lake City with the 1865 Henson Walker Company")
+        elif "salt lake" in notes_blob:
             add_event(events, "traveled", 1865, resolve_place("Salt Lake City"), "Arrived Salt Lake City with the 1865 overland company")
         if "güldendorf" in notes_blob or "gueldendorf" in notes_blob or "gueld-" in notes_blob:
             colony_year = 1820 if "oberstenfeld" in notes_blob else 1819
@@ -384,6 +418,22 @@ def main() -> None:
             ],
         },
         {
+            "id": "overland-1862",
+            "name": "London / South Wales → Florence, NE → Salt Lake City → Ogden, 1862",
+            "years": [1841, 1863],
+            "branch": "stover",
+            "summary": "William Pearce (Limehouse, 1841), Edward Pearce (Stepney, 1801), and Elizabeth Bennett crossed in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862). Margaret Jenkins of Llangynwyd, South Wales, married William Pearce in Ogden on 24 Dec 1863.",
+            "stops": [
+                {"label": "Limehouse, London", "place_id": "limehouse", "lat": 51.5117, "lng": -0.0390},
+                {"label": "Stepney, London", "place_id": "stepney", "lat": 51.5152, "lng": -0.0462},
+                {"label": "Hackney, London", "place_id": "hackney", "lat": 51.5450, "lng": -0.0553},
+                {"label": "Llangynwyd, South Wales", "place_id": "llangynwyd", "lat": 51.5764, "lng": -3.6417},
+                {"label": "Florence, NE", "place_id": "florence", "lat": 41.3367, "lng": -95.9747},
+                {"label": "Salt Lake City", "place_id": "salt-lake", "lat": 40.7608, "lng": -111.8910},
+                {"label": "Ogden, UT", "place_id": "ogden", "lat": 41.2230, "lng": -111.9738},
+            ],
+        },
+        {
             "id": "overland-1865",
             "name": "Wednesbury → Wyoming, NE → Salt Lake City, 1865",
             "years": [1832, 1865],
@@ -394,6 +444,18 @@ def main() -> None:
                 {"label": "Wyoming, Otoe Co., NE", "place_id": "wyoming-otoe", "lat": 40.6672, "lng": -95.7389},
                 {"label": "Salt Lake City", "place_id": "salt-lake", "lat": 40.7608, "lng": -111.8910},
                 {"label": "Ogden, UT", "place_id": "ogden", "lat": 41.2230, "lng": -111.9738},
+            ],
+        },
+        {
+            "id": "cloer-haywood-macon",
+            "name": "Haywood / Macon Co., NC → north Georgia Clore line",
+            "years": [1825, 1897],
+            "branch": "stover",
+            "summary": "Humphrey Posey Cloer of Haywood and Macon Counties, NC married Elizabeth McGaughey on 29 Apr 1849 in Macon County. Their son Elijah Berton Clore married Sarah Louise \"Louisa\" Matthews, closing Stover Generation 4.",
+            "stops": [
+                {"label": "Haywood Co., NC", "place_id": "haywood", "lat": 35.5500, "lng": -82.9800},
+                {"label": "Macon Co., NC", "place_id": "macon-co", "lat": 35.1500, "lng": -83.4200},
+                {"label": "Gilmer Co., GA", "place_id": "gilmer", "lat": 34.6900, "lng": -84.4600},
             ],
         },
         {

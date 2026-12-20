@@ -47,13 +47,19 @@ def main() -> None:
     ]
     if source_living:
         raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
-    if len(source.get("people") or {}) != 136:
-        raise SystemExit(f"Expected 136 source people, found {len(source.get('people') or {})}")
+    if len(source.get("people") or {}) != 146:
+        raise SystemExit(f"Expected 146 source people, found {len(source.get('people') or {})}")
 
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
-    if len(ancestors) != 136:
-        raise SystemExit(f"Expected 136 verified ancestors, found {len(ancestors)}")
+    if len(ancestors) != 146:
+        raise SystemExit(f"Expected 146 verified ancestors, found {len(ancestors)}")
+
+    for branch in ("donckers", "stover"):
+        gen4 = [p for p in ancestors if p.get("branch") == branch and p.get("generation") == 4]
+        ahn = sorted(p.get("ahnentafel") for p in gen4)
+        if ahn != list(range(16, 32)):
+            raise SystemExit(f"Expected {branch} Generation 4 Ahnentafel 16–31, found {ahn}")
 
     living = [
         p["name"]
@@ -102,10 +108,16 @@ def main() -> None:
             if not valid_coord(event["lat"], event["lng"]):
                 raise SystemExit(f"Invalid event coordinates: {event}")
 
+    route_ids = {route["id"] for route in migrations["routes"]}
+    if "overland-1862" not in route_ids or "overland-1865" not in route_ids:
+        raise SystemExit("Expected both 1862 Horton D. Haight and 1865 Henson Walker overland routes")
+
     for route in migrations["routes"]:
         for stop in route["stops"]:
             if not valid_coord(stop["lat"], stop["lng"]):
                 raise SystemExit(f"Invalid route stop: {stop}")
+            if stop.get("place_id") and stop["place_id"] not in place_ids:
+                raise SystemExit(f"Unknown route place_id: {stop}")
 
     for name in REQUIRED:
         print(f"OK {name}")

@@ -10,7 +10,7 @@ export function JourneysView({ archive, onHeritage }: Props) {
     <div className="page">
       <div className="hero">
         <h1>Heritage journeys</h1>
-        <p className="muted">Named migration paths reconstructed from the verified records. Open a journey to filter the archive to that line.</p>
+        <p className="muted">Named migration paths reconstructed from the verified records, including the 1862 Horton D. Haight Company and the 1865 Henson Walker Company. Open a journey to filter the archive to that line.</p>
       </div>
       <div className="journey-grid">
         {archive.lineages.heritage_lineages.map((journey) => (

@@ -448,6 +448,12 @@
       "relation": "father"
     },
     {
+      "id": "pc-stover-23-stover-11",
+      "parent": "stover-23",
+      "child": "stover-11",
+      "relation": "mother"
+    },
+    {
       "id": "pc-stover-24-stover-12",
       "parent": "stover-24",
       "child": "stover-12",
@@ -526,6 +532,12 @@
       "relation": "father"
     },
     {
+      "id": "pc-stover-37-stover-18",
+      "parent": "stover-37",
+      "child": "stover-18",
+      "relation": "mother"
+    },
+    {
       "id": "pc-stover-72-stover-36",
       "parent": "stover-72",
       "child": "stover-36",
@@ -535,6 +547,18 @@
       "id": "pc-stover-73-stover-36",
       "parent": "stover-73",
       "child": "stover-36",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-44-stover-22",
+      "parent": "stover-44",
+      "child": "stover-22",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-45-stover-22",
+      "parent": "stover-45",
+      "child": "stover-22",
       "relation": "mother"
     },
     {
@@ -583,6 +607,18 @@
       "id": "pc-stover-57-stover-28",
       "parent": "stover-57",
       "child": "stover-28",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-58-stover-29",
+      "parent": "stover-58",
+      "child": "stover-29",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-59-stover-29",
+      "parent": "stover-59",
+      "child": "stover-29",
       "relation": "mother"
     },
     {
@@ -826,6 +862,18 @@
       "relation": "mother"
     },
     {
+      "id": "pc-stover-74-stover-37",
+      "parent": "stover-74",
+      "child": "stover-37",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-75-stover-37",
+      "parent": "stover-75",
+      "child": "stover-37",
+      "relation": "mother"
+    },
+    {
       "id": "pc-stover-696-stover-348",
       "parent": "stover-696",
       "child": "stover-348",
@@ -835,6 +883,30 @@
       "id": "pc-stover-697-stover-348",
       "parent": "stover-697",
       "child": "stover-348",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-116-stover-58",
+      "parent": "stover-116",
+      "child": "stover-58",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-117-stover-58",
+      "parent": "stover-117",
+      "child": "stover-58",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-232-stover-116",
+      "parent": "stover-232",
+      "child": "stover-116",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-233-stover-116",
+      "parent": "stover-233",
+      "child": "stover-116",
       "relation": "mother"
     }
   ],
@@ -1014,6 +1086,25 @@
       "marriage": null
     },
     {
+      "id": "sp-stover-36-stover-37",
+      "a": "stover-36",
+      "b": "stover-37",
+      "marriage": {
+        "year": 1841,
+        "month": null,
+        "day": null,
+        "iso": "1841",
+        "display": "1841",
+        "precision": "year"
+      }
+    },
+    {
+      "id": "sp-stover-22-stover-23",
+      "a": "stover-22",
+      "b": "stover-23",
+      "marriage": null
+    },
+    {
       "id": "sp-stover-24-stover-25",
       "a": "stover-24",
       "b": "stover-25",
@@ -1055,7 +1146,14 @@
       "id": "sp-stover-28-stover-29",
       "a": "stover-28",
       "b": "stover-29",
-      "marriage": null
+      "marriage": {
+        "year": 1891,
+        "month": 8,
+        "day": 4,
+        "iso": "1891-08-04",
+        "display": "4 Aug 1891",
+        "precision": "day"
+      }
     },
     {
       "id": "sp-stover-56-stover-57",
@@ -1333,6 +1431,51 @@
       "a": "stover-696",
       "b": "stover-697",
       "marriage": null
+    },
+    {
+      "id": "sp-stover-44-stover-45",
+      "a": "stover-44",
+      "b": "stover-45",
+      "marriage": {
+        "year": 1849,
+        "month": 4,
+        "day": 29,
+        "iso": "1849-04-29",
+        "display": "29 Apr 1849",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-58-stover-59",
+      "a": "stover-58",
+      "b": "stover-59",
+      "marriage": {
+        "year": 1863,
+        "month": 12,
+        "day": 24,
+        "iso": "1863-12-24",
+        "display": "24 Dec 1863",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-116-stover-117",
+      "a": "stover-116",
+      "b": "stover-117",
+      "marriage": {
+        "year": 1826,
+        "month": 3,
+        "day": 5,
+        "iso": "1826-03-05",
+        "display": "5 Mar 1826",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-232-stover-233",
+      "a": "stover-232",
+      "b": "stover-233",
+      "marriage": null
     }
   ],
   "heritage_lineages": [
@@ -1364,7 +1507,7 @@
         1956
       ],
       "branch": "stover",
-      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families; Clore/Cloer parents Humphrey Posey Cloer and Elizabeth McGaughey of Haywood and Macon Counties, NC.",
       "path": [
         "Chartier's Landing, PA",
         "Oley Twp., Berks Co., PA",
@@ -1375,6 +1518,7 @@
         "South Carolina",
         "White Co., GA",
         "Gilmer Co., GA",
+        "Haywood Co., NC",
         "Macon Co., NC",
         "Cherokee Co., NC",
         "Ellijay, GA"
@@ -1404,14 +1548,19 @@
     },
     {
       "id": "overland",
-      "name": "Overland Trail Biddle Line",
+      "name": "Overland Trail Biddle & Pearce Lines",
       "years": [
-        1805,
-        1892
+        1801,
+        1923
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+      "summary": "Two confirmed pioneer companies reached Utah. William Pearce, Edward Pearce, and Elizabeth Bennett crossed in the Horton D. Haight Company (10 Aug–19 Oct 1862; Deseret News 24 Sep 1862) from Limehouse and Stepney, London, and settled in Ogden. Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. FamilySearch LZF6-89X retains William Biddle & Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. Margaret Jenkins of Llangynwyd, South Wales, married William Pearce in Ogden in 1863.",
       "path": [
+        "Limehouse, London",
+        "Stepney, London",
+        "Hackney, London",
+        "Llangynwyd, South Wales",
+        "Florence, NE",
         "Wednesbury, England",
         "Wyoming, Otoe Co., NE",
         "Salt Lake City, UT",

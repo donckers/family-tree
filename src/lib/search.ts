@@ -59,7 +59,7 @@ export const HERITAGE_OPTIONS = [
   { id: "flanders", label: "Belgian Flanders" },
   { id: "appalachia", label: "Appalachian & Revolution" },
   { id: "german-russian", label: "German-Russian" },
-  { id: "overland", label: "Overland Trail / Biddle" },
+  { id: "overland", label: "Overland Trail / Biddle & Pearce" },
   { id: "sicily", label: "Sicily & Omaha" },
   { id: "scotland-ireland", label: "Scotland, Ireland & Toronto" },
   { id: "german-midwest", label: "German Midwest" },

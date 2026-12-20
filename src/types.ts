@@ -76,6 +76,8 @@ export interface Person {
   vital_summary: string | null;
   heritage: string[];
   citations: Citation[];
+  notes?: string[];
+  life_events?: { event?: string; date?: string; place?: string }[];
   is_anchor?: boolean;
 }
 

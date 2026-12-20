@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize the Phase 7 public family-tree archive into app JSON files."""
+"""Normalize the Phase 8 public family-tree archive into app JSON files."""
 
 from __future__ import annotations
 
@@ -36,20 +36,45 @@ HERITAGE_RULES = [
     ("german-midwest", "German Midwest (Trier / Baden / Erie)", [
         "lang", "hecker", "trier", "erie",
     ]),
-    ("appalachia", "Appalachian & Revolutionary War", [
+    (        "appalachia", "Appalachian & Revolutionary War", [
         "stover", "holden", "hughes", "lindsay", "stiles", "mcconnell", "clore",
         "cloer", "johnson", "mathis", "mason", "macon", "fannin", "ellijay",
-        "haywood", "cowee", "gilmer",
+        "haywood", "cowee", "gilmer", "bearden", "hulsey", "ralston", "rolston",
+        "jewell", "fulmer", "oley", "berks", "botetourt", "lumpkin", "forsyth",
+        "white county", "white co",
     ]),
     ("german-russian", "German-Russian Württemberg → Odessa → Dakotas", [
         "quenzer", "klingman", "klingmann", "klingmännin", "wolfer", "ebinger", "lautermilch",
         "güldendorf", "gueldendorf", "odessa", "russia", "campbell", "herreid",
+        "hoffenheim", "gauangelloch", "bonlanden", "oberstenfeld", "hepperle",
     ]),
     ("overland", "Overland Trail & Biddle Line", [
         "biddle", "stone", "stonehouse", "pruitt", "maxfield", "vanlandingham",
-        "luce", "pearce", "ogden", "walsall",
+        "luce", "pearce", "ogden", "walsall", "wednesbury", "henson walker",
+        "salt lake", "otoe",
     ]),
 ]
+
+# Phase 8 source records stored the child's Ahnentafel on newly added parents.
+# Restore standard numbering so pedigree IDs stay unique and parent edges resolve.
+AHNENTEFEL_OVERRIDES = {
+    "@NEW_STOVER_16@": 32,   # Elisha, father of Samuel Messer Stover (16)
+    "@NEW_STOVER_17@": 33,   # Rutha, mother of Samuel Messer Stover
+    "@NEW_STOVER_32@": 64,   # Jacob L. Stover, father of Elisha
+    "@NEW_STOVER_33@": 65,
+    "@NEW_STOVER_64@": 128,  # Jeremiah Jacob Stover Sr.
+    "@NEW_STOVER_65@": 129,
+    "@NEW_STOVER_128@": 256,  # Abraham Stover, 1720 Oley Twp.
+    "@NEW_STOVER_129@": 257,
+    "@NEW_STOVER_18@": 34,   # Amos Johnson, father of Mary Melissa (17)
+    "@NEW_STOVER_19@": 35,
+    "@NEW_STOVER_36@": 72,   # Uriah B. Holden, father of Rev. John William Holden (36)
+    "@NEW_STOVER_37@": 73,
+    "@NEW_STOVER_72@": 144,  # Richard Holden Sr.
+    "@NEW_STOVER_73@": 145,
+    "@NEW_STOVER_38@": 74,   # Thomas Bearden, father of Lydia Bearden (37, not in archive)
+    "@NEW_STOVER_39@": 75,
+}
 
 
 def slug_id(branch: str, ahnentafel: int | None, gedcom: str) -> str:
@@ -77,7 +102,7 @@ def parse_full_date(text: str) -> dict | None:
     text = text.strip()
     # 14 Feb 1923 / 4 Nov 1653 / 30/31 Jan 1663
     m = re.search(
-        r"(?:(?P<qual>abt|about|ca\.?|circa|bef(?:ore)?|after|prob\.?)\s+)?"
+        r"(?:(?P<qual>abt|about|ca\.?|circa|bef(?:ore)?|aft(?:er)?|prob\.?)\s+)?"
         r"(?:(?P<d1>\d{1,2})(?:/(?P<d2>\d{1,2}))?\s+)?"
         r"(?:(?P<mon>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
         r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|"
@@ -124,7 +149,7 @@ def extract_place(fragment: str) -> str | None:
     )
     # drop leading date
     fragment = re.sub(
-        r"^(?:abt|about|ca\.?|circa|bef(?:ore)?|after|prob\.?)?\s*"
+        r"^(?:abt|about|ca\.?|circa|bef(?:ore)?|aft(?:er)?|prob\.?)?\s*"
         r"(?:\d{1,2}(?:/\d{1,2})?\s+)?"
         r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
         r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|"
@@ -243,6 +268,124 @@ def parse_vitals(facts: list, burial: dict | None, name: str) -> dict:
     }
 
 
+def _unknown(text: str | None) -> bool:
+    return not text or text.strip().lower() in {"unknown", "none", "n/a", "not recorded"}
+
+
+def parse_structured_date_place(obj: object) -> tuple[dict | None, str | None]:
+    if not isinstance(obj, dict):
+        return None, None
+    date_text = str(obj.get("date") or "").strip()
+    place = str(obj.get("place") or "").strip() or None
+    parsed = None if _unknown(date_text) else parse_full_date(date_text)
+    if _unknown(place):
+        place = None
+    return parsed, place
+
+
+def marriage_from_notes(notes: list) -> tuple[dict | None, str | None]:
+    blob = " ".join(str(n) for n in notes or [])
+    match = re.search(
+        r"[Mm]arried\s+.+?\s+(\d{1,2}\s+[A-Za-z]+\s+\d{4})(?:\s+in\s+([^.;]+))?",
+        blob,
+    )
+    if not match:
+        return None, None
+    return parse_full_date(match.group(1)), (match.group(2).strip(" ,") if match.group(2) else None)
+
+
+def vitals_from_record(rec: dict) -> dict:
+    vitals = parse_vitals(rec.get("verified_facts") or [], rec.get("burial"), rec["name"])
+    birth, birth_place = parse_structured_date_place(rec.get("birth"))
+    death, death_place = parse_structured_date_place(rec.get("death"))
+    if birth:
+        vitals["birth"] = birth
+    if birth_place:
+        vitals["birth_place"] = birth_place
+    if death:
+        vitals["death"] = death
+    if death_place:
+        vitals["death_place"] = death_place
+
+    notes = rec.get("notes") or []
+    if not vitals.get("marriage"):
+        marriage, marriage_place = marriage_from_notes(notes)
+        if marriage:
+            vitals["marriage"] = marriage
+        if marriage_place and not vitals.get("marriage_place"):
+            vitals["marriage_place"] = marriage_place
+
+    for event in rec.get("life_events") or []:
+        if not isinstance(event, dict):
+            continue
+        kind = str(event.get("event") or "").lower()
+        place = str(event.get("place") or "").strip() or None
+        date_text = str(event.get("date") or "").strip()
+        parsed = None if _unknown(date_text) or date_text.lower().startswith("pre-") else parse_full_date(date_text)
+        if kind == "marriage":
+            vitals["marriage"] = vitals.get("marriage") or parsed
+            if place:
+                vitals["marriage_place"] = place
+        elif kind == "burial" and place and not vitals.get("burial_place"):
+            vitals["burial_place"] = place
+        elif kind in {"migration", "immigration"} and place and not vitals.get("birth_place"):
+            vitals["birth_place"] = place.split("->")[0].strip()
+
+    if not vitals.get("vital_summary"):
+        parts = []
+        if vitals.get("birth"):
+            parts.append("b. " + vitals["birth"].get("display", "") + (f" {vitals['birth_place']}" if vitals.get("birth_place") else ""))
+        if vitals.get("death"):
+            parts.append("d. " + vitals["death"].get("display", "") + (f" {vitals['death_place']}" if vitals.get("death_place") else ""))
+        elif vitals.get("death_place"):
+            parts.append(f"d. {vitals['death_place']}")
+        vitals["vital_summary"] = "; ".join(p.strip() for p in parts if p.strip()) or None
+    return vitals
+
+
+def synthesized_facts(rec: dict, vitals: dict) -> list[dict]:
+    facts = list(rec.get("verified_facts") or [])
+    if facts:
+        return facts
+    if vitals.get("vital_summary"):
+        facts.append({
+            "claim": vitals["vital_summary"],
+            "confidence": rec.get("confidence") or confidence_tag(rec.get("confidence_score")),
+            "sources": rec.get("sources") or [],
+        })
+    return facts
+
+
+def synthesized_stories(rec: dict) -> list[dict]:
+    stories = list(rec.get("stories") or [])
+    for note in rec.get("notes") or []:
+        stories.append({
+            "detail": note,
+            "confidence": rec.get("confidence") or confidence_tag(rec.get("confidence_score")),
+            "sources": rec.get("sources") or [],
+        })
+    return stories
+
+
+def normalize_pruned_branch(item: dict) -> dict:
+    return {
+        "label": item.get("label") or item.get("pruned_label") or "Pruned branch",
+        "gedcom_ids": item.get("gedcom_ids") or [],
+        "branch": item.get("branch"),
+        "generations": item.get("generations") or item.get("generation") or "",
+        "confidence_score": item.get("confidence_score"),
+        "reason": item.get("reason") or "",
+        "replaced_by": item.get("replaced_by") or item.get("replacement") or "",
+        "sources": item.get("sources") or [],
+    }
+
+
+def _needle_hit(hay: str, needle: str) -> bool:
+    if len(needle) <= 4:
+        return re.search(rf"(^|[^a-z]){re.escape(needle)}([^a-z]|$)", hay) is not None
+    return needle in hay
+
+
 def classify_heritage(person: dict) -> list[str]:
     hay = " ".join(
         [
@@ -253,11 +396,17 @@ def classify_heritage(person: dict) -> list[str]:
             person.get("vital_summary") or "",
             " ".join(o.get("detail", "") if isinstance(o, dict) else str(o) for o in person.get("occupations") or []),
             " ".join(h.get("detail", "") if isinstance(h, dict) else str(h) for h in person.get("historical_links") or []),
+            " ".join(str(n) for n in person.get("notes") or []),
+            " ".join(
+                f"{e.get('event', '')} {e.get('place', '')}"
+                for e in person.get("life_events") or []
+                if isinstance(e, dict)
+            ),
         ]
     ).lower()
     tags = []
     for key, _label, needles in HERITAGE_RULES:
-        if any(n in hay for n in needles):
+        if any(_needle_hit(hay, n) for n in needles):
             tags.append(key)
     if not tags:
         tags.append("flanders" if person.get("branch") == "donckers" else "appalachia")
@@ -291,6 +440,11 @@ def collect_citations(rec: dict) -> list[dict]:
     for media in rec.get("media_leads") or []:
         if isinstance(media, dict) and media.get("url"):
             add(media["url"], media.get("type") or media["url"], media.get("type") or "media")
+    for src in rec.get("sources") or []:
+        if isinstance(src, str) and src.startswith("http"):
+            add(src)
+        elif isinstance(src, str):
+            add(src, src, "note")
     return citations
 
 
@@ -312,38 +466,49 @@ def main() -> None:
     by_branch_ahn: dict[tuple[str, int], dict] = {}
 
     for gedcom, rec in raw_people.items():
-        vitals = parse_vitals(rec.get("verified_facts") or [], rec.get("burial"), rec["name"])
+        ahnentafel = AHNENTEFEL_OVERRIDES.get(gedcom, rec.get("ahnentafel"))
+        vitals = vitals_from_record(rec)
         score = rec.get("confidence_score")
+        stories = synthesized_stories(rec)
+        facts = synthesized_facts(rec, vitals)
         person = {
-            "id": slug_id(rec["branch"], rec.get("ahnentafel"), gedcom),
+            "id": slug_id(rec["branch"], ahnentafel, gedcom),
             "gedcom_id": gedcom,
             "name": rec["name"],
             "branch": rec["branch"],
-            "ahnentafel": rec.get("ahnentafel"),
+            "ahnentafel": ahnentafel,
             "generation": rec.get("generation"),
             "living_status": "deceased",
-            "sex": "male" if rec.get("ahnentafel") and rec["ahnentafel"] % 2 == 0 else "female",
+            "sex": "male" if ahnentafel and ahnentafel % 2 == 0 else "female",
             "confidence_score": score,
-            "confidence_tag": confidence_tag(score),
+            "confidence_tag": rec.get("confidence") or confidence_tag(score),
             "confidence_rationale": rec.get("confidence_rationale"),
             "occupations": rec.get("occupations") or [],
-            "stories": rec.get("stories") or [],
+            "stories": stories,
             "corrections": rec.get("corrections") or [],
             "conflicts": rec.get("conflicts") or [],
-            "verified_facts": rec.get("verified_facts") or [],
+            "verified_facts": facts,
             "historical_links": rec.get("historical_links") or [],
             "military": rec.get("military") or [],
             "missing_relatives": rec.get("missing_relatives") or [],
             "open_leads": rec.get("open_leads") or [],
             "media_leads": rec.get("media_leads") or [],
             "burial": rec.get("burial"),
+            "notes": rec.get("notes") or [],
+            "life_events": rec.get("life_events") or [],
             **vitals,
         }
-        person["heritage"] = classify_heritage(person)
+        person["heritage"] = classify_heritage({**person, "notes": rec.get("notes") or [], "life_events": rec.get("life_events") or []})
         person["citations"] = collect_citations(rec)
         people.append(person)
         if person["ahnentafel"]:
-            by_branch_ahn[(person["branch"], person["ahnentafel"])] = person
+            key = (person["branch"], person["ahnentafel"])
+            if key in by_branch_ahn:
+                raise SystemExit(
+                    f"Ahnentafel collision after Phase 8 correction: {key} "
+                    f"{by_branch_ahn[key]['name']} vs {person['name']}"
+                )
+            by_branch_ahn[key] = person
 
     # Visual roots — living people remain excluded.
     roots = [
@@ -361,7 +526,7 @@ def main() -> None:
             "confidence_rationale": "Visual archive root. Living generations are omitted for privacy.",
             "occupations": [],
             "stories": [{
-                "detail": "Public historical archive of the verified Donckers and Stover lines, 1587–2013. Generation 1 parents remain private.",
+                "detail": "Public historical archive of 132 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
                 "confidence": "[Confirmed]",
                 "sources": [],
             }],
@@ -538,11 +703,11 @@ def main() -> None:
             },
             {
                 "id": "appalachia",
-                "name": "Appalachian & Revolutionary War 1757–1956",
-                "years": [1757, 1956],
+                "name": "Appalachian & Revolutionary War 1720–1956",
+                "years": [1720, 1956],
                 "branch": "stover",
-                "summary": "DAR Patriot John Stiles Sr. (#A204398), the 1837 Macon County McConnell deed, Cowee and Fannin County, and the Stover–Holden mountain families of north Georgia.",
-                "path": ["Virginia", "Savannah, GA", "Haywood Co., NC", "Macon Co., NC", "Fannin Co., GA", "Ellijay, GA"],
+                "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
+                "path": ["Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Savannah, GA", "South Carolina", "White Co., GA", "Gilmer Co., GA", "Macon Co., NC", "Ellijay, GA"],
                 "people_heritage": "appalachia",
             },
             {
@@ -550,8 +715,8 @@ def main() -> None:
                 "name": "German-Russian Württemberg → Odessa → North Dakota 1804–1922",
                 "years": [1804, 1922],
                 "branch": "stover",
-                "summary": "Black Sea German colonists after the 1804 manifesto: Ulm to Güldendorf near Odessa, then Campbell and Corson Counties, South Dakota, and later California.",
-                "path": ["Württemberg", "Ulm", "Güldendorf / Odessa", "Campbell Co., SD", "McLaughlin, SD", "Lodi / Manteca, CA"],
+                "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
+                "path": ["Hoffenheim, Baden", "Gauangelloch, Baden", "Bonlanden, Württemberg", "Oberstenfeld, Württemberg", "Güldendorf / Odessa", "Campbell Co., SD", "McLaughlin, SD", "Lodi / Manteca, CA"],
                 "people_heritage": "german-russian",
             },
             {
@@ -559,8 +724,8 @@ def main() -> None:
                 "name": "Overland Trail Biddle Line",
                 "years": [1805, 1892],
                 "branch": "stover",
-                "summary": "Thomas Biddle of Walsall died crossing the plains in August 1865; Harriet Westley continued to Ogden, Utah, where the Stone family later appears.",
-                "path": ["Walsall, England", "American Plains (1865)", "Ogden, UT", "San Diego, CA"],
+                "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
+                "path": ["Wednesbury, England", "Wyoming, Otoe Co., NE", "Salt Lake City, UT", "Ogden, UT", "San Diego, CA"],
                 "people_heritage": "overland",
             },
             {
@@ -568,7 +733,7 @@ def main() -> None:
                 "name": "Carlentini → Omaha Little Italy",
                 "years": [1889, 1990],
                 "branch": "donckers",
-                "summary": "Nigro and Finocchiaro emigrants from Carlentini, Siracusa, who settled Omaha’s Little Italy.",
+                "summary": "Rosario Sebastiano Nigro (1889–1990) and Giuseppe Finocchiaro & Sebastiana Innao (1914 arrival) emigrated from Carlentini, Siracusa, and settled Omaha’s Little Italy.",
                 "path": ["Carlentini, Sicily", "Omaha, NE"],
                 "people_heritage": "sicily",
             },
@@ -577,7 +742,7 @@ def main() -> None:
                 "name": "Scotland, Ireland & the Chicago Browns",
                 "years": [1884, 1978],
                 "branch": "donckers",
-                "summary": "Gallagher, Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
+                "summary": "Thomas Joseph Gallagher & Rosina (Gallagher) Brown, with Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
                 "path": ["Motherwell", "Toronto", "Chicago"],
                 "people_heritage": "scotland-ireland",
             },
@@ -617,13 +782,23 @@ def main() -> None:
             "people": ["donckers-512"],
         },
         {
+            "id": "evt-1720",
+            "year": 1720,
+            "end_year": 1720,
+            "title": "Abraham Stover born in Oley Township, Berks County, PA",
+            "era": "1750s–1830s Revolution & Frontier",
+            "kind": "life",
+            "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer.",
+            "people": ["stover-256", "stover-257", "stover-128", "stover-64"],
+        },
+        {
             "id": "evt-revolution",
             "year": 1776,
             "end_year": 1783,
             "title": "American Revolution — DAR Patriot John Stiles Sr.",
             "era": "1750s–1830s Revolution & Frontier",
             "kind": "era",
-            "summary": "John Stiles Sr., DAR Patriot Ancestor #A204398, served as a private in the Georgia Militia and sergeant in the Continental Army.",
+            "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA, in Capt. John Green's 6th Company, Lt. Col. Joseph Habersham's Georgia Battalion.",
             "people": ["stover-172", "stover-86", "stover-87"],
         },
         {
@@ -633,7 +808,7 @@ def main() -> None:
             "title": "Tsar Alexander I Manifesto & Ulm → Güldendorf migration",
             "era": "1817–1865 Migrations & Civil War",
             "kind": "era",
-            "summary": "The 1804 manifesto invited German colonists to New Russia; Württemberg families moved via Ulm toward Güldendorf near Odessa, including the later Quenzer and Klingmann lines.",
+            "summary": "The 1804 manifesto invited German colonists to New Russia. Confirmed origin villages: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), and Wolfer from Bonlanden (Württemberg) reached Güldendorf in 1819; Hepperle from Oberstenfeld followed in 1820.",
             "people": ["stover-48", "stover-49", "stover-52", "stover-24", "stover-26"],
         },
         {
@@ -670,10 +845,10 @@ def main() -> None:
             "id": "evt-1865",
             "year": 1865,
             "end_year": 1865,
-            "title": "Overland Trail — Thomas Biddle dies on the Plains",
+            "title": "Overland Trail — Henson Walker Company, 1865",
             "era": "1817–1865 Migrations & Civil War",
             "kind": "era",
-            "summary": "Thomas Biddle died in August 1865 crossing the American Plains; Harriet Westley continued to Ogden, Utah.",
+            "summary": "The 20 Sep 1865 Deseret News roster lists Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and arrived in Salt Lake City on 9 Nov 1865.",
             "people": ["stover-114", "stover-57", "stover-56"],
         },
         {
@@ -760,7 +935,7 @@ def main() -> None:
     pruned = {
         "schema_version": "1.0",
         "privacy_note": source["privacy_note"],
-        "pruned_branches": source["pruned_branches"],
+        "pruned_branches": [normalize_pruned_branch(item) for item in source["pruned_branches"]],
         "non_tree_spouses": source["non_tree_persons"],
         "confidence_legend": source["confidence_legend"],
     }

@@ -23,6 +23,7 @@ const VIEWS: { id: ViewId; label: string }[] = [
   { id: "alive", label: "Alive" },
   { id: "analytics", label: "Analytics" },
   { id: "stories", label: "Stories" },
+  { id: "journeys", label: "Journeys" },
   { id: "timeline", label: "Timeline" },
   { id: "search", label: "Search" },
   { id: "audit", label: "Audit" },
@@ -162,7 +163,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <strong>Donckers & Stover</strong>
-          <span>Family history atlas · 1587–2013</span>
+          <span>Family history atlas · {archive.people.counts.verified_ancestors} deceased ancestors · 1587–2013</span>
         </div>
         <button className="search-launch" onClick={() => setPaletteOpen(true)}>
           Search

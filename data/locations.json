@@ -12,6 +12,22 @@
       "region": "Georgia"
     },
     {
+      "id": "aichtal",
+      "label": "Aichtal, Baden-Württemberg, Germany",
+      "lat": 48.6236,
+      "lng": 9.2372,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "alsace",
+      "label": "Alsace, France",
+      "lat": 48.5,
+      "lng": 7.5,
+      "country": "France",
+      "region": "Alsace"
+    },
+    {
       "id": "alsip",
       "label": "Alsip, Illinois",
       "lat": 41.6689,
@@ -26,6 +42,22 @@
       "lng": -92.1735,
       "country": "United States",
       "region": "Missouri"
+    },
+    {
+      "id": "amicalola",
+      "label": "Amicalola, Dawson County, Georgia",
+      "lat": 34.566,
+      "lng": -84.247,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "anderson-county",
+      "label": "Anderson County, South Carolina",
+      "lat": 34.519,
+      "lng": -82.648,
+      "country": "United States",
+      "region": "South Carolina"
     },
     {
       "id": "antwerp",
@@ -52,6 +84,22 @@
       "region": "Baden"
     },
     {
+      "id": "baden-württemberg",
+      "label": "Baden-Württemberg, Germany",
+      "lat": 48.6616,
+      "lng": 9.3501,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "baden-wurttemberg",
+      "label": "Baden-Württemberg, Germany",
+      "lat": 48.6616,
+      "lng": 9.3501,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "bammental",
       "label": "Bammental, Baden, Germany",
       "lat": 49.356,
@@ -66,6 +114,14 @@
       "lng": -84.84,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "bas-rhin",
+      "label": "Bas-Rhin, Alsace, France",
+      "lat": 48.6,
+      "lng": 7.5,
+      "country": "France",
+      "region": "Alsace"
     },
     {
       "id": "beigem",
@@ -84,6 +140,14 @@
       "region": "Pennsylvania"
     },
     {
+      "id": "bernhausen",
+      "label": "Bernhausen, Baden-Württemberg, Germany",
+      "lat": 48.6783,
+      "lng": 9.2197,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "beveren",
       "label": "Beveren, Belgium",
       "lat": 51.2119,
@@ -98,6 +162,14 @@
       "lng": 4.2564,
       "country": "Belgium",
       "region": "Flanders"
+    },
+    {
+      "id": "binau",
+      "label": "Binau, Baden-Württemberg, Germany",
+      "lat": 49.3683,
+      "lng": 9.0581,
+      "country": "Germany",
+      "region": "Baden"
     },
     {
       "id": "russia",
@@ -140,6 +212,22 @@
       "region": "Virginia"
     },
     {
+      "id": "brabant",
+      "label": "Brabant",
+      "lat": 50.88,
+      "lng": 4.7,
+      "country": "Belgium",
+      "region": "Brabant"
+    },
+    {
+      "id": "bute-county",
+      "label": "Bute County, North Carolina",
+      "lat": 36.4,
+      "lng": -78.2,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
       "id": "campbell-co",
       "label": "Campbell County, South Dakota",
       "lat": 45.77,
@@ -148,12 +236,36 @@
       "region": "South Dakota"
     },
     {
+      "id": "kanton-bern",
+      "label": "Canton of Bern, Switzerland",
+      "lat": 46.948,
+      "lng": 7.4474,
+      "country": "Switzerland",
+      "region": "Bern"
+    },
+    {
+      "id": "canton-bern",
+      "label": "Canton of Bern, Switzerland",
+      "lat": 46.948,
+      "lng": 7.4474,
+      "country": "Switzerland",
+      "region": "Bern"
+    },
+    {
       "id": "carlentini",
       "label": "Carlentini, Sicily",
       "lat": 37.274,
       "lng": 15.016,
       "country": "Italy",
       "region": "Sicily"
+    },
+    {
+      "id": "charles-city",
+      "label": "Charles City County, Virginia",
+      "lat": 37.3432,
+      "lng": -77.073,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "chartier's-landing",
@@ -204,6 +316,14 @@
       "region": "Illinois"
     },
     {
+      "id": "chowan",
+      "label": "Chowan County, North Carolina",
+      "lat": 36.13,
+      "lng": -76.6,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
       "id": "cleveland-white",
       "label": "Cleveland, White County, Georgia",
       "lat": 34.597,
@@ -218,6 +338,14 @@
       "lng": -84.58,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "colony-of-virginia",
+      "label": "Colony of Virginia",
+      "lat": 37.4316,
+      "lng": -78.6569,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "connecticut",
@@ -260,6 +388,30 @@
       "region": "Pennsylvania"
     },
     {
+      "id": "dawson",
+      "label": "Dawson County, Georgia",
+      "lat": 34.444,
+      "lng": -84.171,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "devon",
+      "label": "Devon, England",
+      "lat": 50.7156,
+      "lng": -3.5309,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "devonport",
+      "label": "Devonport, Devon, England",
+      "lat": 50.368,
+      "lng": -4.1856,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
       "id": "dills-cemetery",
       "label": "Dills Cemetery, Sylva, North Carolina",
       "lat": 35.3737,
@@ -268,12 +420,28 @@
       "region": "North Carolina"
     },
     {
+      "id": "duchy-of-brabant",
+      "label": "Duchy of Brabant",
+      "lat": 50.88,
+      "lng": 4.7,
+      "country": "Belgium",
+      "region": "Brabant"
+    },
+    {
       "id": "eden-erie",
       "label": "Eden, Erie County, New York",
       "lat": 42.652,
       "lng": -78.896,
       "country": "United States",
       "region": "New York"
+    },
+    {
+      "id": "eksaarde",
+      "label": "Eksaarde, Lokeren, Belgium",
+      "lat": 51.1481,
+      "lng": 3.9681,
+      "country": "Belgium",
+      "region": "Flanders"
     },
     {
       "id": "ellijay",
@@ -290,6 +458,22 @@
       "lng": -1.1743,
       "country": "United Kingdom",
       "region": "England"
+    },
+    {
+      "id": "eppegem",
+      "label": "Eppegem, Belgium",
+      "lat": 50.9614,
+      "lng": 4.455,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "esslingen",
+      "label": "Esslingen, Baden-Württemberg, Germany",
+      "lat": 48.7406,
+      "lng": 9.3108,
+      "country": "Germany",
+      "region": "Württemberg"
     },
     {
       "id": "evergreen-park",
@@ -340,6 +524,22 @@
       "region": "Georgia"
     },
     {
+      "id": "franklin-county-georgia",
+      "label": "Franklin County, Georgia",
+      "lat": 34.375,
+      "lng": -83.229,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "franklin-county-ga",
+      "label": "Franklin County, Georgia",
+      "lat": 34.375,
+      "lng": -83.229,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
       "id": "franklin-macon",
       "label": "Franklin, Macon County, North Carolina",
       "lat": 35.1823,
@@ -354,6 +554,22 @@
       "lng": -83.3815,
       "country": "United States",
       "region": "North Carolina"
+    },
+    {
+      "id": "freudental",
+      "label": "Freudental Parish, near Odessa",
+      "lat": 46.7,
+      "lng": 30.55,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "frutigen",
+      "label": "Frutigen, Bern, Switzerland",
+      "lat": 46.5875,
+      "lng": 7.6486,
+      "country": "Switzerland",
+      "region": "Bern"
     },
     {
       "id": "gauangelloch",
@@ -412,12 +628,68 @@
       "region": "Wales"
     },
     {
+      "id": "goochland",
+      "label": "Goochland County, Virginia",
+      "lat": 37.7221,
+      "lng": -77.9164,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "granville",
+      "label": "Granville County, North Carolina",
+      "lat": 36.304,
+      "lng": -78.652,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "greenville-county",
+      "label": "Greenville County, South Carolina",
+      "lat": 34.853,
+      "lng": -82.395,
+      "country": "United States",
+      "region": "South Carolina"
+    },
+    {
       "id": "grimbergen",
       "label": "Grimbergen, Belgium",
       "lat": 50.934,
       "lng": 4.372,
       "country": "Belgium",
       "region": "Flanders"
+    },
+    {
+      "id": "großliebental",
+      "label": "Großliebental, near Odessa",
+      "lat": 46.48,
+      "lng": 30.55,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "grossliebental",
+      "label": "Großliebental, near Odessa",
+      "lat": 46.48,
+      "lng": 30.55,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "grötzingen",
+      "label": "Grötzingen, Aichtal, Baden-Württemberg, Germany",
+      "lat": 48.623,
+      "lng": 9.28,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "gundelsheim",
+      "label": "Gundelsheim, Baden-Württemberg, Germany",
+      "lat": 49.2833,
+      "lng": 9.1603,
+      "country": "Germany",
+      "region": "Württemberg"
     },
     {
       "id": "güldendorf",
@@ -444,12 +716,60 @@
       "region": "England"
     },
     {
+      "id": "hall-county",
+      "label": "Hall County, Georgia",
+      "lat": 34.317,
+      "lng": -83.82,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "haslach",
+      "label": "Haslach, Kreis Tübingen, Baden-Württemberg, Germany",
+      "lat": 48.491,
+      "lng": 9.058,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "haywood",
       "label": "Haywood County, North Carolina",
       "lat": 35.55,
       "lng": -82.98,
       "country": "United States",
       "region": "North Carolina"
+    },
+    {
+      "id": "heacham",
+      "label": "Heacham, Norfolk, England",
+      "lat": 52.9067,
+      "lng": 0.4906,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "heidelberg",
+      "label": "Heidelberg, Baden-Württemberg, Germany",
+      "lat": 49.3988,
+      "lng": 8.6724,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
+      "id": "helenental",
+      "label": "Helenental, near Odessa",
+      "lat": 46.52,
+      "lng": 30.62,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
+    },
+    {
+      "id": "hengstdijk",
+      "label": "Hengstdijk, Netherlands",
+      "lat": 51.3431,
+      "lng": 3.9958,
+      "country": "Netherlands",
+      "region": "Zeeland"
     },
     {
       "id": "herreid",
@@ -460,12 +780,28 @@
       "region": "South Dakota"
     },
     {
+      "id": "hirschland",
+      "label": "Hirschland, Bas-Rhin, Alsace, France",
+      "lat": 48.8378,
+      "lng": 7.1125,
+      "country": "France",
+      "region": "Alsace"
+    },
+    {
       "id": "hoffenheim",
       "label": "Hoffenheim, Sinsheim, Baden, Germany",
       "lat": 49.2667,
       "lng": 8.8333,
       "country": "Germany",
       "region": "Baden"
+    },
+    {
+      "id": "hulst",
+      "label": "Hulst, Netherlands",
+      "lat": 51.28,
+      "lng": 4.0528,
+      "country": "Netherlands",
+      "region": "Zeeland"
     },
     {
       "id": "hunting-creek",
@@ -500,12 +836,28 @@
       "region": "North Carolina"
     },
     {
+      "id": "isle-of-wight",
+      "label": "Isle of Wight County, Virginia",
+      "lat": 36.9054,
+      "lng": -76.7077,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
       "id": "jackson-co",
       "label": "Jackson County, North Carolina",
       "lat": 35.28,
       "lng": -83.14,
       "country": "United States",
       "region": "North Carolina"
+    },
+    {
+      "id": "jamestown",
+      "label": "Jamestown, Virginia",
+      "lat": 37.209,
+      "lng": -76.7769,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "kallo",
@@ -522,6 +874,70 @@
       "lng": 4.175,
       "country": "Belgium",
       "region": "Flanders"
+    },
+    {
+      "id": "kirchardt",
+      "label": "Kirchardt, Baden-Württemberg, Germany",
+      "lat": 49.205,
+      "lng": 8.9917,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
+      "id": "kirrberg",
+      "label": "Kirrberg, Bas-Rhin, Alsace, France",
+      "lat": 48.8231,
+      "lng": 7.065,
+      "country": "France",
+      "region": "Alsace"
+    },
+    {
+      "id": "koewacht",
+      "label": "Koewacht, Netherlands",
+      "lat": 51.2283,
+      "lng": 3.9731,
+      "country": "Netherlands",
+      "region": "Zeeland"
+    },
+    {
+      "id": "konolfingen",
+      "label": "Konolfingen, Bern, Switzerland",
+      "lat": 46.8806,
+      "lng": 7.6206,
+      "country": "Switzerland",
+      "region": "Bern"
+    },
+    {
+      "id": "kreis-esslingen",
+      "label": "Kreis Esslingen, Baden-Württemberg, Germany",
+      "lat": 48.74,
+      "lng": 9.31,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "lamswaarde",
+      "label": "Lamswaarde, Netherlands",
+      "lat": 51.3367,
+      "lng": 4.0661,
+      "country": "Netherlands",
+      "region": "Zeeland"
+    },
+    {
+      "id": "land-van-hulst",
+      "label": "Land van Hulst, Netherlands",
+      "lat": 51.28,
+      "lng": 4.0528,
+      "country": "Netherlands",
+      "region": "Zeeland"
+    },
+    {
+      "id": "lawne",
+      "label": "Lawne's Creek, Surry County, Virginia",
+      "lat": 37.148,
+      "lng": -76.7,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "limehouse",
@@ -572,12 +988,28 @@
       "region": "Flanders"
     },
     {
+      "id": "puttenen",
+      "label": "Lokeren, Belgium",
+      "lat": 51.1036,
+      "lng": 3.9934,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
       "id": "london",
       "label": "London, England",
       "lat": 51.5074,
       "lng": -0.1278,
       "country": "United Kingdom",
       "region": "England"
+    },
+    {
+      "id": "loudoun",
+      "label": "Loudoun County, Virginia",
+      "lat": 39.09,
+      "lng": -77.64,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "ludwigsburg",
@@ -610,6 +1042,22 @@
       "lng": -121.2161,
       "country": "United States",
       "region": "California"
+    },
+    {
+      "id": "martin's-hundred",
+      "label": "Martin's Hundred, Virginia",
+      "lat": 37.27,
+      "lng": -76.7,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "martins-hundred",
+      "label": "Martin's Hundred, Virginia",
+      "lat": 37.27,
+      "lng": -76.7,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "mclaughlin",
@@ -668,12 +1116,60 @@
       "region": "Scotland"
     },
     {
+      "id": "mulberry-island",
+      "label": "Mulberry Island, Virginia",
+      "lat": 37.13,
+      "lng": -76.62,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "mössingen",
+      "label": "Mössingen, Baden-Württemberg, Germany",
+      "lat": 48.4056,
+      "lng": 9.0575,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "mossingen",
+      "label": "Mössingen, Baden-Württemberg, Germany",
+      "lat": 48.4056,
+      "lng": 9.0575,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "nansemond",
+      "label": "Nansemond County, Virginia",
+      "lat": 36.7282,
+      "lng": -76.5836,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
       "id": "national-city",
       "label": "National City, California",
       "lat": 32.6781,
       "lng": -117.0992,
       "country": "United States",
       "region": "California"
+    },
+    {
+      "id": "new-kent",
+      "label": "New Kent County, Virginia",
+      "lat": 37.5176,
+      "lng": -76.9789,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "norfolk",
+      "label": "Norfolk, England",
+      "lat": 52.614,
+      "lng": 0.886,
+      "country": "United Kingdom",
+      "region": "England"
     },
     {
       "id": "north-carolina",
@@ -698,6 +1194,46 @@
       "lng": -87.829,
       "country": "United States",
       "region": "Illinois"
+    },
+    {
+      "id": "nürtingen",
+      "label": "Nürtingen, Baden-Württemberg, Germany",
+      "lat": 48.6256,
+      "lng": 9.342,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "nurtingen",
+      "label": "Nürtingen, Baden-Württemberg, Germany",
+      "lat": 48.6256,
+      "lng": 9.342,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "oberderdingen",
+      "label": "Oberderdingen, Baden-Württemberg, Germany",
+      "lat": 49.0653,
+      "lng": 8.8031,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "oberdiessbach",
+      "label": "Oberdiessbach, Bern, Switzerland",
+      "lat": 46.8403,
+      "lng": 7.6175,
+      "country": "Switzerland",
+      "region": "Bern"
+    },
+    {
+      "id": "oberkochen",
+      "label": "Oberkochen, Baden-Württemberg, Germany",
+      "lat": 48.7839,
+      "lng": 10.1053,
+      "country": "Germany",
+      "region": "Württemberg"
     },
     {
       "id": "oberstenfeld",
@@ -756,12 +1292,36 @@
       "region": "Nebraska"
     },
     {
+      "id": "owen",
+      "label": "Owen, Baden-Württemberg, Germany",
+      "lat": 48.5875,
+      "lng": 9.4497,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "pendleton",
+      "label": "Pendleton District, South Carolina",
+      "lat": 34.652,
+      "lng": -82.783,
+      "country": "United States",
+      "region": "South Carolina"
+    },
+    {
       "id": "pennsylvania",
       "label": "Pennsylvania",
       "lat": 41.2033,
       "lng": -77.1945,
       "country": "United States",
       "region": "Pennsylvania"
+    },
+    {
+      "id": "petersthal",
+      "label": "Petersthal, near Odessa",
+      "lat": 46.55,
+      "lng": 30.72,
+      "country": "Ukraine",
+      "region": "Black Sea German colonies"
     },
     {
       "id": "pickens-sc",
@@ -772,12 +1332,76 @@
       "region": "South Carolina"
     },
     {
+      "id": "plattenhardt",
+      "label": "Plattenhardt, Baden-Württemberg, Germany",
+      "lat": 48.6497,
+      "lng": 9.2097,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "plymouth",
+      "label": "Plymouth, Devon, England",
+      "lat": 50.3755,
+      "lng": -4.1427,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "poland",
+      "label": "Poland",
+      "lat": 51.9194,
+      "lng": 19.1451,
+      "country": "Poland",
+      "region": "Poland"
+    },
+    {
       "id": "polk-co",
       "label": "Polk County, Tennessee",
       "lat": 35.12,
       "lng": -84.52,
       "country": "United States",
       "region": "Tennessee"
+    },
+    {
+      "id": "prince-william",
+      "label": "Prince William County, Virginia",
+      "lat": 38.702,
+      "lng": -77.481,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "prussia",
+      "label": "Prussia",
+      "lat": 52.52,
+      "lng": 13.405,
+      "country": "Germany",
+      "region": "Prussia"
+    },
+    {
+      "id": "ratcliff",
+      "label": "Ratcliff, London, England",
+      "lat": 51.51,
+      "lng": -0.038,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "rauweiler",
+      "label": "Rauweiler / Rauwiller, Alsace, France",
+      "lat": 48.8122,
+      "lng": 7.1086,
+      "country": "France",
+      "region": "Alsace"
+    },
+    {
+      "id": "rauwiller",
+      "label": "Rauweiler / Rauwiller, Alsace, France",
+      "lat": 48.8122,
+      "lng": 7.1086,
+      "country": "France",
+      "region": "Alsace"
     },
     {
       "id": "rowan-county",
@@ -828,6 +1452,30 @@
       "region": "Georgia"
     },
     {
+      "id": "schefflenz",
+      "label": "Schefflenz, Baden-Württemberg, Germany",
+      "lat": 49.3939,
+      "lng": 9.2783,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
+      "id": "schützingen",
+      "label": "Schützingen, Baden-Württemberg, Germany",
+      "lat": 48.997,
+      "lng": 8.905,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "schutzingen",
+      "label": "Schützingen, Baden-Württemberg, Germany",
+      "lat": 48.997,
+      "lng": 8.905,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "scotland",
       "label": "Scotland",
       "lat": 56.4907,
@@ -844,6 +1492,14 @@
       "region": "Sicily"
     },
     {
+      "id": "sinaai",
+      "label": "Sinaai, East Flanders, Belgium",
+      "lat": 51.1556,
+      "lng": 4.0417,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
       "id": "sinsheim",
       "label": "Sinsheim, Baden, Germany",
       "lat": 49.2528,
@@ -858,6 +1514,14 @@
       "lng": 4.4025,
       "country": "Belgium",
       "region": "Flanders"
+    },
+    {
+      "id": "somerset-england",
+      "label": "Somerset, England",
+      "lat": 51.105,
+      "lng": -2.926,
+      "country": "United Kingdom",
+      "region": "England"
     },
     {
       "id": "somerset-province-of-pennsylvania",
@@ -900,6 +1564,14 @@
       "region": "Wales"
     },
     {
+      "id": "southwark",
+      "label": "Southwark Parish, Surry County, Virginia",
+      "lat": 37.15,
+      "lng": -76.86,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
       "id": "spokane",
       "label": "Spokane, Washington",
       "lat": 47.6588,
@@ -916,6 +1588,14 @@
       "region": "England"
     },
     {
+      "id": "states-flanders",
+      "label": "States Flanders, Dutch Republic",
+      "lat": 51.28,
+      "lng": 4.0528,
+      "country": "Netherlands",
+      "region": "Zeeland"
+    },
+    {
       "id": "stepney",
       "label": "Stepney, London, England",
       "lat": 51.5152,
@@ -924,12 +1604,28 @@
       "region": "England"
     },
     {
+      "id": "sternenfels",
+      "label": "Sternenfels, Baden-Württemberg, Germany",
+      "lat": 49.0514,
+      "lng": 8.8508,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "stockton",
       "label": "Stockton, California",
       "lat": 37.9577,
       "lng": -121.2908,
       "country": "United States",
       "region": "California"
+    },
+    {
+      "id": "stoke-damerel",
+      "label": "Stoke Damerel, Devon, England",
+      "lat": 50.375,
+      "lng": -4.175,
+      "country": "United Kingdom",
+      "region": "England"
     },
     {
       "id": "stuttgart",
@@ -948,12 +1644,36 @@
       "region": "Wisconsin"
     },
     {
+      "id": "surry-county",
+      "label": "Surry County, Virginia",
+      "lat": 37.1168,
+      "lng": -76.888,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
+      "id": "surry-co",
+      "label": "Surry County, Virginia",
+      "lat": 37.1168,
+      "lng": -76.888,
+      "country": "United States",
+      "region": "Virginia"
+    },
+    {
       "id": "sylva",
       "label": "Sylva, Jackson County, North Carolina",
       "lat": 35.3737,
       "lng": -83.2257,
       "country": "United States",
       "region": "North Carolina"
+    },
+    {
+      "id": "temse",
+      "label": "Temse, East Flanders, Belgium",
+      "lat": 51.1278,
+      "lng": 4.2131,
+      "country": "Belgium",
+      "region": "Flanders"
     },
     {
       "id": "toronto",
@@ -1010,6 +1730,22 @@
       "lng": -78.6569,
       "country": "United States",
       "region": "Virginia"
+    },
+    {
+      "id": "vrasene",
+      "label": "Vrasene, Beveren, Belgium",
+      "lat": 51.2217,
+      "lng": 4.1933,
+      "country": "Belgium",
+      "region": "Flanders"
+    },
+    {
+      "id": "waasland",
+      "label": "Waasland, East Flanders, Belgium",
+      "lat": 51.2,
+      "lng": 4.15,
+      "country": "Belgium",
+      "region": "Flanders"
     },
     {
       "id": "wales",
@@ -1076,6 +1812,22 @@
       "region": "Georgia"
     },
     {
+      "id": "whitechapel",
+      "label": "Whitechapel, London, England",
+      "lat": 51.5194,
+      "lng": -0.0599,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
+      "id": "wichtrach",
+      "label": "Wichtrach, Bern, Switzerland",
+      "lat": 46.8472,
+      "lng": 7.5778,
+      "country": "Switzerland",
+      "region": "Bern"
+    },
+    {
       "id": "wilkes-county",
       "label": "Wilkes County, North Carolina",
       "lat": 36.206,
@@ -1108,6 +1860,14 @@
       "region": "Indiana"
     },
     {
+      "id": "wiveliscombe",
+      "label": "Wiveliscombe, Somerset, England",
+      "lat": 51.0414,
+      "lng": -3.3128,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
       "id": "wyoming-otoe",
       "label": "Wyoming, Otoe County, Nebraska",
       "lat": 40.6672,
@@ -1130,6 +1890,14 @@
       "lng": -120.5059,
       "country": "United States",
       "region": "Washington"
+    },
+    {
+      "id": "zeeuws-vlaanderen",
+      "label": "Zeeuws-Vlaanderen, Netherlands",
+      "lat": 51.3167,
+      "lng": 3.8333,
+      "country": "Netherlands",
+      "region": "Zeeland"
     }
   ],
   "unresolved_place_strings": [

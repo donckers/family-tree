@@ -152,6 +152,102 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
     ("yakima", "Yakima, Washington", 46.6021, -120.5059, "United States", "Washington"),
     ("spokane", "Spokane, Washington", 47.6588, -117.4260, "United States", "Washington"),
     ("nc", "North Carolina", 35.7596, -79.0193, "United States", "North Carolina"),
+    ("eksaarde", "Eksaarde, Lokeren, Belgium", 51.1481, 3.9681, "Belgium", "Flanders"),
+    ("sinaai", "Sinaai, East Flanders, Belgium", 51.1556, 4.0417, "Belgium", "Flanders"),
+    ("vrasene", "Vrasene, Beveren, Belgium", 51.2217, 4.1933, "Belgium", "Flanders"),
+    ("temse", "Temse, East Flanders, Belgium", 51.1278, 4.2131, "Belgium", "Flanders"),
+    ("waasland", "Waasland, East Flanders, Belgium", 51.2000, 4.1500, "Belgium", "Flanders"),
+    ("puttenen", "Lokeren, Belgium", 51.1036, 3.9934, "Belgium", "Flanders"),
+    ("eppegem", "Eppegem, Belgium", 50.9614, 4.4550, "Belgium", "Flanders"),
+    ("hulst", "Hulst, Netherlands", 51.2800, 4.0528, "Netherlands", "Zeeland"),
+    ("lamswaarde", "Lamswaarde, Netherlands", 51.3367, 4.0661, "Netherlands", "Zeeland"),
+    ("hengstdijk", "Hengstdijk, Netherlands", 51.3431, 3.9958, "Netherlands", "Zeeland"),
+    ("koewacht", "Koewacht, Netherlands", 51.2283, 3.9731, "Netherlands", "Zeeland"),
+    ("zeeuws-vlaanderen", "Zeeuws-Vlaanderen, Netherlands", 51.3167, 3.8333, "Netherlands", "Zeeland"),
+    ("states flanders", "States Flanders, Dutch Republic", 51.2800, 4.0528, "Netherlands", "Zeeland"),
+    ("land van hulst", "Land van Hulst, Netherlands", 51.2800, 4.0528, "Netherlands", "Zeeland"),
+    ("jamestown", "Jamestown, Virginia", 37.2090, -76.7769, "United States", "Virginia"),
+    ("mulberry island", "Mulberry Island, Virginia", 37.1300, -76.6200, "United States", "Virginia"),
+    ("isle of wight", "Isle of Wight County, Virginia", 36.9054, -76.7077, "United States", "Virginia"),
+    ("surry county", "Surry County, Virginia", 37.1168, -76.8880, "United States", "Virginia"),
+    ("surry co", "Surry County, Virginia", 37.1168, -76.8880, "United States", "Virginia"),
+    ("southwark", "Southwark Parish, Surry County, Virginia", 37.1500, -76.8600, "United States", "Virginia"),
+    ("lawne", "Lawne's Creek, Surry County, Virginia", 37.1480, -76.7000, "United States", "Virginia"),
+    ("martin's hundred", "Martin's Hundred, Virginia", 37.2700, -76.7000, "United States", "Virginia"),
+    ("martins hundred", "Martin's Hundred, Virginia", 37.2700, -76.7000, "United States", "Virginia"),
+    ("charles city", "Charles City County, Virginia", 37.3432, -77.0730, "United States", "Virginia"),
+    ("nansemond", "Nansemond County, Virginia", 36.7282, -76.5836, "United States", "Virginia"),
+    ("new kent", "New Kent County, Virginia", 37.5176, -76.9789, "United States", "Virginia"),
+    ("goochland", "Goochland County, Virginia", 37.7221, -77.9164, "United States", "Virginia"),
+    ("loudoun", "Loudoun County, Virginia", 39.0900, -77.6400, "United States", "Virginia"),
+    ("prince william", "Prince William County, Virginia", 38.7020, -77.4810, "United States", "Virginia"),
+    ("colony of virginia", "Colony of Virginia", 37.4316, -78.6569, "United States", "Virginia"),
+    ("plymouth", "Plymouth, Devon, England", 50.3755, -4.1427, "United Kingdom", "England"),
+    ("devonport", "Devonport, Devon, England", 50.3680, -4.1856, "United Kingdom", "England"),
+    ("stoke damerel", "Stoke Damerel, Devon, England", 50.3750, -4.1750, "United Kingdom", "England"),
+    ("devon", "Devon, England", 50.7156, -3.5309, "United Kingdom", "England"),
+    ("wiveliscombe", "Wiveliscombe, Somerset, England", 51.0414, -3.3128, "United Kingdom", "England"),
+    ("somerset, england", "Somerset, England", 51.1050, -2.9260, "United Kingdom", "England"),
+    ("heacham", "Heacham, Norfolk, England", 52.9067, 0.4906, "United Kingdom", "England"),
+    ("norfolk", "Norfolk, England", 52.6140, 0.8860, "United Kingdom", "England"),
+    ("ratcliff", "Ratcliff, London, England", 51.5100, -0.0380, "United Kingdom", "England"),
+    ("whitechapel", "Whitechapel, London, England", 51.5194, -0.0599, "United Kingdom", "England"),
+    ("bernhausen", "Bernhausen, Baden-Württemberg, Germany", 48.6783, 9.2197, "Germany", "Württemberg"),
+    ("plattenhardt", "Plattenhardt, Baden-Württemberg, Germany", 48.6497, 9.2097, "Germany", "Württemberg"),
+    ("nürtingen", "Nürtingen, Baden-Württemberg, Germany", 48.6256, 9.3420, "Germany", "Württemberg"),
+    ("nurtingen", "Nürtingen, Baden-Württemberg, Germany", 48.6256, 9.3420, "Germany", "Württemberg"),
+    ("sternenfels", "Sternenfels, Baden-Württemberg, Germany", 49.0514, 8.8508, "Germany", "Württemberg"),
+    ("kirchardt", "Kirchardt, Baden-Württemberg, Germany", 49.2050, 8.9917, "Germany", "Baden"),
+    ("binau", "Binau, Baden-Württemberg, Germany", 49.3683, 9.0581, "Germany", "Baden"),
+    ("schefflenz", "Schefflenz, Baden-Württemberg, Germany", 49.3939, 9.2783, "Germany", "Baden"),
+    ("oberkochen", "Oberkochen, Baden-Württemberg, Germany", 48.7839, 10.1053, "Germany", "Württemberg"),
+    ("gundelsheim", "Gundelsheim, Baden-Württemberg, Germany", 49.2833, 9.1603, "Germany", "Württemberg"),
+    ("aichtal", "Aichtal, Baden-Württemberg, Germany", 48.6236, 9.2372, "Germany", "Württemberg"),
+    ("grötzingen", "Grötzingen, Aichtal, Baden-Württemberg, Germany", 48.6230, 9.2800, "Germany", "Württemberg"),
+    ("haslach", "Haslach, Kreis Tübingen, Baden-Württemberg, Germany", 48.4910, 9.0580, "Germany", "Württemberg"),
+    ("oberderdingen", "Oberderdingen, Baden-Württemberg, Germany", 49.0653, 8.8031, "Germany", "Württemberg"),
+    ("schützingen", "Schützingen, Baden-Württemberg, Germany", 48.9970, 8.9050, "Germany", "Württemberg"),
+    ("schutzingen", "Schützingen, Baden-Württemberg, Germany", 48.9970, 8.9050, "Germany", "Württemberg"),
+    ("mössingen", "Mössingen, Baden-Württemberg, Germany", 48.4056, 9.0575, "Germany", "Württemberg"),
+    ("mossingen", "Mössingen, Baden-Württemberg, Germany", 48.4056, 9.0575, "Germany", "Württemberg"),
+    ("heidelberg", "Heidelberg, Baden-Württemberg, Germany", 49.3988, 8.6724, "Germany", "Baden"),
+    ("owen", "Owen, Baden-Württemberg, Germany", 48.5875, 9.4497, "Germany", "Württemberg"),
+    ("kreis esslingen", "Kreis Esslingen, Baden-Württemberg, Germany", 48.7400, 9.3100, "Germany", "Württemberg"),
+    ("esslingen", "Esslingen, Baden-Württemberg, Germany", 48.7406, 9.3108, "Germany", "Württemberg"),
+    ("baden-württemberg", "Baden-Württemberg, Germany", 48.6616, 9.3501, "Germany", "Württemberg"),
+    ("baden-wurttemberg", "Baden-Württemberg, Germany", 48.6616, 9.3501, "Germany", "Württemberg"),
+    ("wichtrach", "Wichtrach, Bern, Switzerland", 46.8472, 7.5778, "Switzerland", "Bern"),
+    ("frutigen", "Frutigen, Bern, Switzerland", 46.5875, 7.6486, "Switzerland", "Bern"),
+    ("oberdiessbach", "Oberdiessbach, Bern, Switzerland", 46.8403, 7.6175, "Switzerland", "Bern"),
+    ("konolfingen", "Konolfingen, Bern, Switzerland", 46.8806, 7.6206, "Switzerland", "Bern"),
+    ("kanton bern", "Canton of Bern, Switzerland", 46.9480, 7.4474, "Switzerland", "Bern"),
+    ("canton bern", "Canton of Bern, Switzerland", 46.9480, 7.4474, "Switzerland", "Bern"),
+    ("kirrberg", "Kirrberg, Bas-Rhin, Alsace, France", 48.8231, 7.0650, "France", "Alsace"),
+    ("rauweiler", "Rauweiler / Rauwiller, Alsace, France", 48.8122, 7.1086, "France", "Alsace"),
+    ("rauwiller", "Rauweiler / Rauwiller, Alsace, France", 48.8122, 7.1086, "France", "Alsace"),
+    ("hirschland", "Hirschland, Bas-Rhin, Alsace, France", 48.8378, 7.1125, "France", "Alsace"),
+    ("bas-rhin", "Bas-Rhin, Alsace, France", 48.6000, 7.5000, "France", "Alsace"),
+    ("alsace", "Alsace, France", 48.5000, 7.5000, "France", "Alsace"),
+    ("duchy of brabant", "Duchy of Brabant", 50.8800, 4.7000, "Belgium", "Brabant"),
+    ("brabant", "Brabant", 50.8800, 4.7000, "Belgium", "Brabant"),
+    ("petersthal", "Petersthal, near Odessa", 46.5500, 30.7200, "Ukraine", "Black Sea German colonies"),
+    ("helenental", "Helenental, near Odessa", 46.5200, 30.6200, "Ukraine", "Black Sea German colonies"),
+    ("freudental", "Freudental Parish, near Odessa", 46.7000, 30.5500, "Ukraine", "Black Sea German colonies"),
+    ("großliebental", "Großliebental, near Odessa", 46.4800, 30.5500, "Ukraine", "Black Sea German colonies"),
+    ("grossliebental", "Großliebental, near Odessa", 46.4800, 30.5500, "Ukraine", "Black Sea German colonies"),
+    ("granville", "Granville County, North Carolina", 36.3040, -78.6520, "United States", "North Carolina"),
+    ("chowan", "Chowan County, North Carolina", 36.1300, -76.6000, "United States", "North Carolina"),
+    ("bute county", "Bute County, North Carolina", 36.4000, -78.2000, "United States", "North Carolina"),
+    ("franklin county, georgia", "Franklin County, Georgia", 34.3750, -83.2290, "United States", "Georgia"),
+    ("franklin county, ga", "Franklin County, Georgia", 34.3750, -83.2290, "United States", "Georgia"),
+    ("hall county", "Hall County, Georgia", 34.3170, -83.8200, "United States", "Georgia"),
+    ("dawson", "Dawson County, Georgia", 34.4440, -84.1710, "United States", "Georgia"),
+    ("amicalola", "Amicalola, Dawson County, Georgia", 34.5660, -84.2470, "United States", "Georgia"),
+    ("anderson county", "Anderson County, South Carolina", 34.5190, -82.6480, "United States", "South Carolina"),
+    ("greenville county", "Greenville County, South Carolina", 34.8530, -82.3950, "United States", "South Carolina"),
+    ("pendleton", "Pendleton District, South Carolina", 34.6520, -82.7830, "United States", "South Carolina"),
+    ("prussia", "Prussia", 52.5200, 13.4050, "Germany", "Prussia"),
+    ("poland", "Poland", 51.9194, 19.1451, "Poland", "Poland"),
 ]
 
 # Longer / more specific needles first.
@@ -164,6 +260,12 @@ PLACE_ID_ALIASES = {
     "florence-ne": "florence",
     "anvers": "antwerp",
     "sint-jacobskerk": "antwerp",
+    "puttenen": "lokeren",
+    "nurtingen": "nürtingen",
+    "rauwiller": "rauweiler",
+    "canton-bern": "kanton-bern",
+    "surry-co": "surry-county",
+    "martins-hundred": "martin's-hundred",
 }
 
 
@@ -231,7 +333,7 @@ def year_from_text(text: str | None) -> int | None:
     if not text:
         return None
     import re
-    match = re.search(r"\b(1[5-9]\d{2}|20[0-1]\d)\b", text)
+    match = re.search(r"\b(1[4-9]\d{2}|20[0-1]\d)\b", text)
     return int(match.group(1)) if match else None
 
 
@@ -295,6 +397,8 @@ def main() -> None:
                 "immigration": "traveled",
                 "marriage": "married",
                 "military": "military",
+                "military_muster": "military",
+                "tax_record": "lived",
                 "memorial": "lived",
                 "burial": "died",
                 "death": "died",
@@ -321,9 +425,16 @@ def main() -> None:
             if birth_year and birth_year > colony_year:
                 colony_year = birth_year
             add_event(events, "lived", colony_year, resolve_place("Güldendorf"), "Black Sea colony residence at Güldendorf")
-        for village in ("Hoffenheim", "Gauangelloch", "Bonlanden", "Oberstenfeld"):
+        for village in (
+            "Hoffenheim", "Gauangelloch", "Bonlanden", "Oberstenfeld",
+            "Bernhausen", "Plattenhardt", "Nürtingen", "Sternenfels", "Kirchardt",
+            "Binau", "Schefflenz", "Oberkochen", "Gundelsheim", "Wichtrach",
+            "Frutigen", "Kirrberg", "Rauweiler", "Hirschland", "Lokeren", "Eksaarde",
+            "Jamestown", "Plymouth",
+        ):
             if village.lower() in notes_blob:
-                add_event(events, "lived", 1819 if village != "Oberstenfeld" else 1820, resolve_place(village), f"Documented origin village: {village}")
+                village_year = year_of(person, "birth") or (1820 if village == "Oberstenfeld" else 1819)
+                add_event(events, "lived", village_year, resolve_place(village), f"Documented origin village: {village}")
         if "dills cemetery" in notes_blob or "sylva, jackson" in notes_blob or "sylva, nc" in notes_blob:
             add_event(events, "died", year_of(person, "death"), resolve_place("Sylva"), "Burial at Dills Cemetery, Sylva, NC")
         if "hunting creek" in notes_blob or "wilkesboro" in notes_blob or "wilkes co" in notes_blob:
@@ -365,6 +476,16 @@ def main() -> None:
             add_event(events, "lived", year_of(person, "birth"), birth_place, f"Documented residence: {birth_place['label']}")
 
         add_event(events, "died", year_of(person, "death"), death_place or burial_place, f"{person['name']} died")
+
+        if not events:
+            blob = " ".join(
+                [person.get("confidence_rationale") or ""]
+                + [str(n) for n in person.get("notes") or []]
+                + [f.get("claim", "") if isinstance(f, dict) else str(f) for f in person.get("verified_facts") or []]
+            )
+            inferred = resolve_place(blob)
+            if inferred:
+                add_event(events, "lived", year_of(person, "birth") or year_of(person, "death"), inferred, f"Documented place: {inferred['label']}")
 
         # Deduplicate identical kind+place pairs, keep chronological order.
         seen = set()
@@ -414,11 +535,13 @@ def main() -> None:
     routes.extend([
         {
             "id": "donckers-paternal-1530",
-            "name": "Antwerp → Mechelen → Waasland → Chicago",
-            "years": [1530, 2013],
+            "name": "Lokeren / Eksaarde → Antwerp → Mechelen → Waasland → Chicago",
+            "years": [1405, 2013],
             "branch": "donckers",
-            "summary": "Direct paternal Donckers chain: Joannes (Jan) Doncker(s) and Magdalena Hockaert in Antwerp (ca. 1530), Franciscus Donckers from Antwerp to Mechelen, the Mechelen physician household and Melsbroek, then Beveren, Verrebroek, Kieldrecht, and Kallo before the 20th-century move to Superior and Chicago.",
+            "summary": "Donckers-line geography from Generation 17: Jan s Rovers in Lokeren and Zeger van Damme in Eksaarde (ca. 1405), the 1480 and 1552 Lokeren musters, Hockaert/van Ertborn and Joannes Doncker(s) in Antwerp, Franciscus Donckers from Antwerp to Mechelen, then Melsbroek, Beveren, Verrebroek, Kieldrecht, and Kallo before Superior and Chicago.",
             "stops": [
+                {"label": "Lokeren", "place_id": "lokeren", "lat": 51.1036, "lng": 3.9934},
+                {"label": "Eksaarde", "place_id": "eksaarde", "lat": 51.1481, "lng": 3.9681},
                 {"label": "Antwerp", "place_id": "antwerp", "lat": 51.2194, "lng": 4.4025},
                 {"label": "Mechelen", "place_id": "mechelen", "lat": 51.0259, "lng": 4.4776},
                 {"label": "Melsbroek", "place_id": "melsbroek", "lat": 50.9140, "lng": 4.4780},
@@ -530,6 +653,39 @@ def main() -> None:
                 {"label": "Oberstenfeld", "place_id": "oberstenfeld", "lat": 49.0236, "lng": 9.3189},
                 {"label": "Güldendorf", "place_id": "güldendorf", "lat": 46.5500, "lng": 30.5500},
                 {"label": "Herreid, SD", "place_id": "herreid", "lat": 45.8380, "lng": -100.0720},
+            ],
+        },
+        {
+            "id": "jamestown-bennett",
+            "name": "Jamestown → Lawne's Creek → Isle of Wight / Surry, VA",
+            "years": [1585, 1709],
+            "branch": "stover",
+            "summary": "Capt. Thomas Bennett (abt. 1585) on the 1624/25 Jamestown Muster and 1632 House of Burgesses; Alice Bennett survived the 1622 Massacre at Martin's Hundred. The Bennett household then lived in Isle of Wight and Surry Counties.",
+            "stops": [
+                {"label": "Jamestown, VA", "place_id": "jamestown", "lat": 37.2090, "lng": -76.7769},
+                {"label": "Martin's Hundred", "place_id": "martin's-hundred", "lat": 37.2700, "lng": -76.7000},
+                {"label": "Lawne's Creek", "place_id": "lawne", "lat": 37.1480, "lng": -76.7000},
+                {"label": "Isle of Wight Co., VA", "place_id": "isle-of-wight", "lat": 36.9054, "lng": -76.7077},
+                {"label": "Surry Co., VA", "place_id": "surry-county", "lat": 37.1168, "lng": -76.8880},
+            ],
+        },
+        {
+            "id": "swiss-wurttemberg-alsace",
+            "name": "Bern / Württemberg → Alsace → Black Sea colonies",
+            "years": [1538, 1819],
+            "branch": "stover",
+            "summary": "Renaissance Stover-side origins: Konrad Bosch in Bernhausen (1538), Jakob Adam in Wichtrach (1570), Hanss Georg Schock in Sternenfels (1630), Balthasar Kuehner in Gauangelloch (1659), and Nicklass Stutzmann in Frutigen (1672), then Kirrberg, Rauweiler, and Hirschland before the Odessa colonies.",
+            "stops": [
+                {"label": "Wichtrach, Bern", "place_id": "wichtrach", "lat": 46.8472, "lng": 7.5778},
+                {"label": "Frutigen, Bern", "place_id": "frutigen", "lat": 46.5875, "lng": 7.6486},
+                {"label": "Bernhausen", "place_id": "bernhausen", "lat": 48.6783, "lng": 9.2197},
+                {"label": "Bonlanden", "place_id": "bonlanden", "lat": 48.6667, "lng": 9.2167},
+                {"label": "Sternenfels", "place_id": "sternenfels", "lat": 49.0514, "lng": 8.8508},
+                {"label": "Gauangelloch", "place_id": "gauangelloch", "lat": 49.3333, "lng": 8.7500},
+                {"label": "Kirrberg", "place_id": "kirrberg", "lat": 48.8231, "lng": 7.0650},
+                {"label": "Rauweiler", "place_id": "rauweiler", "lat": 48.8122, "lng": 7.1086},
+                {"label": "Hirschland", "place_id": "hirschland", "lat": 48.8378, "lng": 7.1125},
+                {"label": "Güldendorf", "place_id": "güldendorf", "lat": 46.5500, "lng": 30.5500},
             ],
         },
         {

@@ -8,7 +8,7 @@ interface Props {
   onSelect: (id: string) => void;
 }
 
-const PRESETS = [1530, 1591, 1776, 1830, 1861, 1918, 1944];
+const PRESETS = [1405, 1480, 1538, 1585, 1622, 1776, 1830, 1861, 1918, 1944];
 
 export function AliveView({ archive, selectedId, onSelect }: Props) {
   const selected = selectedId ? archive.byId.get(selectedId) : null;

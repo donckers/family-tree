@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "span": {
-    "start": 1530,
+    "start": 1405,
     "end": 2013
   },
   "eras": [
     {
       "id": "flanders",
-      "label": "1530–1700s Flanders",
-      "start": 1530,
+      "label": "1405–1700s Flanders & Renaissance",
+      "start": 1405,
       "end": 1749
     },
     {
@@ -38,16 +38,75 @@
   ],
   "events": [
     {
+      "id": "evt-1405",
+      "year": 1405,
+      "end_year": 1433,
+      "title": "Lokeren & Eksaarde roots, ca. 1405",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Generation 17 opens with Jan s Rovers (ca. 1405, Lokeren) and Zeger van Damme / Margriet Sappen (ca. 1405–1410, Eksaarde). Jan s Rovers is recorded alive with his son Lauwen in 1433.",
+      "people": [
+        "donckers-135168",
+        "donckers-135170",
+        "donckers-135171",
+        "donckers-67584"
+      ]
+    },
+    {
+      "id": "evt-1480",
+      "year": 1480,
+      "end_year": 1552,
+      "title": "Lokeren Military Muster Rolls, 1480 & 1552",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "era",
+      "summary": "Lauwereys de Roovere appears on the 1480 Weerbare Mannen van het Land van Waas muster at Lokeren. The de Roover line is corroborated again on the 1552 Lokeren muster, extending the verified Flanders pedigree to Generation 17.",
+      "people": [
+        "donckers-67584",
+        "donckers-67585",
+        "donckers-33792",
+        "donckers-16896",
+        "donckers-8448"
+      ]
+    },
+    {
+      "id": "evt-1500",
+      "year": 1500,
+      "end_year": 1560,
+      "title": "Hockaert / van Ertborn household in Antwerp",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Joannes (Jan) Hockaert (ca. 1500) and Cornelia van Ertborn (ca. 1505) of Antwerp are the parents of Magdalena Hockaert, later wife of Joannes Doncker(s).",
+      "people": [
+        "donckers-16386",
+        "donckers-16387",
+        "donckers-8193"
+      ]
+    },
+    {
       "id": "evt-1530",
       "year": 1530,
       "end_year": 1530,
       "title": "Joannes Doncker(s) born in Antwerp",
-      "era": "1530–1700s Flanders",
+      "era": "1405–1700s Flanders & Renaissance",
       "kind": "life",
-      "summary": "Deepest verified paternal Donckers ancestor: Joannes (Jan) Doncker(s), Antwerp silk merchant and Imperial Chief Falconer, born ca. 1530 in Antwerp, Duchy of Brabant. Wife Magdalena Hockaert was also born ca. 1530.",
+      "summary": "Joannes (Jan) Doncker(s), Antwerp silk merchant and Imperial Chief Falconer, born ca. 1530 in Antwerp, Duchy of Brabant. Wife Magdalena Hockaert was also born ca. 1530.",
       "people": [
         "donckers-8192",
         "donckers-8193"
+      ]
+    },
+    {
+      "id": "evt-1538",
+      "year": 1538,
+      "end_year": 1608,
+      "title": "Konrad Bosch born in Bernhausen",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Deepest verified Stover-side Württemberg ancestor: Konrad Bosch, born 1538 in Bernhausen, Kreis Esslingen, with wife Anna Bosch. The Bosch line later joins the Bonlanden Wolfer household.",
+      "people": [
+        "stover-25776",
+        "stover-25777",
+        "stover-12888"
       ]
     },
     {
@@ -55,38 +114,12 @@
       "year": 1551,
       "end_year": 1551,
       "title": "Doncker–Hockaert marriage in Antwerp",
-      "era": "1530–1700s Flanders",
+      "era": "1405–1700s Flanders & Renaissance",
       "kind": "life",
-      "summary": "Joannes (Jan) Doncker(s) and Magdalena Hockaert married 18 Aug 1551 in Antwerp, opening the 13-generation paternal chain.",
+      "summary": "Joannes (Jan) Doncker(s) and Magdalena Hockaert married 18 Aug 1551 in Antwerp. Magdalena's parents, Joannes Hockaert and Cornelia van Ertborn, are documented in Antwerp around 1500.",
       "people": [
         "donckers-8192",
         "donckers-8193"
-      ]
-    },
-    {
-      "id": "evt-1587",
-      "year": 1587,
-      "end_year": 1587,
-      "title": "Jan de Roover born in Lokeren",
-      "era": "1530–1700s Flanders",
-      "kind": "life",
-      "summary": "Deepest verified de Roover ancestor on the Donckers line: Jan de Roover, born 1587 in Lokeren, Spanish Netherlands.",
-      "people": [
-        "donckers-2112"
-      ]
-    },
-    {
-      "id": "evt-1591",
-      "year": 1591,
-      "end_year": 1611,
-      "title": "1591 Sint-Jacobskerk portrait diptych",
-      "era": "1530–1700s Flanders",
-      "kind": "life",
-      "summary": "Joannes Doncker died 7 May 1591 and Magdalena Hockaert died 8 Jun 1611, both buried at Sint-Jacobskerk, Antwerp. They commissioned Abraham de Rijckere's 1591 oil-on-panel portrait diptych (KIK-IRPA BALaT #61414: https://balat.kikirpa.be/en/object/61414/).",
-      "people": [
-        "donckers-8192",
-        "donckers-8193",
-        "donckers-4096"
       ]
     },
     {
@@ -94,7 +127,7 @@
       "year": 1568,
       "end_year": 1648,
       "title": "Eighty Years' War & the Spanish Netherlands",
-      "era": "1530–1700s Flanders",
+      "era": "1405–1700s Flanders & Renaissance",
       "kind": "era",
       "summary": "The Antwerp Donckers, de Roover, and later Mechelen households lived in the Spanish Netherlands during and after the Eighty Years' War.",
       "people": [
@@ -109,11 +142,64 @@
       ]
     },
     {
+      "id": "evt-1570",
+      "year": 1570,
+      "end_year": 1601,
+      "title": "Jakob Adam of Wichtrach, Bern",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Jakob Adam, born abt. 1570 in Wichtrach, Konolfingen, Kanton Bern, is the deepest verified Swiss ancestor on the Stover line. Son Christian Adam was born in Wichtrach in 1591.",
+      "people": [
+        "stover-25616",
+        "stover-12808",
+        "stover-12809"
+      ]
+    },
+    {
+      "id": "evt-1585",
+      "year": 1585,
+      "end_year": 1642,
+      "title": "Capt. Thomas Bennett and colonial Virginia",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Capt. Thomas Bennett (abt. 1585–bef. 19 Jun 1642) is named on the 1624/25 Jamestown Muster at Lawne's Creek and served as Burgess for Mulberry Island in the 1632 Virginia House of Burgesses. He died in Isle of Wight County.",
+      "people": [
+        "stover-9304",
+        "stover-9305"
+      ]
+    },
+    {
+      "id": "evt-1587",
+      "year": 1587,
+      "end_year": 1587,
+      "title": "Jan de Roover born in Lokeren",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Jan de Roover, born 1587 in Lokeren, continues the de Roover line that now reaches Jan s Rovers (ca. 1405) on the 1480 and 1552 Lokeren muster rolls.",
+      "people": [
+        "donckers-2112"
+      ]
+    },
+    {
+      "id": "evt-1591",
+      "year": 1591,
+      "end_year": 1611,
+      "title": "1591 Sint-Jacobskerk portrait diptych",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Joannes Doncker died 7 May 1591 and Magdalena Hockaert died 8 Jun 1611, both buried at Sint-Jacobskerk, Antwerp. They commissioned Abraham de Rijckere's 1591 oil-on-panel portrait diptych (KIK-IRPA BALaT #61414: https://balat.kikirpa.be/en/object/61414/).",
+      "people": [
+        "donckers-8192",
+        "donckers-8193",
+        "donckers-4096"
+      ]
+    },
+    {
       "id": "evt-1613",
       "year": 1613,
       "end_year": 1697,
       "title": "Antwerp to Mechelen: Franciscus Donckers",
-      "era": "1530–1700s Flanders",
+      "era": "1405–1700s Flanders & Renaissance",
       "kind": "life",
       "summary": "Franciscus Donckers, born 23 Nov 1613 in Antwerp, married Catharina Verhoeven in Mechelen on 25 Mar 1643 and died in Mechelen on 24 Dec 1697, bridging the Antwerp silk-merchant household to the later Mechelen physician line.",
       "people": [
@@ -123,11 +209,38 @@
       ]
     },
     {
+      "id": "evt-1622",
+      "year": 1622,
+      "end_year": 1622,
+      "title": "Jamestown Massacre — Alice Bennett survivor",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "era",
+      "summary": "Alice (Snayle/Pierce) Bennett survived the 22 Mar 1622 Jamestown Massacre at Martin's Hundred, where she was widowed and ransomed, then lived in Isle of Wight County with Capt. Thomas Bennett.",
+      "people": [
+        "stover-9305",
+        "stover-9304"
+      ]
+    },
+    {
+      "id": "evt-1630",
+      "year": 1630,
+      "end_year": 1672,
+      "title": "Sternenfels, Frutigen, and Gauangelloch pioneers",
+      "era": "1405–1700s Flanders & Renaissance",
+      "kind": "life",
+      "summary": "Hanss Georg Schock (abt. 1630, Sternenfels), Balthasar Kuehner (abt. 1659, Gauangelloch), and Nicklass Stutzmann (abt. 1672, Frutigen, Bern) anchor the Württemberg, Baden, and Swiss lines that later moved through Alsace to the Black Sea colonies.",
+      "people": [
+        "stover-3488",
+        "stover-1692",
+        "stover-1748"
+      ]
+    },
+    {
       "id": "evt-1653",
       "year": 1653,
       "end_year": 1653,
       "title": "Physician line begins in Mechelen",
-      "era": "1530–1700s Flanders",
+      "era": "1405–1700s Flanders & Renaissance",
       "kind": "life",
       "summary": "Joannes Franciscus Donckers Sr. born 4 Nov 1653 in Malines (Mechelen).",
       "people": [
@@ -142,7 +255,7 @@
       "title": "Abraham Stover born in Oley Township, Berks County, PA",
       "era": "1750s–1830s Revolution & Frontier",
       "kind": "life",
-      "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer. The same year William McConnell is documented at Chartier's Landing, Cumberland County, Pennsylvania. The Jacob Stover & Sarah Boone famous-person attachment is pruned.",
+      "summary": "Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer, opens the paternal Stover surname line. The same year William McConnell is documented at Chartier's Landing, Cumberland County, Pennsylvania. The Jacob Stover & Sarah Boone famous-person attachment is pruned.",
       "people": [
         "stover-256",
         "stover-257",
@@ -171,30 +284,15 @@
       "id": "evt-revolution",
       "year": 1776,
       "end_year": 1783,
-      "title": "American Revolution — two confirmed Patriots",
+      "title": "American Revolution — four confirmed Patriots",
       "era": "1750s–1830s Revolution & Frontier",
       "kind": "era",
-      "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA. Jeremiah Jacob Stover Sr., NSSAR Patriot Ancestor #351359, is confirmed for Patriotic Service in Virginia, documented by the 1785 Botetourt tax list and 1807 Wilkes County, NC will.",
+      "summary": "Four DAR/SAR Patriots are confirmed: Sgt. John Stiles Sr. (DAR #A204398), Jeremiah Jacob Stover Sr. (NSSAR #351359), Philip McConnell (DAR #A075505, Rowan County, NC), and Richard Daniel Bearden Sr. (DAR #A008093).",
       "people": [
         "stover-172",
-        "stover-86",
-        "stover-87",
         "stover-128",
-        "stover-64"
-      ]
-    },
-    {
-      "id": "evt-1807",
-      "year": 1807,
-      "end_year": 1807,
-      "title": "Jeremiah Jacob Stover Sr. will, Hunting Creek, Wilkes Co., NC",
-      "era": "1750s–1830s Revolution & Frontier",
-      "kind": "life",
-      "summary": "NSSAR Patriot Jeremiah Jacob Stover Sr. died in 1807; the Wilkes County probate will and Old Hunting Creek Cemetery burial at Wilkesboro confirm the Botetourt-to-North Carolina move.",
-      "people": [
-        "stover-128",
-        "stover-129",
-        "stover-64"
+        "stover-348",
+        "stover-148"
       ]
     },
     {
@@ -211,6 +309,20 @@
         "stover-52",
         "stover-24",
         "stover-26"
+      ]
+    },
+    {
+      "id": "evt-1807",
+      "year": 1807,
+      "end_year": 1807,
+      "title": "Jeremiah Jacob Stover Sr. will, Hunting Creek, Wilkes Co., NC",
+      "era": "1750s–1830s Revolution & Frontier",
+      "kind": "life",
+      "summary": "NSSAR Patriot Jeremiah Jacob Stover Sr. died in 1807; the Wilkes County probate will and Old Hunting Creek Cemetery burial at Wilkesboro confirm the Botetourt-to-North Carolina move.",
+      "people": [
+        "stover-128",
+        "stover-129",
+        "stover-64"
       ]
     },
     {
@@ -297,7 +409,7 @@
       "title": "Atlantic & Black Sea immigrations",
       "era": "1880–1945 Immigration & WWII",
       "kind": "era",
-      "summary": "Sicilian, Scottish, Belgian and German-Russian households reached Omaha, Chicago, Superior, the Dakotas and California.",
+      "summary": "Sicilian households from Carlentini, Omaha’s Sister City, plus Scottish, Belgian, and German-Russian families reached Omaha, Chicago, Superior, the Dakotas, Nebraska, and California.",
       "people": [
         "donckers-8",
         "donckers-9",
@@ -344,6 +456,118 @@
   ],
   "milestones": [
     {
+      "id": "ms-b-donckers-135168",
+      "year": 1405,
+      "person_id": "donckers-135168",
+      "kind": "birth",
+      "title": "Jan s Rovers born",
+      "place": "Lokeren, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-135170",
+      "year": 1405,
+      "person_id": "donckers-135170",
+      "kind": "birth",
+      "title": "Zeger van Damme born",
+      "place": "Eksaarde, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-135171",
+      "year": 1410,
+      "person_id": "donckers-135171",
+      "kind": "birth",
+      "title": "Margriet (Sappen) van Damme born",
+      "place": "Eksaarde, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-67584",
+      "year": 1433,
+      "person_id": "donckers-67584",
+      "kind": "birth",
+      "title": "Lauwen s Rovers (Lauwereys de Roovere) born",
+      "place": "Lokeren, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-135168",
+      "year": 1433,
+      "person_id": "donckers-135168",
+      "kind": "death",
+      "title": "Jan s Rovers died",
+      "place": "Lokeren, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-67585",
+      "year": 1435,
+      "person_id": "donckers-67585",
+      "kind": "birth",
+      "title": "Marie (van Damme) de Roovere born",
+      "place": "Eksaarde, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-33792",
+      "year": 1465,
+      "person_id": "donckers-33792",
+      "kind": "birth",
+      "title": "Pieter (Petrus) de Roovere born",
+      "place": "Lokeren, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-33793",
+      "year": 1468,
+      "person_id": "donckers-33793",
+      "kind": "birth",
+      "title": "Margriet (Onghenaets) de Roovere born",
+      "place": "Lokeren, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-135171",
+      "year": 1472,
+      "person_id": "donckers-135171",
+      "kind": "death",
+      "title": "Margriet (Sappen) van Damme died",
+      "place": "Eksaarde, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-67584",
+      "year": 1480,
+      "person_id": "donckers-67584",
+      "kind": "death",
+      "title": "Lauwen s Rovers (Lauwereys de Roovere) died",
+      "place": "Lokeren, County of Flanders, Burgundian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-16896",
+      "year": 1495,
+      "person_id": "donckers-16896",
+      "kind": "birth",
+      "title": "Arnoud de Roovere born",
+      "place": "Lokeren, County of Flanders, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-16386",
+      "year": 1500,
+      "person_id": "donckers-16386",
+      "kind": "birth",
+      "title": "Joannes (Jan) Hockaert born",
+      "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-16387",
+      "year": 1505,
+      "person_id": "donckers-16387",
+      "kind": "birth",
+      "title": "Cornelia (van Ertborn) Hockaert born",
+      "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-67585",
+      "year": 1511,
+      "person_id": "donckers-67585",
+      "kind": "death",
+      "title": "Marie (van Damme) de Roovere died",
+      "place": "Lokeren, County of Flanders, Habsburg Netherlands"
+    },
+    {
       "id": "ms-b-donckers-8192",
       "year": 1530,
       "person_id": "donckers-8192",
@@ -360,6 +584,54 @@
       "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
     },
     {
+      "id": "ms-b-donckers-8448",
+      "year": 1532,
+      "person_id": "donckers-8448",
+      "kind": "birth",
+      "title": "Judocus (Joos) de Roovere born",
+      "place": "Lokeren, County of Flanders, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-8449",
+      "year": 1535,
+      "person_id": "donckers-8449",
+      "kind": "birth",
+      "title": "Joanna (Beernaerts) de Roovere born",
+      "place": "Lokeren, County of Flanders, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-stover-25776",
+      "year": 1538,
+      "person_id": "stover-25776",
+      "kind": "birth",
+      "title": "Konrad Bosch born",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-25777",
+      "year": 1545,
+      "person_id": "stover-25777",
+      "kind": "birth",
+      "title": "Anna Bosch born",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-4098",
+      "year": 1550,
+      "person_id": "donckers-4098",
+      "kind": "birth",
+      "title": "Lambertus Greyns born",
+      "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4099",
+      "year": 1552,
+      "person_id": "donckers-4099",
+      "kind": "birth",
+      "title": "Isabella (van Baerle) Greyns born",
+      "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
+    },
+    {
       "id": "ms-b-donckers-4096",
       "year": 1553,
       "person_id": "donckers-4096",
@@ -368,12 +640,140 @@
       "place": "Antwerp, Duchy of Brabant, Habsburg Netherlands"
     },
     {
+      "id": "ms-b-donckers-4226",
+      "year": 1554,
+      "person_id": "donckers-4226",
+      "kind": "birth",
+      "title": "Laurentius de Vos born",
+      "place": "Lokeren, County of Flanders, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4227",
+      "year": 1555,
+      "person_id": "donckers-4227",
+      "kind": "birth",
+      "title": "Elisabeth (Slabbaerts) de Vos born",
+      "place": "Lokeren, County of Flanders, Habsburg Netherlands"
+    },
+    {
+      "id": "ms-b-stover-25778",
+      "year": 1555,
+      "person_id": "stover-25778",
+      "kind": "birth",
+      "title": "Jorg Reisinger born",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-25779",
+      "year": 1558,
+      "person_id": "stover-25779",
+      "kind": "birth",
+      "title": "Anna Reisinger born",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-donckers-4097",
       "year": 1560,
       "person_id": "donckers-4097",
       "kind": "birth",
       "title": "Maria (van Woensel) Donckers born",
       "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4224",
+      "year": 1560,
+      "person_id": "donckers-4224",
+      "kind": "birth",
+      "title": "Joannes (Jan) de Roover born",
+      "place": "Lokeren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4225",
+      "year": 1560,
+      "person_id": "donckers-4225",
+      "kind": "birth",
+      "title": "Livinia (van Houcke) de Roover born",
+      "place": "Lokeren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-16387",
+      "year": 1560,
+      "person_id": "donckers-16387",
+      "kind": "death",
+      "title": "Cornelia (van Ertborn) Hockaert died",
+      "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-25780",
+      "year": 1563,
+      "person_id": "stover-25780",
+      "kind": "birth",
+      "title": "Georg Roth born",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-25781",
+      "year": 1566,
+      "person_id": "stover-25781",
+      "kind": "birth",
+      "title": "Margaretha Roth born",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-25788",
+      "year": 1568,
+      "person_id": "stover-25788",
+      "kind": "birth",
+      "title": "Johannes Dinkel born",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-4106",
+      "year": 1570,
+      "person_id": "donckers-4106",
+      "kind": "birth",
+      "title": "Hans van der Hofstadt born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-25616",
+      "year": 1570,
+      "person_id": "stover-25616",
+      "kind": "birth",
+      "title": "Jakob Adam born",
+      "place": "Wichtrach, Konolfingen, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-b-stover-25789",
+      "year": 1571,
+      "person_id": "stover-25789",
+      "kind": "birth",
+      "title": "Agnes Dinkel born",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-4107",
+      "year": 1572,
+      "person_id": "donckers-4107",
+      "kind": "birth",
+      "title": "Barbara (Huens) van der Hofstadt born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4864",
+      "year": 1575,
+      "person_id": "donckers-4864",
+      "kind": "birth",
+      "title": "Petrus Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4865",
+      "year": 1578,
+      "person_id": "donckers-4865",
+      "kind": "birth",
+      "title": "Elisabeth (Maes) Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
     },
     {
       "id": "ms-b-donckers-2049",
@@ -392,6 +792,54 @@
       "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-stover-12888",
+      "year": 1582,
+      "person_id": "stover-12888",
+      "kind": "birth",
+      "title": "Jorg Bosch born",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25777",
+      "year": 1582,
+      "person_id": "stover-25777",
+      "kind": "death",
+      "title": "Anna Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-9304",
+      "year": 1585,
+      "person_id": "stover-9304",
+      "kind": "birth",
+      "title": "Capt. Thomas Bennett born",
+      "place": "Wiveliscombe, Somerset, England"
+    },
+    {
+      "id": "ms-b-stover-12889",
+      "year": 1585,
+      "person_id": "stover-12889",
+      "kind": "birth",
+      "title": "Anna (Reisinger) Bosch born",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25778",
+      "year": 1585,
+      "person_id": "stover-25778",
+      "kind": "death",
+      "title": "Jorg Reisinger died",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25779",
+      "year": 1585,
+      "person_id": "stover-25779",
+      "kind": "death",
+      "title": "Anna Reisinger died",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-donckers-2112",
       "year": 1587,
       "person_id": "donckers-2112",
@@ -400,12 +848,244 @@
       "place": "Lokeren, Spanish Netherlands"
     },
     {
+      "id": "ms-d-donckers-8448",
+      "year": 1587,
+      "person_id": "donckers-8448",
+      "kind": "death",
+      "title": "Judocus (Joos) de Roovere died",
+      "place": "Lokeren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2113",
+      "year": 1590,
+      "person_id": "donckers-2113",
+      "kind": "birth",
+      "title": "Maria (de Vos) de Roover born",
+      "place": "Lokeren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-12808",
+      "year": 1591,
+      "person_id": "stover-12808",
+      "kind": "birth",
+      "title": "Christian Adam born",
+      "place": "Wichtrach, Konolfingen, Kanton Bern, Switzerland"
+    },
+    {
       "id": "ms-d-donckers-8192",
       "year": 1591,
       "person_id": "donckers-8192",
       "kind": "death",
       "title": "Joannes (Jan) Doncker(s) died",
       "place": "Antwerp, Duchy of Brabant, Spanish Netherlands (buried Sint-Jacobskerk)"
+    },
+    {
+      "id": "ms-b-stover-9305",
+      "year": 1593,
+      "person_id": "stover-9305",
+      "kind": "birth",
+      "title": "Alice (Snayle / Pierce) Bennett born",
+      "place": "Heacham, Norfolk, England"
+    },
+    {
+      "id": "ms-b-stover-12890",
+      "year": 1593,
+      "person_id": "stover-12890",
+      "kind": "birth",
+      "title": "Martin Roth born",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25780",
+      "year": 1593,
+      "person_id": "stover-25780",
+      "kind": "death",
+      "title": "Georg Roth died",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25781",
+      "year": 1593,
+      "person_id": "stover-25781",
+      "kind": "death",
+      "title": "Margaretha Roth died",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-12809",
+      "year": 1594,
+      "person_id": "stover-12809",
+      "kind": "birth",
+      "title": "Agatha (Mathys) Adam born",
+      "place": "Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-b-donckers-2052",
+      "year": 1595,
+      "person_id": "donckers-2052",
+      "kind": "birth",
+      "title": "Antonius Viers born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-12812",
+      "year": 1595,
+      "person_id": "stover-12812",
+      "kind": "birth",
+      "title": "Matthaeus Schaefer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-12814",
+      "year": 1596,
+      "person_id": "stover-12814",
+      "kind": "birth",
+      "title": "Jörg Mack born",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-4224",
+      "year": 1596,
+      "person_id": "donckers-4224",
+      "kind": "death",
+      "title": "Joannes (Jan) de Roover died",
+      "place": "Lokeren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-12813",
+      "year": 1598,
+      "person_id": "stover-12813",
+      "kind": "birth",
+      "title": "Apollonia Schaefer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-12894",
+      "year": 1598,
+      "person_id": "stover-12894",
+      "kind": "birth",
+      "title": "Philipp Dinkel born",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25788",
+      "year": 1598,
+      "person_id": "stover-25788",
+      "kind": "death",
+      "title": "Johannes Dinkel died",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25789",
+      "year": 1598,
+      "person_id": "stover-25789",
+      "kind": "death",
+      "title": "Agnes Dinkel died",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-2053",
+      "year": 1599,
+      "person_id": "donckers-2053",
+      "kind": "birth",
+      "title": "Maria (van der Hofstadt) Viers born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2080",
+      "year": 1601,
+      "person_id": "donckers-2080",
+      "kind": "birth",
+      "title": "Jacobus Heij born",
+      "place": "Lamswaarde, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-12895",
+      "year": 1601,
+      "person_id": "stover-12895",
+      "kind": "birth",
+      "title": "Anna Maria (Schuler) Dinkel born",
+      "place": "Nürtingen area, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-25616",
+      "year": 1601,
+      "person_id": "stover-25616",
+      "kind": "death",
+      "title": "Jakob Adam died",
+      "place": "Wichtrach, Konolfingen, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-b-donckers-2432",
+      "year": 1604,
+      "person_id": "donckers-2432",
+      "kind": "birth",
+      "title": "Andreas Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4128",
+      "year": 1605,
+      "person_id": "donckers-4128",
+      "kind": "birth",
+      "title": "Petrus van Dam born",
+      "place": "Sinaai, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2081",
+      "year": 1605,
+      "person_id": "donckers-2081",
+      "kind": "birth",
+      "title": "Jacoba (van Heckenhaege) Heij born",
+      "place": "Land van Hulst, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4480",
+      "year": 1605,
+      "person_id": "donckers-4480",
+      "kind": "birth",
+      "title": "Judocus Moenssens born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-4225",
+      "year": 1606,
+      "person_id": "donckers-4225",
+      "kind": "death",
+      "title": "Livinia (van Houcke) de Roover died",
+      "place": "Lokeren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4129",
+      "year": 1608,
+      "person_id": "donckers-4129",
+      "kind": "birth",
+      "title": "Maria (De Bock) van Dam born",
+      "place": "Sinaai, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-4481",
+      "year": 1608,
+      "person_id": "donckers-4481",
+      "kind": "birth",
+      "title": "Anna (Van Bogaert) Moenssens born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-25776",
+      "year": 1608,
+      "person_id": "stover-25776",
+      "kind": "death",
+      "title": "Konrad Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-6412",
+      "year": 1611,
+      "person_id": "stover-6412",
+      "kind": "birth",
+      "title": "Michael Stumpp born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-d-donckers-8193",
@@ -424,6 +1104,102 @@
       "place": "Antwerp (Anvers), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-donckers-2056",
+      "year": 1615,
+      "person_id": "donckers-2056",
+      "kind": "birth",
+      "title": "Joannes De Doncker born",
+      "place": "Beigem, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-6444",
+      "year": 1615,
+      "person_id": "stover-6444",
+      "kind": "birth",
+      "title": "Conrad Bosch born",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-12888",
+      "year": 1615,
+      "person_id": "stover-12888",
+      "kind": "death",
+      "title": "Jorg Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-6408",
+      "year": 1616,
+      "person_id": "stover-6408",
+      "kind": "birth",
+      "title": "Caspar Schweickher born",
+      "place": "Haslach, Kreis Tübingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-12889",
+      "year": 1617,
+      "person_id": "stover-12889",
+      "kind": "death",
+      "title": "Anna (Reisinger) Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-2057",
+      "year": 1618,
+      "person_id": "donckers-2057",
+      "kind": "birth",
+      "title": "Elisabeth (Bessems) De Doncker born",
+      "place": "Beigem, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2433",
+      "year": 1618,
+      "person_id": "donckers-2433",
+      "kind": "birth",
+      "title": "Maria (Staes) Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-2320",
+      "year": 1620,
+      "person_id": "stover-2320",
+      "kind": "birth",
+      "title": "John Langston I born",
+      "place": "England"
+    },
+    {
+      "id": "ms-b-stover-6404",
+      "year": 1620,
+      "person_id": "stover-6404",
+      "kind": "birth",
+      "title": "Nikolaus Adam born",
+      "place": "Konolfingen, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-d-stover-12808",
+      "year": 1620,
+      "person_id": "stover-12808",
+      "kind": "death",
+      "title": "Christian Adam died",
+      "place": "Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-d-stover-12809",
+      "year": 1620,
+      "person_id": "stover-12809",
+      "kind": "death",
+      "title": "Agatha (Mathys) Adam died",
+      "place": "Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-b-stover-2328",
+      "year": 1622,
+      "person_id": "stover-2328",
+      "kind": "birth",
+      "title": "William Rose born",
+      "place": "England"
+    },
+    {
       "id": "ms-d-donckers-4096",
       "year": 1622,
       "person_id": "donckers-4096",
@@ -440,12 +1216,132 @@
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-stover-6405",
+      "year": 1623,
+      "person_id": "stover-6405",
+      "kind": "birth",
+      "title": "Anna (Ellenberg) Adam born",
+      "place": "Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-b-stover-6445",
+      "year": 1623,
+      "person_id": "stover-6445",
+      "kind": "birth",
+      "title": "Barbara (Roth) Bosch born",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-12890",
+      "year": 1623,
+      "person_id": "stover-12890",
+      "kind": "death",
+      "title": "Martin Roth died",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-6411",
+      "year": 1624,
+      "person_id": "stover-6411",
+      "kind": "birth",
+      "title": "Maria (Merz) Schall born",
+      "place": "Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-2321",
+      "year": 1625,
+      "person_id": "stover-2321",
+      "kind": "birth",
+      "title": "Catherine (Unknown) Langston born",
+      "place": "England"
+    },
+    {
+      "id": "ms-b-stover-4652",
+      "year": 1625,
+      "person_id": "stover-4652",
+      "kind": "birth",
+      "title": "Richard Bennett Sr. born",
+      "place": "Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-2329",
+      "year": 1625,
+      "person_id": "stover-2329",
+      "kind": "birth",
+      "title": "Anne (Unknown) Rose born",
+      "place": "England"
+    },
+    {
+      "id": "ms-b-stover-6406",
+      "year": 1625,
+      "person_id": "stover-6406",
+      "kind": "birth",
+      "title": "Gallus Schaefer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-12812",
+      "year": 1625,
+      "person_id": "stover-12812",
+      "kind": "death",
+      "title": "Matthaeus Schaefer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-12813",
+      "year": 1625,
+      "person_id": "stover-12813",
+      "kind": "death",
+      "title": "Apollonia Schaefer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-1026",
+      "year": 1626,
+      "person_id": "donckers-1026",
+      "kind": "birth",
+      "title": "Philippus Antonius Viers born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-6407",
+      "year": 1626,
+      "person_id": "stover-6407",
+      "kind": "birth",
+      "title": "Agnes (Mack) Schaefer born",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-d-donckers-4097",
       "year": 1626,
       "person_id": "donckers-4097",
       "kind": "death",
       "title": "Maria (van Woensel) Donckers died",
       "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-12814",
+      "year": 1626,
+      "person_id": "stover-12814",
+      "kind": "death",
+      "title": "Jörg Mack died",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-6446",
+      "year": 1627,
+      "person_id": "stover-6446",
+      "kind": "birth",
+      "title": "David Steck born",
+      "place": "Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-6410",
+      "year": 1628,
+      "person_id": "stover-6410",
+      "kind": "birth",
+      "title": "Hans Schall born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-donckers-1056",
@@ -456,12 +1352,284 @@
       "place": "Lokeren"
     },
     {
+      "id": "ms-b-stover-6402",
+      "year": 1629,
+      "person_id": "stover-6402",
+      "kind": "birth",
+      "title": "Jacob Muerschel born",
+      "place": "Bonlanden area, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-1027",
+      "year": 1630,
+      "person_id": "donckers-1027",
+      "kind": "birth",
+      "title": "Maria Anna (van Paemel) Viers born",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-3488",
+      "year": 1630,
+      "person_id": "stover-3488",
+      "kind": "birth",
+      "title": "Hanss Georg Schock born",
+      "place": "Sternenfels / Schützingen, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-6447",
+      "year": 1632,
+      "person_id": "stover-6447",
+      "kind": "birth",
+      "title": "Anna Maria (Dinkel) Steck born",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-12895",
+      "year": 1632,
+      "person_id": "stover-12895",
+      "kind": "death",
+      "title": "Anna Maria (Schuler) Dinkel died",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3489",
+      "year": 1633,
+      "person_id": "stover-3489",
+      "kind": "birth",
+      "title": "Anna Schock born",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-2064",
+      "year": 1635,
+      "person_id": "donckers-2064",
+      "kind": "birth",
+      "title": "Adriaan van Dam born",
+      "place": "Sinaai, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2240",
+      "year": 1635,
+      "person_id": "donckers-2240",
+      "kind": "birth",
+      "title": "Joannes Moenssens Sr. born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2065",
+      "year": 1638,
+      "person_id": "donckers-2065",
+      "kind": "birth",
+      "title": "Anna (Eeckelaert) van Dam born",
+      "place": "Sinaai, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-2241",
+      "year": 1638,
+      "person_id": "donckers-2241",
+      "kind": "birth",
+      "title": "Elisabeth (Caluwaert) Moenssens born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-2331",
+      "year": 1638,
+      "person_id": "stover-2331",
+      "kind": "birth",
+      "title": "Katherine (Unknown) Sowerby Vinson born",
+      "place": "England / Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-3216",
+      "year": 1641,
+      "person_id": "stover-3216",
+      "kind": "birth",
+      "title": "Jerg Briem born",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-9304",
+      "year": 1642,
+      "person_id": "stover-9304",
+      "kind": "death",
+      "title": "Capt. Thomas Bennett died",
+      "place": "Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-1745",
+      "year": 1644,
+      "person_id": "stover-1745",
+      "kind": "birth",
+      "title": "Anna Barbara Eva Schock born",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3206",
+      "year": 1644,
+      "person_id": "stover-3206",
+      "kind": "birth",
+      "title": "Johannes Stumpp born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3217",
+      "year": 1644,
+      "person_id": "stover-3217",
+      "kind": "birth",
+      "title": "Anna Catharina (Beyerle) Briem born",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-4864",
+      "year": 1644,
+      "person_id": "donckers-4864",
+      "kind": "death",
+      "title": "Petrus Van Broeck died",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-1028",
+      "year": 1645,
+      "person_id": "donckers-1028",
+      "kind": "birth",
+      "title": "Petrus De Doncker born",
+      "place": "Beigem, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-2330",
+      "year": 1645,
+      "person_id": "stover-2330",
+      "kind": "birth",
+      "title": "Francis Sowerby born",
+      "place": "England / Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-3207",
+      "year": 1645,
+      "person_id": "stover-3207",
+      "kind": "birth",
+      "title": "Anna Margaretha (Schaefer) Stumpp born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-1040",
+      "year": 1646,
+      "person_id": "donckers-1040",
+      "kind": "birth",
+      "title": "Joannes Hey born",
+      "place": "Lamswaarde, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-d-donckers-4865",
+      "year": 1646,
+      "person_id": "donckers-4865",
+      "kind": "death",
+      "title": "Elisabeth (Maes) Van Broeck died",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-3204",
+      "year": 1647,
+      "person_id": "stover-3204",
+      "kind": "birth",
+      "title": "Jacob Schweickher born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-9305",
+      "year": 1647,
+      "person_id": "stover-9305",
+      "kind": "death",
+      "title": "Alice (Snayle / Pierce) Bennett died",
+      "place": "Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-6408",
+      "year": 1647,
+      "person_id": "stover-6408",
+      "kind": "death",
+      "title": "Caspar Schweickher died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-1029",
+      "year": 1649,
+      "person_id": "donckers-1029",
+      "kind": "birth",
+      "title": "Cornelia (Verbesselt) De Doncker born",
+      "place": "Beigem, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-1216",
+      "year": 1649,
+      "person_id": "donckers-1216",
+      "kind": "birth",
+      "title": "Judocus Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-3202",
+      "year": 1649,
+      "person_id": "stover-3202",
+      "kind": "birth",
+      "title": "Nikolaus Adam II born",
+      "place": "Oberdiessbach, Konolfingen, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-d-stover-6404",
+      "year": 1649,
+      "person_id": "stover-6404",
+      "kind": "death",
+      "title": "Nikolaus Adam died",
+      "place": "Oberdiessbach, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-d-stover-6405",
+      "year": 1649,
+      "person_id": "stover-6405",
+      "kind": "death",
+      "title": "Anna (Ellenberg) Adam died",
+      "place": "Oberdiessbach, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-b-stover-2326",
+      "year": 1650,
+      "person_id": "stover-2326",
+      "kind": "birth",
+      "title": "Richard Bennett Jr. born",
+      "place": "Upper Parish, Isle of Wight County, Colony of Virginia"
+    },
+    {
       "id": "ms-d-donckers-2048",
       "year": 1650,
       "person_id": "donckers-2048",
       "kind": "death",
       "title": "Joannes Donckers died",
       "place": "Antwerp, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-3200",
+      "year": 1652,
+      "person_id": "stover-3200",
+      "kind": "birth",
+      "title": "Conrad Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3201",
+      "year": 1652,
+      "person_id": "stover-3201",
+      "kind": "birth",
+      "title": "Anna (Muerschel) Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6402",
+      "year": 1652,
+      "person_id": "stover-6402",
+      "kind": "death",
+      "title": "Jacob Muerschel died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-donckers-512",
@@ -472,12 +1640,204 @@
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-stover-3205",
+      "year": 1653,
+      "person_id": "stover-3205",
+      "kind": "birth",
+      "title": "Barbara (Schall) Schweickher born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6410",
+      "year": 1653,
+      "person_id": "stover-6410",
+      "kind": "death",
+      "title": "Hans Schall died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3222",
+      "year": 1654,
+      "person_id": "stover-3222",
+      "kind": "birth",
+      "title": "Jacob Bosch born",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1744",
+      "year": 1655,
+      "person_id": "stover-1744",
+      "kind": "birth",
+      "title": "Hans Adam Schock born",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3488",
+      "year": 1655,
+      "person_id": "stover-3488",
+      "kind": "death",
+      "title": "Hanss Georg Schock died",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3489",
+      "year": 1655,
+      "person_id": "stover-3489",
+      "kind": "death",
+      "title": "Anna Schock died",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3203",
+      "year": 1656,
+      "person_id": "stover-3203",
+      "kind": "birth",
+      "title": "Eva (Schaefer) Adam born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3220",
+      "year": 1656,
+      "person_id": "stover-3220",
+      "kind": "birth",
+      "title": "Matthaeus Arnold Sr. born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6406",
+      "year": 1656,
+      "person_id": "stover-6406",
+      "kind": "death",
+      "title": "Gallus Schaefer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6407",
+      "year": 1656,
+      "person_id": "stover-6407",
+      "kind": "death",
+      "title": "Agnes (Mack) Schaefer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3223",
+      "year": 1657,
+      "person_id": "stover-3223",
+      "kind": "birth",
+      "title": "Agnes (Steck) Bosch born",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6446",
+      "year": 1657,
+      "person_id": "stover-6446",
+      "kind": "death",
+      "title": "David Steck died",
+      "place": "Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6447",
+      "year": 1657,
+      "person_id": "stover-6447",
+      "kind": "death",
+      "title": "Anna Maria (Dinkel) Steck died",
+      "place": "Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1692",
+      "year": 1659,
+      "person_id": "stover-1692",
+      "kind": "birth",
+      "title": "Balthasar Kuehner born",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-3221",
+      "year": 1659,
+      "person_id": "stover-3221",
+      "kind": "birth",
+      "title": "Catharina (Schall) Arnold born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-2080",
+      "year": 1659,
+      "person_id": "donckers-2080",
+      "kind": "death",
+      "title": "Jacobus Heij died",
+      "place": "Lamswaarde, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-donckers-1217",
+      "year": 1660,
+      "person_id": "donckers-1217",
+      "kind": "birth",
+      "title": "Susanna (Van Goethem) Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-1160",
+      "year": 1660,
+      "person_id": "stover-1160",
+      "kind": "birth",
+      "title": "John Langston II born",
+      "place": "New Kent / Nansemond County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-donckers-1041",
+      "year": 1661,
+      "person_id": "donckers-1041",
+      "kind": "birth",
+      "title": "Elisabeth (Schuerwyck) Hey born",
+      "place": "States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-donckers-1032",
+      "year": 1662,
+      "person_id": "donckers-1032",
+      "kind": "birth",
+      "title": "Joannes van Dam born",
+      "place": "Sinaai, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-12894",
+      "year": 1662,
+      "person_id": "stover-12894",
+      "kind": "death",
+      "title": "Philipp Dinkel died",
+      "place": "Nürtingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-donckers-528",
       "year": 1663,
       "person_id": "donckers-528",
       "kind": "birth",
       "title": "Laurentius (Laurent) de Roover born",
       "place": "Lokeren"
+    },
+    {
+      "id": "ms-b-donckers-1120",
+      "year": 1664,
+      "person_id": "donckers-1120",
+      "kind": "birth",
+      "title": "Joannes Moenssens born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-1121",
+      "year": 1664,
+      "person_id": "donckers-1121",
+      "kind": "birth",
+      "title": "Anna (Joos) Moenssens born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-1164",
+      "year": 1669,
+      "person_id": "stover-1164",
+      "kind": "birth",
+      "title": "Richard Rose Sr. born",
+      "place": "Southwark Parish, Surry County, Colony of Virginia"
     },
     {
       "id": "ms-b-donckers-513",
@@ -488,12 +1848,428 @@
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-donckers-1033",
+      "year": 1670,
+      "person_id": "donckers-1033",
+      "kind": "birth",
+      "title": "Maria Theresia (Verschelden) van Dam born",
+      "place": "Vrasene, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-1165",
+      "year": 1670,
+      "person_id": "stover-1165",
+      "kind": "birth",
+      "title": "Elizabeth (Sowerby) Rose born",
+      "place": "Southwark Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-1603",
+      "year": 1671,
+      "person_id": "stover-1603",
+      "kind": "birth",
+      "title": "Anna (Stumpp) Schweickher born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-2328",
+      "year": 1671,
+      "person_id": "stover-2328",
+      "kind": "death",
+      "title": "William Rose died",
+      "place": "Southwark Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-1748",
+      "year": 1672,
+      "person_id": "stover-1748",
+      "kind": "birth",
+      "title": "Nicklass Stutzmann born",
+      "place": "Frutigen, Frutigen-Niedersimmental, Kanton Bern, Switzerland"
+    },
+    {
+      "id": "ms-d-stover-2329",
+      "year": 1672,
+      "person_id": "stover-2329",
+      "kind": "death",
+      "title": "Anne (Unknown) Rose died",
+      "place": "Southwark Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-1608",
+      "year": 1673,
+      "person_id": "stover-1608",
+      "kind": "birth",
+      "title": "Adam Briem I born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3217",
+      "year": 1673,
+      "person_id": "stover-3217",
+      "kind": "death",
+      "title": "Anna Catharina (Beyerle) Briem died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1162",
+      "year": 1674,
+      "person_id": "stover-1162",
+      "kind": "birth",
+      "title": "John Mangum born",
+      "place": "Lawnes Creek Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-1602",
+      "year": 1674,
+      "person_id": "stover-1602",
+      "kind": "birth",
+      "title": "Johannes Philipp Friedrich Schweickher born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1750",
+      "year": 1674,
+      "person_id": "stover-1750",
+      "kind": "birth",
+      "title": "Jacob Welschhans born",
+      "place": "Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-b-stover-1749",
+      "year": 1675,
+      "person_id": "stover-1749",
+      "kind": "birth",
+      "title": "Maria (Ricard) Stutzmann born",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-b-stover-1163",
+      "year": 1676,
+      "person_id": "stover-1163",
+      "kind": "birth",
+      "title": "Frances (Bennett) Mangum born",
+      "place": "Upper Parish, Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-1751",
+      "year": 1677,
+      "person_id": "stover-1751",
+      "kind": "birth",
+      "title": "Anna Maria (Widersheim) Welschhans born",
+      "place": "Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-stover-6444",
+      "year": 1677,
+      "person_id": "stover-6444",
+      "kind": "death",
+      "title": "Conrad Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1609",
+      "year": 1678,
+      "person_id": "stover-1609",
+      "kind": "birth",
+      "title": "Agnes (Adam) Briem born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-1027",
+      "year": 1678,
+      "person_id": "donckers-1027",
+      "kind": "death",
+      "title": "Maria Anna (van Paemel) Viers died",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-2330",
+      "year": 1679,
+      "person_id": "stover-2330",
+      "kind": "death",
+      "title": "Francis Sowerby died",
+      "place": "Southwark Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-6412",
+      "year": 1679,
+      "person_id": "stover-6412",
+      "kind": "death",
+      "title": "Michael Stumpp died",
+      "place": "Plattenhardt, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-2320",
+      "year": 1681,
+      "person_id": "stover-2320",
+      "kind": "death",
+      "title": "John Langston I died",
+      "place": "Nansemond County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-2321",
+      "year": 1681,
+      "person_id": "stover-2321",
+      "kind": "death",
+      "title": "Catherine (Unknown) Langston died",
+      "place": "Nansemond County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-6411",
+      "year": 1684,
+      "person_id": "stover-6411",
+      "kind": "death",
+      "title": "Maria (Merz) Schall died",
+      "place": "Oberderdingen, Kreis Karlsruhe, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-521",
+      "year": 1685,
+      "person_id": "donckers-521",
+      "kind": "birth",
+      "title": "Joanna (Van de Putte) Hey born",
+      "place": "States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-stover-1601",
+      "year": 1686,
+      "person_id": "stover-1601",
+      "kind": "birth",
+      "title": "Anna (Adam) Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1610",
+      "year": 1686,
+      "person_id": "stover-1610",
+      "kind": "birth",
+      "title": "Matthaeus Arnold Jr. born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3205",
+      "year": 1686,
+      "person_id": "stover-3205",
+      "kind": "death",
+      "title": "Barbara (Schall) Schweickher died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3220",
+      "year": 1686,
+      "person_id": "stover-3220",
+      "kind": "death",
+      "title": "Matthaeus Arnold Sr. died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3221",
+      "year": 1686,
+      "person_id": "stover-3221",
+      "kind": "death",
+      "title": "Catharina (Schall) Arnold died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-1600",
+      "year": 1687,
+      "person_id": "stover-1600",
+      "kind": "birth",
+      "title": "Adam Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-514",
+      "year": 1689,
+      "person_id": "donckers-514",
+      "kind": "birth",
+      "title": "Mattheus De Doncker born",
+      "place": "Beigem, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-608",
+      "year": 1689,
+      "person_id": "donckers-608",
+      "kind": "birth",
+      "title": "Petrus Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-846",
+      "year": 1689,
+      "person_id": "stover-846",
+      "kind": "birth",
+      "title": "Johann Kuehner born",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-872",
+      "year": 1689,
+      "person_id": "stover-872",
+      "kind": "birth",
+      "title": "Johannes Jacob Schock born",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-1028",
+      "year": 1689,
+      "person_id": "donckers-1028",
+      "kind": "death",
+      "title": "Petrus De Doncker died",
+      "place": "Beigem, Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1692",
+      "year": 1689,
+      "person_id": "stover-1692",
+      "kind": "death",
+      "title": "Balthasar Kuehner died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-1745",
+      "year": 1689,
+      "person_id": "stover-1745",
+      "kind": "death",
+      "title": "Anna Barbara Eva Schock died",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-516",
+      "year": 1691,
+      "person_id": "donckers-516",
+      "kind": "birth",
+      "title": "Petrus Van Damme born",
+      "place": "Vrasene, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-1611",
+      "year": 1691,
+      "person_id": "stover-1611",
+      "kind": "birth",
+      "title": "Anna Maria (Bosch) Arnold born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3223",
+      "year": 1691,
+      "person_id": "stover-3223",
+      "kind": "death",
+      "title": "Agnes (Steck) Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-6445",
+      "year": 1691,
+      "person_id": "stover-6445",
+      "kind": "death",
+      "title": "Barbara (Roth) Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-517",
+      "year": 1692,
+      "person_id": "donckers-517",
+      "kind": "birth",
+      "title": "Maria Catharina (De Dender) Van Damme born",
+      "place": "Beveren, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-520",
+      "year": 1692,
+      "person_id": "donckers-520",
+      "kind": "birth",
+      "title": "Petrus Hey born",
+      "place": "Lamswaarde, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-stover-582",
+      "year": 1692,
+      "person_id": "stover-582",
+      "kind": "birth",
+      "title": "Thomas Avery Rose Sr. born",
+      "place": "Southwark / Albemarle Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-583",
+      "year": 1692,
+      "person_id": "stover-583",
+      "kind": "birth",
+      "title": "Elizabeth (Seward) Rose born",
+      "place": "Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-847",
+      "year": 1692,
+      "person_id": "stover-847",
+      "kind": "birth",
+      "title": "Anna Maria (Scherer) Kuehner born",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-609",
+      "year": 1695,
+      "person_id": "donckers-609",
+      "kind": "birth",
+      "title": "Anna Catharina (Buijtaert) Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-3201",
+      "year": 1695,
+      "person_id": "stover-3201",
+      "kind": "death",
+      "title": "Anna (Muerschel) Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3216",
+      "year": 1695,
+      "person_id": "stover-3216",
+      "kind": "death",
+      "title": "Jerg Briem died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-515",
+      "year": 1697,
+      "person_id": "donckers-515",
+      "kind": "birth",
+      "title": "Maria (Buelens) De Doncker born",
+      "place": "Duchy of Brabant, Spanish Netherlands"
+    },
+    {
       "id": "ms-d-donckers-1024",
       "year": 1697,
       "person_id": "donckers-1024",
       "kind": "death",
       "title": "Franciscus Donckers died",
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-873",
+      "year": 1698,
+      "person_id": "stover-873",
+      "kind": "birth",
+      "title": "Anna Elisabetha Schock born",
+      "place": "Sternenfels area, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-1026",
+      "year": 1699,
+      "person_id": "donckers-1026",
+      "kind": "death",
+      "title": "Philippus Antonius Viers died",
+      "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-560",
+      "year": 1701,
+      "person_id": "donckers-560",
+      "kind": "birth",
+      "title": "Judocus Moenssens born",
+      "place": "Melsele, County of Flanders, Spanish Netherlands"
     },
     {
       "id": "ms-d-donckers-1025",
@@ -504,12 +2280,44 @@
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-donckers-272",
+      "year": 1702,
+      "person_id": "donckers-272",
+      "kind": "birth",
+      "title": "Franciscus Cavens born",
+      "place": "Kallo, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-561",
+      "year": 1702,
+      "person_id": "donckers-561",
+      "kind": "birth",
+      "title": "Anna (De Winde) Moenssens born",
+      "place": "Kallo, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-874",
+      "year": 1702,
+      "person_id": "stover-874",
+      "kind": "birth",
+      "title": "Paul Stutzmann born",
+      "place": "Kirrberg, Bas-Rhin, Alsace, France"
+    },
+    {
       "id": "ms-d-donckers-1056",
       "year": 1702,
       "person_id": "donckers-1056",
       "kind": "death",
       "title": "Livinius de Roover died",
       "place": "Lokeren"
+    },
+    {
+      "id": "ms-d-stover-1748",
+      "year": 1702,
+      "person_id": "stover-1748",
+      "kind": "death",
+      "title": "Nicklass Stutzmann died",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
     },
     {
       "id": "ms-b-donckers-256",
@@ -520,12 +2328,60 @@
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-b-stover-875",
+      "year": 1704,
+      "person_id": "stover-875",
+      "kind": "birth",
+      "title": "Anna Susanna (Welschhans) Stutzmann born",
+      "place": "Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-donckers-1032",
+      "year": 1704,
+      "person_id": "donckers-1032",
+      "kind": "death",
+      "title": "Joannes van Dam died",
+      "place": "Vrasene, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1750",
+      "year": 1704,
+      "person_id": "stover-1750",
+      "kind": "death",
+      "title": "Jacob Welschhans died",
+      "place": "Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-stover-1751",
+      "year": 1704,
+      "person_id": "stover-1751",
+      "kind": "death",
+      "title": "Anna Maria (Widersheim) Welschhans died",
+      "place": "Bas-Rhin, Alsace, France"
+    },
+    {
       "id": "ms-b-donckers-264",
       "year": 1705,
       "person_id": "donckers-264",
       "kind": "birth",
       "title": "Judocus (Jodokus) De Roover born",
       "place": "Lokeren"
+    },
+    {
+      "id": "ms-d-stover-2331",
+      "year": 1705,
+      "person_id": "stover-2331",
+      "kind": "death",
+      "title": "Katherine (Unknown) Sowerby Vinson died",
+      "place": "Southwark Parish, Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-3204",
+      "year": 1705,
+      "person_id": "stover-3204",
+      "kind": "death",
+      "title": "Jacob Schweickher died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-d-donckers-513",
@@ -536,12 +2392,188 @@
       "place": "Mechelen (Malines), Duchy of Brabant, Spanish Netherlands"
     },
     {
+      "id": "ms-d-donckers-1033",
+      "year": 1706,
+      "person_id": "donckers-1033",
+      "kind": "death",
+      "title": "Maria Theresia (Verschelden) van Dam died",
+      "place": "Vrasene, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-273",
+      "year": 1708,
+      "person_id": "donckers-273",
+      "kind": "birth",
+      "title": "Catharina (De Winter) Cavens born",
+      "place": "Kallo, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-800",
+      "year": 1708,
+      "person_id": "stover-800",
+      "kind": "birth",
+      "title": "Gallus Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-801",
+      "year": 1709,
+      "person_id": "stover-801",
+      "kind": "birth",
+      "title": "Barbara (Schweickher) Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-4652",
+      "year": 1709,
+      "person_id": "stover-4652",
+      "kind": "death",
+      "title": "Richard Bennett Sr. died",
+      "place": "Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-580",
+      "year": 1710,
+      "person_id": "stover-580",
+      "kind": "birth",
+      "title": "John Langston III (\"the Carolinian\") born",
+      "place": "Nansemond / Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-422",
+      "year": 1710,
+      "person_id": "stover-422",
+      "kind": "birth",
+      "title": "Johann Leonhard Litterer born",
+      "place": "Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-581",
+      "year": 1712,
+      "person_id": "stover-581",
+      "kind": "birth",
+      "title": "Mary Agnes (Mangum) Langston born",
+      "place": "Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-804",
+      "year": 1712,
+      "person_id": "stover-804",
+      "kind": "birth",
+      "title": "Adam Briem II born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-1165",
+      "year": 1712,
+      "person_id": "stover-1165",
+      "kind": "death",
+      "title": "Elizabeth (Sowerby) Rose died",
+      "place": "Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-1744",
+      "year": 1712,
+      "person_id": "stover-1744",
+      "kind": "death",
+      "title": "Hans Adam Schock died",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3222",
+      "year": 1712,
+      "person_id": "stover-3222",
+      "kind": "death",
+      "title": "Jacob Bosch died",
+      "place": "Bernhausen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-288",
+      "year": 1714,
+      "person_id": "donckers-288",
+      "kind": "birth",
+      "title": "Michael Impens born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-289",
+      "year": 1714,
+      "person_id": "donckers-289",
+      "kind": "birth",
+      "title": "Theresia (Asselman) Impens born",
+      "place": "Beveren-Waas, County of Flanders, Spanish Netherlands"
+    },
+    {
+      "id": "ms-b-stover-423",
+      "year": 1714,
+      "person_id": "stover-423",
+      "kind": "birth",
+      "title": "Maria Elisabetha (Kuehner) Litterer born",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-846",
+      "year": 1714,
+      "person_id": "stover-846",
+      "kind": "death",
+      "title": "Johann Kuehner died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-847",
+      "year": 1714,
+      "person_id": "stover-847",
+      "kind": "death",
+      "title": "Anna Maria (Scherer) Kuehner died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-805",
+      "year": 1715,
+      "person_id": "stover-805",
+      "kind": "birth",
+      "title": "Eva (Arnold) Briem born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-1040",
+      "year": 1715,
+      "person_id": "donckers-1040",
+      "kind": "death",
+      "title": "Joannes Hey died",
+      "place": "Lamswaarde, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-d-donckers-1041",
+      "year": 1715,
+      "person_id": "donckers-1041",
+      "kind": "death",
+      "title": "Elisabeth (Schuerwyck) Hey died",
+      "place": "Lamswaarde, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-d-stover-1611",
+      "year": 1715,
+      "person_id": "stover-1611",
+      "kind": "death",
+      "title": "Anna Maria (Bosch) Arnold died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-d-donckers-528",
       "year": 1716,
       "person_id": "donckers-528",
       "kind": "death",
       "title": "Laurentius (Laurent) de Roover died",
       "place": "Lokeren"
+    },
+    {
+      "id": "ms-b-donckers-260",
+      "year": 1719,
+      "person_id": "donckers-260",
+      "kind": "birth",
+      "title": "Adrianus Hey born",
+      "place": "Hengstdijk, States Flanders, Dutch Republic"
     },
     {
       "id": "ms-b-stover-256",
@@ -568,12 +2600,164 @@
       "place": "Pennsylvania / Scotland"
     },
     {
+      "id": "ms-d-stover-2326",
+      "year": 1720,
+      "person_id": "stover-2326",
+      "kind": "death",
+      "title": "Richard Bennett Jr. died",
+      "place": "Upper Parish, Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-3206",
+      "year": 1720,
+      "person_id": "stover-3206",
+      "kind": "death",
+      "title": "Johannes Stumpp died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3207",
+      "year": 1720,
+      "person_id": "stover-3207",
+      "kind": "death",
+      "title": "Anna Margaretha (Schaefer) Stumpp died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-stover-697",
       "year": 1721,
       "person_id": "stover-697",
       "kind": "birth",
       "title": "Nancy Jane (Coles) McConnell born",
       "place": "Province of Pennsylvania"
+    },
+    {
+      "id": "ms-b-donckers-261",
+      "year": 1721,
+      "person_id": "donckers-261",
+      "kind": "birth",
+      "title": "Godelieve (Van Hoeck) Hey born",
+      "place": "Hulst, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-donckers-304",
+      "year": 1722,
+      "person_id": "donckers-304",
+      "kind": "birth",
+      "title": "Philippus Josephus Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-259",
+      "year": 1723,
+      "person_id": "donckers-259",
+      "kind": "birth",
+      "title": "Maria Catharina (Rogiers) Van Damme born",
+      "place": "Temse, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-donckers-305",
+      "year": 1725,
+      "person_id": "donckers-305",
+      "kind": "birth",
+      "title": "Catharina (Maes) Van Broeck born",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-401",
+      "year": 1725,
+      "person_id": "stover-401",
+      "kind": "birth",
+      "title": "Maria Margaretha (Bosch) Wolfer born",
+      "place": "Grötzingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-1029",
+      "year": 1725,
+      "person_id": "donckers-1029",
+      "kind": "death",
+      "title": "Cornelia (Verbesselt) De Doncker died",
+      "place": "Beigem, Duchy of Brabant, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-3200",
+      "year": 1727,
+      "person_id": "stover-3200",
+      "kind": "death",
+      "title": "Conrad Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-1120",
+      "year": 1728,
+      "person_id": "donckers-1120",
+      "kind": "death",
+      "title": "Joannes Moenssens died",
+      "place": "Melsele, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-1121",
+      "year": 1728,
+      "person_id": "donckers-1121",
+      "kind": "death",
+      "title": "Anna (Joos) Moenssens died",
+      "place": "Melsele, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1602",
+      "year": 1729,
+      "person_id": "stover-1602",
+      "kind": "death",
+      "title": "Johannes Philipp Friedrich Schweickher died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-3203",
+      "year": 1729,
+      "person_id": "stover-3203",
+      "kind": "death",
+      "title": "Eva (Schaefer) Adam died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-291",
+      "year": 1730,
+      "person_id": "stover-291",
+      "kind": "birth",
+      "title": "Jane (Rose) Langston born",
+      "place": "Surry County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-donckers-520",
+      "year": 1730,
+      "person_id": "donckers-520",
+      "kind": "death",
+      "title": "Petrus Hey died",
+      "place": "Hengstdijk, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-stover-290",
+      "year": 1731,
+      "person_id": "stover-290",
+      "kind": "birth",
+      "title": "James Langston Sr. born",
+      "place": "Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-3202",
+      "year": 1731,
+      "person_id": "stover-3202",
+      "kind": "death",
+      "title": "Nikolaus Adam II died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-136",
+      "year": 1732,
+      "person_id": "donckers-136",
+      "kind": "birth",
+      "title": "Petrus (Pieter) Cavens born",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
     },
     {
       "id": "ms-d-donckers-512",
@@ -584,6 +2768,30 @@
       "place": "Mechelen (Malines), Austrian Netherlands"
     },
     {
+      "id": "ms-d-stover-583",
+      "year": 1732,
+      "person_id": "stover-583",
+      "kind": "death",
+      "title": "Elizabeth (Seward) Rose died",
+      "place": "Surry County, VA / Edgecombe County, North Carolina Colony"
+    },
+    {
+      "id": "ms-d-donckers-272",
+      "year": 1733,
+      "person_id": "donckers-272",
+      "kind": "death",
+      "title": "Franciscus Cavens died",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-400",
+      "year": 1735,
+      "person_id": "stover-400",
+      "kind": "birth",
+      "title": "Johann Georg Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-donckers-144",
       "year": 1736,
       "person_id": "donckers-144",
@@ -592,20 +2800,156 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-b-donckers-280",
+      "year": 1736,
+      "person_id": "donckers-280",
+      "kind": "birth",
+      "title": "Guilielmus Moenssens born",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-464",
+      "year": 1736,
+      "person_id": "stover-464",
+      "kind": "birth",
+      "title": "Thomas Pearce born",
+      "place": "London, Middlesex, England"
+    },
+    {
+      "id": "ms-b-stover-465",
+      "year": 1736,
+      "person_id": "stover-465",
+      "kind": "birth",
+      "title": "Jane (Unknown) Pearce born",
+      "place": "London, Middlesex, England"
+    },
+    {
+      "id": "ms-d-donckers-609",
+      "year": 1736,
+      "person_id": "donckers-609",
+      "kind": "death",
+      "title": "Anna Catharina (Buijtaert) Van Broeck died",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1164",
+      "year": 1736,
+      "person_id": "stover-1164",
+      "kind": "death",
+      "title": "Richard Rose Sr. died",
+      "place": "Surry County, Colony of Virginia"
+    },
+    {
       "id": "ms-b-donckers-257",
       "year": 1737,
       "person_id": "donckers-257",
       "kind": "birth",
       "title": "Anna Maria (De Doncker) Donckers born",
-      "place": "Beigem, Duchy of Brabant, Austrian Netherlands"
+      "place": "Eppegem / Melsbroek, Duchy of Brabant, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1162",
+      "year": 1737,
+      "person_id": "stover-1162",
+      "kind": "death",
+      "title": "John Mangum died",
+      "place": "Isle of Wight County, Colony of Virginia"
+    },
+    {
+      "id": "ms-d-stover-1163",
+      "year": 1737,
+      "person_id": "stover-1163",
+      "kind": "death",
+      "title": "Frances (Bennett) Mangum died",
+      "place": "Isle of Wight County, Colony of Virginia"
     },
     {
       "id": "ms-b-stover-348",
       "year": 1738,
       "person_id": "stover-348",
       "kind": "birth",
-      "title": "Philip McConnell born",
+      "title": "Philip McConnell (DAR Patriot #A075505) born",
       "place": "Rowan County, North Carolina Colony"
+    },
+    {
+      "id": "ms-b-donckers-258",
+      "year": 1738,
+      "person_id": "donckers-258",
+      "kind": "birth",
+      "title": "Joannes Franciscus Van Damme born",
+      "place": "Beveren, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-402",
+      "year": 1738,
+      "person_id": "stover-402",
+      "kind": "birth",
+      "title": "Georg Briem born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-403",
+      "year": 1738,
+      "person_id": "stover-403",
+      "kind": "birth",
+      "title": "Maria Barbara (Essich) Briem born",
+      "place": "Bonlanden area, Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-436",
+      "year": 1738,
+      "person_id": "stover-436",
+      "kind": "birth",
+      "title": "Johann Jakob Schock born",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-872",
+      "year": 1738,
+      "person_id": "stover-872",
+      "kind": "death",
+      "title": "Johannes Jacob Schock died",
+      "place": "Sternenfels / Kirrberg"
+    },
+    {
+      "id": "ms-d-stover-873",
+      "year": 1738,
+      "person_id": "stover-873",
+      "kind": "death",
+      "title": "Anna Elisabetha Schock died",
+      "place": "Sternenfels, Enzkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-350",
+      "year": 1739,
+      "person_id": "stover-350",
+      "kind": "birth",
+      "title": "Matthew Adams born",
+      "place": "Prince William / Loudoun County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-351",
+      "year": 1740,
+      "person_id": "stover-351",
+      "kind": "birth",
+      "title": "Elizabeth (Unknown) Adams born",
+      "place": "Colony of Virginia"
+    },
+    {
+      "id": "ms-d-donckers-560",
+      "year": 1740,
+      "person_id": "donckers-560",
+      "kind": "death",
+      "title": "Judocus Moenssens died",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1603",
+      "year": 1741,
+      "person_id": "stover-1603",
+      "kind": "death",
+      "title": "Anna (Stumpp) Schweickher died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-stover-144",
@@ -624,12 +2968,44 @@
       "place": "Bladen County, North Carolina Colony"
     },
     {
+      "id": "ms-b-donckers-281",
+      "year": 1742,
+      "person_id": "donckers-281",
+      "kind": "birth",
+      "title": "Anna Maria (Haegeman) Moenssens born",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-437",
+      "year": 1742,
+      "person_id": "stover-437",
+      "kind": "birth",
+      "title": "Maria Magdalena (Stutzmann) Schock born",
+      "place": "Kirrberg, Bas-Rhin, Alsace, France"
+    },
+    {
       "id": "ms-b-stover-129",
       "year": 1743,
       "person_id": "stover-129",
       "kind": "birth",
       "title": "Mary Catherine (Jewell) Stover born",
-      "place": "Cornwall, Litchfield County, Connecticut Colony"
+      "place": "Colony of Virginia (unverified)"
+    },
+    {
+      "id": "ms-d-stover-1749",
+      "year": 1743,
+      "person_id": "stover-1749",
+      "kind": "death",
+      "title": "Maria (Ricard) Stutzmann died",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-donckers-561",
+      "year": 1744,
+      "person_id": "donckers-561",
+      "kind": "death",
+      "title": "Anna (De Winde) Moenssens died",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
     },
     {
       "id": "ms-b-stover-128",
@@ -640,6 +3016,22 @@
       "place": "Virginia / Pennsylvania"
     },
     {
+      "id": "ms-b-stover-468",
+      "year": 1747,
+      "person_id": "stover-468",
+      "kind": "birth",
+      "title": "William Bennett born",
+      "place": "St. Andrew's Parish, Plymouth, Devon, England"
+    },
+    {
+      "id": "ms-d-stover-1160",
+      "year": 1747,
+      "person_id": "stover-1160",
+      "kind": "death",
+      "title": "John Langston II died",
+      "place": "Nansemond County, Colony of Virginia"
+    },
+    {
       "id": "ms-b-donckers-132",
       "year": 1748,
       "person_id": "donckers-132",
@@ -648,12 +3040,204 @@
       "place": "Kieldrecht (Austrian Netherlands)"
     },
     {
+      "id": "ms-b-donckers-137",
+      "year": 1748,
+      "person_id": "donckers-137",
+      "kind": "birth",
+      "title": "Appolonia (Cornelis) Cavens born",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-208",
+      "year": 1748,
+      "person_id": "stover-208",
+      "kind": "birth",
+      "title": "Bernhard Klingmann born",
+      "place": "Schefflenz, Neckar-Odenwald-Kreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-1600",
+      "year": 1748,
+      "person_id": "stover-1600",
+      "kind": "death",
+      "title": "Adam Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-1608",
+      "year": 1748,
+      "person_id": "stover-1608",
+      "kind": "death",
+      "title": "Adam Briem I died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-521",
+      "year": 1749,
+      "person_id": "donckers-521",
+      "kind": "death",
+      "title": "Joanna (Van de Putte) Hey died",
+      "place": "States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-stover-202",
+      "year": 1750,
+      "person_id": "stover-202",
+      "kind": "birth",
+      "title": "Georg Fischknecht born",
+      "place": "Aichtal, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-209",
+      "year": 1750,
+      "person_id": "stover-209",
+      "kind": "birth",
+      "title": "Anna Margaretha (Huether) Klingmann born",
+      "place": "Binau, Neckar-Odenwald-Kreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-210",
+      "year": 1750,
+      "person_id": "stover-210",
+      "kind": "birth",
+      "title": "Johann Peter Klingmann born",
+      "place": "Gauangelloch / Baden area, Germany"
+    },
+    {
+      "id": "ms-b-stover-211",
+      "year": 1751,
+      "person_id": "stover-211",
+      "kind": "birth",
+      "title": "Anna Margaretha (Litterer) Klingmann born",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-273",
+      "year": 1751,
+      "person_id": "donckers-273",
+      "kind": "death",
+      "title": "Catharina (De Winter) Cavens died",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-422",
+      "year": 1751,
+      "person_id": "stover-422",
+      "kind": "death",
+      "title": "Johann Leonhard Litterer died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-423",
+      "year": 1751,
+      "person_id": "stover-423",
+      "kind": "death",
+      "title": "Maria Elisabetha (Kuehner) Litterer died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-438",
+      "year": 1752,
+      "person_id": "stover-438",
+      "kind": "birth",
+      "title": "Jakob Stutzmann born",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-b-donckers-130",
+      "year": 1753,
+      "person_id": "donckers-130",
+      "kind": "birth",
+      "title": "Petrus Hey born",
+      "place": "Lamswaarde, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-donckers-131",
+      "year": 1753,
+      "person_id": "donckers-131",
+      "kind": "birth",
+      "title": "Elisabeth Appolonia (Voet) Hey born",
+      "place": "Hulst, States Flanders, Dutch Republic"
+    },
+    {
+      "id": "ms-b-stover-469",
+      "year": 1753,
+      "person_id": "stover-469",
+      "kind": "birth",
+      "title": "Patience (Potbury) Bennett born",
+      "place": "Devon, England"
+    },
+    {
+      "id": "ms-b-stover-203",
+      "year": 1753,
+      "person_id": "stover-203",
+      "kind": "birth",
+      "title": "Christine Katharina (Lang) Fischknecht born",
+      "place": "Owen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-d-stover-257",
       "year": 1753,
       "person_id": "stover-257",
       "kind": "death",
       "title": "Sarah (Fulmer) Stover died",
       "place": "Oley, Berks County, Province of Pennsylvania"
+    },
+    {
+      "id": "ms-d-donckers-516",
+      "year": 1753,
+      "person_id": "donckers-516",
+      "kind": "death",
+      "title": "Petrus Van Damme died",
+      "place": "Beveren, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-1609",
+      "year": 1753,
+      "person_id": "stover-1609",
+      "kind": "death",
+      "title": "Agnes (Adam) Briem died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-874",
+      "year": 1754,
+      "person_id": "stover-874",
+      "kind": "death",
+      "title": "Paul Stutzmann died",
+      "place": "Kirrberg, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-b-stover-439",
+      "year": 1755,
+      "person_id": "stover-439",
+      "kind": "birth",
+      "title": "Maria Katharina (Kurz) Stutzmann born",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-donckers-288",
+      "year": 1755,
+      "person_id": "donckers-288",
+      "kind": "death",
+      "title": "Michael Impens died",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-donckers-289",
+      "year": 1755,
+      "person_id": "donckers-289",
+      "kind": "death",
+      "title": "Theresia (Asselman) Impens died",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-582",
+      "year": 1756,
+      "person_id": "stover-582",
+      "kind": "death",
+      "title": "Thomas Avery Rose Sr. died",
+      "place": "Surry County, Colony of Virginia"
     },
     {
       "id": "ms-b-stover-172",
@@ -672,12 +3256,44 @@
       "place": "1 Jan 1759 Beveren"
     },
     {
+      "id": "ms-d-stover-1601",
+      "year": 1759,
+      "person_id": "stover-1601",
+      "kind": "death",
+      "title": "Anna (Adam) Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-148",
+      "year": 1760,
+      "person_id": "stover-148",
+      "kind": "birth",
+      "title": "Richard Daniel Bearden Sr. (DAR Patriot #A008093) born",
+      "place": "Granville County, North Carolina Colony"
+    },
+    {
+      "id": "ms-b-stover-200",
+      "year": 1762,
+      "person_id": "stover-200",
+      "kind": "birth",
+      "title": "Johannes Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-donckers-128",
       "year": 1763,
       "person_id": "donckers-128",
       "kind": "birth",
       "title": "Petrus Josephus Donckers born",
       "place": "Melsbroek (Austrian Netherlands)"
+    },
+    {
+      "id": "ms-b-donckers-129",
+      "year": 1763,
+      "person_id": "donckers-129",
+      "kind": "birth",
+      "title": "Elisabeth (Van Damme) Donckers born",
+      "place": "Waasland, County of Flanders, Austrian Netherlands"
     },
     {
       "id": "ms-b-stover-65",
@@ -696,6 +3312,86 @@
       "place": "Rowan County, North Carolina Colony"
     },
     {
+      "id": "ms-b-stover-232",
+      "year": 1764,
+      "person_id": "stover-232",
+      "kind": "birth",
+      "title": "Thomas Edward Pearce born",
+      "place": "St Mary's, Whitechapel, London, Middlesex, England"
+    },
+    {
+      "id": "ms-b-stover-149",
+      "year": 1764,
+      "person_id": "stover-149",
+      "kind": "birth",
+      "title": "Sarah (Blassingame) Bearden born",
+      "place": "South Carolina / Virginia Colony"
+    },
+    {
+      "id": "ms-b-stover-201",
+      "year": 1764,
+      "person_id": "stover-201",
+      "kind": "birth",
+      "title": "Eva Barbara (Briem) Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-220",
+      "year": 1764,
+      "person_id": "stover-220",
+      "kind": "birth",
+      "title": "Johann Klabe born",
+      "place": "Prussia / Poland"
+    },
+    {
+      "id": "ms-b-donckers-141",
+      "year": 1765,
+      "person_id": "donckers-141",
+      "kind": "birth",
+      "title": "Maria Dorothea (Wauters) Moenssens born",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-150",
+      "year": 1765,
+      "person_id": "stover-150",
+      "kind": "birth",
+      "title": "James Add / Adler Hulsey Sr. born",
+      "place": "Goochland County, Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-222",
+      "year": 1765,
+      "person_id": "stover-222",
+      "kind": "birth",
+      "title": "Balthazar Reess born",
+      "place": "Mössingen, Kreis Tübingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-228",
+      "year": 1766,
+      "person_id": "stover-228",
+      "kind": "birth",
+      "title": "William Biddle born",
+      "place": "Walsall, Staffordshire, England"
+    },
+    {
+      "id": "ms-b-stover-221",
+      "year": 1767,
+      "person_id": "stover-221",
+      "kind": "birth",
+      "title": "Rosina Klabe born",
+      "place": "Prussia / Poland"
+    },
+    {
+      "id": "ms-d-stover-804",
+      "year": 1767,
+      "person_id": "stover-804",
+      "kind": "death",
+      "title": "Adam Briem II died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-stover-64",
       "year": 1768,
       "person_id": "stover-64",
@@ -704,12 +3400,60 @@
       "place": "Botetourt County, Virginia Colony"
     },
     {
+      "id": "ms-d-stover-1610",
+      "year": 1768,
+      "person_id": "stover-1610",
+      "kind": "death",
+      "title": "Matthaeus Arnold Jr. died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-581",
+      "year": 1769,
+      "person_id": "stover-581",
+      "kind": "death",
+      "title": "Mary Agnes (Mangum) Langston died",
+      "place": "Granville / Bute County, North Carolina Colony"
+    },
+    {
       "id": "ms-b-stover-145",
       "year": 1770,
       "person_id": "stover-145",
       "kind": "birth",
       "title": "Jane B. (Langston) Holden born",
       "place": "South Carolina Colony"
+    },
+    {
+      "id": "ms-b-donckers-140",
+      "year": 1771,
+      "person_id": "donckers-140",
+      "kind": "birth",
+      "title": "Joannes Franciscus Moenssens born",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-b-stover-151",
+      "year": 1771,
+      "person_id": "stover-151",
+      "kind": "birth",
+      "title": "Mary (Kettle) Hulsey born",
+      "place": "Virginia / North Carolina Colony"
+    },
+    {
+      "id": "ms-b-stover-233",
+      "year": 1772,
+      "person_id": "stover-233",
+      "kind": "birth",
+      "title": "Esther (Chidark) Pearce born",
+      "place": "London, Middlesex, England"
+    },
+    {
+      "id": "ms-b-stover-229",
+      "year": 1772,
+      "person_id": "stover-229",
+      "kind": "birth",
+      "title": "Mary (Kendall) Biddle born",
+      "place": "Staffordshire, England"
     },
     {
       "id": "ms-d-stover-696",
@@ -736,20 +3480,20 @@
       "place": null
     },
     {
+      "id": "ms-b-stover-218",
+      "year": 1774,
+      "person_id": "stover-218",
+      "kind": "birth",
+      "title": "Johannes Jacob Schock I born",
+      "place": "Rauweiler / Kirrberg, Bas-Rhin, Alsace, France"
+    },
+    {
       "id": "ms-d-donckers-264",
       "year": 1774,
       "person_id": "donckers-264",
       "kind": "death",
       "title": "Judocus (Jodokus) De Roover died",
       "place": "Kieldrecht"
-    },
-    {
-      "id": "ms-b-stover-232",
-      "year": 1775,
-      "person_id": "stover-232",
-      "kind": "birth",
-      "title": "Edward Pearce Sr. born",
-      "place": "London, England"
     },
     {
       "id": "ms-d-donckers-256",
@@ -760,20 +3504,116 @@
       "place": "Melsbroek, Austrian Netherlands"
     },
     {
-      "id": "ms-b-stover-233",
-      "year": 1778,
-      "person_id": "stover-233",
+      "id": "ms-d-stover-875",
+      "year": 1775,
+      "person_id": "stover-875",
+      "kind": "death",
+      "title": "Anna Susanna (Welschhans) Stutzmann died",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-b-stover-104",
+      "year": 1776,
+      "person_id": "stover-104",
       "kind": "birth",
-      "title": "Esther (Chidark) Pearce born",
-      "place": "London, England"
+      "title": "Johann Peter Klingmann born",
+      "place": "Binau, Neckar-Odenwald-Kreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-105",
+      "year": 1776,
+      "person_id": "stover-105",
+      "kind": "birth",
+      "title": "Maria Catharina (Klingmann) Klingmann born",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-608",
+      "year": 1776,
+      "person_id": "donckers-608",
+      "kind": "death",
+      "title": "Petrus Van Broeck died",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-208",
+      "year": 1776,
+      "person_id": "stover-208",
+      "kind": "death",
+      "title": "Bernhard Klingmann died",
+      "place": "Binau, Neckar-Odenwald-Kreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-209",
+      "year": 1776,
+      "person_id": "stover-209",
+      "kind": "death",
+      "title": "Anna Margaretha (Huether) Klingmann died",
+      "place": "Binau, Neckar-Odenwald-Kreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-210",
+      "year": 1776,
+      "person_id": "stover-210",
+      "kind": "death",
+      "title": "Johann Peter Klingmann died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-211",
+      "year": 1776,
+      "person_id": "stover-211",
+      "kind": "death",
+      "title": "Anna Margaretha (Litterer) Klingmann died",
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-d-stover-348",
       "year": 1778,
       "person_id": "stover-348",
       "kind": "death",
-      "title": "Philip McConnell died",
+      "title": "Philip McConnell (DAR Patriot #A075505) died",
       "place": "North Carolina, USA"
+    },
+    {
+      "id": "ms-d-stover-291",
+      "year": 1778,
+      "person_id": "stover-291",
+      "kind": "death",
+      "title": "Jane (Rose) Langston died",
+      "place": "Pendleton District, South Carolina / North Carolina"
+    },
+    {
+      "id": "ms-d-donckers-304",
+      "year": 1780,
+      "person_id": "donckers-304",
+      "kind": "death",
+      "title": "Philippus Josephus Van Broeck died",
+      "place": "Beveren-Waas, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-350",
+      "year": 1781,
+      "person_id": "stover-350",
+      "kind": "death",
+      "title": "Matthew Adams died",
+      "place": "Rowan County, North Carolina, USA"
+    },
+    {
+      "id": "ms-d-stover-351",
+      "year": 1781,
+      "person_id": "stover-351",
+      "kind": "death",
+      "title": "Elizabeth (Unknown) Adams died",
+      "place": "Rowan County, North Carolina, USA"
+    },
+    {
+      "id": "ms-d-stover-805",
+      "year": 1781,
+      "person_id": "stover-805",
+      "kind": "death",
+      "title": "Eva (Arnold) Briem died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-donckers-66",
@@ -784,12 +3624,100 @@
       "place": "Kieldrecht"
     },
     {
+      "id": "ms-b-stover-234",
+      "year": 1782,
+      "person_id": "stover-234",
+      "kind": "birth",
+      "title": "Richard Charles Bennett born",
+      "place": "Plymouth, Devon / London, England"
+    },
+    {
+      "id": "ms-b-stover-101",
+      "year": 1782,
+      "person_id": "stover-101",
+      "kind": "birth",
+      "title": "Christiana (Fischknecht) Wolfer born",
+      "place": "Grötzingen, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-219",
+      "year": 1782,
+      "person_id": "stover-219",
+      "kind": "birth",
+      "title": "Barbara (Stutzmann) Schock born",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-donckers-517",
+      "year": 1782,
+      "person_id": "donckers-517",
+      "kind": "death",
+      "title": "Maria Catharina (De Dender) Van Damme died",
+      "place": "Beveren, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-438",
+      "year": 1782,
+      "person_id": "stover-438",
+      "kind": "death",
+      "title": "Jakob Stutzmann died",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-stover-439",
+      "year": 1782,
+      "person_id": "stover-439",
+      "kind": "death",
+      "title": "Maria Katharina (Kurz) Stutzmann died",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
       "id": "ms-b-donckers-72",
       "year": 1784,
       "person_id": "donckers-72",
       "kind": "birth",
       "title": "Engelbertus Dominicus Impens born",
       "place": "Beveren"
+    },
+    {
+      "id": "ms-b-stover-235",
+      "year": 1785,
+      "person_id": "stover-235",
+      "kind": "birth",
+      "title": "Elizabeth (Sloman) Bennett born",
+      "place": "Devon, England"
+    },
+    {
+      "id": "ms-d-stover-800",
+      "year": 1785,
+      "person_id": "stover-800",
+      "kind": "death",
+      "title": "Gallus Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-100",
+      "year": 1786,
+      "person_id": "stover-100",
+      "kind": "birth",
+      "title": "Georg Johannes Wolfer born",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-donckers-136",
+      "year": 1786,
+      "person_id": "donckers-136",
+      "kind": "death",
+      "title": "Petrus (Pieter) Cavens died",
+      "place": "Kallo, County of Flanders, Austrian Netherlands"
+    },
+    {
+      "id": "ms-d-stover-437",
+      "year": 1786,
+      "person_id": "stover-437",
+      "kind": "death",
+      "title": "Maria Magdalena (Stutzmann) Schock died",
+      "place": "Kirrberg, Bas-Rhin, Alsace, France"
     },
     {
       "id": "ms-d-stover-256",
@@ -808,12 +3736,36 @@
       "place": "Somerset, Province of Pennsylvania"
     },
     {
+      "id": "ms-d-stover-202",
+      "year": 1788,
+      "person_id": "stover-202",
+      "kind": "death",
+      "title": "Georg Fischknecht died",
+      "place": "Aichtal, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-401",
+      "year": 1788,
+      "person_id": "stover-401",
+      "kind": "death",
+      "title": "Maria Margaretha (Bosch) Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-stover-74",
       "year": 1790,
       "person_id": "stover-74",
       "kind": "birth",
       "title": "Thomas Bearden born",
       "place": "Georgia / South Carolina"
+    },
+    {
+      "id": "ms-d-stover-580",
+      "year": 1790,
+      "person_id": "stover-580",
+      "kind": "death",
+      "title": "John Langston III (\"the Carolinian\") died",
+      "place": "Greenville County, South Carolina, USA"
     },
     {
       "id": "ms-b-donckers-76",
@@ -824,6 +3776,30 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-b-stover-96",
+      "year": 1791,
+      "person_id": "stover-96",
+      "kind": "birth",
+      "title": "Georg Michael Quenzer born",
+      "place": "Hoffenheim, Sinsheim, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-801",
+      "year": 1791,
+      "person_id": "stover-801",
+      "kind": "death",
+      "title": "Barbara (Schweickher) Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-donckers-65",
+      "year": 1792,
+      "person_id": "donckers-65",
+      "kind": "birth",
+      "title": "Petronella (Hey) Donckers born",
+      "place": "Koewacht / Zeeuws-Vlaanderen"
+    },
+    {
       "id": "ms-b-stover-86",
       "year": 1792,
       "person_id": "stover-86",
@@ -832,12 +3808,52 @@
       "place": "Lincoln Co., NC"
     },
     {
+      "id": "ms-d-stover-436",
+      "year": 1792,
+      "person_id": "stover-436",
+      "kind": "death",
+      "title": "Johann Jakob Schock died",
+      "place": "Kirrberg, Bas-Rhin, Alsace, France"
+    },
+    {
       "id": "ms-b-stover-72",
       "year": 1793,
       "person_id": "stover-72",
       "kind": "birth",
       "title": "Uriah B. Holden born",
       "place": "South Carolina, USA"
+    },
+    {
+      "id": "ms-b-stover-97",
+      "year": 1794,
+      "person_id": "stover-97",
+      "kind": "birth",
+      "title": "Mariana Juliana / Anna Magdalene (Wiedenhofer) Quenzer born",
+      "place": "Oberkochen, Ostalbkreis, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-b-stover-110",
+      "year": 1794,
+      "person_id": "stover-110",
+      "kind": "birth",
+      "title": "Johann Christian Klabe born",
+      "place": "Prussia / Poland"
+    },
+    {
+      "id": "ms-d-stover-220",
+      "year": 1794,
+      "person_id": "stover-220",
+      "kind": "death",
+      "title": "Johann Klabe died",
+      "place": "Prussia / Poland"
+    },
+    {
+      "id": "ms-d-stover-221",
+      "year": 1794,
+      "person_id": "stover-221",
+      "kind": "death",
+      "title": "Rosina Klabe died",
+      "place": "Prussia / Poland"
     },
     {
       "id": "ms-b-donckers-70",
@@ -856,6 +3872,22 @@
       "place": "South Carolina, USA"
     },
     {
+      "id": "ms-b-stover-111",
+      "year": 1795,
+      "person_id": "stover-111",
+      "kind": "birth",
+      "title": "Magdalena (Rees) Klabe born",
+      "place": "Mössingen, Kreis Tübingen, Baden-Württemberg, Germany"
+    },
+    {
+      "id": "ms-d-stover-222",
+      "year": 1795,
+      "person_id": "stover-222",
+      "kind": "death",
+      "title": "Balthazar Reess died",
+      "place": "Mössingen, Kreis Tübingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-stover-87",
       "year": 1796,
       "person_id": "stover-87",
@@ -864,12 +3896,28 @@
       "place": "NC"
     },
     {
+      "id": "ms-d-donckers-131",
+      "year": 1796,
+      "person_id": "donckers-131",
+      "kind": "death",
+      "title": "Elisabeth Appolonia (Voet) Hey died",
+      "place": "Koewacht, Département de l'Escaut, French Republic"
+    },
+    {
       "id": "ms-b-donckers-64",
       "year": 1798,
       "person_id": "donckers-64",
       "kind": "birth",
       "title": "Joannes Donckers born",
       "place": "Beveren (département de l'Escaut, France)"
+    },
+    {
+      "id": "ms-d-donckers-130",
+      "year": 1798,
+      "person_id": "donckers-130",
+      "kind": "death",
+      "title": "Petrus Hey died",
+      "place": "Koewacht, Département de l'Escaut, French Republic"
     },
     {
       "id": "ms-d-donckers-144",
@@ -885,7 +3933,15 @@
       "person_id": "donckers-257",
       "kind": "death",
       "title": "Anna Maria (De Doncker) Donckers died",
-      "place": "Grimbergen, Département de la Dyle, French Republic"
+      "place": "Melsbroek, Département de la Dyle, French Republic"
+    },
+    {
+      "id": "ms-b-stover-98",
+      "year": 1800,
+      "person_id": "stover-98",
+      "kind": "birth",
+      "title": "Kaspar Ebinger born",
+      "place": "Gundelsheim, Heilbronn, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-stover-52",
@@ -893,15 +3949,15 @@
       "person_id": "stover-52",
       "kind": "birth",
       "title": "Johannes Ludwig Klingmann born",
-      "place": null
+      "place": "Gauangelloch, Kreis Heidelberg, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-stover-116",
-      "year": 1801,
+      "year": 1802,
       "person_id": "stover-116",
       "kind": "birth",
       "title": "Edward Pearce born",
-      "place": "Stepney, London, Middlesex, England"
+      "place": "Ratcliffe, Stepney, London, Middlesex, England"
     },
     {
       "id": "ms-d-donckers-132",
@@ -933,7 +3989,15 @@
       "person_id": "stover-117",
       "kind": "birth",
       "title": "Elizabeth (Bennett) Pearce born",
-      "place": "London, Middlesex, England"
+      "place": "Plymouth, Devon, England"
+    },
+    {
+      "id": "ms-b-stover-108",
+      "year": 1807,
+      "person_id": "stover-108",
+      "kind": "birth",
+      "title": "Johannes Lautermilch Sr. born",
+      "place": "Kirchardt, Sinsheim, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-d-stover-128",
@@ -949,7 +4013,63 @@
       "person_id": "stover-129",
       "kind": "death",
       "title": "Mary Catherine (Jewell) Stover died",
-      "place": "Botetourt County, Virginia, USA"
+      "place": "Botetourt County, Virginia / Wilkes County, North Carolina, USA"
+    },
+    {
+      "id": "ms-d-donckers-137",
+      "year": 1807,
+      "person_id": "donckers-137",
+      "kind": "death",
+      "title": "Appolonia (Cornelis) Cavens died",
+      "place": "Kallo, Département de l'Escaut, French Empire"
+    },
+    {
+      "id": "ms-d-donckers-280",
+      "year": 1809,
+      "person_id": "donckers-280",
+      "kind": "death",
+      "title": "Guilielmus Moenssens died",
+      "place": "Kallo, Département de l'Escaut, French Empire"
+    },
+    {
+      "id": "ms-b-stover-115",
+      "year": 1810,
+      "person_id": "stover-115",
+      "kind": "birth",
+      "title": "Harriet (Westley) Biddle born",
+      "place": "Staffordshire, England"
+    },
+    {
+      "id": "ms-b-stover-109",
+      "year": 1810,
+      "person_id": "stover-109",
+      "kind": "birth",
+      "title": "Katharina Elisabetha (Schock) Lautermilch born",
+      "place": "Rauweiler, Bas-Rhin, Alsace, France"
+    },
+    {
+      "id": "ms-d-donckers-140",
+      "year": 1810,
+      "person_id": "donckers-140",
+      "kind": "death",
+      "title": "Joannes Franciscus Moenssens died",
+      "place": "Kallo, Département de l'Escaut, French Empire"
+    },
+    {
+      "id": "ms-d-donckers-281",
+      "year": 1810,
+      "person_id": "donckers-281",
+      "kind": "death",
+      "title": "Anna Maria (Haegeman) Moenssens died",
+      "place": "Kallo, Département de l'Escaut, French Empire"
+    },
+    {
+      "id": "ms-d-stover-402",
+      "year": 1810,
+      "person_id": "stover-402",
+      "kind": "death",
+      "title": "Georg Briem died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-stover-32",
@@ -968,12 +4088,44 @@
       "place": "Kallo"
     },
     {
+      "id": "ms-b-stover-53",
+      "year": 1813,
+      "person_id": "stover-53",
+      "kind": "birth",
+      "title": "Elisabetha (Flinmann-Weikum) Klingmann born",
+      "place": "South Russia"
+    },
+    {
+      "id": "ms-d-stover-403",
+      "year": 1813,
+      "person_id": "stover-403",
+      "kind": "death",
+      "title": "Maria Barbara (Essich) Briem died",
+      "place": "Bonlanden area, Württemberg, Germany"
+    },
+    {
       "id": "ms-b-stover-33",
       "year": 1814,
       "person_id": "stover-33",
       "kind": "birth",
       "title": "Rutha (Ralston/Rolston) Stover born",
       "place": "Georgia, USA"
+    },
+    {
+      "id": "ms-d-stover-151",
+      "year": 1814,
+      "person_id": "stover-151",
+      "kind": "death",
+      "title": "Mary (Kettle) Hulsey died",
+      "place": "Franklin County, Georgia, USA"
+    },
+    {
+      "id": "ms-d-stover-400",
+      "year": 1814,
+      "person_id": "stover-400",
+      "kind": "death",
+      "title": "Johann Georg Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-stover-42",
@@ -992,12 +4144,28 @@
       "place": "Haywood Co., NC"
     },
     {
+      "id": "ms-d-stover-219",
+      "year": 1817,
+      "person_id": "stover-219",
+      "kind": "death",
+      "title": "Barbara (Stutzmann) Schock died",
+      "place": "Petersthal, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-290",
+      "year": 1818,
+      "person_id": "stover-290",
+      "kind": "death",
+      "title": "James Langston Sr. died",
+      "place": "Pendleton District (Anderson County), South Carolina, USA"
+    },
+    {
       "id": "ms-b-stover-48",
-      "year": 1821,
+      "year": 1820,
       "person_id": "stover-48",
       "kind": "birth",
       "title": "Johann Adam Quenzer born",
-      "place": "Güldendorf, South Russia"
+      "place": "Stuttgart Colony, Odessa, South Russia"
     },
     {
       "id": "ms-b-stover-49",
@@ -1022,6 +4190,14 @@
       "kind": "birth",
       "title": "Joseph Van Broeck born",
       "place": "Beveren-Waas"
+    },
+    {
+      "id": "ms-d-stover-98",
+      "year": 1821,
+      "person_id": "stover-98",
+      "kind": "death",
+      "title": "Kaspar Ebinger died",
+      "place": "Güldendorf, Odessa, South Russia"
     },
     {
       "id": "ms-b-stover-36",
@@ -1080,12 +4256,36 @@
       "place": "Forsyth County, Georgia, USA"
     },
     {
+      "id": "ms-d-donckers-141",
+      "year": 1826,
+      "person_id": "donckers-141",
+      "kind": "death",
+      "title": "Maria Dorothea (Wauters) Moenssens died",
+      "place": "Kallo, United Kingdom of the Netherlands"
+    },
+    {
+      "id": "ms-d-stover-203",
+      "year": 1827,
+      "person_id": "stover-203",
+      "kind": "death",
+      "title": "Christine Katharina (Lang) Fischknecht died",
+      "place": "Aichtal, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-donckers-39",
       "year": 1828,
       "person_id": "donckers-39",
       "kind": "birth",
       "title": "Antonia (Beeldens) Van Broeck born",
       "place": "Melsele"
+    },
+    {
+      "id": "ms-d-stover-201",
+      "year": 1828,
+      "person_id": "stover-201",
+      "kind": "death",
+      "title": "Eva Barbara (Briem) Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
     },
     {
       "id": "ms-b-donckers-33",
@@ -1120,12 +4320,36 @@
       "place": "Macon County, North Carolina, USA"
     },
     {
+      "id": "ms-b-stover-54",
+      "year": 1831,
+      "person_id": "stover-54",
+      "kind": "birth",
+      "title": "Johannes Laudermilch / Lautermilch Jr. born",
+      "place": "Petersthal, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-b-stover-55",
+      "year": 1831,
+      "person_id": "stover-55",
+      "kind": "birth",
+      "title": "Rosina (Klabe) Laudermilch born",
+      "place": "Petersthal, Großliebental, Odessa, South Russia"
+    },
+    {
       "id": "ms-d-donckers-128",
       "year": 1831,
       "person_id": "donckers-128",
       "kind": "death",
       "title": "Petrus Josephus Donckers died",
       "place": "Verrebroek"
+    },
+    {
+      "id": "ms-d-donckers-129",
+      "year": 1831,
+      "person_id": "donckers-129",
+      "kind": "death",
+      "title": "Elisabeth (Van Damme) Donckers died",
+      "place": "Beveren-Waas, East Flanders, Belgium"
     },
     {
       "id": "ms-d-stover-172",
@@ -1168,6 +4392,22 @@
       "place": "Macon Co., NC"
     },
     {
+      "id": "ms-d-stover-218",
+      "year": 1837,
+      "person_id": "stover-218",
+      "kind": "death",
+      "title": "Johannes Jacob Schock I died",
+      "place": "Petersthal, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-200",
+      "year": 1838,
+      "person_id": "stover-200",
+      "kind": "death",
+      "title": "Johannes Wolfer died",
+      "place": "Bonlanden, Kreis Esslingen, Baden-Württemberg, Germany"
+    },
+    {
       "id": "ms-b-stover-58",
       "year": 1841,
       "person_id": "stover-58",
@@ -1184,12 +4424,52 @@
       "place": "Llangynwyd, Glamorganshire, South Wales"
     },
     {
+      "id": "ms-d-stover-105",
+      "year": 1842,
+      "person_id": "stover-105",
+      "kind": "death",
+      "title": "Maria Catharina (Klingmann) Klingmann died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-233",
+      "year": 1843,
+      "person_id": "stover-233",
+      "kind": "death",
+      "title": "Esther (Chidark) Pearce died",
+      "place": "Ratcliff, London, Middlesex, England"
+    },
+    {
       "id": "ms-b-stover-24",
       "year": 1844,
       "person_id": "stover-24",
       "kind": "birth",
       "title": "Johann Georg (Georg) Quenzer born",
       "place": "Russia"
+    },
+    {
+      "id": "ms-d-stover-150",
+      "year": 1845,
+      "person_id": "stover-150",
+      "kind": "death",
+      "title": "James Add / Adler Hulsey Sr. died",
+      "place": "Hall County, Georgia, USA"
+    },
+    {
+      "id": "ms-d-stover-104",
+      "year": 1847,
+      "person_id": "stover-104",
+      "kind": "death",
+      "title": "Johann Peter Klingmann died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-109",
+      "year": 1847,
+      "person_id": "stover-109",
+      "kind": "death",
+      "title": "Katharina Elisabetha (Schock) Lautermilch died",
+      "place": "Helenental, Großliebental, Odessa, South Russia"
     },
     {
       "id": "ms-d-donckers-72",
@@ -1206,6 +4486,14 @@
       "kind": "death",
       "title": "Josephus Emmanuel Van Broeck died",
       "place": "Beveren (age 90)"
+    },
+    {
+      "id": "ms-d-stover-232",
+      "year": 1849,
+      "person_id": "stover-232",
+      "kind": "death",
+      "title": "Thomas Edward Pearce died",
+      "place": "Ratcliff, London, Middlesex, England"
     },
     {
       "id": "ms-b-stover-25",
@@ -1256,6 +4544,14 @@
       "place": "Russia"
     },
     {
+      "id": "ms-d-stover-53",
+      "year": 1851,
+      "person_id": "stover-53",
+      "kind": "death",
+      "title": "Elisabetha (Flinmann-Weikum) Klingmann died",
+      "place": "Güldendorf, Odessa, South Russia"
+    },
+    {
       "id": "ms-b-stover-16",
       "year": 1852,
       "person_id": "stover-16",
@@ -1304,6 +4600,14 @@
       "place": null
     },
     {
+      "id": "ms-d-stover-52",
+      "year": 1856,
+      "person_id": "stover-52",
+      "kind": "death",
+      "title": "Johannes Ludwig Klingmann died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
       "id": "ms-d-stover-65",
       "year": 1856,
       "person_id": "stover-65",
@@ -1318,6 +4622,62 @@
       "kind": "birth",
       "title": "Mary Melissa (Johnson) Stover born",
       "place": null
+    },
+    {
+      "id": "ms-d-stover-48",
+      "year": 1857,
+      "person_id": "stover-48",
+      "kind": "death",
+      "title": "Johann Adam Quenzer died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-149",
+      "year": 1857,
+      "person_id": "stover-149",
+      "kind": "death",
+      "title": "Sarah (Blassingame) Bearden died",
+      "place": "Dawson / Lumpkin County, Georgia, USA"
+    },
+    {
+      "id": "ms-d-stover-234",
+      "year": 1857,
+      "person_id": "stover-234",
+      "kind": "death",
+      "title": "Richard Charles Bennett died",
+      "place": "Devonport, Devon, England"
+    },
+    {
+      "id": "ms-d-stover-101",
+      "year": 1857,
+      "person_id": "stover-101",
+      "kind": "death",
+      "title": "Christiana (Fischknecht) Wolfer died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-96",
+      "year": 1858,
+      "person_id": "stover-96",
+      "kind": "death",
+      "title": "Georg Michael Quenzer died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-100",
+      "year": 1858,
+      "person_id": "stover-100",
+      "kind": "death",
+      "title": "Georg Johannes Wolfer died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-108",
+      "year": 1858,
+      "person_id": "stover-108",
+      "kind": "death",
+      "title": "Johannes Lautermilch Sr. died",
+      "place": "Helenental, Großliebental, Odessa, South Russia"
     },
     {
       "id": "ms-b-donckers-18",
@@ -1368,6 +4728,14 @@
       "place": "Georgia / South Carolina"
     },
     {
+      "id": "ms-d-stover-235",
+      "year": 1860,
+      "person_id": "stover-235",
+      "kind": "death",
+      "title": "Elizabeth (Sloman) Bennett died",
+      "place": "Devonport, Devon, England"
+    },
+    {
       "id": "ms-b-donckers-17",
       "year": 1861,
       "person_id": "donckers-17",
@@ -1389,7 +4757,7 @@
       "person_id": "stover-27",
       "kind": "birth",
       "title": "Magdalena (Lautermilch) Klingman born",
-      "place": "South Russia"
+      "place": "Helenental, Freudental Parish, Odessa, South Russia"
     },
     {
       "id": "ms-d-donckers-32",
@@ -1408,6 +4776,14 @@
       "place": "Kallo"
     },
     {
+      "id": "ms-d-stover-148",
+      "year": 1861,
+      "person_id": "stover-148",
+      "kind": "death",
+      "title": "Richard Daniel Bearden Sr. (DAR Patriot #A008093) died",
+      "place": "Amicalola, Dawson County, Georgia, USA"
+    },
+    {
       "id": "ms-b-donckers-19",
       "year": 1862,
       "person_id": "donckers-19",
@@ -1416,12 +4792,28 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-d-donckers-65",
+      "year": 1862,
+      "person_id": "donckers-65",
+      "kind": "death",
+      "title": "Petronella (Hey) Donckers died",
+      "place": "Beveren-Waas, East Flanders, Belgium"
+    },
+    {
       "id": "ms-d-stover-117",
       "year": 1862,
       "person_id": "stover-117",
       "kind": "death",
       "title": "Elizabeth (Bennett) Pearce died",
-      "place": "Utah, USA"
+      "place": "Ogden, Weber County, Utah, USA"
+    },
+    {
+      "id": "ms-d-stover-97",
+      "year": 1862,
+      "person_id": "stover-97",
+      "kind": "death",
+      "title": "Mariana Juliana / Anna Magdalene (Wiedenhofer) Quenzer died",
+      "place": "Güldendorf, Großliebental, Odessa, South Russia"
     },
     {
       "id": "ms-d-stover-116",
@@ -1448,6 +4840,30 @@
       "place": "crossing the American Plains near Missouri"
     },
     {
+      "id": "ms-d-stover-115",
+      "year": 1865,
+      "person_id": "stover-115",
+      "kind": "death",
+      "title": "Harriet (Westley) Biddle died",
+      "place": "Utah Territory, USA"
+    },
+    {
+      "id": "ms-d-stover-54",
+      "year": 1865,
+      "person_id": "stover-54",
+      "kind": "death",
+      "title": "Johannes Laudermilch / Lautermilch Jr. died",
+      "place": "Helenental, Großliebental, Odessa, South Russia"
+    },
+    {
+      "id": "ms-d-stover-55",
+      "year": 1865,
+      "person_id": "stover-55",
+      "kind": "death",
+      "title": "Rosina (Klabe) Laudermilch died",
+      "place": "Helenental, Großliebental, Odessa, South Russia"
+    },
+    {
       "id": "ms-d-stover-72",
       "year": 1866,
       "person_id": "stover-72",
@@ -1462,6 +4878,14 @@
       "kind": "death",
       "title": "Jacob L. Stover died",
       "place": "Cleveland, White County, Georgia, USA"
+    },
+    {
+      "id": "ms-d-stover-110",
+      "year": 1868,
+      "person_id": "stover-110",
+      "kind": "death",
+      "title": "Johann Christian Klabe died",
+      "place": "Petersthal, Großliebental, Odessa, South Russia"
     },
     {
       "id": "ms-b-stover-30",
@@ -1486,6 +4910,14 @@
       "kind": "death",
       "title": "Kisiah (McConnell) Stiles died",
       "place": "Jackson Co., NC"
+    },
+    {
+      "id": "ms-d-stover-111",
+      "year": 1882,
+      "person_id": "stover-111",
+      "kind": "death",
+      "title": "Magdalena (Rees) Klabe died",
+      "place": "Petersthal, Großliebental, Odessa, South Russia"
     },
     {
       "id": "ms-b-stover-12",
@@ -1813,7 +5245,7 @@
       "person_id": "stover-27",
       "kind": "death",
       "title": "Magdalena (Lautermilch) Klingman died",
-      "place": "Campbell Co., SD"
+      "place": "Campbell County, South Dakota, USA"
     },
     {
       "id": "ms-d-donckers-27",
@@ -1989,7 +5421,7 @@
       "person_id": "donckers-10",
       "kind": "death",
       "title": "Rosario (Sebastiano) Nigro died",
-      "place": "Omaha (aged 101)"
+      "place": "Omaha, NE (aged 101)"
     },
     {
       "id": "ms-d-stover-4",
@@ -2338,6 +5770,15 @@
       "estimated": true
     },
     {
+      "person_id": "donckers-65",
+      "name": "Petronella (Hey) Donckers",
+      "branch": "donckers",
+      "generation": 6,
+      "start": 1792,
+      "end": 1862,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-70",
       "name": "Bavo Moenssens",
       "branch": "donckers",
@@ -2353,6 +5794,15 @@
       "generation": 6,
       "start": 1798,
       "end": 1850,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-136",
+      "name": "Petrus (Pieter) Cavens",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1732,
+      "end": 1786,
       "estimated": false
     },
     {
@@ -2374,6 +5824,33 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-137",
+      "name": "Appolonia (Cornelis) Cavens",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1748,
+      "end": 1807,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-130",
+      "name": "Petrus Hey",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1753,
+      "end": 1798,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-131",
+      "name": "Elisabeth Appolonia (Voet) Hey",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1753,
+      "end": 1796,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-152",
       "name": "Josephus Emmanuel Van Broeck",
       "branch": "donckers",
@@ -2389,6 +5866,42 @@
       "generation": 7,
       "start": 1763,
       "end": 1831,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-129",
+      "name": "Elisabeth (Van Damme) Donckers",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1763,
+      "end": 1831,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-141",
+      "name": "Maria Dorothea (Wauters) Moenssens",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1765,
+      "end": 1826,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-140",
+      "name": "Joannes Franciscus Moenssens",
+      "branch": "donckers",
+      "generation": 7,
+      "start": 1771,
+      "end": 1810,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-272",
+      "name": "Franciscus Cavens",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1702,
+      "end": 1733,
       "estimated": false
     },
     {
@@ -2410,12 +5923,111 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-273",
+      "name": "Catharina (De Winter) Cavens",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1708,
+      "end": 1751,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-288",
+      "name": "Michael Impens",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1714,
+      "end": 1755,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-289",
+      "name": "Theresia (Asselman) Impens",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1714,
+      "end": 1755,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-260",
+      "name": "Adrianus Hey",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1719,
+      "end": 1797,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-261",
+      "name": "Godelieve (Van Hoeck) Hey",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1721,
+      "end": 1799,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-304",
+      "name": "Philippus Josephus Van Broeck",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1722,
+      "end": 1780,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-259",
+      "name": "Maria Catharina (Rogiers) Van Damme",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1723,
+      "end": 1801,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-305",
+      "name": "Catharina (Maes) Van Broeck",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1725,
+      "end": 1803,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-280",
+      "name": "Guilielmus Moenssens",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1736,
+      "end": 1809,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-257",
       "name": "Anna Maria (De Doncker) Donckers",
       "branch": "donckers",
       "generation": 8,
       "start": 1737,
       "end": 1799,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-258",
+      "name": "Joannes Franciscus Van Damme",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1738,
+      "end": 1816,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-281",
+      "name": "Anna Maria (Haegeman) Moenssens",
+      "branch": "donckers",
+      "generation": 8,
+      "start": 1742,
+      "end": 1810,
       "estimated": false
     },
     {
@@ -2446,6 +6058,96 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-521",
+      "name": "Joanna (Van de Putte) Hey",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1685,
+      "end": 1749,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-514",
+      "name": "Mattheus De Doncker",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1689,
+      "end": 1767,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-608",
+      "name": "Petrus Van Broeck",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1689,
+      "end": 1776,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-516",
+      "name": "Petrus Van Damme",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1691,
+      "end": 1753,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-517",
+      "name": "Maria Catharina (De Dender) Van Damme",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1692,
+      "end": 1782,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-520",
+      "name": "Petrus Hey",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1692,
+      "end": 1730,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-609",
+      "name": "Anna Catharina (Buijtaert) Van Broeck",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1695,
+      "end": 1736,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-515",
+      "name": "Maria (Buelens) De Doncker",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1697,
+      "end": 1775,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-560",
+      "name": "Judocus Moenssens",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1701,
+      "end": 1740,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-561",
+      "name": "Anna (De Winde) Moenssens",
+      "branch": "donckers",
+      "generation": 9,
+      "start": 1702,
+      "end": 1744,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-1024",
       "name": "Franciscus Donckers",
       "branch": "donckers",
@@ -2464,12 +6166,120 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-1026",
+      "name": "Philippus Antonius Viers",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1626,
+      "end": 1699,
+      "estimated": false
+    },
+    {
       "person_id": "donckers-1056",
       "name": "Livinius de Roover",
       "branch": "donckers",
       "generation": 10,
       "start": 1629,
       "end": 1702,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1027",
+      "name": "Maria Anna (van Paemel) Viers",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1630,
+      "end": 1678,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1028",
+      "name": "Petrus De Doncker",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1645,
+      "end": 1689,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1040",
+      "name": "Joannes Hey",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1646,
+      "end": 1715,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1029",
+      "name": "Cornelia (Verbesselt) De Doncker",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1649,
+      "end": 1725,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1216",
+      "name": "Judocus Van Broeck",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1649,
+      "end": 1727,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-1217",
+      "name": "Susanna (Van Goethem) Van Broeck",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1660,
+      "end": 1738,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-1041",
+      "name": "Elisabeth (Schuerwyck) Hey",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1661,
+      "end": 1715,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1032",
+      "name": "Joannes van Dam",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1662,
+      "end": 1704,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1120",
+      "name": "Joannes Moenssens",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1664,
+      "end": 1728,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1121",
+      "name": "Anna (Joos) Moenssens",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1664,
+      "end": 1728,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-1033",
+      "name": "Maria Theresia (Verschelden) van Dam",
+      "branch": "donckers",
+      "generation": 10,
+      "start": 1670,
+      "end": 1706,
       "estimated": false
     },
     {
@@ -2500,6 +6310,141 @@
       "estimated": true
     },
     {
+      "person_id": "donckers-2113",
+      "name": "Maria (de Vos) de Roover",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1590,
+      "end": 1668,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2052",
+      "name": "Antonius Viers",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1595,
+      "end": 1673,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2053",
+      "name": "Maria (van der Hofstadt) Viers",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1599,
+      "end": 1677,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2080",
+      "name": "Jacobus Heij",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1601,
+      "end": 1659,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-2432",
+      "name": "Andreas Van Broeck",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1604,
+      "end": 1682,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2081",
+      "name": "Jacoba (van Heckenhaege) Heij",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1605,
+      "end": 1683,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2056",
+      "name": "Joannes De Doncker",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1615,
+      "end": 1693,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2057",
+      "name": "Elisabeth (Bessems) De Doncker",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1618,
+      "end": 1696,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2433",
+      "name": "Maria (Staes) Van Broeck",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1618,
+      "end": 1696,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2064",
+      "name": "Adriaan van Dam",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1635,
+      "end": 1713,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2240",
+      "name": "Joannes Moenssens Sr.",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1635,
+      "end": 1713,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2065",
+      "name": "Anna (Eeckelaert) van Dam",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1638,
+      "end": 1716,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-2241",
+      "name": "Elisabeth (Caluwaert) Moenssens",
+      "branch": "donckers",
+      "generation": 11,
+      "start": 1638,
+      "end": 1716,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4098",
+      "name": "Lambertus Greyns",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1550,
+      "end": 1628,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4099",
+      "name": "Isabella (van Baerle) Greyns",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1552,
+      "end": 1630,
+      "estimated": true
+    },
+    {
       "person_id": "donckers-4096",
       "name": "Franciscus Donckers",
       "branch": "donckers",
@@ -2509,6 +6454,24 @@
       "estimated": false
     },
     {
+      "person_id": "donckers-4226",
+      "name": "Laurentius de Vos",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1554,
+      "end": 1632,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4227",
+      "name": "Elisabeth (Slabbaerts) de Vos",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1555,
+      "end": 1633,
+      "estimated": true
+    },
+    {
       "person_id": "donckers-4097",
       "name": "Maria (van Woensel) Donckers",
       "branch": "donckers",
@@ -2516,6 +6479,96 @@
       "start": 1560,
       "end": 1626,
       "estimated": false
+    },
+    {
+      "person_id": "donckers-4224",
+      "name": "Joannes (Jan) de Roover",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1560,
+      "end": 1596,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-4225",
+      "name": "Livinia (van Houcke) de Roover",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1560,
+      "end": 1606,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-4106",
+      "name": "Hans van der Hofstadt",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1570,
+      "end": 1648,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4107",
+      "name": "Barbara (Huens) van der Hofstadt",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1572,
+      "end": 1650,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4864",
+      "name": "Petrus Van Broeck",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1575,
+      "end": 1644,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-4865",
+      "name": "Elisabeth (Maes) Van Broeck",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1578,
+      "end": 1646,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-4128",
+      "name": "Petrus van Dam",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1605,
+      "end": 1683,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4480",
+      "name": "Judocus Moenssens",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1605,
+      "end": 1683,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4129",
+      "name": "Maria (De Bock) van Dam",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1608,
+      "end": 1686,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-4481",
+      "name": "Anna (Van Bogaert) Moenssens",
+      "branch": "donckers",
+      "generation": 12,
+      "start": 1608,
+      "end": 1686,
+      "estimated": true
     },
     {
       "person_id": "donckers-8192",
@@ -2533,6 +6586,114 @@
       "generation": 13,
       "start": 1530,
       "end": 1611,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-8448",
+      "name": "Judocus (Joos) de Roovere",
+      "branch": "donckers",
+      "generation": 13,
+      "start": 1532,
+      "end": 1587,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-8449",
+      "name": "Joanna (Beernaerts) de Roovere",
+      "branch": "donckers",
+      "generation": 13,
+      "start": 1535,
+      "end": 1613,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-16896",
+      "name": "Arnoud de Roovere",
+      "branch": "donckers",
+      "generation": 14,
+      "start": 1495,
+      "end": 1573,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-16386",
+      "name": "Joannes (Jan) Hockaert",
+      "branch": "donckers",
+      "generation": 14,
+      "start": 1500,
+      "end": 1578,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-16387",
+      "name": "Cornelia (van Ertborn) Hockaert",
+      "branch": "donckers",
+      "generation": 14,
+      "start": 1505,
+      "end": 1560,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-33792",
+      "name": "Pieter (Petrus) de Roovere",
+      "branch": "donckers",
+      "generation": 15,
+      "start": 1465,
+      "end": 1543,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-33793",
+      "name": "Margriet (Onghenaets) de Roovere",
+      "branch": "donckers",
+      "generation": 15,
+      "start": 1468,
+      "end": 1546,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-67584",
+      "name": "Lauwen s Rovers (Lauwereys de Roovere)",
+      "branch": "donckers",
+      "generation": 16,
+      "start": 1433,
+      "end": 1480,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-67585",
+      "name": "Marie (van Damme) de Roovere",
+      "branch": "donckers",
+      "generation": 16,
+      "start": 1435,
+      "end": 1511,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-135168",
+      "name": "Jan s Rovers",
+      "branch": "donckers",
+      "generation": 17,
+      "start": 1405,
+      "end": 1433,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-135170",
+      "name": "Zeger van Damme",
+      "branch": "donckers",
+      "generation": 17,
+      "start": 1405,
+      "end": 1483,
+      "estimated": true
+    },
+    {
+      "person_id": "donckers-135171",
+      "name": "Margriet (Sappen) van Damme",
+      "branch": "donckers",
+      "generation": 17,
+      "start": 1410,
+      "end": 1472,
       "estimated": false
     },
     {
@@ -2766,8 +6927,8 @@
       "branch": "stover",
       "generation": 5,
       "start": 1801,
-      "end": 1879,
-      "estimated": true
+      "end": 1856,
+      "estimated": false
     },
     {
       "person_id": "stover-32",
@@ -2776,6 +6937,15 @@
       "generation": 5,
       "start": 1811,
       "end": 1901,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-53",
+      "name": "Elisabetha (Flinmann-Weikum) Klingmann",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1813,
+      "end": 1851,
       "estimated": false
     },
     {
@@ -2810,9 +6980,9 @@
       "name": "Johann Adam Quenzer",
       "branch": "stover",
       "generation": 5,
-      "start": 1821,
-      "end": 1899,
-      "estimated": true
+      "start": 1820,
+      "end": 1857,
+      "estimated": false
     },
     {
       "person_id": "stover-49",
@@ -2878,6 +7048,24 @@
       "estimated": true
     },
     {
+      "person_id": "stover-54",
+      "name": "Johannes Laudermilch / Lautermilch Jr.",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1831,
+      "end": 1865,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-55",
+      "name": "Rosina (Klabe) Laudermilch",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1831,
+      "end": 1865,
+      "estimated": false
+    },
+    {
       "person_id": "stover-58",
       "name": "William Pearce",
       "branch": "stover",
@@ -2914,6 +7102,42 @@
       "estimated": false
     },
     {
+      "person_id": "stover-104",
+      "name": "Johann Peter Klingmann",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1776,
+      "end": 1847,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-105",
+      "name": "Maria Catharina (Klingmann) Klingmann",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1776,
+      "end": 1842,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-101",
+      "name": "Christiana (Fischknecht) Wolfer",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1782,
+      "end": 1857,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-100",
+      "name": "Georg Johannes Wolfer",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1786,
+      "end": 1858,
+      "estimated": false
+    },
+    {
       "person_id": "stover-74",
       "name": "Thomas Bearden",
       "branch": "stover",
@@ -2921,6 +7145,15 @@
       "start": 1790,
       "end": 1868,
       "estimated": true
+    },
+    {
+      "person_id": "stover-96",
+      "name": "Georg Michael Quenzer",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1791,
+      "end": 1858,
+      "estimated": false
     },
     {
       "person_id": "stover-86",
@@ -2941,12 +7174,39 @@
       "estimated": false
     },
     {
+      "person_id": "stover-97",
+      "name": "Mariana Juliana / Anna Magdalene (Wiedenhofer) Quenzer",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1794,
+      "end": 1862,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-110",
+      "name": "Johann Christian Klabe",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1794,
+      "end": 1868,
+      "estimated": false
+    },
+    {
       "person_id": "stover-73",
       "name": "Rhoda (Wallace) Holden",
       "branch": "stover",
       "generation": 6,
       "start": 1795,
       "end": 1860,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-111",
+      "name": "Magdalena (Rees) Klabe",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1795,
+      "end": 1882,
       "estimated": false
     },
     {
@@ -2959,11 +7219,20 @@
       "estimated": false
     },
     {
+      "person_id": "stover-98",
+      "name": "Kaspar Ebinger",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1800,
+      "end": 1821,
+      "estimated": false
+    },
+    {
       "person_id": "stover-116",
       "name": "Edward Pearce",
       "branch": "stover",
       "generation": 6,
-      "start": 1801,
+      "start": 1802,
       "end": 1864,
       "estimated": false
     },
@@ -2995,6 +7264,33 @@
       "estimated": false
     },
     {
+      "person_id": "stover-108",
+      "name": "Johannes Lautermilch Sr.",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1807,
+      "end": 1858,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-115",
+      "name": "Harriet (Westley) Biddle",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1810,
+      "end": 1865,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-109",
+      "name": "Katharina Elisabetha (Schock) Lautermilch",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1810,
+      "end": 1847,
+      "estimated": false
+    },
+    {
       "person_id": "stover-144",
       "name": "Richard Holden Sr.",
       "branch": "stover",
@@ -3022,12 +7318,84 @@
       "estimated": false
     },
     {
+      "person_id": "stover-208",
+      "name": "Bernhard Klingmann",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1748,
+      "end": 1776,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-202",
+      "name": "Georg Fischknecht",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1750,
+      "end": 1788,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-209",
+      "name": "Anna Margaretha (Huether) Klingmann",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1750,
+      "end": 1776,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-210",
+      "name": "Johann Peter Klingmann",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1750,
+      "end": 1776,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-211",
+      "name": "Anna Margaretha (Litterer) Klingmann",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1751,
+      "end": 1776,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-203",
+      "name": "Christine Katharina (Lang) Fischknecht",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1753,
+      "end": 1827,
+      "estimated": false
+    },
+    {
       "person_id": "stover-172",
       "name": "John Stiles Sr. (DAR Patriot #A204398)",
       "branch": "stover",
       "generation": 7,
       "start": 1757,
       "end": 1833,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-148",
+      "name": "Richard Daniel Bearden Sr. (DAR Patriot #A008093)",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1760,
+      "end": 1861,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-200",
+      "name": "Johannes Wolfer",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1762,
+      "end": 1838,
       "estimated": false
     },
     {
@@ -3040,6 +7408,78 @@
       "estimated": false
     },
     {
+      "person_id": "stover-232",
+      "name": "Thomas Edward Pearce",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1764,
+      "end": 1849,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-149",
+      "name": "Sarah (Blassingame) Bearden",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1764,
+      "end": 1857,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-201",
+      "name": "Eva Barbara (Briem) Wolfer",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1764,
+      "end": 1828,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-220",
+      "name": "Johann Klabe",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1764,
+      "end": 1794,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-150",
+      "name": "James Add / Adler Hulsey Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1765,
+      "end": 1845,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-222",
+      "name": "Balthazar Reess",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1765,
+      "end": 1795,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-228",
+      "name": "William Biddle",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1766,
+      "end": 1844,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-221",
+      "name": "Rosina Klabe",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1767,
+      "end": 1794,
+      "estimated": false
+    },
+    {
       "person_id": "stover-145",
       "name": "Jane B. (Langston) Holden",
       "branch": "stover",
@@ -3047,6 +7487,33 @@
       "start": 1770,
       "end": 1860,
       "estimated": false
+    },
+    {
+      "person_id": "stover-151",
+      "name": "Mary (Kettle) Hulsey",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1771,
+      "end": 1814,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-233",
+      "name": "Esther (Chidark) Pearce",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1772,
+      "end": 1843,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-229",
+      "name": "Mary (Kendall) Biddle",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1772,
+      "end": 1850,
+      "estimated": true
     },
     {
       "person_id": "stover-175",
@@ -3058,22 +7525,58 @@
       "estimated": false
     },
     {
-      "person_id": "stover-232",
-      "name": "Edward Pearce Sr.",
+      "person_id": "stover-218",
+      "name": "Johannes Jacob Schock I",
       "branch": "stover",
       "generation": 7,
-      "start": 1775,
-      "end": 1853,
-      "estimated": true
+      "start": 1774,
+      "end": 1837,
+      "estimated": false
     },
     {
-      "person_id": "stover-233",
-      "name": "Esther (Chidark) Pearce",
+      "person_id": "stover-234",
+      "name": "Richard Charles Bennett",
       "branch": "stover",
       "generation": 7,
-      "start": 1778,
-      "end": 1856,
-      "estimated": true
+      "start": 1782,
+      "end": 1857,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-219",
+      "name": "Barbara (Stutzmann) Schock",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1782,
+      "end": 1817,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-235",
+      "name": "Elizabeth (Sloman) Bennett",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1785,
+      "end": 1860,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-422",
+      "name": "Johann Leonhard Litterer",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1710,
+      "end": 1751,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-423",
+      "name": "Maria Elisabetha (Kuehner) Litterer",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1714,
+      "end": 1751,
+      "estimated": false
     },
     {
       "person_id": "stover-256",
@@ -3094,12 +7597,111 @@
       "estimated": false
     },
     {
+      "person_id": "stover-401",
+      "name": "Maria Margaretha (Bosch) Wolfer",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1725,
+      "end": 1788,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-291",
+      "name": "Jane (Rose) Langston",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1730,
+      "end": 1778,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-290",
+      "name": "James Langston Sr.",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1731,
+      "end": 1818,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-400",
+      "name": "Johann Georg Wolfer",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1735,
+      "end": 1814,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-464",
+      "name": "Thomas Pearce",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1736,
+      "end": 1814,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-465",
+      "name": "Jane (Unknown) Pearce",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1736,
+      "end": 1814,
+      "estimated": true
+    },
+    {
       "person_id": "stover-348",
-      "name": "Philip McConnell",
+      "name": "Philip McConnell (DAR Patriot #A075505)",
       "branch": "stover",
       "generation": 8,
       "start": 1738,
       "end": 1778,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-402",
+      "name": "Georg Briem",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1738,
+      "end": 1810,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-403",
+      "name": "Maria Barbara (Essich) Briem",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1738,
+      "end": 1813,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-436",
+      "name": "Johann Jakob Schock",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1738,
+      "end": 1792,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-350",
+      "name": "Matthew Adams",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1739,
+      "end": 1781,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-351",
+      "name": "Elizabeth (Unknown) Adams",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1740,
+      "end": 1781,
       "estimated": false
     },
     {
@@ -3110,6 +7712,177 @@
       "start": 1742,
       "end": 1820,
       "estimated": true
+    },
+    {
+      "person_id": "stover-437",
+      "name": "Maria Magdalena (Stutzmann) Schock",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1742,
+      "end": 1786,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-468",
+      "name": "William Bennett",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1747,
+      "end": 1825,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-438",
+      "name": "Jakob Stutzmann",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1752,
+      "end": 1782,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-469",
+      "name": "Patience (Potbury) Bennett",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1753,
+      "end": 1831,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-439",
+      "name": "Maria Katharina (Kurz) Stutzmann",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1755,
+      "end": 1782,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-846",
+      "name": "Johann Kuehner",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1689,
+      "end": 1714,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-872",
+      "name": "Johannes Jacob Schock",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1689,
+      "end": 1738,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-582",
+      "name": "Thomas Avery Rose Sr.",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1692,
+      "end": 1756,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-583",
+      "name": "Elizabeth (Seward) Rose",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1692,
+      "end": 1732,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-847",
+      "name": "Anna Maria (Scherer) Kuehner",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1692,
+      "end": 1714,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-873",
+      "name": "Anna Elisabetha Schock",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1698,
+      "end": 1738,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-874",
+      "name": "Paul Stutzmann",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1702,
+      "end": 1754,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-875",
+      "name": "Anna Susanna (Welschhans) Stutzmann",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1704,
+      "end": 1775,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-800",
+      "name": "Gallus Wolfer",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1708,
+      "end": 1785,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-801",
+      "name": "Barbara (Schweickher) Wolfer",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1709,
+      "end": 1791,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-580",
+      "name": "John Langston III (\"the Carolinian\")",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1710,
+      "end": 1790,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-581",
+      "name": "Mary Agnes (Mangum) Langston",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1712,
+      "end": 1769,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-804",
+      "name": "Adam Briem II",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1712,
+      "end": 1767,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-805",
+      "name": "Eva (Arnold) Briem",
+      "branch": "stover",
+      "generation": 9,
+      "start": 1715,
+      "end": 1781,
+      "estimated": false
     },
     {
       "person_id": "stover-696",
@@ -3128,19 +7901,723 @@
       "start": 1721,
       "end": 1787,
       "estimated": false
+    },
+    {
+      "person_id": "stover-1745",
+      "name": "Anna Barbara Eva Schock",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1644,
+      "end": 1689,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1744",
+      "name": "Hans Adam Schock",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1655,
+      "end": 1712,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1692",
+      "name": "Balthasar Kuehner",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1659,
+      "end": 1689,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1160",
+      "name": "John Langston II",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1660,
+      "end": 1747,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1164",
+      "name": "Richard Rose Sr.",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1669,
+      "end": 1736,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1165",
+      "name": "Elizabeth (Sowerby) Rose",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1670,
+      "end": 1712,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1603",
+      "name": "Anna (Stumpp) Schweickher",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1671,
+      "end": 1741,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1748",
+      "name": "Nicklass Stutzmann",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1672,
+      "end": 1702,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1608",
+      "name": "Adam Briem I",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1673,
+      "end": 1748,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1162",
+      "name": "John Mangum",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1674,
+      "end": 1737,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1602",
+      "name": "Johannes Philipp Friedrich Schweickher",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1674,
+      "end": 1729,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1750",
+      "name": "Jacob Welschhans",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1674,
+      "end": 1704,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1749",
+      "name": "Maria (Ricard) Stutzmann",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1675,
+      "end": 1743,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1163",
+      "name": "Frances (Bennett) Mangum",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1676,
+      "end": 1737,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1751",
+      "name": "Anna Maria (Widersheim) Welschhans",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1677,
+      "end": 1704,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1609",
+      "name": "Agnes (Adam) Briem",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1678,
+      "end": 1753,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1601",
+      "name": "Anna (Adam) Wolfer",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1686,
+      "end": 1759,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1610",
+      "name": "Matthaeus Arnold Jr.",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1686,
+      "end": 1768,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1600",
+      "name": "Adam Wolfer",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1687,
+      "end": 1748,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-1611",
+      "name": "Anna Maria (Bosch) Arnold",
+      "branch": "stover",
+      "generation": 10,
+      "start": 1691,
+      "end": 1715,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2320",
+      "name": "John Langston I",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1620,
+      "end": 1681,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2328",
+      "name": "William Rose",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1622,
+      "end": 1671,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2321",
+      "name": "Catherine (Unknown) Langston",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1625,
+      "end": 1681,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2329",
+      "name": "Anne (Unknown) Rose",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1625,
+      "end": 1672,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3488",
+      "name": "Hanss Georg Schock",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1630,
+      "end": 1655,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3489",
+      "name": "Anna Schock",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1633,
+      "end": 1655,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2331",
+      "name": "Katherine (Unknown) Sowerby Vinson",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1638,
+      "end": 1705,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3216",
+      "name": "Jerg Briem",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1641,
+      "end": 1695,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3206",
+      "name": "Johannes Stumpp",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1644,
+      "end": 1720,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3217",
+      "name": "Anna Catharina (Beyerle) Briem",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1644,
+      "end": 1673,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2330",
+      "name": "Francis Sowerby",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1645,
+      "end": 1679,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3207",
+      "name": "Anna Margaretha (Schaefer) Stumpp",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1645,
+      "end": 1720,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3204",
+      "name": "Jacob Schweickher",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1647,
+      "end": 1705,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3202",
+      "name": "Nikolaus Adam II",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1649,
+      "end": 1731,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-2326",
+      "name": "Richard Bennett Jr.",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1650,
+      "end": 1720,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3200",
+      "name": "Conrad Wolfer",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1652,
+      "end": 1727,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3201",
+      "name": "Anna (Muerschel) Wolfer",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1652,
+      "end": 1695,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3205",
+      "name": "Barbara (Schall) Schweickher",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1653,
+      "end": 1686,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3222",
+      "name": "Jacob Bosch",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1654,
+      "end": 1712,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3203",
+      "name": "Eva (Schaefer) Adam",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1656,
+      "end": 1729,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3220",
+      "name": "Matthaeus Arnold Sr.",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1656,
+      "end": 1686,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3223",
+      "name": "Agnes (Steck) Bosch",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1657,
+      "end": 1691,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-3221",
+      "name": "Catharina (Schall) Arnold",
+      "branch": "stover",
+      "generation": 11,
+      "start": 1659,
+      "end": 1686,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6412",
+      "name": "Michael Stumpp",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1611,
+      "end": 1679,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6444",
+      "name": "Conrad Bosch",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1615,
+      "end": 1677,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6408",
+      "name": "Caspar Schweickher",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1616,
+      "end": 1647,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6404",
+      "name": "Nikolaus Adam",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1620,
+      "end": 1649,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6405",
+      "name": "Anna (Ellenberg) Adam",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1623,
+      "end": 1649,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6445",
+      "name": "Barbara (Roth) Bosch",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1623,
+      "end": 1691,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6411",
+      "name": "Maria (Merz) Schall",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1624,
+      "end": 1684,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-4652",
+      "name": "Richard Bennett Sr.",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1625,
+      "end": 1709,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6406",
+      "name": "Gallus Schaefer",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1625,
+      "end": 1656,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6407",
+      "name": "Agnes (Mack) Schaefer",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1626,
+      "end": 1656,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6446",
+      "name": "David Steck",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1627,
+      "end": 1657,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6410",
+      "name": "Hans Schall",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1628,
+      "end": 1653,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6402",
+      "name": "Jacob Muerschel",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1629,
+      "end": 1652,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-6447",
+      "name": "Anna Maria (Dinkel) Steck",
+      "branch": "stover",
+      "generation": 12,
+      "start": 1632,
+      "end": 1657,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12888",
+      "name": "Jorg Bosch",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1582,
+      "end": 1615,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-9304",
+      "name": "Capt. Thomas Bennett",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1585,
+      "end": 1642,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12889",
+      "name": "Anna (Reisinger) Bosch",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1585,
+      "end": 1617,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12808",
+      "name": "Christian Adam",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1591,
+      "end": 1620,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-9305",
+      "name": "Alice (Snayle / Pierce) Bennett",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1593,
+      "end": 1647,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12890",
+      "name": "Martin Roth",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1593,
+      "end": 1623,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12809",
+      "name": "Agatha (Mathys) Adam",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1594,
+      "end": 1620,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12812",
+      "name": "Matthaeus Schaefer",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1595,
+      "end": 1625,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12814",
+      "name": "Jörg Mack",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1596,
+      "end": 1626,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12813",
+      "name": "Apollonia Schaefer",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1598,
+      "end": 1625,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12894",
+      "name": "Philipp Dinkel",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1598,
+      "end": 1662,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-12895",
+      "name": "Anna Maria (Schuler) Dinkel",
+      "branch": "stover",
+      "generation": 13,
+      "start": 1601,
+      "end": 1632,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25776",
+      "name": "Konrad Bosch",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1538,
+      "end": 1608,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25777",
+      "name": "Anna Bosch",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1545,
+      "end": 1582,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25778",
+      "name": "Jorg Reisinger",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1555,
+      "end": 1585,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25779",
+      "name": "Anna Reisinger",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1558,
+      "end": 1585,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25780",
+      "name": "Georg Roth",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1563,
+      "end": 1593,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25781",
+      "name": "Margaretha Roth",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1566,
+      "end": 1593,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25788",
+      "name": "Johannes Dinkel",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1568,
+      "end": 1598,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25616",
+      "name": "Jakob Adam",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1570,
+      "end": 1601,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-25789",
+      "name": "Agnes Dinkel",
+      "branch": "stover",
+      "generation": 14,
+      "start": 1571,
+      "end": 1598,
+      "estimated": false
     }
   ],
   "journeys": [
     {
       "id": "flanders",
-      "name": "Belgian Flanders 1530–1907",
+      "name": "Belgian Flanders 1405–1907",
       "years": [
-        1530,
+        1405,
         1907
       ],
       "branch": "donckers",
-      "summary": "A 500-year, 13-generation paternal Donckers chain from Joannes (Jan) Doncker(s) and Magdalena Hockaert (ca. 1530, Antwerp) through Mechelen, Melsbroek, and Waasland (Beveren, Verrebroek, Kieldrecht, Kallo) to Chicago. The 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). Jan de Roover (1587, Lokeren) remains the deepest verified de Roover ancestor.",
+      "summary": "The Donckers archive now reaches Generation 17: Jan s Rovers and Zeger van Damme (ca. 1405, Lokeren and Eksaarde), documented on the 1433 tax list and 1480 Lokeren military muster. The de Roover line continues through Pieter de Roovere (ca. 1465) to Lokeren. Joannes Hockaert and Cornelia van Ertborn (ca. 1500, Antwerp) are the parents of Magdalena Hockaert. Joannes (Jan) Doncker(s) and Magdalena married 18 Aug 1551; the 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). The chain then runs through Mechelen, Melsbroek, and Waasland to Chicago.",
       "path": [
+        "Lokeren",
+        "Eksaarde",
         "Antwerp",
         "Mechelen",
         "Melsbroek",
@@ -3155,48 +8632,53 @@
     },
     {
       "id": "appalachia",
-      "name": "Appalachian & Revolutionary War 1720–1956",
+      "name": "Jamestown, Colonial Virginia & Appalachia 1585–1956",
       "years": [
-        1720,
+        1585,
         1956
       ],
       "branch": "stover",
-      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families; Clore/Cloer parents Humphrey Posey Cloer and Elizabeth McGaughey of Haywood and Macon Counties, NC.",
+      "summary": "Capt. Thomas Bennett (abt. 1585–1642) appears on the 1624/25 Jamestown Muster at Lawne's Creek and served as Burgess for Mulberry Island in the 1632 Virginia House of Burgesses. Alice (Snayle/Pierce) Bennett survived the 1622 Jamestown Massacre at Martin's Hundred. Their Isle of Wight and Surry County descendants join the paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into north Georgia. Four Revolutionary War Patriots are confirmed: DAR Sgt. John Stiles Sr. (#A204398), NSSAR Jeremiah Jacob Stover Sr. (#351359), DAR Philip McConnell (#A075505), and DAR Richard Daniel Bearden Sr. (#A008093).",
       "path": [
+        "Jamestown, VA",
+        "Isle of Wight Co., VA",
+        "Surry Co., VA",
         "Chartier's Landing, PA",
         "Oley Twp., Berks Co., PA",
         "Botetourt Co., VA",
         "Hunting Creek, Wilkes Co., NC",
         "Rowan Co., NC",
         "Savannah, GA",
-        "South Carolina",
         "White Co., GA",
         "Gilmer Co., GA",
-        "Haywood Co., NC",
-        "Macon Co., NC",
-        "Cherokee Co., NC",
         "Ellijay, GA"
       ],
       "people_heritage": "appalachia"
     },
     {
       "id": "german-russian",
-      "name": "German-Russian Württemberg → Odessa → North Dakota 1804–1922",
+      "name": "Baden-Württemberg, Swiss Alps, Odessa & the Dakotas 1538–1922",
       "years": [
-        1804,
+        1538,
         1922
       ],
       "branch": "stover",
-      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg), with 1700s village pioneer context, to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
+      "summary": "Renaissance roots now reach Konrad Bosch (1538, Bernhausen), Jakob Adam (1570, Wichtrach, Bern), Hanss Georg Schock (1630, Sternenfels), Nicklass Stutzmann (1672, Frutigen, Bern), and Balthasar Kuehner (1659, Gauangelloch). Village lines continue through Bonlanden, Plattenhardt, Nürtingen, Kirchardt, Binau, Schefflenz, Hoffenheim, Oberkochen, Gundelsheim, and the Alsace communes Kirrberg, Rauweiler, and Hirschland, then Güldendorf and Petersthal near Odessa, the Dakotas, and Nebraska.",
       "path": [
-        "Hoffenheim, Baden",
-        "Gauangelloch, Baden",
-        "Bonlanden, Württemberg",
-        "Oberstenfeld, Württemberg",
+        "Bernhausen",
+        "Wichtrach, Bern",
+        "Frutigen, Bern",
+        "Sternenfels",
+        "Gauangelloch",
+        "Bonlanden",
+        "Plattenhardt",
+        "Nürtingen",
+        "Kirrberg",
+        "Rauweiler",
+        "Hirschland",
         "Güldendorf / Odessa",
         "Campbell Co., SD",
-        "McLaughlin, SD",
-        "Lodi / Manteca, CA"
+        "Omaha, NE"
       ],
       "people_heritage": "german-russian"
     },
@@ -3231,7 +8713,7 @@
         1990
       ],
       "branch": "donckers",
-      "summary": "Rosario Sebastiano Nigro (1889–1990) and Giuseppe Finocchiaro & Sebastiana Innao (1914 arrival) emigrated from Carlentini, Siracusa, and settled Omaha’s Little Italy.",
+      "summary": "Phase 12 confirms Carlentini, Siracusa, as the Sicilian comune for the Nigro line. Rosario Sebastiano Nigro (1889–1990) and Rosa Finocchiaro were born in Carlentini; Giuseppe Finocchiaro and Sebastiana Innao arrived in Omaha in 1914. Carlentini is Omaha’s Sister City, and the household settled Omaha’s Little Italy.",
       "path": [
         "Carlentini, Sicily",
         "Omaha, NE"

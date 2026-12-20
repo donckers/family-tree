@@ -162,7 +162,7 @@ export function cardTint(person: Person, mode: HighlightMode, archive: Archive):
     const century = centuryOf(person);
     const year = Number.parseInt(century, 10);
     if (!Number.isFinite(year)) return "#94a3b8";
-    return `hsl(${210 - (year - 1500) * 0.35} 80% 58%)`;
+    return `hsl(${210 - (year - 1400) * 0.28} 80% 58%)`;
   }
   if (mode === "journey") {
     return (archive.pathById.get(person.id)?.events.length ?? 0) > 0 ? "#22d3ee" : "#475569";

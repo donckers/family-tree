@@ -47,13 +47,19 @@ def main() -> None:
     ]
     if source_living:
         raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
-    if len(source.get("people") or {}) != 156:
-        raise SystemExit(f"Expected 156 source people, found {len(source.get('people') or {})}")
+    if len(source.get("people") or {}) != 380:
+        raise SystemExit(f"Expected 380 source people, found {len(source.get('people') or {})}")
+    if str(source.get("schema_version")) != "10.0":
+        raise SystemExit(f"Expected source schema_version 10.0, found {source.get('schema_version')}")
 
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
-    if len(ancestors) != 156:
-        raise SystemExit(f"Expected 156 verified ancestors, found {len(ancestors)}")
+    if len(ancestors) != 380:
+        raise SystemExit(f"Expected 380 verified ancestors, found {len(ancestors)}")
+    if sum(1 for p in ancestors if p.get("branch") == "donckers") != 157:
+        raise SystemExit("Expected 157 Donckers ancestors")
+    if sum(1 for p in ancestors if p.get("branch") == "stover") != 223:
+        raise SystemExit("Expected 223 Stover ancestors")
 
     for branch in ("donckers", "stover"):
         gen4 = [p for p in ancestors if p.get("branch") == branch and p.get("generation") == 4]
@@ -78,18 +84,55 @@ def main() -> None:
         if edge["a"] not in ids or edge["b"] not in ids:
             raise SystemExit(f"Broken spouse edge: {edge}")
 
-    if len(pruned["pruned_branches"]) != 10:
-        raise SystemExit("Expected 10 pruned branches")
+    if len(pruned["pruned_branches"]) != 19:
+        raise SystemExit("Expected 19 pruned branches")
     if len(pruned["non_tree_spouses"]) != 4:
         raise SystemExit("Expected 4 historical non-tree spouses")
 
-    if timeline["span"]["start"] != 1530 or timeline["span"]["end"] != 2013:
-        raise SystemExit("Timeline span must be 1530–2013")
+    if timeline["span"]["start"] != 1405 or timeline["span"]["end"] != 2013:
+        raise SystemExit("Timeline span must be 1405–2013")
 
     ahn_donckers = {(p.get("ahnentafel"), p.get("generation")) for p in ancestors if p.get("branch") == "donckers"}
-    for ahn, gen in ((8192, 13), (8193, 13), (4096, 12), (4097, 12), (2048, 11), (2049, 11), (1024, 10), (1025, 10), (512, 9), (513, 9), (256, 8), (257, 8)):
+    for ahn, gen in (
+        (135168, 17), (135170, 17), (135171, 17),
+        (67584, 16), (67585, 16),
+        (33792, 15), (33793, 15),
+        (16386, 14), (16387, 14),
+        (8192, 13), (8193, 13), (4096, 12), (4097, 12), (2048, 11), (2049, 11),
+        (1024, 10), (1025, 10), (512, 9), (513, 9), (256, 8), (257, 8),
+    ):
         if (ahn, gen) not in ahn_donckers:
             raise SystemExit(f"Expected Donckers Ahnentafel {ahn} in generation {gen}")
+
+    ahn_stover = {(p.get("ahnentafel"), p.get("generation")) for p in ancestors if p.get("branch") == "stover"}
+    for ahn, gen in ((25776, 14), (25616, 14), (9304, 13), (9305, 13), (3488, 11), (1748, 10), (1692, 10)):
+        if (ahn, gen) not in ahn_stover:
+            raise SystemExit(f"Expected Stover Ahnentafel {ahn} in generation {gen}")
+
+    by_id = {p["id"]: p for p in ancestors}
+    for person_id, year in (
+        ("donckers-135168", 1405),
+        ("donckers-16386", 1500),
+        ("stover-25776", 1538),
+        ("stover-9304", 1585),
+        ("stover-25616", 1570),
+    ):
+        person = by_id.get(person_id)
+        if not person or not person.get("birth") or person["birth"].get("year") != year:
+            raise SystemExit(f"Expected {person_id} birth year {year}, found {None if not person else person.get('birth')}")
+        if not person.get("birth_place"):
+            raise SystemExit(f"Expected birth place for {person_id}")
+        if not person.get("confidence_rationale"):
+            raise SystemExit(f"Expected confidence rationale for {person_id}")
+        if person.get("confidence_score") is None:
+            raise SystemExit(f"Expected confidence score for {person_id}")
+
+    missing_rationale = [p["name"] for p in ancestors if not p.get("confidence_rationale")]
+    if missing_rationale:
+        raise SystemExit(f"Missing confidence rationale: {missing_rationale[:8]}")
+    missing_score = [p["name"] for p in ancestors if p.get("confidence_score") is None]
+    if missing_score:
+        raise SystemExit(f"Missing confidence score: {missing_score[:8]}")
 
     place_ids = set()
     places_by_id = {}
@@ -107,6 +150,31 @@ def main() -> None:
         "verrebroek": (51.2700, 4.1930),
         "kieldrecht": (51.2890, 4.1750),
         "kallo": (51.2520, 4.2750),
+        "lokeren": (51.1036, 3.9934),
+        "eksaarde": (51.1481, 3.9681),
+        "jamestown": (37.2090, -76.7769),
+        "isle-of-wight": (36.9054, -76.7077),
+        "surry-county": (37.1168, -76.8880),
+        "walsall": (52.5860, -1.9820),
+        "plymouth": (50.3755, -4.1427),
+        "carlentini": (37.2740, 15.0160),
+        "bernhausen": (48.6783, 9.2197),
+        "bonlanden": (48.6667, 9.2167),
+        "plattenhardt": (48.6497, 9.2097),
+        "nürtingen": (48.6256, 9.3420),
+        "sternenfels": (49.0514, 8.8508),
+        "kirchardt": (49.2050, 8.9917),
+        "gauangelloch": (49.3333, 8.7500),
+        "binau": (49.3683, 9.0581),
+        "schefflenz": (49.3939, 9.2783),
+        "hoffenheim": (49.2667, 8.8333),
+        "oberkochen": (48.7839, 10.1053),
+        "gundelsheim": (49.2833, 9.1603),
+        "wichtrach": (46.8472, 7.5778),
+        "frutigen": (46.5875, 7.6486),
+        "kirrberg": (48.8231, 7.0650),
+        "rauweiler": (48.8122, 7.1086),
+        "hirschland": (48.8378, 7.1125),
     }
     for place_id, (lat, lng) in required_flemish.items():
         place = places_by_id.get(place_id)
@@ -138,9 +206,11 @@ def main() -> None:
         raise SystemExit("Expected Antwerp → Mechelen → Waasland → Chicago paternal Donckers route")
     paternal = next(route for route in migrations["routes"] if route["id"] == "donckers-paternal-1530")
     paternal_stops = [stop["place_id"] for stop in paternal["stops"]]
-    for place_id in ("antwerp", "mechelen", "melsbroek", "beveren", "verrebroek", "kieldrecht", "kallo"):
+    for place_id in ("lokeren", "eksaarde", "antwerp", "mechelen", "melsbroek", "beveren", "verrebroek", "kieldrecht", "kallo"):
         if place_id not in paternal_stops:
             raise SystemExit(f"Paternal Donckers route missing {place_id}")
+    if "jamestown-bennett" not in route_ids or "swiss-wurttemberg-alsace" not in route_ids:
+        raise SystemExit("Expected Jamestown Bennett and Swiss/Württemberg/Alsace routes")
 
     for route in migrations["routes"]:
         for stop in route["stops"]:

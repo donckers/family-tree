@@ -11,7 +11,7 @@ export function StoriesView({ archive, onOpen }: Props) {
     <div className="page">
       <div className="hero">
         <h1>Lineage stories</h1>
-        <p className="muted">Guided exhibits from the verified Phase 11 archive of 156 deceased ancestors. The direct paternal Donckers line spans 13 generations from ca. 1530 Antwerp to Chicago. Both lines are complete through Generation 4. Each card opens the person and can jump into the map, fan chart, or timeline.</p>
+        <p className="muted">Guided exhibits from the verified Phase 12 v10.0 archive of 380 deceased ancestors. The Donckers line reaches Generation 17 in Lokeren and Eksaarde (ca. 1405). Jamestown, colonial Virginia, Baden-Württemberg, the Swiss Alps, and Carlentini, Sicily are now in the public record. Both lines are complete through Generation 4. Each card opens the person and can jump into the map, fan chart, or timeline.</p>
       </div>
       <div className="story-grid">
         {LINEAGE_STORIES.map((story) => {

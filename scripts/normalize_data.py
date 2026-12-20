@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Normalize the Phase 11 public family-tree archive into app JSON files."""
+"""Normalize the Phase 12 / v10.0 public family-tree archive into app JSON files."""
 
 from __future__ import annotations
 
@@ -19,6 +19,9 @@ MONTHS = {
     "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
 }
 
+# Include 15th-century Renaissance years (ca. 1405) through the 2010s.
+YEAR_RE = r"1[4-9]\d{2}|20[0-1]\d"
+
 HERITAGE_RULES = [
     ("flanders", "Belgian Flanders", [
         "donckers", "de roover", "impens", "cavens", "van broeck", "beeldens",
@@ -26,6 +29,9 @@ HERITAGE_RULES = [
         "lokeren", "mechelen", "malines", "kallo", "melsele", "verrebroek",
         "melsbroek", "antwerp", "anvers", "hockaert", "greyns", "verhoeven",
         "viers", "woensel", "beigem", "grimbergen", "sint-jacobskerk",
+        "eksaarde", "sinaai", "vrasene", "temse", "hulst", "lamswaarde",
+        "hengstdijk", "koewacht", "waasland", "eppegem", "s rovers",
+        "de roovere", "van ertborn", "ertborn", "onghenaets", "sappen",
     ]),
     ("sicily", "Sicily & Omaha Little Italy", [
         "nigro", "finocchiaro", "failla", "inno", "carlentini", "sicily", "omaha",
@@ -43,18 +49,28 @@ HERITAGE_RULES = [
         "cloer", "mcgaughey", "matthews", "johnson", "mathis", "mason", "macon", "fannin", "ellijay",
         "haywood", "cowee", "gilmer", "bearden", "hulsey", "ralston", "rolston",
         "jewell", "fulmer", "oley", "berks", "botetourt", "lumpkin", "forsyth",
-        "white county", "white co",
+        "white county", "white co", "jamestown", "isle of wight", "surry",
+        "nansemond", "charles city", "mulberry island", "lawne", "goochland",
+        "loudoun", "granville", "chowan", "wiveliscombe", "heacham",
+        "burgess", "burgesses", "jamestowne",
     ]),
     ("german-russian", "German-Russian Württemberg → Odessa → Dakotas", [
         "quenzer", "klingman", "klingmann", "klingmännin", "wolfer", "ebinger", "lautermilch",
         "güldendorf", "gueldendorf", "odessa", "russia", "campbell", "herreid",
         "hoffenheim", "gauangelloch", "bonlanden", "oberstenfeld", "hepperle",
+        "bernhausen", "plattenhardt", "nürtingen", "nurtingen", "sternenfels",
+        "kirchardt", "binau", "schefflenz", "oberkochen", "gundelsheim",
+        "wichtrach", "frutigen", "kirrberg", "rauweiler", "rauwiller", "hirschland",
+        "alsace", "bas-rhin", "schock", "stutzmann", "kuehner", "kühner", "bosch",
+        "petersthal", "helenental", "aichtal", "grötzingen", "mössingen",
+        "oberdiessbach", "konolfingen", "schützingen", "oberderdingen",
     ]),
     ("overland", "Overland Trail & Biddle / Pearce Lines", [
         "biddle", "stone", "stonehouse", "pruitt", "maxfield", "vanlandingham",
-        "luce", "pearce", "jenkins", "bennett", "chidark", "ogden", "walsall",
+        "luce", "pearce", "jenkins", "chidark", "ogden", "walsall",
         "wednesbury", "henson walker", "horton", "haight", "limehouse", "stepney",
         "hackney", "llangynwyd", "glamorgan", "salt lake", "otoe",
+        "plymouth", "devonport", "stoke damerel",
     ]),
 ]
 
@@ -76,20 +92,29 @@ def confidence_tag(score: int | None) -> str:
 
 
 def parse_year_token(text: str) -> int | None:
-    m = re.search(r"\b(1[5-9]\d{2}|20[0-1]\d)\b", text)
+    m = re.search(rf"\b({YEAR_RE})\b", text)
     return int(m.group(1)) if m else None
 
 
 def parse_full_date(text: str) -> dict | None:
     text = text.strip()
-    # 14 Feb 1923 / 4 Nov 1653 / 30/31 Jan 1663
+    text = re.sub(r"^(?:bap\.?|bapt(?:ized|ism)?|bur\.?|buried)\s+", "", text, flags=re.I)
+    between = re.match(
+        rf"^(?:bet(?:ween)?)\s+(?:(?:\d{{1,2}}\s+)?(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+)?({YEAR_RE})\s+and\s+",
+        text,
+        re.I,
+    )
+    if between:
+        year = int(between.group(1))
+        return {"year": year, "display": f"bet {year}", "precision": "approx", "iso": f"{year:04d}"}
+    # 14 Feb 1923 / 4 Nov 1653 / 30/31 Jan 1663 / ca 1405
     m = re.search(
         r"(?:(?P<qual>abt|about|ca\.?|circa|bef(?:ore)?|aft(?:er)?|prob\.?)\s+)?"
         r"(?:(?P<d1>\d{1,2})(?:/(?P<d2>\d{1,2}))?\s+)?"
         r"(?:(?P<mon>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
         r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|"
         r"Dec(?:ember)?)\s+)?"
-        r"(?P<year>1[5-9]\d{2}|20[0-1]\d)s?",
+        rf"(?P<year>{YEAR_RE})s?",
         text,
         re.I,
     )
@@ -140,7 +165,7 @@ def extract_place(fragment: str) -> str | None:
         r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
         r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|"
         r"Dec(?:ember)?)?\s*"
-        r"(?:1[5-9]\d{2}|20[0-1]\d)s?\s*",
+        rf"(?:{YEAR_RE})s?\s*",
         "",
         fragment,
         flags=re.I,
@@ -203,7 +228,7 @@ def parse_vitals(facts: list, burial: dict | None, name: str) -> dict:
                     marriage = parse_full_date(m2.group(1))
 
         if (not birth or not death) and re.search(r"\b\d{4}\s*[-–]\s*\d{4}\b", claim):
-            rng = re.search(r"\b(1[5-9]\d{2}|20[0-1]\d)\s*[-–]\s*(1[5-9]\d{2}|20[0-1]\d)\b", claim)
+            rng = re.search(rf"\b({YEAR_RE})\s*[-–]\s*({YEAR_RE})\b", claim)
             if rng and "census" not in claim.lower():
                 birth = birth or {"year": int(rng.group(1)), "display": rng.group(1), "precision": "year", "iso": rng.group(1)}
                 death = death or {"year": int(rng.group(2)), "display": rng.group(2), "precision": "year", "iso": rng.group(2)}
@@ -217,7 +242,7 @@ def parse_vitals(facts: list, burial: dict | None, name: str) -> dict:
 
         # Year-only births such as "b. 1815 South Carolina"
     if not birth:
-        b = re.search(r"\bb\.\s*((?:abt|ca\.?)?\s*(?:1[5-9]\d{2}|20[0-1]\d)[^;]*)", blob, re.I)
+        b = re.search(rf"\bb\.\s*((?:abt|ca\.?)?\s*(?:{YEAR_RE})[^;]*)", blob, re.I)
         if b:
             birth = parse_full_date(b.group(1))
             birth_place = extract_place(b.group(1))
@@ -404,7 +429,7 @@ def synthesized_military(rec: dict) -> list[dict]:
     for event in rec.get("life_events") or []:
         if not isinstance(event, dict):
             continue
-        if str(event.get("event") or "").lower() != "military":
+        if str(event.get("event") or "").lower() not in {"military", "military_muster"}:
             continue
         detail = " — ".join(
             part for part in (str(event.get("date") or "").strip(), str(event.get("place") or "").strip()) if part
@@ -516,7 +541,7 @@ def lifespan_years(person: dict) -> tuple[int | None, int | None]:
     if birth and not death:
         death = min(birth + 78, 2018)
     if death and not birth:
-        birth = max(death - 72, 1530)
+        birth = max(death - 72, 1405)
     return birth, death
 
 
@@ -567,7 +592,7 @@ def main() -> None:
             key = (person["branch"], person["ahnentafel"])
             if key in by_branch_ahn:
                 raise SystemExit(
-                    f"Ahnentafel collision in Phase 11 archive: {key} "
+                    f"Ahnentafel collision in Phase 12 archive: {key} "
                     f"{by_branch_ahn[key]['name']} vs {person['name']}"
                 )
             by_branch_ahn[key] = person
@@ -588,7 +613,7 @@ def main() -> None:
             "confidence_rationale": "Visual archive root. Living generations are omitted for privacy.",
             "occupations": [],
             "stories": [{
-                "detail": "Public historical archive of 156 deceased verified Donckers and Stover ancestors, 1530–2013. The direct paternal Donckers line spans 13 generations from ca. 1530 Antwerp to Chicago. Both lines are complete through Generation 4. Generation 1 parents remain private.",
+                "detail": "Public historical archive of 380 deceased verified Donckers and Stover ancestors, 1405–2013. The Donckers line reaches Generation 17 in Lokeren and Eksaarde (ca. 1405). The Stover line reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both lines are complete through Generation 4. Generation 1 parents remain private.",
                 "confidence": "[Confirmed]",
                 "sources": [],
             }],
@@ -608,7 +633,7 @@ def main() -> None:
             "death_place": None,
             "marriage_place": None,
             "burial_place": None,
-            "vital_summary": "Verified family archive, 1530–2013",
+            "vital_summary": "Verified family archive, 1405–2013",
             "heritage": ["flanders", "appalachia"],
             "citations": [],
             "is_anchor": True,
@@ -756,29 +781,29 @@ def main() -> None:
         "heritage_lineages": [
             {
                 "id": "flanders",
-                "name": "Belgian Flanders 1530–1907",
-                "years": [1530, 1907],
+                "name": "Belgian Flanders 1405–1907",
+                "years": [1405, 1907],
                 "branch": "donckers",
-                "summary": "A 500-year, 13-generation paternal Donckers chain from Joannes (Jan) Doncker(s) and Magdalena Hockaert (ca. 1530, Antwerp) through Mechelen, Melsbroek, and Waasland (Beveren, Verrebroek, Kieldrecht, Kallo) to Chicago. The 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). Jan de Roover (1587, Lokeren) remains the deepest verified de Roover ancestor.",
-                "path": ["Antwerp", "Mechelen", "Melsbroek", "Beveren-Waas", "Verrebroek", "Kieldrecht", "Kallo", "Superior, WI", "Chicago"],
+                "summary": "The Donckers archive now reaches Generation 17: Jan s Rovers and Zeger van Damme (ca. 1405, Lokeren and Eksaarde), documented on the 1433 tax list and 1480 Lokeren military muster. The de Roover line continues through Pieter de Roovere (ca. 1465) to Lokeren. Joannes Hockaert and Cornelia van Ertborn (ca. 1500, Antwerp) are the parents of Magdalena Hockaert. Joannes (Jan) Doncker(s) and Magdalena married 18 Aug 1551; the 1591 Abraham de Rijckere portrait diptych in Sint-Jacobskerk is documented at KIK-IRPA BALaT #61414 (https://balat.kikirpa.be/en/object/61414/). The chain then runs through Mechelen, Melsbroek, and Waasland to Chicago.",
+                "path": ["Lokeren", "Eksaarde", "Antwerp", "Mechelen", "Melsbroek", "Beveren-Waas", "Verrebroek", "Kieldrecht", "Kallo", "Superior, WI", "Chicago"],
                 "people_heritage": "flanders",
             },
             {
                 "id": "appalachia",
-                "name": "Appalachian & Revolutionary War 1720–1956",
-                "years": [1720, 1956],
+                "name": "Jamestown, Colonial Virginia & Appalachia 1585–1956",
+                "years": [1585, 1956],
                 "branch": "stover",
-                "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA and Hunting Creek, Wilkes Co., NC into White and Gilmer Counties, GA; two Revolutionary War Patriots — DAR Sgt. John Stiles Sr. (#A204398) and NSSAR Jeremiah Jacob Stover Sr. (#351359); McConnell line from Chartier's Landing, PA (1720) through the 1763 Rowan Co. marriage into Macon and Cherokee Counties, NC; Holden, Bearden, and Johnson mountain families; Clore/Cloer parents Humphrey Posey Cloer and Elizabeth McGaughey of Haywood and Macon Counties, NC.",
-                "path": ["Chartier's Landing, PA", "Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Hunting Creek, Wilkes Co., NC", "Rowan Co., NC", "Savannah, GA", "South Carolina", "White Co., GA", "Gilmer Co., GA", "Haywood Co., NC", "Macon Co., NC", "Cherokee Co., NC", "Ellijay, GA"],
+                "summary": "Capt. Thomas Bennett (abt. 1585–1642) appears on the 1624/25 Jamestown Muster at Lawne's Creek and served as Burgess for Mulberry Island in the 1632 Virginia House of Burgesses. Alice (Snayle/Pierce) Bennett survived the 1622 Jamestown Massacre at Martin's Hundred. Their Isle of Wight and Surry County descendants join the paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into north Georgia. Four Revolutionary War Patriots are confirmed: DAR Sgt. John Stiles Sr. (#A204398), NSSAR Jeremiah Jacob Stover Sr. (#351359), DAR Philip McConnell (#A075505), and DAR Richard Daniel Bearden Sr. (#A008093).",
+                "path": ["Jamestown, VA", "Isle of Wight Co., VA", "Surry Co., VA", "Chartier's Landing, PA", "Oley Twp., Berks Co., PA", "Botetourt Co., VA", "Hunting Creek, Wilkes Co., NC", "Rowan Co., NC", "Savannah, GA", "White Co., GA", "Gilmer Co., GA", "Ellijay, GA"],
                 "people_heritage": "appalachia",
             },
             {
                 "id": "german-russian",
-                "name": "German-Russian Württemberg → Odessa → North Dakota 1804–1922",
-                "years": [1804, 1922],
+                "name": "Baden-Württemberg, Swiss Alps, Odessa & the Dakotas 1538–1922",
+                "years": [1538, 1922],
                 "branch": "stover",
-                "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg), with 1700s village pioneer context, to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
-                "path": ["Hoffenheim, Baden", "Gauangelloch, Baden", "Bonlanden, Württemberg", "Oberstenfeld, Württemberg", "Güldendorf / Odessa", "Campbell Co., SD", "McLaughlin, SD", "Lodi / Manteca, CA"],
+                "summary": "Renaissance roots now reach Konrad Bosch (1538, Bernhausen), Jakob Adam (1570, Wichtrach, Bern), Hanss Georg Schock (1630, Sternenfels), Nicklass Stutzmann (1672, Frutigen, Bern), and Balthasar Kuehner (1659, Gauangelloch). Village lines continue through Bonlanden, Plattenhardt, Nürtingen, Kirchardt, Binau, Schefflenz, Hoffenheim, Oberkochen, Gundelsheim, and the Alsace communes Kirrberg, Rauweiler, and Hirschland, then Güldendorf and Petersthal near Odessa, the Dakotas, and Nebraska.",
+                "path": ["Bernhausen", "Wichtrach, Bern", "Frutigen, Bern", "Sternenfels", "Gauangelloch", "Bonlanden", "Plattenhardt", "Nürtingen", "Kirrberg", "Rauweiler", "Hirschland", "Güldendorf / Odessa", "Campbell Co., SD", "Omaha, NE"],
                 "people_heritage": "german-russian",
             },
             {
@@ -795,7 +820,7 @@ def main() -> None:
                 "name": "Carlentini → Omaha Little Italy",
                 "years": [1889, 1990],
                 "branch": "donckers",
-                "summary": "Rosario Sebastiano Nigro (1889–1990) and Giuseppe Finocchiaro & Sebastiana Innao (1914 arrival) emigrated from Carlentini, Siracusa, and settled Omaha’s Little Italy.",
+                "summary": "Phase 12 confirms Carlentini, Siracusa, as the Sicilian comune for the Nigro line. Rosario Sebastiano Nigro (1889–1990) and Rosa Finocchiaro were born in Carlentini; Giuseppe Finocchiaro and Sebastiana Innao arrived in Omaha in 1914. Carlentini is Omaha’s Sister City, and the household settled Omaha’s Little Italy.",
                 "path": ["Carlentini, Sicily", "Omaha, NE"],
                 "people_heritage": "sicily",
             },
@@ -814,13 +839,53 @@ def main() -> None:
     # Timeline
     events = [
         {
+            "id": "evt-1405",
+            "year": 1405,
+            "end_year": 1433,
+            "title": "Lokeren & Eksaarde roots, ca. 1405",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "life",
+            "summary": "Generation 17 opens with Jan s Rovers (ca. 1405, Lokeren) and Zeger van Damme / Margriet Sappen (ca. 1405–1410, Eksaarde). Jan s Rovers is recorded alive with his son Lauwen in 1433.",
+            "people": ["donckers-135168", "donckers-135170", "donckers-135171", "donckers-67584"],
+        },
+        {
+            "id": "evt-1480",
+            "year": 1480,
+            "end_year": 1552,
+            "title": "Lokeren Military Muster Rolls, 1480 & 1552",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "era",
+            "summary": "Lauwereys de Roovere appears on the 1480 Weerbare Mannen van het Land van Waas muster at Lokeren. The de Roover line is corroborated again on the 1552 Lokeren muster, extending the verified Flanders pedigree to Generation 17.",
+            "people": ["donckers-67584", "donckers-67585", "donckers-33792", "donckers-16896", "donckers-8448"],
+        },
+        {
+            "id": "evt-1500",
+            "year": 1500,
+            "end_year": 1560,
+            "title": "Hockaert / van Ertborn household in Antwerp",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "life",
+            "summary": "Joannes (Jan) Hockaert (ca. 1500) and Cornelia van Ertborn (ca. 1505) of Antwerp are the parents of Magdalena Hockaert, later wife of Joannes Doncker(s).",
+            "people": ["donckers-16386", "donckers-16387", "donckers-8193"],
+        },
+        {
+            "id": "evt-1538",
+            "year": 1538,
+            "end_year": 1608,
+            "title": "Konrad Bosch born in Bernhausen",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "life",
+            "summary": "Deepest verified Stover-side Württemberg ancestor: Konrad Bosch, born 1538 in Bernhausen, Kreis Esslingen, with wife Anna Bosch. The Bosch line later joins the Bonlanden Wolfer household.",
+            "people": ["stover-25776", "stover-25777", "stover-12888"],
+        },
+        {
             "id": "evt-1530",
             "year": 1530,
             "end_year": 1530,
             "title": "Joannes Doncker(s) born in Antwerp",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "life",
-            "summary": "Deepest verified paternal Donckers ancestor: Joannes (Jan) Doncker(s), Antwerp silk merchant and Imperial Chief Falconer, born ca. 1530 in Antwerp, Duchy of Brabant. Wife Magdalena Hockaert was also born ca. 1530.",
+            "summary": "Joannes (Jan) Doncker(s), Antwerp silk merchant and Imperial Chief Falconer, born ca. 1530 in Antwerp, Duchy of Brabant. Wife Magdalena Hockaert was also born ca. 1530.",
             "people": ["donckers-8192", "donckers-8193"],
         },
         {
@@ -828,9 +893,9 @@ def main() -> None:
             "year": 1551,
             "end_year": 1551,
             "title": "Doncker–Hockaert marriage in Antwerp",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "life",
-            "summary": "Joannes (Jan) Doncker(s) and Magdalena Hockaert married 18 Aug 1551 in Antwerp, opening the 13-generation paternal chain.",
+            "summary": "Joannes (Jan) Doncker(s) and Magdalena Hockaert married 18 Aug 1551 in Antwerp. Magdalena's parents, Joannes Hockaert and Cornelia van Ertborn, are documented in Antwerp around 1500.",
             "people": ["donckers-8192", "donckers-8193"],
         },
         {
@@ -838,9 +903,9 @@ def main() -> None:
             "year": 1587,
             "end_year": 1587,
             "title": "Jan de Roover born in Lokeren",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "life",
-            "summary": "Deepest verified de Roover ancestor on the Donckers line: Jan de Roover, born 1587 in Lokeren, Spanish Netherlands.",
+            "summary": "Jan de Roover, born 1587 in Lokeren, continues the de Roover line that now reaches Jan s Rovers (ca. 1405) on the 1480 and 1552 Lokeren muster rolls.",
             "people": ["donckers-2112"],
         },
         {
@@ -848,7 +913,7 @@ def main() -> None:
             "year": 1591,
             "end_year": 1611,
             "title": "1591 Sint-Jacobskerk portrait diptych",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "life",
             "summary": "Joannes Doncker died 7 May 1591 and Magdalena Hockaert died 8 Jun 1611, both buried at Sint-Jacobskerk, Antwerp. They commissioned Abraham de Rijckere's 1591 oil-on-panel portrait diptych (KIK-IRPA BALaT #61414: https://balat.kikirpa.be/en/object/61414/).",
             "people": ["donckers-8192", "donckers-8193", "donckers-4096"],
@@ -858,7 +923,7 @@ def main() -> None:
             "year": 1568,
             "end_year": 1648,
             "title": "Eighty Years' War & the Spanish Netherlands",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "era",
             "summary": "The Antwerp Donckers, de Roover, and later Mechelen households lived in the Spanish Netherlands during and after the Eighty Years' War.",
             "people": ["donckers-8192", "donckers-4096", "donckers-2048", "donckers-1024", "donckers-2112", "donckers-1056", "donckers-528", "donckers-512"],
@@ -868,7 +933,7 @@ def main() -> None:
             "year": 1613,
             "end_year": 1697,
             "title": "Antwerp to Mechelen: Franciscus Donckers",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "life",
             "summary": "Franciscus Donckers, born 23 Nov 1613 in Antwerp, married Catharina Verhoeven in Mechelen on 25 Mar 1643 and died in Mechelen on 24 Dec 1697, bridging the Antwerp silk-merchant household to the later Mechelen physician line.",
             "people": ["donckers-1024", "donckers-1025", "donckers-512"],
@@ -878,10 +943,50 @@ def main() -> None:
             "year": 1653,
             "end_year": 1653,
             "title": "Physician line begins in Mechelen",
-            "era": "1530–1700s Flanders",
+            "era": "1405–1700s Flanders & Renaissance",
             "kind": "life",
             "summary": "Joannes Franciscus Donckers Sr. born 4 Nov 1653 in Malines (Mechelen).",
             "people": ["donckers-512", "donckers-513"],
+        },
+        {
+            "id": "evt-1570",
+            "year": 1570,
+            "end_year": 1601,
+            "title": "Jakob Adam of Wichtrach, Bern",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "life",
+            "summary": "Jakob Adam, born abt. 1570 in Wichtrach, Konolfingen, Kanton Bern, is the deepest verified Swiss ancestor on the Stover line. Son Christian Adam was born in Wichtrach in 1591.",
+            "people": ["stover-25616", "stover-12808", "stover-12809"],
+        },
+        {
+            "id": "evt-1585",
+            "year": 1585,
+            "end_year": 1642,
+            "title": "Capt. Thomas Bennett and colonial Virginia",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "life",
+            "summary": "Capt. Thomas Bennett (abt. 1585–bef. 19 Jun 1642) is named on the 1624/25 Jamestown Muster at Lawne's Creek and served as Burgess for Mulberry Island in the 1632 Virginia House of Burgesses. He died in Isle of Wight County.",
+            "people": ["stover-9304", "stover-9305"],
+        },
+        {
+            "id": "evt-1622",
+            "year": 1622,
+            "end_year": 1622,
+            "title": "Jamestown Massacre — Alice Bennett survivor",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "era",
+            "summary": "Alice (Snayle/Pierce) Bennett survived the 22 Mar 1622 Jamestown Massacre at Martin's Hundred, where she was widowed and ransomed, then lived in Isle of Wight County with Capt. Thomas Bennett.",
+            "people": ["stover-9305", "stover-9304"],
+        },
+        {
+            "id": "evt-1630",
+            "year": 1630,
+            "end_year": 1672,
+            "title": "Sternenfels, Frutigen, and Gauangelloch pioneers",
+            "era": "1405–1700s Flanders & Renaissance",
+            "kind": "life",
+            "summary": "Hanss Georg Schock (abt. 1630, Sternenfels), Balthasar Kuehner (abt. 1659, Gauangelloch), and Nicklass Stutzmann (abt. 1672, Frutigen, Bern) anchor the Württemberg, Baden, and Swiss lines that later moved through Alsace to the Black Sea colonies.",
+            "people": ["stover-3488", "stover-1692", "stover-1748"],
         },
         {
             "id": "evt-1720",
@@ -890,7 +995,7 @@ def main() -> None:
             "title": "Abraham Stover born in Oley Township, Berks County, PA",
             "era": "1750s–1830s Revolution & Frontier",
             "kind": "life",
-            "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer. The same year William McConnell is documented at Chartier's Landing, Cumberland County, Pennsylvania. The Jacob Stover & Sarah Boone famous-person attachment is pruned.",
+            "summary": "Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer, opens the paternal Stover surname line. The same year William McConnell is documented at Chartier's Landing, Cumberland County, Pennsylvania. The Jacob Stover & Sarah Boone famous-person attachment is pruned.",
             "people": ["stover-256", "stover-257", "stover-128", "stover-64", "stover-696", "stover-697"],
         },
         {
@@ -907,11 +1012,11 @@ def main() -> None:
             "id": "evt-revolution",
             "year": 1776,
             "end_year": 1783,
-            "title": "American Revolution — two confirmed Patriots",
+            "title": "American Revolution — four confirmed Patriots",
             "era": "1750s–1830s Revolution & Frontier",
             "kind": "era",
-            "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA. Jeremiah Jacob Stover Sr., NSSAR Patriot Ancestor #351359, is confirmed for Patriotic Service in Virginia, documented by the 1785 Botetourt tax list and 1807 Wilkes County, NC will.",
-            "people": ["stover-172", "stover-86", "stover-87", "stover-128", "stover-64"],
+            "summary": "Four DAR/SAR Patriots are confirmed: Sgt. John Stiles Sr. (DAR #A204398), Jeremiah Jacob Stover Sr. (NSSAR #351359), Philip McConnell (DAR #A075505, Rowan County, NC), and Richard Daniel Bearden Sr. (DAR #A008093).",
+            "people": ["stover-172", "stover-128", "stover-348", "stover-148"],
         },
         {
             "id": "evt-1807",
@@ -990,7 +1095,7 @@ def main() -> None:
             "title": "Atlantic & Black Sea immigrations",
             "era": "1880–1945 Immigration & WWII",
             "kind": "era",
-            "summary": "Sicilian, Scottish, Belgian and German-Russian households reached Omaha, Chicago, Superior, the Dakotas and California.",
+            "summary": "Sicilian households from Carlentini, Omaha’s Sister City, plus Scottish, Belgian, and German-Russian families reached Omaha, Chicago, Superior, the Dakotas, Nebraska, and California.",
             "people": ["donckers-8", "donckers-9", "donckers-10", "donckers-11", "stover-12", "stover-24", "stover-26"],
         },
         {
@@ -1050,15 +1155,15 @@ def main() -> None:
 
     timeline = {
         "schema_version": "1.0",
-        "span": {"start": 1530, "end": 2013},
+        "span": {"start": 1405, "end": 2013},
         "eras": [
-            {"id": "flanders", "label": "1530–1700s Flanders", "start": 1530, "end": 1749},
+            {"id": "flanders", "label": "1405–1700s Flanders & Renaissance", "start": 1405, "end": 1749},
             {"id": "revolution", "label": "1750s–1830s Revolution & Frontier", "start": 1750, "end": 1839},
             {"id": "migrations", "label": "1817–1865 Migrations & Civil War", "start": 1817, "end": 1865},
             {"id": "immigration", "label": "1880–1945 Immigration & WWII", "start": 1880, "end": 1945},
             {"id": "modern", "label": "1945–2013 Modern Heritage", "start": 1945, "end": 2013},
         ],
-        "events": events,
+        "events": sorted(events, key=lambda event: (event["year"], event["id"])),
         "milestones": sorted(milestones, key=lambda m: (m["year"], m["kind"])),
         "lifespans": sorted(lifespans, key=lambda x: (x["branch"], x["generation"], x["start"])),
         "journeys": lineages["heritage_lineages"],

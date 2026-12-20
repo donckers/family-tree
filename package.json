@@ -3,7 +3,7 @@
   "private": true,
   "version": "2.0.0",
   "type": "module",
-  "description": "Verified Donckers & Stover Family Tree Explorer (1530–2013)",
+  "description": "Verified Donckers & Stover Family Tree Explorer (1405–2013)",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

@@ -254,7 +254,7 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
         <div className="chip-row">
           <button className={`chip ${orientation === "horizontal" ? "active" : ""}`} onClick={() => setOrientation("horizontal")}>Left → Right</button>
           <button className={`chip ${orientation === "vertical" ? "active" : ""}`} onClick={() => setOrientation("vertical")}>Top → Down</button>
-          <button className="chip" onClick={() => { setExpandAll(true); setDepth(12); }}>Expand All</button>
+          <button className="chip" onClick={() => { setExpandAll(true); setDepth(17); }}>Expand All</button>
           <button className="chip" onClick={frameFour}>Focus 4 Gen</button>
           <button className={`chip ${showWalls ? "active" : ""}`} onClick={() => setShowWalls((value) => !value)}>Research walls</button>
         </div>

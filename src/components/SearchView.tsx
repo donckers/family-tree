@@ -36,7 +36,7 @@ export function SearchView({ query, filters, results, onQuery, onFilters, onSele
           onChange={(e) => onFilters({ ...filters, generation: e.target.value === "all" ? "all" : Number(e.target.value) })}
         >
           <option value="all">All generations</option>
-          {Array.from({ length: 14 }, (_, i) => (
+          {Array.from({ length: 18 }, (_, i) => (
             <option key={i} value={i}>Generation {i}</option>
           ))}
         </select>

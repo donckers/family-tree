@@ -19,7 +19,7 @@ function colorFor(person: Person, mode: FanColor): string {
   }
   if (mode === "century") {
     const year = person.birth?.year ?? 1800;
-    const hue = Math.max(190, Math.min(40, 220 - (year - 1530) * 0.4));
+    const hue = Math.max(190, Math.min(40, 220 - (year - 1405) * 0.28));
     return `hsl(${hue} 80% 58%)`;
   }
   const heritage = person.heritage[0] ?? "flanders";
@@ -43,11 +43,12 @@ export function FanChart({ archive, branch, selectedId, onSelect, onBranch }: Pr
     return person.branch === branch;
   });
 
+  const maxGeneration = Math.max(2, ...people.map((person) => person.generation));
   const slices = useMemo(() => {
-    const cx = 420;
-    const cy = 420;
-    const inner = 54;
-    const ring = 28;
+    const cx = 520;
+    const cy = 520;
+    const inner = 58;
+    const ring = Math.max(18, Math.min(28, Math.floor((490 - inner) / Math.max(maxGeneration - 1, 1))));
     return people.map((person) => {
       const same = people.filter((item) => item.generation === person.generation && (branch !== "all" || item.branch === person.branch));
       same.sort((a, b) => (a.ahnentafel ?? 0) - (b.ahnentafel ?? 0));
@@ -69,13 +70,13 @@ export function FanChart({ archive, branch, selectedId, onSelect, onBranch }: Pr
         d: `M ${x0} ${y0} L ${x1} ${y1} A ${r1} ${r1} 0 ${large} 1 ${x2} ${y2} L ${x3} ${y3} A ${r0} ${r0} 0 ${large} 0 ${x0} ${y0} Z`,
       };
     });
-  }, [people, branch]);
+  }, [people, branch, maxGeneration]);
 
   return (
     <div className="fan-shell">
       <div className="hero">
         <h1>Radial fan chart</h1>
-        <p className="muted">Concentric generations from the grandparents outward to the ca. 1530 Antwerp Donckers roots. Click a slice to inspect or recenter the archive on that life.</p>
+        <p className="muted">Concentric generations from the grandparents outward to Generation 17, including the ca. 1405 Lokeren and Eksaarde roots. Click a slice to inspect or recenter the archive on that life.</p>
       </div>
       <div className="fan-layout">
         <aside className="panel fan-side">
@@ -97,10 +98,10 @@ export function FanChart({ archive, branch, selectedId, onSelect, onBranch }: Pr
           ) : null}
         </aside>
         <div className="fan-canvas">
-          <svg className="fan-svg" viewBox="0 0 840 840">
-            <circle cx="420" cy="420" r="46" fill="rgba(59,130,246,0.18)" stroke="rgba(148,163,184,0.3)" />
-            <text x="420" y="416" textAnchor="middle" fill="currentColor" fontSize="13">Gen 2</text>
-            <text x="420" y="434" textAnchor="middle" fill="#94a3b8" fontSize="11">roots outward</text>
+          <svg className="fan-svg" viewBox="0 0 1040 1040">
+            <circle cx="520" cy="520" r="50" fill="rgba(59,130,246,0.18)" stroke="rgba(148,163,184,0.3)" />
+            <text x="520" y="516" textAnchor="middle" fill="currentColor" fontSize="13">Gen 2</text>
+            <text x="520" y="534" textAnchor="middle" fill="#94a3b8" fontSize="11">roots outward</text>
             {slices.map((slice) => (
               <path
                 key={slice.person.id}

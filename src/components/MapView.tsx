@@ -12,7 +12,11 @@ interface Props {
 }
 
 const FEATURED = [
+  { id: "donckers-135168", label: "Jan s Rovers, Lokeren" },
   { id: "donckers-8192", label: "Jan Doncker, Antwerp" },
+  { id: "stover-9304", label: "Capt. Thomas Bennett" },
+  { id: "stover-25776", label: "Konrad Bosch" },
+  { id: "donckers-10", label: "Rosario Nigro" },
   { id: "donckers-2112", label: "Jan de Roover" },
   { id: "donckers-256", label: "Mechelen physician" },
   { id: "stover-172", label: "John Stiles Sr." },
@@ -185,7 +189,7 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
           {mode === "dispersal" && (
             <div style={{ marginTop: 12 }}>
               <label className="muted">Generation depth {depth}</label>
-              <input type="range" min={1} max={13} value={depth} onChange={(e) => setDepth(Number(e.target.value))} />
+              <input type="range" min={1} max={17} value={depth} onChange={(e) => setDepth(Number(e.target.value))} />
               <p className="muted">{dispersal.length} documented descendant locations toward the living generation, which remains private.</p>
             </div>
           )}

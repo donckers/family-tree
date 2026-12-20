@@ -74,8 +74,39 @@ GAZETTEER: list[tuple[str, str, float, float, str, str]] = [
     ("san francisco", "San Francisco, California", 37.7749, -122.4194, "United States", "California"),
     ("ogden", "Ogden, Utah", 41.2230, -111.9738, "United States", "Utah"),
     ("walsall", "Walsall, Staffordshire, England", 52.5860, -1.9820, "United Kingdom", "England"),
+    ("wednesbury", "Wednesbury, Staffordshire, England", 52.5514, -2.0236, "United Kingdom", "England"),
     ("staffordshire", "Staffordshire, England", 52.8000, -2.0000, "United Kingdom", "England"),
     ("missouri", "American Plains near Missouri", 38.5767, -92.1735, "United States", "Missouri"),
+    ("wyoming, otoe", "Wyoming, Otoe County, Nebraska", 40.6672, -95.7389, "United States", "Nebraska"),
+    ("otoe", "Otoe County, Nebraska", 40.6500, -95.8500, "United States", "Nebraska"),
+    ("salt lake", "Salt Lake City, Utah", 40.7608, -111.8910, "United States", "Utah"),
+    ("hoffenheim", "Hoffenheim, Sinsheim, Baden, Germany", 49.2667, 8.8333, "Germany", "Baden"),
+    ("sinsheim", "Sinsheim, Baden, Germany", 49.2528, 8.8786, "Germany", "Baden"),
+    ("gauangelloch", "Gauangelloch, Bammental, Baden, Germany", 49.3333, 8.7500, "Germany", "Baden"),
+    ("gau angelloch", "Gauangelloch, Bammental, Baden, Germany", 49.3333, 8.7500, "Germany", "Baden"),
+    ("bammental", "Bammental, Baden, Germany", 49.3560, 8.7790, "Germany", "Baden"),
+    ("bonlanden", "Bonlanden, Stuttgart, Württemberg, Germany", 48.6667, 9.2167, "Germany", "Württemberg"),
+    ("oberstenfeld", "Oberstenfeld, Ludwigsburg, Württemberg, Germany", 49.0236, 9.3189, "Germany", "Württemberg"),
+    ("ludwigsburg", "Ludwigsburg, Württemberg, Germany", 48.8974, 9.1919, "Germany", "Württemberg"),
+    ("stuttgart", "Stuttgart, Württemberg, Germany", 48.7758, 9.1829, "Germany", "Württemberg"),
+    ("baden", "Baden, Germany", 48.9990, 8.4000, "Germany", "Baden"),
+    ("oley", "Oley Township, Berks County, Pennsylvania", 40.3865, -75.7899, "United States", "Pennsylvania"),
+    ("berks", "Berks County, Pennsylvania", 40.4160, -75.9260, "United States", "Pennsylvania"),
+    ("pennsylvania", "Pennsylvania", 41.2033, -77.1945, "United States", "Pennsylvania"),
+    ("botetourt", "Botetourt County, Virginia", 37.5500, -79.8100, "United States", "Virginia"),
+    ("lumpkin", "Lumpkin County, Georgia", 34.5720, -84.0030, "United States", "Georgia"),
+    ("gilmer", "Gilmer County, Georgia", 34.6900, -84.4600, "United States", "Georgia"),
+    ("white county", "White County, Georgia", 34.6460, -83.7470, "United States", "Georgia"),
+    ("white co", "White County, Georgia", 34.6460, -83.7470, "United States", "Georgia"),
+    ("cleveland, white", "Cleveland, White County, Georgia", 34.5970, -83.7632, "United States", "Georgia"),
+    ("forsyth", "Forsyth County, Georgia", 34.2070, -84.1400, "United States", "Georgia"),
+    ("cornwall", "Cornwall, Litchfield County, Connecticut", 41.8430, -73.3290, "United States", "Connecticut"),
+    ("litchfield", "Litchfield County, Connecticut", 41.7470, -73.2450, "United States", "Connecticut"),
+    ("connecticut", "Connecticut", 41.6032, -73.0877, "United States", "Connecticut"),
+    ("north carolina", "North Carolina", 35.7596, -79.0193, "United States", "North Carolina"),
+    ("sylva", "Sylva, Jackson County, North Carolina", 35.3737, -83.2257, "United States", "North Carolina"),
+    ("dills cemetery", "Dills Cemetery, Sylva, North Carolina", 35.3737, -83.2257, "United States", "North Carolina"),
+    ("minneapolis", "Minneapolis, Minnesota", 44.9778, -93.2650, "United States", "Minnesota"),
     ("yakima", "Yakima, Washington", 46.6021, -120.5059, "United States", "Washington"),
     ("spokane", "Spokane, Washington", 47.6588, -117.4260, "United States", "Washington"),
     ("nc", "North Carolina", 35.7596, -79.0193, "United States", "North Carolina"),
@@ -143,6 +174,26 @@ def add_event(events: list, kind: str, year: int | None, place: dict | None, det
     })
 
 
+def year_from_text(text: str | None) -> int | None:
+    if not text:
+        return None
+    import re
+    match = re.search(r"\b(1[5-9]\d{2}|20[0-1]\d)\b", text)
+    return int(match.group(1)) if match else None
+
+
+def places_from_text(text: str | None) -> list[dict]:
+    if not text:
+        return []
+    parts = [part.strip() for part in text.replace("→", "->").split("->") if part.strip()]
+    found = []
+    for part in parts or [text]:
+        place = resolve_place(part)
+        if place:
+            found.append(place)
+    return found
+
+
 def main() -> None:
     people_doc = json.loads((DATA / "people.json").read_text())
     lineages = json.loads((DATA / "lineages.json").read_text())
@@ -169,11 +220,48 @@ def main() -> None:
         death_place = resolve_place(person.get("death_place"))
         burial_place = resolve_place(person.get("burial_place"))
         marriage_place = resolve_place(person.get("marriage_place"))
+        notes_preview = " ".join(str(n) for n in person.get("notes") or []).lower()
+        if death_place and death_place["id"] == "missouri" and "salt lake" in notes_preview:
+            death_place = None
 
         add_event(events, "born", year_of(person, "birth"), birth_place, f"{person['name']} born")
         if marriage_place:
             add_event(events, "married", year_of(person, "marriage"), marriage_place, f"{person['name']} married")
 
+        for life in person.get("life_events") or []:
+            if not isinstance(life, dict):
+                continue
+            kind_raw = str(life.get("event") or "").lower()
+            year = year_from_text(str(life.get("date") or "")) or year_of(person, "birth")
+            mapped = {
+                "origin": "lived",
+                "migration": "traveled",
+                "immigration": "traveled",
+                "marriage": "married",
+                "military": "military",
+                "burial": "died",
+            }.get(kind_raw, "lived")
+            for place in places_from_text(life.get("place")):
+                add_event(events, mapped, year, place, life.get("place") or person["name"])
+
+        notes_blob = " ".join(
+            [str(n) for n in person.get("notes") or []]
+            + [person.get("confidence_rationale") or ""]
+            + [h.get("detail", "") if isinstance(h, dict) else str(h) for h in person.get("historical_links") or []]
+        ).lower()
+        if "salt lake" in notes_blob:
+            add_event(events, "traveled", 1865, resolve_place("Salt Lake City"), "Arrived Salt Lake City with the 1865 overland company")
+        if "güldendorf" in notes_blob or "gueldendorf" in notes_blob or "gueld-" in notes_blob:
+            colony_year = 1820 if "oberstenfeld" in notes_blob else 1819
+            birth_year = year_of(person, "birth")
+            if birth_year and birth_year > colony_year:
+                colony_year = birth_year
+            add_event(events, "lived", colony_year, resolve_place("Güldendorf"), "Black Sea colony residence at Güldendorf")
+        for village in ("Hoffenheim", "Gauangelloch", "Bonlanden", "Oberstenfeld"):
+            if village.lower() in notes_blob:
+                add_event(events, "lived", 1819 if village != "Oberstenfeld" else 1820, resolve_place(village), f"Documented origin village: {village}")
+        if "dills cemetery" in notes_blob or "sylva, jackson" in notes_blob or "sylva, nc" in notes_blob:
+            add_event(events, "died", year_of(person, "death"), resolve_place("Sylva"), "Burial at Dills Cemetery, Sylva, NC")
         for job in person.get("occupations") or []:
             job_place = resolve_place(job.get("detail"))
             if not job_place and "superior" in (job.get("detail") or "").lower():
@@ -211,13 +299,18 @@ def main() -> None:
                 continue
             seen.add(key)
             cleaned.append(event)
-        cleaned.sort(key=lambda e: (e["year"] is None, e["year"] or 0, e["kind"]))
+        kind_order = {"born": 0, "lived": 1, "married": 2, "worked": 3, "military": 4, "traveled": 5, "died": 6}
+        cleaned.sort(key=lambda e: (e["year"] is None, e["year"] or 0, kind_order.get(e["kind"], 9)))
         person_events[person["id"]] = cleaned
 
-        for field in ("birth_place", "death_place", "burial_place"):
+        for field in ("birth_place", "death_place", "burial_place", "marriage_place"):
             raw = person.get(field)
             if raw and not resolve_place(raw):
                 unresolved.append(f"{person['id']} {field}: {raw}")
+        for life in person.get("life_events") or []:
+            raw = life.get("place") if isinstance(life, dict) else None
+            if raw and not places_from_text(raw):
+                unresolved.append(f"{person['id']} life_event: {raw}")
 
     # Named heritage routes with coordinates.
     routes = []
@@ -258,15 +351,102 @@ def main() -> None:
         },
         {
             "id": "overland-1865",
-            "name": "Walsall → 1865 Plains → Ogden",
-            "years": [1805, 1892],
+            "name": "Wednesbury → Wyoming, NE → Salt Lake City, 1865",
+            "years": [1832, 1865],
             "branch": "stover",
-            "summary": "Thomas Biddle died crossing the plains in 1865; the Stone line later appears in Ogden, Utah.",
+            "summary": "Thomas Biddle married Harriet Westley in Wednesbury in 1832. The 20 Sep 1865 Deseret News roster places the family in Capt. Henson Walker's Company from Wyoming, Otoe Co., NE (12 Aug 1865) to Salt Lake City (9 Nov 1865).",
             "stops": [
-                {"label": "Walsall", "place_id": "walsall", "lat": 52.5860, "lng": -1.9820},
-                {"label": "Plains near Missouri", "place_id": "missouri", "lat": 38.5767, "lng": -92.1735},
+                {"label": "Wednesbury", "place_id": "wednesbury", "lat": 52.5514, "lng": -2.0236},
+                {"label": "Wyoming, Otoe Co., NE", "place_id": "wyoming-otoe", "lat": 40.6672, "lng": -95.7389},
+                {"label": "Salt Lake City", "place_id": "salt-lake", "lat": 40.7608, "lng": -111.8910},
                 {"label": "Ogden, UT", "place_id": "ogden", "lat": 41.2230, "lng": -111.9738},
-                {"label": "San Diego", "place_id": "san-diego", "lat": 32.7157, "lng": -117.1611},
+            ],
+        },
+        {
+            "id": "quenzer-hoffenheim",
+            "name": "Hoffenheim → Güldendorf → Dakotas",
+            "years": [1819, 1922],
+            "branch": "stover",
+            "summary": "Quenzer origin village Hoffenheim, Sinsheim, Baden, then Güldendorf near Odessa (1819), then Campbell County, South Dakota.",
+            "stops": [
+                {"label": "Hoffenheim", "place_id": "hoffenheim", "lat": 49.2667, "lng": 8.8333},
+                {"label": "Güldendorf", "place_id": "güldendorf", "lat": 46.5500, "lng": 30.5500},
+                {"label": "Campbell Co., SD", "place_id": "campbell-co", "lat": 45.7700, "lng": -100.0500},
+            ],
+        },
+        {
+            "id": "klingmann-gauangelloch",
+            "name": "Gauangelloch → Güldendorf → Dakotas",
+            "years": [1819, 1921],
+            "branch": "stover",
+            "summary": "Klingmann origin village Gauangelloch, Bammental, Baden, then Güldendorf near Odessa (1819), then Herreid, South Dakota.",
+            "stops": [
+                {"label": "Gauangelloch", "place_id": "gauangelloch", "lat": 49.3333, "lng": 8.7500},
+                {"label": "Güldendorf", "place_id": "güldendorf", "lat": 46.5500, "lng": 30.5500},
+                {"label": "Herreid, SD", "place_id": "herreid", "lat": 45.8380, "lng": -100.0720},
+            ],
+        },
+        {
+            "id": "wolfer-bonlanden",
+            "name": "Bonlanden → Güldendorf → Dakotas",
+            "years": [1819, 1916],
+            "branch": "stover",
+            "summary": "Wolfer origin village Bonlanden, Stuttgart, Württemberg, then Güldendorf near Odessa (1819), then the Dakotas.",
+            "stops": [
+                {"label": "Bonlanden", "place_id": "bonlanden", "lat": 48.6667, "lng": 9.2167},
+                {"label": "Güldendorf", "place_id": "güldendorf", "lat": 46.5500, "lng": 30.5500},
+                {"label": "Campbell Co., SD", "place_id": "campbell-co", "lat": 45.7700, "lng": -100.0500},
+            ],
+        },
+        {
+            "id": "hepperle-oberstenfeld",
+            "name": "Oberstenfeld → Güldendorf → Dakotas",
+            "years": [1820, 1921],
+            "branch": "stover",
+            "summary": "Hepperle origin village Oberstenfeld, Ludwigsburg, Württemberg, then Güldendorf near Odessa (1820), then the Dakotas.",
+            "stops": [
+                {"label": "Oberstenfeld", "place_id": "oberstenfeld", "lat": 49.0236, "lng": 9.3189},
+                {"label": "Güldendorf", "place_id": "güldendorf", "lat": 46.5500, "lng": 30.5500},
+                {"label": "Herreid, SD", "place_id": "herreid", "lat": 45.8380, "lng": -100.0720},
+            ],
+        },
+        {
+            "id": "stover-pa-va-ga",
+            "name": "Oley, PA → Botetourt, VA → White / Gilmer, GA",
+            "years": [1720, 1901],
+            "branch": "stover",
+            "summary": "Direct paternal Stover trail: Abraham Stover in Oley Township, Berks Co., PA; Jeremiah and Jacob in Botetourt Co., VA; Jacob and Elisha into White and Gilmer Counties, Georgia.",
+            "stops": [
+                {"label": "Oley Twp., PA", "place_id": "oley", "lat": 40.3865, "lng": -75.7899},
+                {"label": "Botetourt Co., VA", "place_id": "botetourt", "lat": 37.5500, "lng": -79.8100},
+                {"label": "White Co., GA", "place_id": "white-county", "lat": 34.6460, "lng": -83.7470},
+                {"label": "Gilmer Co., GA", "place_id": "gilmer", "lat": 34.6900, "lng": -84.4600},
+            ],
+        },
+        {
+            "id": "holden-va-sc-ga",
+            "name": "Virginia → South Carolina → Gilmer Co., GA",
+            "years": [1742, 1866],
+            "branch": "stover",
+            "summary": "Holden line: Richard Holden Sr. born in Virginia (1742), later South Carolina; Uriah Holden died in Gilmer County, Georgia. Bearden and Johnson families also settled Gilmer County.",
+            "stops": [
+                {"label": "Virginia", "place_id": "virginia", "lat": 37.4316, "lng": -78.6569},
+                {"label": "South Carolina", "place_id": "south-carolina", "lat": 33.8361, "lng": -81.1637},
+                {"label": "Pickens Co., SC", "place_id": "pickens-sc", "lat": 34.8830, "lng": -82.7070},
+                {"label": "Gilmer Co., GA", "place_id": "gilmer", "lat": 34.6900, "lng": -84.4600},
+            ],
+        },
+        {
+            "id": "stiles-va-ga-nc",
+            "name": "Virginia → Savannah → Haywood / Jackson, NC",
+            "years": [1757, 1833],
+            "branch": "stover",
+            "summary": "Sgt. John Stiles Sr. born in Virginia, enlisted 4 Mar 1776 in Savannah, GA, and died in Haywood/Jackson County, NC, buried at Dills Cemetery, Sylva.",
+            "stops": [
+                {"label": "Virginia", "place_id": "virginia", "lat": 37.4316, "lng": -78.6569},
+                {"label": "Savannah, GA", "place_id": "savannah", "lat": 32.0809, "lng": -81.0912},
+                {"label": "Haywood Co., NC", "place_id": "haywood", "lat": 35.5500, "lng": -82.9800},
+                {"label": "Sylva, NC", "place_id": "sylva", "lat": 35.3737, "lng": -83.2257},
             ],
         },
     ])

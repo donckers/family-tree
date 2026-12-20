@@ -109,6 +109,16 @@
       "sources": [
         "GEDCOM @I352539556957@"
       ]
+    },
+    {
+      "label": "Richard Estill Oldham (1745–1839) as father of Uriah B. Holden",
+      "gedcom_ids": [],
+      "branch": "stover",
+      "generations": "Gen 6–7 (SC/GA)",
+      "confidence_score": 5,
+      "reason": "Online webtrees tree (bohsys.com P11346) conflates Oldham and Holden surnames, attaching Uriah Holden (1793–1866) to Richard Estill Oldham.",
+      "replaced_by": "Richard Holden Sr. (1742 VA – 1833 SC) & Jane B. Langston (1770–1860 Pickens, SC) confirmed across WikiTree Holden-413 & Holden-3462 (70% Likely).",
+      "sources": []
     }
   ],
   "non_tree_spouses": [

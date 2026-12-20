@@ -142,16 +142,6 @@
           "source_text": "Scotland"
         },
         {
-          "kind": "died",
-          "year": 1978,
-          "place_id": "chicago",
-          "label": "Chicago, Illinois",
-          "lat": 41.8781,
-          "lng": -87.6298,
-          "detail": "Rosina Margaret (Gallagher) Brown died",
-          "source_text": "Chicago"
-        },
-        {
           "kind": "lived",
           "year": 1978,
           "place_id": "chicago",
@@ -169,6 +159,16 @@
           "lat": 41.8781,
           "lng": -87.6298,
           "detail": "Moved from Scotland to Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "died",
+          "year": 1978,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Rosina Margaret (Gallagher) Brown died",
           "source_text": "Chicago"
         }
       ]
@@ -200,16 +200,6 @@
           "source_text": "farmer (Belgium); laborer on Superior ore docks; janitor (Chicago)"
         },
         {
-          "kind": "died",
-          "year": 1938,
-          "place_id": "chicago",
-          "label": "Chicago, Illinois",
-          "lat": 41.8781,
-          "lng": -87.6298,
-          "detail": "Honore Emile \"Henry\" Donckers died",
-          "source_text": "Chicago"
-        },
-        {
           "kind": "lived",
           "year": 1938,
           "place_id": "chicago",
@@ -227,6 +217,16 @@
           "lat": 41.8781,
           "lng": -87.6298,
           "detail": "Moved from Kallo, Belgium to Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "died",
+          "year": 1938,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Honore Emile \"Henry\" Donckers died",
           "source_text": "Chicago"
         }
       ]
@@ -248,16 +248,6 @@
           "source_text": "Beveren"
         },
         {
-          "kind": "died",
-          "year": 1965,
-          "place_id": "northbrook",
-          "label": "Northbrook, Illinois",
-          "lat": 42.1275,
-          "lng": -87.829,
-          "detail": "Hortense (Impens) Donckers died",
-          "source_text": "Northbrook IL"
-        },
-        {
           "kind": "lived",
           "year": 1965,
           "place_id": "northbrook",
@@ -275,6 +265,16 @@
           "lat": 42.1275,
           "lng": -87.829,
           "detail": "Moved from Beveren, Belgium to Northbrook, Illinois",
+          "source_text": "Northbrook IL"
+        },
+        {
+          "kind": "died",
+          "year": 1965,
+          "place_id": "northbrook",
+          "label": "Northbrook, Illinois",
+          "lat": 42.1275,
+          "lng": -87.829,
+          "detail": "Hortense (Impens) Donckers died",
           "source_text": "Northbrook IL"
         }
       ]
@@ -296,16 +296,6 @@
           "source_text": "Carlentini, Siracusa, Sicily"
         },
         {
-          "kind": "died",
-          "year": 1990,
-          "place_id": "omaha",
-          "label": "Omaha, Nebraska",
-          "lat": 41.2565,
-          "lng": -95.9345,
-          "detail": "Rosario (Sebastiano) Nigro died",
-          "source_text": "Omaha (aged 101)"
-        },
-        {
           "kind": "lived",
           "year": 1990,
           "place_id": "omaha",
@@ -323,6 +313,16 @@
           "lat": 41.2565,
           "lng": -95.9345,
           "detail": "Moved from Carlentini, Sicily to Omaha, Nebraska",
+          "source_text": "Omaha (aged 101)"
+        },
+        {
+          "kind": "died",
+          "year": 1990,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Rosario (Sebastiano) Nigro died",
           "source_text": "Omaha (aged 101)"
         }
       ]
@@ -344,16 +344,6 @@
           "source_text": "Carlentini"
         },
         {
-          "kind": "died",
-          "year": 1973,
-          "place_id": "omaha",
-          "label": "Omaha, Nebraska",
-          "lat": 41.2565,
-          "lng": -95.9345,
-          "detail": "Rosa (Finocchiaro) Nigro died",
-          "source_text": "Omaha"
-        },
-        {
           "kind": "lived",
           "year": 1973,
           "place_id": "omaha",
@@ -371,6 +361,16 @@
           "lat": 41.2565,
           "lng": -95.9345,
           "detail": "Moved from Carlentini, Sicily to Omaha, Nebraska",
+          "source_text": "Omaha"
+        },
+        {
+          "kind": "died",
+          "year": 1973,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Rosa (Finocchiaro) Nigro died",
           "source_text": "Omaha"
         }
       ]
@@ -466,16 +466,6 @@
           "source_text": "Motherwell"
         },
         {
-          "kind": "died",
-          "year": 1968,
-          "place_id": "chicago",
-          "label": "Chicago, Illinois",
-          "lat": 41.8781,
-          "lng": -87.6298,
-          "detail": "Rosina \"Lena\" (Neeson) Gallagher died",
-          "source_text": "Chicago"
-        },
-        {
           "kind": "lived",
           "year": 1968,
           "place_id": "chicago",
@@ -493,6 +483,16 @@
           "lat": 41.8781,
           "lng": -87.6298,
           "detail": "Moved from Motherwell, Scotland to Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "died",
+          "year": 1968,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Rosina \"Lena\" (Neeson) Gallagher died",
           "source_text": "Chicago"
         }
       ]
@@ -524,16 +524,6 @@
           "source_text": "Kieldrecht"
         },
         {
-          "kind": "died",
-          "year": 1942,
-          "place_id": "beveren",
-          "label": "Beveren, Belgium",
-          "lat": 51.2119,
-          "lng": 4.2564,
-          "detail": "Gustavus Donckers died",
-          "source_text": "Beveren"
-        },
-        {
           "kind": "lived",
           "year": 1942,
           "place_id": "beveren",
@@ -551,6 +541,16 @@
           "lat": 51.2119,
           "lng": 4.2564,
           "detail": "Moved from Kieldrecht, Belgium to Beveren, Belgium",
+          "source_text": "Beveren"
+        },
+        {
+          "kind": "died",
+          "year": 1942,
+          "place_id": "beveren",
+          "label": "Beveren, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Gustavus Donckers died",
           "source_text": "Beveren"
         }
       ]
@@ -708,7 +708,48 @@
       "name": "Sebastiana Inno",
       "branch": "donckers",
       "generation": 4,
-      "events": []
+      "events": [
+        {
+          "kind": "traveled",
+          "year": 1914,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Carlentini, Sicily -> Omaha, Nebraska",
+          "source_text": "Carlentini, Sicily"
+        },
+        {
+          "kind": "traveled",
+          "year": 1914,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Carlentini, Sicily -> Omaha, Nebraska",
+          "source_text": "Omaha, Nebraska"
+        },
+        {
+          "kind": "born",
+          "year": null,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Sebastiana Inno born",
+          "source_text": "Carlentini, Sicily"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Sicily"
+        }
+      ]
     },
     {
       "person_id": "donckers-22",
@@ -777,16 +818,6 @@
           "source_text": "Trier, Germany"
         },
         {
-          "kind": "died",
-          "year": 1930,
-          "place_id": "chicago",
-          "label": "Chicago, Illinois",
-          "lat": 41.8781,
-          "lng": -87.6298,
-          "detail": "Anna Veronica Nieson (Lang, Lundin, Schlack) died",
-          "source_text": "Chicago"
-        },
-        {
           "kind": "lived",
           "year": 1930,
           "place_id": "chicago",
@@ -804,6 +835,16 @@
           "lat": 41.8781,
           "lng": -87.6298,
           "detail": "Moved from Trier, Germany to Chicago, Illinois",
+          "source_text": "Chicago"
+        },
+        {
+          "kind": "died",
+          "year": 1930,
+          "place_id": "chicago",
+          "label": "Chicago, Illinois",
+          "lat": 41.8781,
+          "lng": -87.6298,
+          "detail": "Anna Veronica Nieson (Lang, Lundin, Schlack) died",
           "source_text": "Chicago"
         }
       ]
@@ -1021,16 +1062,6 @@
           "source_text": "Cowee, Macon Co., NC"
         },
         {
-          "kind": "died",
-          "year": 1956,
-          "place_id": "cobb-co",
-          "label": "Cobb County, Georgia",
-          "lat": 33.94,
-          "lng": -84.58,
-          "detail": "General Thomas Commodore \"Cam\" Hughes died",
-          "source_text": "Cobb Co., GA"
-        },
-        {
           "kind": "lived",
           "year": 1956,
           "place_id": "cobb-co",
@@ -1048,6 +1079,16 @@
           "lat": 33.94,
           "lng": -84.58,
           "detail": "Moved from Cowee, Macon County, North Carolina to Cobb County, Georgia",
+          "source_text": "Cobb Co., GA"
+        },
+        {
+          "kind": "died",
+          "year": 1956,
+          "place_id": "cobb-co",
+          "label": "Cobb County, Georgia",
+          "lat": 33.94,
+          "lng": -84.58,
+          "detail": "General Thomas Commodore \"Cam\" Hughes died",
           "source_text": "Cobb Co., GA"
         }
       ]
@@ -1097,16 +1138,6 @@
           "source_text": "Rosina Klingman 21 Nov 1907, Herreid, Campbell Co., SD"
         },
         {
-          "kind": "died",
-          "year": 1946,
-          "place_id": "stockton",
-          "label": "Stockton, California",
-          "lat": 37.9577,
-          "lng": -121.2908,
-          "detail": "Fred H. Quenzer died",
-          "source_text": "Stockton"
-        },
-        {
           "kind": "lived",
           "year": 1946,
           "place_id": "stockton",
@@ -1124,6 +1155,16 @@
           "lat": 37.9577,
           "lng": -121.2908,
           "detail": "Moved from Black Sea German colonies, South Russia to Stockton, California",
+          "source_text": "Stockton"
+        },
+        {
+          "kind": "died",
+          "year": 1946,
+          "place_id": "stockton",
+          "label": "Stockton, California",
+          "lat": 37.9577,
+          "lng": -121.2908,
+          "detail": "Fred H. Quenzer died",
           "source_text": "Stockton"
         }
       ]
@@ -1145,16 +1186,6 @@
           "source_text": "Russia"
         },
         {
-          "kind": "died",
-          "year": 1970,
-          "place_id": "lodi",
-          "label": "Lodi, California",
-          "lat": 38.1341,
-          "lng": -121.2722,
-          "detail": "Rosina (Klingman) Quenzer died",
-          "source_text": "Lodi"
-        },
-        {
           "kind": "lived",
           "year": 1970,
           "place_id": "lodi",
@@ -1172,6 +1203,16 @@
           "lat": 38.1341,
           "lng": -121.2722,
           "detail": "Moved from Black Sea German colonies, South Russia to Lodi, California",
+          "source_text": "Lodi"
+        },
+        {
+          "kind": "died",
+          "year": 1970,
+          "place_id": "lodi",
+          "label": "Lodi, California",
+          "lat": 38.1341,
+          "lng": -121.2722,
+          "detail": "Rosina (Klingman) Quenzer died",
           "source_text": "Lodi"
         }
       ]
@@ -1193,16 +1234,6 @@
           "source_text": "Ogden, UT"
         },
         {
-          "kind": "died",
-          "year": 1965,
-          "place_id": "san-diego",
-          "label": "San Diego, California",
-          "lat": 32.7157,
-          "lng": -117.1611,
-          "detail": "George Leonard Stone died",
-          "source_text": "San Diego Co"
-        },
-        {
           "kind": "lived",
           "year": 1965,
           "place_id": "san-diego",
@@ -1220,6 +1251,16 @@
           "lat": 32.7157,
           "lng": -117.1611,
           "detail": "Moved from Ogden, Utah to San Diego, California",
+          "source_text": "San Diego Co"
+        },
+        {
+          "kind": "died",
+          "year": 1965,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "George Leonard Stone died",
           "source_text": "San Diego Co"
         }
       ]
@@ -1241,16 +1282,6 @@
           "source_text": "Missouri"
         },
         {
-          "kind": "died",
-          "year": 1944,
-          "place_id": "san-diego",
-          "label": "San Diego, California",
-          "lat": 32.7157,
-          "lng": -117.1611,
-          "detail": "Gladys Lucille (Pruitt) Stone died",
-          "source_text": "San Diego Co"
-        },
-        {
           "kind": "lived",
           "year": 1944,
           "place_id": "san-diego",
@@ -1268,6 +1299,16 @@
           "lat": 32.7157,
           "lng": -117.1611,
           "detail": "Moved from American Plains near Missouri to San Diego, California",
+          "source_text": "San Diego Co"
+        },
+        {
+          "kind": "died",
+          "year": 1944,
+          "place_id": "san-diego",
+          "label": "San Diego, California",
+          "lat": 32.7157,
+          "lng": -117.1611,
+          "detail": "Gladys Lucille (Pruitt) Stone died",
           "source_text": "San Diego Co"
         }
       ]
@@ -1371,16 +1412,6 @@
           "source_text": "Pickens SC"
         },
         {
-          "kind": "died",
-          "year": 1894,
-          "place_id": "ellijay",
-          "label": "Ellijay, Georgia",
-          "lat": 34.6948,
-          "lng": -84.4821,
-          "detail": "Rev. John William Holden died",
-          "source_text": "Ellijay"
-        },
-        {
           "kind": "lived",
           "year": 1894,
           "place_id": "ellijay",
@@ -1398,6 +1429,16 @@
           "lat": 34.6948,
           "lng": -84.4821,
           "detail": "Moved from Pickens County, South Carolina to Ellijay, Georgia",
+          "source_text": "Ellijay"
+        },
+        {
+          "kind": "died",
+          "year": 1894,
+          "place_id": "ellijay",
+          "label": "Ellijay, Georgia",
+          "lat": 34.6948,
+          "lng": -84.4821,
+          "detail": "Rev. John William Holden died",
           "source_text": "Ellijay"
         }
       ]
@@ -1437,6 +1478,16 @@
       "generation": 4,
       "events": [
         {
+          "kind": "lived",
+          "year": 1819,
+          "place_id": "hoffenheim",
+          "label": "Hoffenheim, Sinsheim, Baden, Germany",
+          "lat": 49.2667,
+          "lng": 8.8333,
+          "detail": "Documented origin village: Hoffenheim",
+          "source_text": "Hoffenheim"
+        },
+        {
           "kind": "born",
           "year": 1844,
           "place_id": "russia",
@@ -1445,6 +1496,16 @@
           "lng": 30.55,
           "detail": "Johann Georg (Georg) Quenzer born",
           "source_text": "Russia"
+        },
+        {
+          "kind": "lived",
+          "year": 1844,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Black Sea colony residence at Güldendorf",
+          "source_text": "Güldendorf"
         },
         {
           "kind": "lived",
@@ -1473,7 +1534,28 @@
       "name": "Anna Maria (Wolfer) Quenzer",
       "branch": "stover",
       "generation": 4,
-      "events": []
+      "events": [
+        {
+          "kind": "lived",
+          "year": 1819,
+          "place_id": "bonlanden",
+          "label": "Bonlanden, Stuttgart, Württemberg, Germany",
+          "lat": 48.6667,
+          "lng": 9.2167,
+          "detail": "Bonlanden, Stuttgart parish, Württemberg, Germany",
+          "source_text": "Bonlanden, Stuttgart parish, Württemberg, Germany"
+        },
+        {
+          "kind": "lived",
+          "year": 1850,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Black Sea colony residence at Güldendorf",
+          "source_text": "Güldendorf"
+        }
+      ]
     },
     {
       "person_id": "stover-26",
@@ -1481,6 +1563,16 @@
       "branch": "stover",
       "generation": 4,
       "events": [
+        {
+          "kind": "lived",
+          "year": 1820,
+          "place_id": "oberstenfeld",
+          "label": "Oberstenfeld, Ludwigsburg, Württemberg, Germany",
+          "lat": 49.0236,
+          "lng": 9.3189,
+          "detail": "Documented origin village: Oberstenfeld",
+          "source_text": "Oberstenfeld"
+        },
         {
           "kind": "born",
           "year": 1851,
@@ -1490,6 +1582,16 @@
           "lng": 30.55,
           "detail": "Ludwig II Klingman Sr born",
           "source_text": "Russia"
+        },
+        {
+          "kind": "lived",
+          "year": 1851,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Black Sea colony residence at Güldendorf",
+          "source_text": "Güldendorf"
         },
         {
           "kind": "lived",
@@ -1540,16 +1642,6 @@
           "source_text": "Ludwig 17 Mar 1885 South Russia"
         },
         {
-          "kind": "died",
-          "year": 1927,
-          "place_id": "campbell-co",
-          "label": "Campbell County, South Dakota",
-          "lat": 45.77,
-          "lng": -100.05,
-          "detail": "Magdalena (Lautermilch) Klingman died",
-          "source_text": "Campbell Co., SD"
-        },
-        {
           "kind": "lived",
           "year": 1927,
           "place_id": "campbell-co",
@@ -1568,6 +1660,16 @@
           "lng": -100.05,
           "detail": "Moved from South Russia / Black Sea colonies to Campbell County, South Dakota",
           "source_text": "Campbell Co., SD"
+        },
+        {
+          "kind": "died",
+          "year": 1927,
+          "place_id": "campbell-co",
+          "label": "Campbell County, South Dakota",
+          "lat": 45.77,
+          "lng": -100.05,
+          "detail": "Magdalena (Lautermilch) Klingman died",
+          "source_text": "Campbell Co., SD"
         }
       ]
     },
@@ -1576,7 +1678,28 @@
       "name": "Johannes Ludwig Klingmann",
       "branch": "stover",
       "generation": 5,
-      "events": []
+      "events": [
+        {
+          "kind": "lived",
+          "year": 1819,
+          "place_id": "gauangelloch",
+          "label": "Gauangelloch, Bammental, Baden, Germany",
+          "lat": 49.3333,
+          "lng": 8.75,
+          "detail": "Gauangelloch, Bammental Amt, Baden, Germany",
+          "source_text": "Gauangelloch, Bammental Amt, Baden, Germany"
+        },
+        {
+          "kind": "lived",
+          "year": 1819,
+          "place_id": "güldendorf",
+          "label": "Güldendorf / Gueldendorf, near Odessa",
+          "lat": 46.55,
+          "lng": 30.55,
+          "detail": "Black Sea colony residence at Güldendorf",
+          "source_text": "Güldendorf"
+        }
+      ]
     },
     {
       "person_id": "stover-53",
@@ -1602,16 +1725,6 @@
           "source_text": "Indiana"
         },
         {
-          "kind": "died",
-          "year": 1932,
-          "place_id": "yakima",
-          "label": "Yakima, Washington",
-          "lat": 46.6021,
-          "lng": -120.5059,
-          "detail": "William Franklin Pruitt died",
-          "source_text": "Yakima, WA"
-        },
-        {
           "kind": "lived",
           "year": 1932,
           "place_id": "yakima",
@@ -1629,6 +1742,16 @@
           "lat": 46.6021,
           "lng": -120.5059,
           "detail": "Moved from Indiana to Yakima, Washington",
+          "source_text": "Yakima, WA"
+        },
+        {
+          "kind": "died",
+          "year": 1932,
+          "place_id": "yakima",
+          "label": "Yakima, Washington",
+          "lat": 46.6021,
+          "lng": -120.5059,
+          "detail": "William Franklin Pruitt died",
           "source_text": "Yakima, WA"
         }
       ]
@@ -1694,7 +1817,18 @@
       "name": "Emma Biddle",
       "branch": "stover",
       "generation": 5,
-      "events": []
+      "events": [
+        {
+          "kind": "traveled",
+          "year": 1865,
+          "place_id": "salt-lake",
+          "label": "Salt Lake City, Utah",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "detail": "Arrived Salt Lake City with the 1865 overland company",
+          "source_text": "Salt Lake City"
+        }
+      ]
     },
     {
       "person_id": "donckers-32",
@@ -1953,16 +2087,6 @@
           "source_text": "Louisa M. Lindsay 13 May 1877 Macon Co., NC"
         },
         {
-          "kind": "died",
-          "year": 1930,
-          "place_id": "vallejo",
-          "label": "Vallejo, California",
-          "lat": 38.1041,
-          "lng": -122.2566,
-          "detail": "William Patrick Hughes died",
-          "source_text": "Vallejo, Solano Co., CA"
-        },
-        {
           "kind": "lived",
           "year": 1930,
           "place_id": "vallejo",
@@ -1980,6 +2104,16 @@
           "lat": 38.1041,
           "lng": -122.2566,
           "detail": "Moved from Macon County, North Carolina to Vallejo, California",
+          "source_text": "Vallejo, Solano Co., CA"
+        },
+        {
+          "kind": "died",
+          "year": 1930,
+          "place_id": "vallejo",
+          "label": "Vallejo, California",
+          "lat": 38.1041,
+          "lng": -122.2566,
+          "detail": "William Patrick Hughes died",
           "source_text": "Vallejo, Solano Co., CA"
         }
       ]
@@ -2083,16 +2217,6 @@
           "source_text": "Rachael Stiles 24 Aug 1838 Macon Co., NC"
         },
         {
-          "kind": "died",
-          "year": 1885,
-          "place_id": "macon-co",
-          "label": "Macon County, North Carolina",
-          "lat": 35.15,
-          "lng": -83.42,
-          "detail": "Rev. Larkin Albert Lindsay died",
-          "source_text": "Macon Co., NC"
-        },
-        {
           "kind": "lived",
           "year": 1885,
           "place_id": "macon-co",
@@ -2110,6 +2234,16 @@
           "lat": 35.15,
           "lng": -83.42,
           "detail": "Moved from South Carolina to Macon County, North Carolina",
+          "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1885,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Rev. Larkin Albert Lindsay died",
           "source_text": "Macon Co., NC"
         }
       ]
@@ -2141,16 +2275,6 @@
           "source_text": "Rev. Larkin Albert Lindsay 24 Aug 1838 Macon Co., NC"
         },
         {
-          "kind": "died",
-          "year": 1898,
-          "place_id": "macon-co",
-          "label": "Macon County, North Carolina",
-          "lat": 35.15,
-          "lng": -83.42,
-          "detail": "Rachael McConnell (Stiles) Lindsay died",
-          "source_text": "Macon Co., NC"
-        },
-        {
           "kind": "lived",
           "year": 1898,
           "place_id": "macon-co",
@@ -2169,6 +2293,16 @@
           "lng": -83.42,
           "detail": "Moved from Haywood County, North Carolina to Macon County, North Carolina",
           "source_text": "Macon Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1898,
+          "place_id": "macon-co",
+          "label": "Macon County, North Carolina",
+          "lat": 35.15,
+          "lng": -83.42,
+          "detail": "Rachael McConnell (Stiles) Lindsay died",
+          "source_text": "Macon Co., NC"
         }
       ]
     },
@@ -2178,6 +2312,16 @@
       "branch": "stover",
       "generation": 5,
       "events": [
+        {
+          "kind": "lived",
+          "year": 1819,
+          "place_id": "hoffenheim",
+          "label": "Hoffenheim, Sinsheim, Baden, Germany",
+          "lat": 49.2667,
+          "lng": 8.8333,
+          "detail": "Hoffenheim, Sinsheim parish, Baden/Württemberg, Germany",
+          "source_text": "Hoffenheim, Sinsheim parish, Baden/Württemberg, Germany"
+        },
         {
           "kind": "born",
           "year": 1821,
@@ -2195,8 +2339,8 @@
           "label": "Güldendorf / Gueldendorf, near Odessa",
           "lat": 46.55,
           "lng": 30.55,
-          "detail": "Documented residence: Güldendorf / Gueldendorf, near Odessa",
-          "source_text": "Güldendorf, South Russia"
+          "detail": "Black Sea colony residence at Güldendorf",
+          "source_text": "Güldendorf"
         }
       ]
     },
@@ -2223,8 +2367,8 @@
           "label": "Güldendorf / Gueldendorf, near Odessa",
           "lat": 46.55,
           "lng": 30.55,
-          "detail": "Documented residence: Güldendorf / Gueldendorf, near Odessa",
-          "source_text": "Güldendorf, South Russia"
+          "detail": "Black Sea colony residence at Güldendorf",
+          "source_text": "Güldendorf"
         }
       ]
     },
@@ -2389,16 +2533,6 @@
           "source_text": "Melsele"
         },
         {
-          "kind": "died",
-          "year": 1914,
-          "place_id": "beveren-waas",
-          "label": "Beveren-Waas, Belgium",
-          "lat": 51.2119,
-          "lng": 4.2564,
-          "detail": "Antonia (Beeldens) Van Broeck died",
-          "source_text": "Beveren-Waas"
-        },
-        {
           "kind": "lived",
           "year": 1914,
           "place_id": "beveren-waas",
@@ -2416,6 +2550,16 @@
           "lat": 51.2119,
           "lng": 4.2564,
           "detail": "Moved from Melsele, Belgium to Beveren-Waas, Belgium",
+          "source_text": "Beveren-Waas"
+        },
+        {
+          "kind": "died",
+          "year": 1914,
+          "place_id": "beveren-waas",
+          "label": "Beveren-Waas, Belgium",
+          "lat": 51.2119,
+          "lng": 4.2564,
+          "detail": "Antonia (Beeldens) Van Broeck died",
           "source_text": "Beveren-Waas"
         }
       ]
@@ -2447,16 +2591,6 @@
           "source_text": "Beveren (département de l'Escaut, France)"
         },
         {
-          "kind": "died",
-          "year": 1850,
-          "place_id": "kieldrecht",
-          "label": "Kieldrecht, Belgium",
-          "lat": 51.289,
-          "lng": 4.175,
-          "detail": "Joannes Donckers died",
-          "source_text": "Kieldrecht"
-        },
-        {
           "kind": "lived",
           "year": 1850,
           "place_id": "kieldrecht",
@@ -2474,6 +2608,16 @@
           "lat": 51.289,
           "lng": 4.175,
           "detail": "Moved from Beveren, Belgium to Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "died",
+          "year": 1850,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Joannes Donckers died",
           "source_text": "Kieldrecht"
         }
       ]
@@ -2533,16 +2677,6 @@
           "source_text": "Elisabeth Van Damme 21 Feb 1786 Beveren"
         },
         {
-          "kind": "died",
-          "year": 1831,
-          "place_id": "verrebroek",
-          "label": "Verrebroek, Belgium",
-          "lat": 51.27,
-          "lng": 4.193,
-          "detail": "Petrus Josephus Donckers died",
-          "source_text": "Verrebroek"
-        },
-        {
           "kind": "lived",
           "year": 1831,
           "place_id": "verrebroek",
@@ -2560,6 +2694,16 @@
           "lat": 51.27,
           "lng": 4.193,
           "detail": "Moved from Melsbroek, Belgium to Verrebroek, Belgium",
+          "source_text": "Verrebroek"
+        },
+        {
+          "kind": "died",
+          "year": 1831,
+          "place_id": "verrebroek",
+          "label": "Verrebroek, Belgium",
+          "lat": 51.27,
+          "lng": 4.193,
+          "detail": "Petrus Josephus Donckers died",
           "source_text": "Verrebroek"
         }
       ]
@@ -2685,16 +2829,6 @@
           "source_text": "Lokeren"
         },
         {
-          "kind": "died",
-          "year": 1774,
-          "place_id": "kieldrecht",
-          "label": "Kieldrecht, Belgium",
-          "lat": 51.289,
-          "lng": 4.175,
-          "detail": "Judocus (Jodokus) De Roover died",
-          "source_text": "Kieldrecht"
-        },
-        {
           "kind": "lived",
           "year": 1774,
           "place_id": "kieldrecht",
@@ -2712,6 +2846,16 @@
           "lat": 51.289,
           "lng": 4.175,
           "detail": "Moved from Lokeren, Belgium to Kieldrecht, Belgium",
+          "source_text": "Kieldrecht"
+        },
+        {
+          "kind": "died",
+          "year": 1774,
+          "place_id": "kieldrecht",
+          "label": "Kieldrecht, Belgium",
+          "lat": 51.289,
+          "lng": 4.175,
+          "detail": "Judocus (Jodokus) De Roover died",
           "source_text": "Kieldrecht"
         }
       ]
@@ -2965,16 +3109,6 @@
           "source_text": "Kisiah McConnell 24 Apr 1813 Haywood Co., NC"
         },
         {
-          "kind": "died",
-          "year": 1850,
-          "place_id": "polk-co",
-          "label": "Polk County, Tennessee",
-          "lat": 35.12,
-          "lng": -84.52,
-          "detail": "Charles Middleton Stiles died",
-          "source_text": "prob. Polk Co., TN"
-        },
-        {
           "kind": "lived",
           "year": 1850,
           "place_id": "polk-co",
@@ -2992,6 +3126,16 @@
           "lat": 35.12,
           "lng": -84.52,
           "detail": "Moved from Lincoln County, North Carolina to Polk County, Tennessee",
+          "source_text": "prob. Polk Co., TN"
+        },
+        {
+          "kind": "died",
+          "year": 1850,
+          "place_id": "polk-co",
+          "label": "Polk County, Tennessee",
+          "lat": 35.12,
+          "lng": -84.52,
+          "detail": "Charles Middleton Stiles died",
           "source_text": "prob. Polk Co., TN"
         }
       ]
@@ -3023,16 +3167,6 @@
           "source_text": "Charles Middleton Stiles 24 Apr 1813 Haywood Co., NC"
         },
         {
-          "kind": "died",
-          "year": 1880,
-          "place_id": "jackson-co",
-          "label": "Jackson County, North Carolina",
-          "lat": 35.28,
-          "lng": -83.14,
-          "detail": "Kisiah (McConnell) Stiles died",
-          "source_text": "Jackson Co., NC"
-        },
-        {
           "kind": "lived",
           "year": 1880,
           "place_id": "jackson-co",
@@ -3050,6 +3184,16 @@
           "lat": 35.28,
           "lng": -83.14,
           "detail": "Moved from North Carolina to Jackson County, North Carolina",
+          "source_text": "Jackson Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1880,
+          "place_id": "jackson-co",
+          "label": "Jackson County, North Carolina",
+          "lat": 35.28,
+          "lng": -83.14,
+          "detail": "Kisiah (McConnell) Stiles died",
           "source_text": "Jackson Co., NC"
         }
       ]
@@ -3081,14 +3225,14 @@
           "source_text": "American Revolution — Private, Georgia Militia; Sergeant, Continental Army; DAR Patriot Ancestor #A204398 (90% [Confirmed])"
         },
         {
-          "kind": "died",
-          "year": 1833,
-          "place_id": "haywood",
-          "label": "Haywood County, North Carolina",
-          "lat": 35.55,
-          "lng": -82.98,
-          "detail": "John Stiles Sr. (DAR Patriot #A204398) died",
-          "source_text": "Haywood/Jackson Co., NC"
+          "kind": "military",
+          "year": 1776,
+          "place_id": "savannah",
+          "label": "Savannah, Georgia",
+          "lat": 32.0809,
+          "lng": -81.0912,
+          "detail": "Savannah, Georgia (Continental Line, Georgia Battalion)",
+          "source_text": "Savannah, Georgia (Continental Line, Georgia Battalion)"
         },
         {
           "kind": "lived",
@@ -3108,6 +3252,36 @@
           "lat": 35.55,
           "lng": -82.98,
           "detail": "Moved from Virginia to Haywood County, North Carolina",
+          "source_text": "Haywood/Jackson Co., NC"
+        },
+        {
+          "kind": "died",
+          "year": 1833,
+          "place_id": "dills-cemetery",
+          "label": "Dills Cemetery, Sylva, North Carolina",
+          "lat": 35.3737,
+          "lng": -83.2257,
+          "detail": "Dills Cemetery #01, Sylva, Jackson County, North Carolina",
+          "source_text": "Dills Cemetery #01, Sylva, Jackson County, North Carolina"
+        },
+        {
+          "kind": "died",
+          "year": 1833,
+          "place_id": "sylva",
+          "label": "Sylva, Jackson County, North Carolina",
+          "lat": 35.3737,
+          "lng": -83.2257,
+          "detail": "Burial at Dills Cemetery, Sylva, NC",
+          "source_text": "Sylva"
+        },
+        {
+          "kind": "died",
+          "year": 1833,
+          "place_id": "haywood",
+          "label": "Haywood County, North Carolina",
+          "lat": 35.55,
+          "lng": -82.98,
+          "detail": "John Stiles Sr. (DAR Patriot #A204398) died",
           "source_text": "Haywood/Jackson Co., NC"
         }
       ]
@@ -3129,34 +3303,44 @@
           "source_text": "Walsall, Staffordshire, England"
         },
         {
-          "kind": "died",
-          "year": 1865,
-          "place_id": "missouri",
-          "label": "American Plains near Missouri",
-          "lat": 38.5767,
-          "lng": -92.1735,
-          "detail": "Thomas Biddle died",
-          "source_text": "crossing the American Plains near Missouri"
+          "kind": "lived",
+          "year": 1805,
+          "place_id": "walsall",
+          "label": "Walsall, Staffordshire, England",
+          "lat": 52.586,
+          "lng": -1.982,
+          "detail": "Documented residence: Walsall, Staffordshire, England",
+          "source_text": "Walsall, Staffordshire, England"
         },
         {
-          "kind": "lived",
-          "year": 1865,
-          "place_id": "missouri",
-          "label": "American Plains near Missouri",
-          "lat": 38.5767,
-          "lng": -92.1735,
-          "detail": "Later residence: American Plains near Missouri",
-          "source_text": "crossing the American Plains near Missouri"
+          "kind": "married",
+          "year": 1832,
+          "place_id": "wednesbury",
+          "label": "Wednesbury, Staffordshire, England",
+          "lat": 52.5514,
+          "lng": -2.0236,
+          "detail": "Thomas Biddle married",
+          "source_text": "Wednesbury, Staffordshire, England"
         },
         {
           "kind": "traveled",
           "year": 1865,
-          "place_id": "missouri",
-          "label": "American Plains near Missouri",
-          "lat": 38.5767,
-          "lng": -92.1735,
-          "detail": "Moved from Walsall, Staffordshire, England to American Plains near Missouri",
-          "source_text": "crossing the American Plains near Missouri"
+          "place_id": "wyoming-otoe",
+          "label": "Wyoming, Otoe County, Nebraska",
+          "lat": 40.6672,
+          "lng": -95.7389,
+          "detail": "Wyoming, Otoe County, Nebraska Territory (Capt. Henson Walker Company)",
+          "source_text": "Wyoming, Otoe County, Nebraska Territory (Capt. Henson Walker Company)"
+        },
+        {
+          "kind": "traveled",
+          "year": 1865,
+          "place_id": "salt-lake",
+          "label": "Salt Lake City, Utah",
+          "lat": 40.7608,
+          "lng": -111.891,
+          "detail": "Arrived Salt Lake City with the 1865 overland company",
+          "source_text": "Salt Lake City"
         }
       ]
     },
@@ -3187,16 +3371,6 @@
           "source_text": "Malines (Mechelen), Spanish Netherlands"
         },
         {
-          "kind": "died",
-          "year": 1775,
-          "place_id": "melsbroek",
-          "label": "Melsbroek, Belgium",
-          "lat": 50.914,
-          "lng": 4.478,
-          "detail": "Joannes Franciscus Donckers (Physician) died",
-          "source_text": "Melsbroek, Austrian Netherlands"
-        },
-        {
           "kind": "lived",
           "year": 1775,
           "place_id": "melsbroek",
@@ -3214,6 +3388,16 @@
           "lat": 50.914,
           "lng": 4.478,
           "detail": "Moved from Mechelen, Belgium to Melsbroek, Belgium",
+          "source_text": "Melsbroek, Austrian Netherlands"
+        },
+        {
+          "kind": "died",
+          "year": 1775,
+          "place_id": "melsbroek",
+          "label": "Melsbroek, Belgium",
+          "lat": 50.914,
+          "lng": 4.478,
+          "detail": "Joannes Franciscus Donckers (Physician) died",
           "source_text": "Melsbroek, Austrian Netherlands"
         }
       ]
@@ -3480,6 +3664,754 @@
       "branch": "stover",
       "generation": 7,
       "events": []
+    },
+    {
+      "person_id": "stover-32",
+      "name": "Elisha Beauregard Stover",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1811,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Elisha Beauregard Stover born",
+          "source_text": "North Carolina, USA"
+        },
+        {
+          "kind": "married",
+          "year": 1836,
+          "place_id": "lumpkin",
+          "label": "Lumpkin County, Georgia",
+          "lat": 34.572,
+          "lng": -84.003,
+          "detail": "Elisha Beauregard Stover married",
+          "source_text": "Lumpkin Co"
+        },
+        {
+          "kind": "lived",
+          "year": 1901,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Later residence: Georgia",
+          "source_text": "Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1901,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Moved from North Carolina to Georgia",
+          "source_text": "Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1901,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Elisha Beauregard Stover died",
+          "source_text": "Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-33",
+      "name": "Rutha (Ralston/Rolston) Stover",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1814,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Rutha (Ralston/Rolston) Stover born",
+          "source_text": "Georgia, USA"
+        },
+        {
+          "kind": "married",
+          "year": 1836,
+          "place_id": "lumpkin",
+          "label": "Lumpkin County, Georgia",
+          "lat": 34.572,
+          "lng": -84.003,
+          "detail": "Rutha (Ralston/Rolston) Stover married",
+          "source_text": "Lumpkin Co"
+        },
+        {
+          "kind": "lived",
+          "year": 1850,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Later residence: Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1850,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Moved from Georgia to Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1850,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Rutha (Ralston/Rolston) Stover died",
+          "source_text": "Gilmer County, Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-64",
+      "name": "Jacob L. Stover",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1768,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Jacob L. Stover born",
+          "source_text": "Botetourt County, Virginia Colony"
+        },
+        {
+          "kind": "lived",
+          "year": 1868,
+          "place_id": "cleveland-white",
+          "label": "Cleveland, White County, Georgia",
+          "lat": 34.597,
+          "lng": -83.7632,
+          "detail": "Later residence: Cleveland, White County, Georgia",
+          "source_text": "Cleveland, White County, Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1868,
+          "place_id": "cleveland-white",
+          "label": "Cleveland, White County, Georgia",
+          "lat": 34.597,
+          "lng": -83.7632,
+          "detail": "Moved from Botetourt County, Virginia to Cleveland, White County, Georgia",
+          "source_text": "Cleveland, White County, Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1868,
+          "place_id": "cleveland-white",
+          "label": "Cleveland, White County, Georgia",
+          "lat": 34.597,
+          "lng": -83.7632,
+          "detail": "Jacob L. Stover died",
+          "source_text": "Cleveland, White County, Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-65",
+      "name": "Sarah (Wells) Stover",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1763,
+          "place_id": "north-carolina",
+          "label": "North Carolina",
+          "lat": 35.7596,
+          "lng": -79.0193,
+          "detail": "Sarah (Wells) Stover born",
+          "source_text": "North Carolina Colony"
+        },
+        {
+          "kind": "lived",
+          "year": 1856,
+          "place_id": "white-county",
+          "label": "White County, Georgia",
+          "lat": 34.646,
+          "lng": -83.747,
+          "detail": "Later residence: White County, Georgia",
+          "source_text": "White County, Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1856,
+          "place_id": "white-county",
+          "label": "White County, Georgia",
+          "lat": 34.646,
+          "lng": -83.747,
+          "detail": "Moved from North Carolina to White County, Georgia",
+          "source_text": "White County, Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1856,
+          "place_id": "white-county",
+          "label": "White County, Georgia",
+          "lat": 34.646,
+          "lng": -83.747,
+          "detail": "Sarah (Wells) Stover died",
+          "source_text": "White County, Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-128",
+      "name": "Jeremiah Jacob Stover Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1745,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "Jeremiah Jacob Stover Sr. born",
+          "source_text": "Virginia / Pennsylvania"
+        },
+        {
+          "kind": "lived",
+          "year": 1807,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Later residence: Botetourt County, Virginia",
+          "source_text": "Botetourt County, Virginia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1807,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Moved from Virginia to Botetourt County, Virginia",
+          "source_text": "Botetourt County, Virginia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1807,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Jeremiah Jacob Stover Sr. died",
+          "source_text": "Botetourt County, Virginia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-129",
+      "name": "Mary Catherine (Jewell) Stover",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1743,
+          "place_id": "cornwall",
+          "label": "Cornwall, Litchfield County, Connecticut",
+          "lat": 41.843,
+          "lng": -73.329,
+          "detail": "Mary Catherine (Jewell) Stover born",
+          "source_text": "Cornwall, Litchfield County, Connecticut Colony"
+        },
+        {
+          "kind": "lived",
+          "year": 1807,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Later residence: Botetourt County, Virginia",
+          "source_text": "Botetourt County, Virginia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1807,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Moved from Cornwall, Litchfield County, Connecticut to Botetourt County, Virginia",
+          "source_text": "Botetourt County, Virginia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1807,
+          "place_id": "botetourt",
+          "label": "Botetourt County, Virginia",
+          "lat": 37.55,
+          "lng": -79.81,
+          "detail": "Mary Catherine (Jewell) Stover died",
+          "source_text": "Botetourt County, Virginia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-256",
+      "name": "Abraham Stover",
+      "branch": "stover",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1720,
+          "place_id": "oley",
+          "label": "Oley Township, Berks County, Pennsylvania",
+          "lat": 40.3865,
+          "lng": -75.7899,
+          "detail": "Abraham Stover born",
+          "source_text": "Oley Township, Berks County, Province of Pennsylvania"
+        },
+        {
+          "kind": "lived",
+          "year": 1787,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "Later residence: Virginia",
+          "source_text": "Virginia / Pennsylvania"
+        },
+        {
+          "kind": "traveled",
+          "year": 1787,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "Moved from Oley Township, Berks County, Pennsylvania to Virginia",
+          "source_text": "Virginia / Pennsylvania"
+        },
+        {
+          "kind": "died",
+          "year": 1787,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "Abraham Stover died",
+          "source_text": "Virginia / Pennsylvania"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-257",
+      "name": "Sarah (Fulmer) Stover",
+      "branch": "stover",
+      "generation": 8,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1720,
+          "place_id": "oley",
+          "label": "Oley Township, Berks County, Pennsylvania",
+          "lat": 40.3865,
+          "lng": -75.7899,
+          "detail": "Sarah (Fulmer) Stover born",
+          "source_text": "Oley, Berks County, Province of Pennsylvania"
+        },
+        {
+          "kind": "lived",
+          "year": 1720,
+          "place_id": "oley",
+          "label": "Oley Township, Berks County, Pennsylvania",
+          "lat": 40.3865,
+          "lng": -75.7899,
+          "detail": "Documented residence: Oley Township, Berks County, Pennsylvania",
+          "source_text": "Oley, Berks County, Province of Pennsylvania"
+        },
+        {
+          "kind": "died",
+          "year": 1753,
+          "place_id": "oley",
+          "label": "Oley Township, Berks County, Pennsylvania",
+          "lat": 40.3865,
+          "lng": -75.7899,
+          "detail": "Sarah (Fulmer) Stover died",
+          "source_text": "Oley, Berks County, Province of Pennsylvania"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-72",
+      "name": "Uriah B. Holden",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1793,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Uriah B. Holden born",
+          "source_text": "South Carolina, USA"
+        },
+        {
+          "kind": "lived",
+          "year": 1866,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Later residence: Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1866,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Moved from South Carolina to Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1866,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Uriah B. Holden died",
+          "source_text": "Gilmer County, Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-73",
+      "name": "Rhoda (Wallace) Holden",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1795,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Rhoda (Wallace) Holden born",
+          "source_text": "South Carolina, USA"
+        },
+        {
+          "kind": "lived",
+          "year": 1860,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Later residence: Georgia",
+          "source_text": "Georgia / South Carolina"
+        },
+        {
+          "kind": "traveled",
+          "year": 1860,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Moved from South Carolina to Georgia",
+          "source_text": "Georgia / South Carolina"
+        },
+        {
+          "kind": "died",
+          "year": 1860,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Rhoda (Wallace) Holden died",
+          "source_text": "Georgia / South Carolina"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-144",
+      "name": "Richard Holden Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1742,
+          "place_id": "virginia",
+          "label": "Virginia",
+          "lat": 37.4316,
+          "lng": -78.6569,
+          "detail": "Richard Holden Sr. born",
+          "source_text": "Colony of Virginia"
+        },
+        {
+          "kind": "lived",
+          "year": 1833,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Later residence: South Carolina",
+          "source_text": "South Carolina, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": 1833,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Moved from Virginia to South Carolina",
+          "source_text": "South Carolina, USA"
+        },
+        {
+          "kind": "died",
+          "year": 1833,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Richard Holden Sr. died",
+          "source_text": "South Carolina, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-145",
+      "name": "Jane B. (Langston) Holden",
+      "branch": "stover",
+      "generation": 7,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1770,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Jane B. (Langston) Holden born",
+          "source_text": "South Carolina Colony"
+        },
+        {
+          "kind": "lived",
+          "year": 1770,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Documented residence: South Carolina",
+          "source_text": "South Carolina Colony"
+        },
+        {
+          "kind": "died",
+          "year": 1860,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Jane B. (Langston) Holden died",
+          "source_text": "Pickens County, South Carolina, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-74",
+      "name": "Thomas Bearden",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1790,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Thomas Bearden born",
+          "source_text": "Georgia / South Carolina"
+        },
+        {
+          "kind": "lived",
+          "year": 1790,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Documented residence: Georgia",
+          "source_text": "Georgia / South Carolina"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Thomas Bearden died",
+          "source_text": "Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-75",
+      "name": "Rice (Hulsey) Bearden",
+      "branch": "stover",
+      "generation": 6,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1804,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Rice (Hulsey) Bearden born",
+          "source_text": "Georgia, USA"
+        },
+        {
+          "kind": "lived",
+          "year": 1804,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Documented residence: Georgia",
+          "source_text": "Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "georgia",
+          "label": "Georgia",
+          "lat": 32.1656,
+          "lng": -82.9001,
+          "detail": "Rice (Hulsey) Bearden died",
+          "source_text": "Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-34",
+      "name": "Amos Johnson",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1826,
+          "place_id": "forsyth",
+          "label": "Forsyth County, Georgia",
+          "lat": 34.207,
+          "lng": -84.14,
+          "detail": "Amos Johnson born",
+          "source_text": "Forsyth County, Georgia, USA"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Later residence: Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Moved from Forsyth County, Georgia to Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Amos Johnson died",
+          "source_text": "Gilmer County, Georgia, USA"
+        }
+      ]
+    },
+    {
+      "person_id": "stover-35",
+      "name": "Elizabeth Ann \"Betty\" (Jones) Johnson",
+      "branch": "stover",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1830,
+          "place_id": "south-carolina",
+          "label": "South Carolina",
+          "lat": 33.8361,
+          "lng": -81.1637,
+          "detail": "Elizabeth Ann \"Betty\" (Jones) Johnson born",
+          "source_text": "South Carolina, USA"
+        },
+        {
+          "kind": "lived",
+          "year": null,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Later residence: Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "traveled",
+          "year": null,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Moved from South Carolina to Gilmer County, Georgia",
+          "source_text": "Gilmer County, Georgia, USA"
+        },
+        {
+          "kind": "died",
+          "year": null,
+          "place_id": "gilmer-co",
+          "label": "Gilmer County, Georgia",
+          "lat": 34.69,
+          "lng": -84.46,
+          "detail": "Elizabeth Ann \"Betty\" (Jones) Johnson died",
+          "source_text": "Gilmer County, Georgia, USA"
+        }
+      ]
     }
   ],
   "routes": [
@@ -3539,19 +4471,25 @@
     },
     {
       "id": "appalachia",
-      "name": "Appalachian & Revolutionary War 1757–1956",
+      "name": "Appalachian & Revolutionary War 1720–1956",
       "years": [
-        1757,
+        1720,
         1956
       ],
       "branch": "stover",
-      "summary": "DAR Patriot John Stiles Sr. (#A204398), the 1837 Macon County McConnell deed, Cowee and Fannin County, and the Stover–Holden mountain families of north Georgia.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
       "stops": [
         {
-          "label": "Virginia",
-          "place_id": "virginia",
-          "lat": 37.4316,
-          "lng": -78.6569
+          "label": "Oley Twp., Berks Co., PA",
+          "place_id": "oley",
+          "lat": 40.3865,
+          "lng": -75.7899
+        },
+        {
+          "label": "Botetourt Co., VA",
+          "place_id": "botetourt",
+          "lat": 37.55,
+          "lng": -79.81
         },
         {
           "label": "Savannah, GA",
@@ -3560,10 +4498,22 @@
           "lng": -81.0912
         },
         {
-          "label": "Haywood Co., NC",
-          "place_id": "haywood",
-          "lat": 35.55,
-          "lng": -82.98
+          "label": "South Carolina",
+          "place_id": "south-carolina",
+          "lat": 33.8361,
+          "lng": -81.1637
+        },
+        {
+          "label": "White Co., GA",
+          "place_id": "white-co",
+          "lat": 34.646,
+          "lng": -83.747
+        },
+        {
+          "label": "Gilmer Co., GA",
+          "place_id": "gilmer-co",
+          "lat": 34.69,
+          "lng": -84.46
         },
         {
           "label": "Macon Co., NC",
@@ -3587,19 +4537,31 @@
         1922
       ],
       "branch": "stover",
-      "summary": "Black Sea German colonists after the 1804 manifesto: Ulm to Güldendorf near Odessa, then Campbell and Corson Counties, South Dakota, and later California.",
+      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
       "stops": [
         {
-          "label": "Württemberg",
-          "place_id": "württemberg",
-          "lat": 48.6616,
-          "lng": 9.3501
+          "label": "Hoffenheim, Baden",
+          "place_id": "hoffenheim",
+          "lat": 49.2667,
+          "lng": 8.8333
         },
         {
-          "label": "Ulm",
-          "place_id": "ulm",
-          "lat": 48.4011,
-          "lng": 9.9876
+          "label": "Gauangelloch, Baden",
+          "place_id": "gauangelloch",
+          "lat": 49.3333,
+          "lng": 8.75
+        },
+        {
+          "label": "Bonlanden, Württemberg",
+          "place_id": "bonlanden",
+          "lat": 48.6667,
+          "lng": 9.2167
+        },
+        {
+          "label": "Oberstenfeld, Württemberg",
+          "place_id": "oberstenfeld",
+          "lat": 49.0236,
+          "lng": 9.3189
         },
         {
           "label": "Güldendorf / Odessa",
@@ -3635,13 +4597,25 @@
         1892
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle of Walsall died crossing the plains in August 1865; Harriet Westley continued to Ogden, Utah, where the Stone family later appears.",
+      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
       "stops": [
         {
-          "label": "Walsall, England",
-          "place_id": "walsall",
-          "lat": 52.586,
-          "lng": -1.982
+          "label": "Wednesbury, England",
+          "place_id": "wednesbury",
+          "lat": 52.5514,
+          "lng": -2.0236
+        },
+        {
+          "label": "Wyoming, Otoe Co., NE",
+          "place_id": "wyoming-otoe",
+          "lat": 40.6672,
+          "lng": -95.7389
+        },
+        {
+          "label": "Salt Lake City, UT",
+          "place_id": "salt-lake",
+          "lat": 40.7608,
+          "lng": -111.891
         },
         {
           "label": "Ogden, UT",
@@ -3665,7 +4639,7 @@
         1990
       ],
       "branch": "donckers",
-      "summary": "Nigro and Finocchiaro emigrants from Carlentini, Siracusa, who settled Omaha’s Little Italy.",
+      "summary": "Rosario Sebastiano Nigro (1889–1990) and Giuseppe Finocchiaro & Sebastiana Innao (1914 arrival) emigrated from Carlentini, Siracusa, and settled Omaha’s Little Italy.",
       "stops": [
         {
           "label": "Carlentini, Sicily",
@@ -3689,7 +4663,7 @@
         1978
       ],
       "branch": "donckers",
-      "summary": "Gallagher, Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
+      "summary": "Thomas Joseph Gallagher & Rosina (Gallagher) Brown, with Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
       "stops": [
         {
           "label": "Motherwell",
@@ -3749,37 +4723,265 @@
     },
     {
       "id": "overland-1865",
-      "name": "Walsall → 1865 Plains → Ogden",
+      "name": "Wednesbury → Wyoming, NE → Salt Lake City, 1865",
       "years": [
-        1805,
-        1892
+        1832,
+        1865
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle died crossing the plains in 1865; the Stone line later appears in Ogden, Utah.",
+      "summary": "Thomas Biddle married Harriet Westley in Wednesbury in 1832. The 20 Sep 1865 Deseret News roster places the family in Capt. Henson Walker's Company from Wyoming, Otoe Co., NE (12 Aug 1865) to Salt Lake City (9 Nov 1865).",
       "stops": [
         {
-          "label": "Walsall",
-          "place_id": "walsall",
-          "lat": 52.586,
-          "lng": -1.982
+          "label": "Wednesbury",
+          "place_id": "wednesbury",
+          "lat": 52.5514,
+          "lng": -2.0236
         },
         {
-          "label": "Plains near Missouri",
-          "place_id": "missouri",
-          "lat": 38.5767,
-          "lng": -92.1735
+          "label": "Wyoming, Otoe Co., NE",
+          "place_id": "wyoming-otoe",
+          "lat": 40.6672,
+          "lng": -95.7389
+        },
+        {
+          "label": "Salt Lake City",
+          "place_id": "salt-lake",
+          "lat": 40.7608,
+          "lng": -111.891
         },
         {
           "label": "Ogden, UT",
           "place_id": "ogden",
           "lat": 41.223,
           "lng": -111.9738
+        }
+      ]
+    },
+    {
+      "id": "quenzer-hoffenheim",
+      "name": "Hoffenheim → Güldendorf → Dakotas",
+      "years": [
+        1819,
+        1922
+      ],
+      "branch": "stover",
+      "summary": "Quenzer origin village Hoffenheim, Sinsheim, Baden, then Güldendorf near Odessa (1819), then Campbell County, South Dakota.",
+      "stops": [
+        {
+          "label": "Hoffenheim",
+          "place_id": "hoffenheim",
+          "lat": 49.2667,
+          "lng": 8.8333
         },
         {
-          "label": "San Diego",
-          "place_id": "san-diego",
-          "lat": 32.7157,
-          "lng": -117.1611
+          "label": "Güldendorf",
+          "place_id": "güldendorf",
+          "lat": 46.55,
+          "lng": 30.55
+        },
+        {
+          "label": "Campbell Co., SD",
+          "place_id": "campbell-co",
+          "lat": 45.77,
+          "lng": -100.05
+        }
+      ]
+    },
+    {
+      "id": "klingmann-gauangelloch",
+      "name": "Gauangelloch → Güldendorf → Dakotas",
+      "years": [
+        1819,
+        1921
+      ],
+      "branch": "stover",
+      "summary": "Klingmann origin village Gauangelloch, Bammental, Baden, then Güldendorf near Odessa (1819), then Herreid, South Dakota.",
+      "stops": [
+        {
+          "label": "Gauangelloch",
+          "place_id": "gauangelloch",
+          "lat": 49.3333,
+          "lng": 8.75
+        },
+        {
+          "label": "Güldendorf",
+          "place_id": "güldendorf",
+          "lat": 46.55,
+          "lng": 30.55
+        },
+        {
+          "label": "Herreid, SD",
+          "place_id": "herreid",
+          "lat": 45.838,
+          "lng": -100.072
+        }
+      ]
+    },
+    {
+      "id": "wolfer-bonlanden",
+      "name": "Bonlanden → Güldendorf → Dakotas",
+      "years": [
+        1819,
+        1916
+      ],
+      "branch": "stover",
+      "summary": "Wolfer origin village Bonlanden, Stuttgart, Württemberg, then Güldendorf near Odessa (1819), then the Dakotas.",
+      "stops": [
+        {
+          "label": "Bonlanden",
+          "place_id": "bonlanden",
+          "lat": 48.6667,
+          "lng": 9.2167
+        },
+        {
+          "label": "Güldendorf",
+          "place_id": "güldendorf",
+          "lat": 46.55,
+          "lng": 30.55
+        },
+        {
+          "label": "Campbell Co., SD",
+          "place_id": "campbell-co",
+          "lat": 45.77,
+          "lng": -100.05
+        }
+      ]
+    },
+    {
+      "id": "hepperle-oberstenfeld",
+      "name": "Oberstenfeld → Güldendorf → Dakotas",
+      "years": [
+        1820,
+        1921
+      ],
+      "branch": "stover",
+      "summary": "Hepperle origin village Oberstenfeld, Ludwigsburg, Württemberg, then Güldendorf near Odessa (1820), then the Dakotas.",
+      "stops": [
+        {
+          "label": "Oberstenfeld",
+          "place_id": "oberstenfeld",
+          "lat": 49.0236,
+          "lng": 9.3189
+        },
+        {
+          "label": "Güldendorf",
+          "place_id": "güldendorf",
+          "lat": 46.55,
+          "lng": 30.55
+        },
+        {
+          "label": "Herreid, SD",
+          "place_id": "herreid",
+          "lat": 45.838,
+          "lng": -100.072
+        }
+      ]
+    },
+    {
+      "id": "stover-pa-va-ga",
+      "name": "Oley, PA → Botetourt, VA → White / Gilmer, GA",
+      "years": [
+        1720,
+        1901
+      ],
+      "branch": "stover",
+      "summary": "Direct paternal Stover trail: Abraham Stover in Oley Township, Berks Co., PA; Jeremiah and Jacob in Botetourt Co., VA; Jacob and Elisha into White and Gilmer Counties, Georgia.",
+      "stops": [
+        {
+          "label": "Oley Twp., PA",
+          "place_id": "oley",
+          "lat": 40.3865,
+          "lng": -75.7899
+        },
+        {
+          "label": "Botetourt Co., VA",
+          "place_id": "botetourt",
+          "lat": 37.55,
+          "lng": -79.81
+        },
+        {
+          "label": "White Co., GA",
+          "place_id": "white-county",
+          "lat": 34.646,
+          "lng": -83.747
+        },
+        {
+          "label": "Gilmer Co., GA",
+          "place_id": "gilmer",
+          "lat": 34.69,
+          "lng": -84.46
+        }
+      ]
+    },
+    {
+      "id": "holden-va-sc-ga",
+      "name": "Virginia → South Carolina → Gilmer Co., GA",
+      "years": [
+        1742,
+        1866
+      ],
+      "branch": "stover",
+      "summary": "Holden line: Richard Holden Sr. born in Virginia (1742), later South Carolina; Uriah Holden died in Gilmer County, Georgia. Bearden and Johnson families also settled Gilmer County.",
+      "stops": [
+        {
+          "label": "Virginia",
+          "place_id": "virginia",
+          "lat": 37.4316,
+          "lng": -78.6569
+        },
+        {
+          "label": "South Carolina",
+          "place_id": "south-carolina",
+          "lat": 33.8361,
+          "lng": -81.1637
+        },
+        {
+          "label": "Pickens Co., SC",
+          "place_id": "pickens-sc",
+          "lat": 34.883,
+          "lng": -82.707
+        },
+        {
+          "label": "Gilmer Co., GA",
+          "place_id": "gilmer",
+          "lat": 34.69,
+          "lng": -84.46
+        }
+      ]
+    },
+    {
+      "id": "stiles-va-ga-nc",
+      "name": "Virginia → Savannah → Haywood / Jackson, NC",
+      "years": [
+        1757,
+        1833
+      ],
+      "branch": "stover",
+      "summary": "Sgt. John Stiles Sr. born in Virginia, enlisted 4 Mar 1776 in Savannah, GA, and died in Haywood/Jackson County, NC, buried at Dills Cemetery, Sylva.",
+      "stops": [
+        {
+          "label": "Virginia",
+          "place_id": "virginia",
+          "lat": 37.4316,
+          "lng": -78.6569
+        },
+        {
+          "label": "Savannah, GA",
+          "place_id": "savannah",
+          "lat": 32.0809,
+          "lng": -81.0912
+        },
+        {
+          "label": "Haywood Co., NC",
+          "place_id": "haywood",
+          "lat": 35.55,
+          "lng": -82.98
+        },
+        {
+          "label": "Sylva, NC",
+          "place_id": "sylva",
+          "lat": 35.3737,
+          "lng": -83.2257
         }
       ]
     }

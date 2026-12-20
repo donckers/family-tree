@@ -16,6 +16,7 @@ REQUIRED = [
     "pruned-branches.json",
     "locations.json",
     "migrations.json",
+    "source-public-family-tree.json",
 ]
 
 
@@ -38,10 +39,21 @@ def main() -> None:
     locations = load("locations.json")
     migrations = load("migrations.json")
 
+    source = load("source-public-family-tree.json")
+    source_living = [
+        rec.get("name")
+        for rec in source.get("people", {}).values()
+        if str(rec.get("living_status", "")).lower() != "deceased"
+    ]
+    if source_living:
+        raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
+    if len(source.get("people") or {}) != 132:
+        raise SystemExit(f"Expected 132 source people, found {len(source.get('people') or {})}")
+
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
-    if len(ancestors) != 116:
-        raise SystemExit(f"Expected 116 verified ancestors, found {len(ancestors)}")
+    if len(ancestors) != 132:
+        raise SystemExit(f"Expected 132 verified ancestors, found {len(ancestors)}")
 
     living = [
         p["name"]
@@ -60,8 +72,8 @@ def main() -> None:
         if edge["a"] not in ids or edge["b"] not in ids:
             raise SystemExit(f"Broken spouse edge: {edge}")
 
-    if len(pruned["pruned_branches"]) != 7:
-        raise SystemExit("Expected 7 pruned branches")
+    if len(pruned["pruned_branches"]) != 8:
+        raise SystemExit("Expected 8 pruned branches")
     if len(pruned["non_tree_spouses"]) != 4:
         raise SystemExit("Expected 4 historical non-tree spouses")
 

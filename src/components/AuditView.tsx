@@ -7,7 +7,7 @@ export function AuditView({ archive }: { archive: Archive }) {
       <div className="hero">
         <h1>Pruned branches & audit log</h1>
         <p className="muted">
-          Seven disproved or conflated lines were removed during the Phase 1–7 audit. Four historical spouses remain documented because they are part of the record, not the bloodline pedigree.
+          Eight disproved or conflated lines were removed during the Phase 1–8 audit, including the Richard Estill Oldham / Uriah Holden surname conflation. Four historical spouses remain documented because they are part of the record, not the bloodline pedigree.
         </p>
       </div>
       <h2>Pruned branches</h2>
@@ -22,8 +22,8 @@ export function AuditView({ archive }: { archive: Archive }) {
             <h3 style={{ fontFamily: "var(--serif)" }}>{branch.label}</h3>
             <p>{branch.reason}</p>
             <p><strong>Replaced by:</strong> {branch.replaced_by}</p>
-            <div className="muted">GEDCOM: {branch.gedcom_ids.join(", ")}</div>
-            {branch.sources.map((source) => (
+            <div className="muted">GEDCOM: {branch.gedcom_ids.join(", ") || "none"}</div>
+            {(branch.sources || []).map((source) => (
               <div key={source}>
                 {isExternal(source) ? <a href={source} target="_blank" rel="noreferrer">{source}</a> : source}
               </div>

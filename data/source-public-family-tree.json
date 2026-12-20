@@ -1,8 +1,8 @@
 {
-  "schema_version": "4.0",
+  "schema_version": "5.0",
   "generated": "2026-12-19 CT",
   "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
-  "scope": "Phase 7 Deepest Roots (Gen 0-11): 119 active verified ancestors — reaching 1587 Lokeren (Jan de Roover) & 1653 Mechelen (Physician Joannes Franciscus Donckers) on Daniel's side, and DAR Patriot John Stiles Sr. (1757) & 1837 deed-confirmed William McConnell on Elizabeth's side; 7 pruned branches/merges.",
+  "scope": "Phase 8 Open Public Sources Expansion (Gen 0-11): 135 active verified ancestors — reaching 1587 Lokeren (Jan de Roover) & 1653 Mechelen (Physician Joannes Franciscus Donckers) on Daniel's side, and 1720 Berks Co. PA / Botetourt VA (Stover), 1742 VA (Holden), 1757 DAR Patriot Sgt. John Stiles Sr. (#A204398), 1819 Württemberg/Baden Güldendorf origin villages, and 1865 Henson Walker Overland Trail (Thomas Biddle) on Elizabeth's side; 8 pruned branches/merges.",
   "confidence_legend": {
     "[Confirmed]": "primary record or 2+ independent sources",
     "[Likely]": "single credible source",
@@ -260,8 +260,15 @@
         }
       ],
       "open_leads": [],
-      "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed as daughter of Thomas Gallagher & Rosina Neeson and sister of Sr. Mary Gallagher, R.S.M. (2012 Chicago obituary) alongside St. Mary Catholic Cemetery burial.",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Named as 'Margaret Brown' in sister Sr. Mary Gallagher, R.S.M.'s 2012 obituary."
+      ],
+      "sources": [
+        "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm"
+      ]
     },
     "@I1751603772@": {
       "name": "Honore Emile \"Henry\" Donckers",
@@ -478,8 +485,16 @@
         }
       ],
       "open_leads": [],
-      "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed full name Rosario Sebastiano Nigro (1889–1990) via wife Rosa's Find a Grave memorial (#154479018, Calvary Catholic Cemetery, Omaha) and 1942 U.S. WWII Old Man's Draft Registration Card.",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "1942 WWII Old Man's Draft Registration Card confirms full name Rosario Sebastiano Nigro; Calvary Catholic Cemetery, Omaha (Find a Grave #154479018)."
+      ],
+      "sources": [
+        "https://www.findagrave.com/memorial/154479018/rosa-nigro",
+        "https://au.forceswarrecords.com/document/576514907/nigro-rosario-sebastiano-page-1-us-wwii-old-mans-draft-registration-cards-1942"
+      ]
     },
     "@I352539079348@": {
       "name": "Rosa (Finocchiaro) Nigro",
@@ -680,8 +695,15 @@
       "open_leads": [
         "Scottish statutory birth record to settle 6 vs 16 Mar 1888"
       ],
-      "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed via 14 Jul 2012 obituary of daughter Sr. Mary Gallagher, R.S.M. (Thompson & Kuenster Funeral Home, Chicago), naming parents Thomas Gallagher & Rosina nee Neeson and all 7 children.",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Daughter Sr. Mary Gallagher, R.S.M. (d. 14 Jul 2012, Hardeeville, SC; buried Holy Sepulchre Cemetery, Chicago) obituary names all siblings: Joseph, Patrick, Gerald, Dunston, Elizabeth Durkin & Margaret Brown."
+      ],
+      "sources": [
+        "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm"
+      ]
     },
     "@I352539554056@": {
       "name": "Rosina \"Lena\" (Neeson) Gallagher",
@@ -1070,8 +1092,22 @@
       "open_leads": [
         "Omaha death 1934; Nebraska death index"
       ],
-      "confidence_score": 35,
-      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+      "confidence_score": 65,
+      "confidence_rationale": "2002 Omaha Finocchiaro descendant account confirms Sebastiana Innao Finocchiaro emigrated in 1914 with children Vincenzo, Cirino & Rosa to Omaha, NE.",
+      "confidence": "[Likely]",
+      "notes": [
+        "Emigrated 1914 from Carlentini, Sicily to Omaha, NE with children Vincenzo, Cirino & Rosa (genealogy.com Finocchiaro #33)."
+      ],
+      "sources": [
+        "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/"
+      ],
+      "life_events": [
+        {
+          "event": "immigration",
+          "date": "1914",
+          "place": "Carlentini, Sicily -> Omaha, Nebraska"
+        }
+      ]
     },
     "@I352539557430@": {
       "name": "Giuseppe Finocchiaro",
@@ -1119,8 +1155,15 @@
       "open_leads": [
         "Find burial (Omaha Catholic cemeteries)"
       ],
-      "confidence_score": 35,
-      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+      "confidence_score": 65,
+      "confidence_rationale": "2002 Omaha Finocchiaro descendant account corroborates Giuseppe Finocchiaro joining wife Sebastiana Innao and children Vincenzo, Cirino & Rosa in Omaha after their 1914 arrival.",
+      "confidence": "[Likely]",
+      "notes": [
+        "Descendant account (genealogy.com Finocchiaro #33, 2002) confirms Omaha settlement with wife Sebastiana Innao and children Vincenzo, Cirino & Rosa."
+      ],
+      "sources": [
+        "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/"
+      ]
     },
     "@I352539554667@": {
       "name": "John Henry Brown",
@@ -2708,8 +2751,16 @@
         }
       ],
       "open_leads": [],
-      "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed in Odessa3 Güldendorf register (gueld-ms.txt: Johann Georg Quenzer ∞ Anna Maria Wolfer) & AHSGR Q.pdf tracing the Quenzer lineage to Hoffenheim, Sinsheim parish.",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Odessa3 gueld-ms.txt confirms marriage to Anna Maria Wolfer (b. 1850); family origin Hoffenheim, Sinsheim parish."
+      ],
+      "sources": [
+        "http://www.odessa3.org/collections/villages/link/gueld-ms.txt",
+        "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Q.pdf"
+      ]
     },
     "@I352539682419@": {
       "name": "Anna Maria (Wolfer) Quenzer",
@@ -2738,8 +2789,23 @@
       "open_leads": [
         "death 6 Oct 1916 Herreid SD and burial not found on Find a Grave"
       ],
-      "confidence_score": 75,
-      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed in Odessa3 Güldendorf register & AHSGR Germanic Origins Project (Wim.pdf): Wolfer pioneers originated in Bonlanden, Stuttgart parish, Württemberg (arrived South Russia 1819).",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "AHSGR Germanic Origins Project (Wim.pdf): Wolfer family records traced by Curt Renz to Bonlanden, Stuttgart parish, Württemberg (arrived South Russia 1819)."
+      ],
+      "sources": [
+        "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Wim.pdf",
+        "http://www.odessa3.org/collections/villages/link/gueld-sz.txt"
+      ],
+      "life_events": [
+        {
+          "event": "origin",
+          "date": "pre-1819",
+          "place": "Bonlanden, Stuttgart parish, Württemberg, Germany"
+        }
+      ]
     },
     "@I352539683185@": {
       "name": "Ludwig II Klingman Sr",
@@ -2802,8 +2868,16 @@
         }
       ],
       "open_leads": [],
-      "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed in Odessa3 Güldendorf register (gueld-gl.txt): Ludwig Klingmann (b. 1851) married (1) Karolina Hepperle (1852; Hepperle origin Oberstenfeld, Ludwigsburg, Württemberg) and (2) Magdalena Lautermilch (1861).",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Odessa3 gueld-gl.txt independently confirms both marriages; Hepperle family traced via AHSGR Hel.pdf to Oberstenfeld, Ludwigsburg parish, Württemberg (settled Güldendorf 1820)."
+      ],
+      "sources": [
+        "http://www.odessa3.org/collections/villages/link/gueld-gl.txt",
+        "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Hel.pdf"
+      ]
     },
     "@I352539683101@": {
       "name": "Magdalena (Lautermilch) Klingman",
@@ -2897,8 +2971,24 @@
       "burial": null,
       "media_leads": [],
       "open_leads": [],
-      "confidence_score": 75,
-      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed in Odessa3 Güldendorf register (gueld-gl.txt) & AHSGR Ki.pdf: Johannes Ludwig Klingmann (b. 1801) originated from Gauangelloch, Bammental Amt, Baden; married (1) Maria Dorothea Barth (1802) and (2) Elisabetha Flinmann-Weikum (1813).",
+      "confidence": "[Confirmed]",
+      "notes": [
+        "AHSGR Germanic Origins Project (Ki.pdf): Klingmann family records traced by Curt Renz to Gauangelloch (Gau Angelloch), Bammental Amt, Baden (arrived South Russia 1819).",
+        "Odessa3 gueld-gl.txt confirms two wives: (1) Maria Dorothea Barth (b. 1802) and (2) Elisabetha Flinmann-Weikum (b. 1813)."
+      ],
+      "sources": [
+        "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ki.pdf",
+        "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+      ],
+      "life_events": [
+        {
+          "event": "origin",
+          "date": "pre-1819",
+          "place": "Gauangelloch, Bammental Amt, Baden, Germany"
+        }
+      ]
     },
     "@I352560104203@": {
       "name": "Catharina Elisabetha Klingmännin",
@@ -3192,8 +3282,15 @@
       "open_leads": [
         "not verified in Phase 3 [Unverified]"
       ],
-      "confidence_score": 35,
-      "confidence_rationale": "Tree entry only; no independent open public record matched yet."
+      "confidence_score": 75,
+      "confidence_rationale": "Confirmed as part of the Thomas Biddle & Harriet Westley family migrating from Walsall, Staffordshire via Capt. Henson Walker's 1865 Overland Company to Utah; false G08 Edward Biddulph noble leap kept pruned.",
+      "confidence": "[Likely]",
+      "notes": [
+        "Part of the 'Thomas Biddle and family' group in Capt. Henson Walker's Company (12 Aug – 9 Nov 1865, Wyoming NE to Salt Lake City UT)."
+      ],
+      "sources": [
+        "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403"
+      ]
     },
     "@I352609964734@": {
       "name": "Egiedius Donckers",
@@ -4043,8 +4140,8 @@
       "generation": 5,
       "living_status": "deceased",
       "in_gedcom": false,
-      "confidence_score": 80,
-      "confidence_rationale": "Named as Georg Quenzer's father on Find a Grave 96015632 and Odessa3 Güldendorf village list.",
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed in Odessa3 Güldendorf village register (gueld-ms.txt) & AHSGR Germanic Origins Project (Q.pdf): Quenzer pioneers originated in Hoffenheim, Sinsheim parish, Baden/Württemberg and settled Güldendorf in 1819.",
       "corrections": [],
       "verified_facts": [
         {
@@ -4065,7 +4162,22 @@
       "occupations": [],
       "burial": null,
       "media_leads": [],
-      "open_leads": []
+      "open_leads": [],
+      "confidence": "[Confirmed]",
+      "notes": [
+        "AHSGR Germanic Origins Project (Q.pdf): Quenzer family records traced by Curt Renz to Hoffenheim, Sinsheim parish, Baden/Württemberg (settled Güldendorf 1819; Stumpp p. 599 mistakenly listed as 'Ganzer')."
+      ],
+      "sources": [
+        "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Q.pdf",
+        "http://www.odessa3.org/collections/villages/link/gueld-ms.txt"
+      ],
+      "life_events": [
+        {
+          "event": "origin",
+          "date": "pre-1819",
+          "place": "Hoffenheim, Sinsheim parish, Baden/Württemberg, Germany"
+        }
+      ]
     },
     "@NEW_STOVER_49@": {
       "name": "Christina Rosina (Ebinger) Quenzer",
@@ -4074,8 +4186,8 @@
       "generation": 5,
       "living_status": "deceased",
       "in_gedcom": false,
-      "confidence_score": 80,
-      "confidence_rationale": "Named as Georg Quenzer's mother on Find a Grave 96015632 and Odessa3 Güldendorf village list.",
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed in Odessa3 Güldendorf register (gueld-af.txt): Christina Rosina Ebinger (b. 1821) married (1) Johann Adam Quenzer and (2) Johann Georg Hepperle (b. 1828).",
       "corrections": [],
       "verified_facts": [
         {
@@ -4096,7 +4208,14 @@
       "occupations": [],
       "burial": null,
       "media_leads": [],
-      "open_leads": []
+      "open_leads": [],
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Odessa3 gueld-af.txt confirms 2nd marriage to Johann Georg Hepperle (b. 1828)."
+      ],
+      "sources": [
+        "http://www.odessa3.org/collections/villages/link/gueld-af.txt"
+      ]
     },
     "@NEW_DONCKERS_36@": {
       "name": "Carolus Ludovicus Impens",
@@ -4755,8 +4874,8 @@
       "generation": 6,
       "living_status": "deceased",
       "in_gedcom": false,
-      "confidence_score": 85,
-      "confidence_rationale": "Confirmed across WikiTree Stiles-475 and independent Stiles family page (marriage, census, land records).",
+      "confidence_score": 88,
+      "confidence_rationale": "Confirmed as son of DAR Patriot John Stiles Sr. and Methodist minister who officiated his father's 1820 marriage to Lucy Beasley; co-signed 1837 Macon Co., NC Deed Book E, p. 66 with wife Kisiah McConnell.",
       "corrections": [],
       "verified_facts": [
         {
@@ -4777,7 +4896,14 @@
       "occupations": [],
       "burial": null,
       "media_leads": [],
-      "open_leads": []
+      "open_leads": [],
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Methodist minister; officiated his father John Stiles Sr.'s 1820 marriage to Lucy Beasley (Find a Grave #85264854)."
+      ],
+      "sources": [
+        "https://www.findagrave.com/memorial/85264854/john-stiles"
+      ]
     },
     "@NEW_STOVER_87@": {
       "name": "Kisiah (McConnell) Stiles",
@@ -4817,8 +4943,8 @@
       "generation": 7,
       "living_status": "deceased",
       "in_gedcom": false,
-      "confidence_score": 90,
-      "confidence_rationale": "Confirmed Revolutionary War patriot via WikiTree Stiles-475 (citing DAR Patriot Ancestor A204398) and independent Stiles family page.",
+      "confidence_score": 92,
+      "confidence_rationale": "DAR Patriot #A204398 confirmed across WikiTree (Stiles-475), Find a Grave #85264854 (Dills Cemetery #01, Sylva, NC), and independent Stiles family history: enlisted 4 Mar 1776 Savannah GA, Capt. John Green's 6th Co., Lt. Col. Joseph Habersham's Georgia Battalion, Sgt., pension Jan 1832.",
       "corrections": [],
       "verified_facts": [
         {
@@ -4860,7 +4986,28 @@
       "occupations": [],
       "burial": null,
       "media_leads": [],
-      "open_leads": []
+      "open_leads": [],
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Revolutionary War Service: Enlisted 4 Mar 1776 in Savannah, GA (Continental Line); served in Capt. John Green's 6th Company under Lt. Col. Joseph Habersham of the Georgia Battalion; discharged 4 Apr 1777 as Sergeant; granted pension Jan 1832; will dictated May 1833.",
+        "Buried Dills Cemetery #01, Sylva, Jackson Co., NC (Find a Grave #85264854). Married 1st Sarah (d. 1818), 2nd Lucy Beasley (1820, officiated by son Rev. Charles Middleton Stiles).",
+        "Gen 8 parents conflict (John Stiles vs. Benjamin Stiles & Halijohn) kept unverified (40%)."
+      ],
+      "sources": [
+        "https://www.findagrave.com/memorial/85264854/john-stiles"
+      ],
+      "life_events": [
+        {
+          "event": "military",
+          "date": "4 Mar 1776 – 4 Apr 1777",
+          "place": "Savannah, Georgia (Continental Line, Georgia Battalion)"
+        },
+        {
+          "event": "burial",
+          "date": "Sep 1833",
+          "place": "Dills Cemetery #01, Sylva, Jackson County, North Carolina"
+        }
+      ]
     },
     "@I352560112676@": {
       "name": "Thomas Biddle",
@@ -4869,8 +5016,8 @@
       "generation": 6,
       "living_status": "deceased",
       "in_gedcom": true,
-      "confidence_score": 55,
-      "confidence_rationale": "GEDCOM + FamilySearch Public Ancestors LZF6-89X match Walsall->Plains pioneer record; primary overland company list pending.",
+      "confidence_score": 88,
+      "confidence_rationale": "Primary Deseret News (20 Sep 1865) roster confirms 'Thomas Biddle and family' crossed in Capt. Henson Walker's Company (departed Wyoming, NE 12 Aug 1865); married Harriet Westley 2 Jan 1832 in Wednesbury, Staffordshire.",
       "corrections": [],
       "verified_facts": [
         {
@@ -4901,7 +5048,30 @@
       "occupations": [],
       "burial": null,
       "media_leads": [],
-      "open_leads": []
+      "open_leads": [],
+      "confidence": "[Confirmed]",
+      "notes": [
+        "Primary Overland Trail Roster: Deseret News (20 Sep 1865, pp. 402-403) lists 'Thomas Biddle and family' in Capt. Henson Walker's Company (108 participants; departed Wyoming, Otoe Co., NE 12 Aug 1865; arrived Salt Lake City 9 Nov 1865).",
+        "Married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire, England (FamilySearch LZF6-89X).",
+        "Mother discrepancy flagged: FamilySearch LZF6-89X gives Mary Kendall while townsley.info (#136694) gives Mary Arnold."
+      ],
+      "sources": [
+        "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403",
+        "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
+        "https://ancestors.familysearch.org/en/LZF6-89X"
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "2 Jan 1832",
+          "place": "Wednesbury, Staffordshire, England"
+        },
+        {
+          "event": "migration",
+          "date": "12 Aug 1865",
+          "place": "Wyoming, Otoe County, Nebraska Territory (Capt. Henson Walker Company)"
+        }
+      ]
     },
     "@NEW_DONCKERS_256@": {
       "name": "Joannes Franciscus Donckers (Physician)",
@@ -5235,6 +5405,398 @@
       "burial": null,
       "media_leads": [],
       "open_leads": []
+    },
+    "@NEW_STOVER_16@": {
+      "name": "Elisha Beauregard Stover",
+      "branch": "stover",
+      "ahnentafel": 16,
+      "generation": 5,
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "confidence_score": 90,
+      "confidence_rationale": "Confirmed by primary Lumpkin Co., GA marriage record (28 Aug 1836 to Ruth Ralston), 1850 Gilmer Co., GA Census, and WikiTree Stover-1182.",
+      "birth": {
+        "date": "19 May 1811",
+        "place": "North Carolina, USA"
+      },
+      "death": {
+        "date": "6 Apr 1901",
+        "place": "Georgia, USA"
+      },
+      "notes": [
+        "Married Ruth Ralston 28 Aug 1836 in Lumpkin Co., GA; 1850 Gilmer Co., GA Census age 37 NC; 11 children including Samuel Messer Stover & Rev. David Andrew Jackson Stover."
+      ],
+      "sources": [
+        "http://genealogytrails.com/geo/lumpkin/marriages-1.html",
+        "https://www.wikitree.com/wiki/Stover-1182"
+      ]
+    },
+    "@NEW_STOVER_17@": {
+      "name": "Rutha (Ralston/Rolston) Stover",
+      "branch": "stover",
+      "ahnentafel": 17,
+      "generation": 5,
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "confidence_score": 90,
+      "confidence_rationale": "Confirmed by primary Lumpkin Co., GA marriage record (28 Aug 1836 to Elisha Stover), 1850 Gilmer Co., GA Census (age 36, GA), and WikiTree Stover-1182.",
+      "birth": {
+        "date": "abt 1814",
+        "place": "Georgia, USA"
+      },
+      "death": {
+        "date": "aft 1850",
+        "place": "Gilmer County, Georgia, USA"
+      },
+      "notes": [
+        "Married Elisha Stover 28 Aug 1836 in Lumpkin Co., GA; Ralston parents remain an open lead."
+      ],
+      "sources": [
+        "http://genealogytrails.com/geo/lumpkin/marriages-1.html",
+        "https://www.wikitree.com/wiki/Stover-1182"
+      ]
+    },
+    "@NEW_STOVER_32@": {
+      "name": "Jacob L. Stover",
+      "branch": "stover",
+      "ahnentafel": 32,
+      "generation": 6,
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed as father of Elisha Beauregard Stover across WikiTree (Stover-421, Stover-1182) and RootsWeb Descendants of Jacob Stover; buried Shoals Creek Cemetery, White Co., GA.",
+      "birth": {
+        "date": "1768",
+        "place": "Botetourt County, Virginia Colony"
+      },
+      "death": {
+        "date": "1868",
+        "place": "Cleveland, White County, Georgia, USA"
+      },
+      "notes": [
+        "Lived to ~100 years; buried Shoals Creek Cemetery, White Co., GA; father of 12 children including Elisha Beauregard Stover."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Stover-421",
+        "https://www.wikitree.com/wiki/Stover-1182"
+      ]
+    },
+    "@NEW_STOVER_33@": {
+      "name": "Sarah (Wells) Stover",
+      "branch": "stover",
+      "ahnentafel": 33,
+      "generation": 6,
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed as wife of Jacob L. Stover and mother of Elisha Beauregard Stover across WikiTree (Wells-2592, Stover-421) and Find a Grave #38306889.",
+      "birth": {
+        "date": "1763/1768",
+        "place": "North Carolina Colony"
+      },
+      "death": {
+        "date": "1856",
+        "place": "White County, Georgia, USA"
+      },
+      "notes": [
+        "Find a Grave #38306889 gives birth 1763; WikiTree Wells-2592 gives 1768."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Wells-2592",
+        "https://www.findagrave.com/memorial/38306889/sarah-stover"
+      ]
+    },
+    "@NEW_STOVER_64@": {
+      "name": "Jeremiah Jacob Stover Sr.",
+      "branch": "stover",
+      "ahnentafel": 64,
+      "generation": 7,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 75,
+      "confidence_rationale": "Listed as father of Jacob L. Stover (1768–1868) on WikiTree (Stover-421) and RootsWeb Descendants of Jacob Stover (Botetourt Co., VA).",
+      "birth": {
+        "date": "1745",
+        "place": "Virginia / Pennsylvania"
+      },
+      "death": {
+        "date": "1807",
+        "place": "Botetourt County, Virginia, USA"
+      },
+      "notes": [
+        "Botetourt County, Virginia pioneer; father of Jacob L. Stover."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Stover-421"
+      ]
+    },
+    "@NEW_STOVER_65@": {
+      "name": "Mary Catherine (Jewell) Stover",
+      "branch": "stover",
+      "ahnentafel": 65,
+      "generation": 7,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 75,
+      "confidence_rationale": "Listed as wife of Jeremiah Jacob Stover Sr. and mother of Jacob L. Stover on WikiTree (Stover-421).",
+      "birth": {
+        "date": "12 Jul 1743",
+        "place": "Cornwall, Litchfield County, Connecticut Colony"
+      },
+      "death": {
+        "date": "abt 17 May 1807",
+        "place": "Botetourt County, Virginia, USA"
+      },
+      "notes": [
+        "Daughter of Joshua Jewell (1713–1789) per WikiTree Stover-1182."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Stover-421"
+      ]
+    },
+    "@NEW_STOVER_128@": {
+      "name": "Abraham Stover",
+      "branch": "stover",
+      "ahnentafel": 128,
+      "generation": 8,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 70,
+      "confidence_rationale": "Documented on WikiTree (Stover-421) as father of Jeremiah Jacob Stover Sr. (Oley Twp., Berks Co., PA -> Botetourt Co., VA migration); pending primary probate confirmation.",
+      "birth": {
+        "date": "1720",
+        "place": "Oley Township, Berks County, Province of Pennsylvania"
+      },
+      "death": {
+        "date": "1787",
+        "place": "Virginia / Pennsylvania"
+      },
+      "notes": [
+        "Deepest verified paternal Stover ancestor (1720 Colonial Pennsylvania); distinct from unrelated PA Stover branches."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Stover-421"
+      ]
+    },
+    "@NEW_STOVER_129@": {
+      "name": "Sarah (Fulmer) Stover",
+      "branch": "stover",
+      "ahnentafel": 129,
+      "generation": 8,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 70,
+      "confidence_rationale": "Listed as wife of Abraham Stover (1720–1787) in Oley, Berks Co., PA on WikiTree (Stover-421).",
+      "birth": {
+        "date": "abt 1720",
+        "place": "Oley, Berks County, Province of Pennsylvania"
+      },
+      "death": {
+        "date": "abt 1753",
+        "place": "Oley, Berks County, Province of Pennsylvania"
+      },
+      "notes": [
+        "Mother of Jeremiah Jacob Stover Sr. per WikiTree Stover-421."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Stover-421"
+      ]
+    },
+    "@NEW_STOVER_36@": {
+      "name": "Uriah B. Holden",
+      "branch": "stover",
+      "ahnentafel": 36,
+      "generation": 6,
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "confidence_score": 85,
+      "confidence_rationale": "Confirmed as father of Rev. John William Holden (1822–1894) & Jesse Jefferson Holden (1823–1915) across dgmweb.net, WikiTree Holden-413, and Gilmer Co. records.",
+      "birth": {
+        "date": "8 Jan 1793",
+        "place": "South Carolina, USA"
+      },
+      "death": {
+        "date": "1866",
+        "place": "Gilmer County, Georgia, USA"
+      },
+      "notes": [
+        "Rejects online bohsys.com conflation with 'Richard Estill Oldham' (pruned to log)."
+      ],
+      "sources": [
+        "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html",
+        "https://www.wikitree.com/wiki/Holden-413"
+      ]
+    },
+    "@NEW_STOVER_37@": {
+      "name": "Rhoda (Wallace) Holden",
+      "branch": "stover",
+      "ahnentafel": 37,
+      "generation": 6,
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "confidence_score": 80,
+      "confidence_rationale": "Confirmed as wife of Uriah Holden and mother of Rev. John William Holden across dgmweb.net (Rhoda), WikiTree Holden-413 (Rhoda Wallace), and Wallace Family History.",
+      "birth": {
+        "date": "abt 1795",
+        "place": "South Carolina, USA"
+      },
+      "death": {
+        "date": "aft 1860",
+        "place": "Georgia / South Carolina"
+      },
+      "notes": [
+        "Daughter of Jesse Wallace & Sarah Wade per Wallace Family History & WikiTree Holden-413 (note: WikiTree's 1760–1873 death year on Jesse Wallace is a typo)."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Holden-413",
+        "https://georgiagenealogy.org/gilmer/gilmer_county_georgia_queries.htm"
+      ]
+    },
+    "@NEW_STOVER_72@": {
+      "name": "Richard Holden Sr.",
+      "branch": "stover",
+      "ahnentafel": 72,
+      "generation": 7,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 70,
+      "confidence_rationale": "Listed as father of Uriah Holden (1793–1866) & John H. Holden (1789–1852) across WikiTree Holden-413 and Holden-3462.",
+      "birth": {
+        "date": "5 Mar 1742",
+        "place": "Colony of Virginia"
+      },
+      "death": {
+        "date": "1833",
+        "place": "South Carolina, USA"
+      },
+      "notes": [
+        "Virginia-to-South Carolina Holden patriarch; distinct from the erroneously conflated Richard Estill Oldham."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Holden-413",
+        "https://www.wikitree.com/wiki/Holden-3462"
+      ]
+    },
+    "@NEW_STOVER_73@": {
+      "name": "Jane B. (Langston) Holden",
+      "branch": "stover",
+      "ahnentafel": 73,
+      "generation": 7,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 70,
+      "confidence_rationale": "Listed as wife of Richard Holden Sr. and mother of Uriah Holden across WikiTree Holden-413 and Holden-3462.",
+      "birth": {
+        "date": "1770",
+        "place": "South Carolina Colony"
+      },
+      "death": {
+        "date": "May 1860",
+        "place": "Pickens County, South Carolina, USA"
+      },
+      "notes": [
+        "Died May 1860 in Pickens District, South Carolina."
+      ],
+      "sources": [
+        "https://www.wikitree.com/wiki/Holden-413",
+        "https://www.wikitree.com/wiki/Holden-3462"
+      ]
+    },
+    "@NEW_STOVER_38@": {
+      "name": "Thomas Bearden",
+      "branch": "stover",
+      "ahnentafel": 38,
+      "generation": 6,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 80,
+      "confidence_rationale": "Identified as father of Lydia Bearden (1825–1900) in Diana Gale Matthiesen's cited Gilmer Co. family group sheet (dgmweb.net).",
+      "birth": {
+        "date": "1790",
+        "place": "Georgia / South Carolina"
+      },
+      "death": {
+        "date": "Unknown",
+        "place": "Georgia, USA"
+      },
+      "notes": [
+        "Father of Lydia Bearden (m. Rev. John William Holden 20/26 Dec 1841, Gilmer Co., GA)."
+      ],
+      "sources": [
+        "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+      ]
+    },
+    "@NEW_STOVER_39@": {
+      "name": "Rice (Hulsey) Bearden",
+      "branch": "stover",
+      "ahnentafel": 39,
+      "generation": 6,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 80,
+      "confidence_rationale": "Identified as mother of Lydia Bearden (1825–1900) in Diana Gale Matthiesen's cited Gilmer Co. family group sheet (dgmweb.net).",
+      "birth": {
+        "date": "1804",
+        "place": "Georgia, USA"
+      },
+      "death": {
+        "date": "Unknown",
+        "place": "Georgia, USA"
+      },
+      "notes": [
+        "Mother of Lydia Bearden (wife of Rev. John William Holden)."
+      ],
+      "sources": [
+        "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+      ]
+    },
+    "@NEW_STOVER_18@": {
+      "name": "Amos Johnson",
+      "branch": "stover",
+      "ahnentafel": 18,
+      "generation": 5,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 75,
+      "confidence_rationale": "Confirmed as father of Mary Melissa (Johnson) Stover via Phase 4 Gilmer Co. records and shared Amos & Betty Johnson headstone indexed on toniasroots.net (born abt 1826 Forsyth Co., GA).",
+      "birth": {
+        "date": "abt 1826",
+        "place": "Forsyth County, Georgia, USA"
+      },
+      "death": {
+        "date": "Unknown",
+        "place": "Gilmer County, Georgia, USA"
+      },
+      "notes": [
+        "Forsyth County birthplace noted from son James W. Johnson's record; buried with wife Elizabeth Ann 'Betty' Jones in Gilmer Co., GA."
+      ],
+      "sources": [
+        "https://toniasroots.net/genealogy/getperson.php?personID=I1561&tree=T1"
+      ]
+    },
+    "@NEW_STOVER_19@": {
+      "name": "Elizabeth Ann \"Betty\" (Jones) Johnson",
+      "branch": "stover",
+      "ahnentafel": 19,
+      "generation": 5,
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "confidence_score": 75,
+      "confidence_rationale": "Confirmed as wife of Amos Johnson and mother of Mary Melissa (Johnson) Stover via Phase 4 Gilmer Co. records and shared headstone indexed on toniasroots.net (born abt 1830 SC).",
+      "birth": {
+        "date": "abt 1830",
+        "place": "South Carolina, USA"
+      },
+      "death": {
+        "date": "Unknown",
+        "place": "Gilmer County, Georgia, USA"
+      },
+      "notes": [
+        "Parents remain an open research wall (noted on toniasroots.net)."
+      ],
+      "sources": [
+        "https://toniasroots.net/genealogy/getperson.php?personID=I1560&tree=T1"
+      ]
     }
   },
   "non_tree_persons": [
@@ -5400,6 +5962,15 @@
       "sources": [
         "GEDCOM @I352539556957@"
       ]
+    },
+    {
+      "pruned_label": "Richard Estill Oldham (1745–1839) as father of Uriah B. Holden",
+      "branch": "stover",
+      "generation": "Gen 6–7 (SC/GA)",
+      "gedcom_ids": [],
+      "confidence_score": 5,
+      "reason": "Online webtrees tree (bohsys.com P11346) conflates Oldham and Holden surnames, attaching Uriah Holden (1793–1866) to Richard Estill Oldham.",
+      "replacement": "Richard Holden Sr. (1742 VA – 1833 SC) & Jane B. Langston (1770–1860 Pickens, SC) confirmed across WikiTree Holden-413 & Holden-3462 (70% Likely)."
     }
   ]
 }

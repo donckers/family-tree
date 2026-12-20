@@ -28,12 +28,36 @@
       "region": "Missouri"
     },
     {
+      "id": "baden",
+      "label": "Baden, Germany",
+      "lat": 48.999,
+      "lng": 8.4,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
+      "id": "bammental",
+      "label": "Bammental, Baden, Germany",
+      "lat": 49.356,
+      "lng": 8.779,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
       "id": "bartow-co",
       "label": "Bartow County, Georgia",
       "lat": 34.24,
       "lng": -84.84,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "berks",
+      "label": "Berks County, Pennsylvania",
+      "lat": 40.416,
+      "lng": -75.926,
+      "country": "United States",
+      "region": "Pennsylvania"
     },
     {
       "id": "beveren",
@@ -58,6 +82,22 @@
       "lng": 30.55,
       "country": "Ukraine",
       "region": "Black Sea German colonies"
+    },
+    {
+      "id": "bonlanden",
+      "label": "Bonlanden, Stuttgart, Württemberg, Germany",
+      "lat": 48.6667,
+      "lng": 9.2167,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "botetourt",
+      "label": "Botetourt County, Virginia",
+      "lat": 37.55,
+      "lng": -79.81,
+      "country": "United States",
+      "region": "Virginia"
     },
     {
       "id": "campbell-co",
@@ -92,12 +132,36 @@
       "region": "Illinois"
     },
     {
+      "id": "cleveland-white",
+      "label": "Cleveland, White County, Georgia",
+      "lat": 34.597,
+      "lng": -83.7632,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
       "id": "cobb-co",
       "label": "Cobb County, Georgia",
       "lat": 33.94,
       "lng": -84.58,
       "country": "United States",
       "region": "Georgia"
+    },
+    {
+      "id": "connecticut",
+      "label": "Connecticut",
+      "lat": 41.6032,
+      "lng": -73.0877,
+      "country": "United States",
+      "region": "Connecticut"
+    },
+    {
+      "id": "cornwall",
+      "label": "Cornwall, Litchfield County, Connecticut",
+      "lat": 41.843,
+      "lng": -73.329,
+      "country": "United States",
+      "region": "Connecticut"
     },
     {
       "id": "corson-co",
@@ -112,6 +176,14 @@
       "label": "Cowee, Macon County, North Carolina",
       "lat": 35.27,
       "lng": -83.43,
+      "country": "United States",
+      "region": "North Carolina"
+    },
+    {
+      "id": "dills-cemetery",
+      "label": "Dills Cemetery, Sylva, North Carolina",
+      "lat": 35.3737,
+      "lng": -83.2257,
       "country": "United States",
       "region": "North Carolina"
     },
@@ -140,6 +212,30 @@
       "region": "Illinois"
     },
     {
+      "id": "forsyth",
+      "label": "Forsyth County, Georgia",
+      "lat": 34.207,
+      "lng": -84.14,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "gauangelloch",
+      "label": "Gauangelloch, Bammental, Baden, Germany",
+      "lat": 49.3333,
+      "lng": 8.75,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
+      "id": "gau-angelloch",
+      "label": "Gauangelloch, Bammental, Baden, Germany",
+      "lat": 49.3333,
+      "lng": 8.75,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
       "id": "georgia",
       "label": "Georgia",
       "lat": 32.1656,
@@ -149,6 +245,14 @@
     },
     {
       "id": "gilmer-co",
+      "label": "Gilmer County, Georgia",
+      "lat": 34.69,
+      "lng": -84.46,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "gilmer",
       "label": "Gilmer County, Georgia",
       "lat": 34.69,
       "lng": -84.46,
@@ -186,6 +290,14 @@
       "lng": -100.072,
       "country": "United States",
       "region": "South Dakota"
+    },
+    {
+      "id": "hoffenheim",
+      "label": "Hoffenheim, Sinsheim, Baden, Germany",
+      "lat": 49.2667,
+      "lng": 8.8333,
+      "country": "Germany",
+      "region": "Baden"
     },
     {
       "id": "indiana",
@@ -228,6 +340,14 @@
       "region": "North Carolina"
     },
     {
+      "id": "litchfield",
+      "label": "Litchfield County, Connecticut",
+      "lat": 41.747,
+      "lng": -73.245,
+      "country": "United States",
+      "region": "Connecticut"
+    },
+    {
       "id": "lodi",
       "label": "Lodi, California",
       "lat": 38.1341,
@@ -242,6 +362,22 @@
       "lng": 3.9934,
       "country": "Belgium",
       "region": "Flanders"
+    },
+    {
+      "id": "ludwigsburg",
+      "label": "Ludwigsburg, Württemberg, Germany",
+      "lat": 48.8974,
+      "lng": 9.1919,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
+      "id": "lumpkin",
+      "label": "Lumpkin County, Georgia",
+      "lat": 34.572,
+      "lng": -84.003,
+      "country": "United States",
+      "region": "Georgia"
     },
     {
       "id": "macon-co",
@@ -300,6 +436,14 @@
       "region": "Flanders"
     },
     {
+      "id": "minneapolis",
+      "label": "Minneapolis, Minnesota",
+      "lat": 44.9778,
+      "lng": -93.265,
+      "country": "United States",
+      "region": "Minnesota"
+    },
+    {
       "id": "motherwell",
       "label": "Motherwell, Scotland",
       "lat": 55.789,
@@ -314,6 +458,14 @@
       "lng": -117.0992,
       "country": "United States",
       "region": "California"
+    },
+    {
+      "id": "north-carolina",
+      "label": "North Carolina",
+      "lat": 35.7596,
+      "lng": -79.0193,
+      "country": "United States",
+      "region": "North Carolina"
     },
     {
       "id": "nc",
@@ -332,6 +484,14 @@
       "region": "Illinois"
     },
     {
+      "id": "oberstenfeld",
+      "label": "Oberstenfeld, Ludwigsburg, Württemberg, Germany",
+      "lat": 49.0236,
+      "lng": 9.3189,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "odessa",
       "label": "Odessa",
       "lat": 46.4825,
@@ -348,12 +508,36 @@
       "region": "Utah"
     },
     {
+      "id": "oley",
+      "label": "Oley Township, Berks County, Pennsylvania",
+      "lat": 40.3865,
+      "lng": -75.7899,
+      "country": "United States",
+      "region": "Pennsylvania"
+    },
+    {
       "id": "omaha",
       "label": "Omaha, Nebraska",
       "lat": 41.2565,
       "lng": -95.9345,
       "country": "United States",
       "region": "Nebraska"
+    },
+    {
+      "id": "otoe",
+      "label": "Otoe County, Nebraska",
+      "lat": 40.65,
+      "lng": -95.85,
+      "country": "United States",
+      "region": "Nebraska"
+    },
+    {
+      "id": "pennsylvania",
+      "label": "Pennsylvania",
+      "lat": 41.2033,
+      "lng": -77.1945,
+      "country": "United States",
+      "region": "Pennsylvania"
     },
     {
       "id": "pickens-sc",
@@ -370,6 +554,14 @@
       "lng": -84.52,
       "country": "United States",
       "region": "Tennessee"
+    },
+    {
+      "id": "salt-lake",
+      "label": "Salt Lake City, Utah",
+      "lat": 40.7608,
+      "lng": -111.891,
+      "country": "United States",
+      "region": "Utah"
     },
     {
       "id": "san-diego",
@@ -412,6 +604,14 @@
       "region": "Sicily"
     },
     {
+      "id": "sinsheim",
+      "label": "Sinsheim, Baden, Germany",
+      "lat": 49.2528,
+      "lng": 8.8786,
+      "country": "Germany",
+      "region": "Baden"
+    },
+    {
       "id": "south-carolina",
       "label": "South Carolina",
       "lat": 33.8361,
@@ -452,12 +652,28 @@
       "region": "California"
     },
     {
+      "id": "stuttgart",
+      "label": "Stuttgart, Württemberg, Germany",
+      "lat": 48.7758,
+      "lng": 9.1829,
+      "country": "Germany",
+      "region": "Württemberg"
+    },
+    {
       "id": "superior",
       "label": "Superior, Wisconsin",
       "lat": 46.7208,
       "lng": -92.1041,
       "country": "United States",
       "region": "Wisconsin"
+    },
+    {
+      "id": "sylva",
+      "label": "Sylva, Jackson County, North Carolina",
+      "lat": 35.3737,
+      "lng": -83.2257,
+      "country": "United States",
+      "region": "North Carolina"
     },
     {
       "id": "toronto",
@@ -516,6 +732,14 @@
       "region": "England"
     },
     {
+      "id": "wednesbury",
+      "label": "Wednesbury, Staffordshire, England",
+      "lat": 52.5514,
+      "lng": -2.0236,
+      "country": "United Kingdom",
+      "region": "England"
+    },
+    {
       "id": "wheaton",
       "label": "Wheaton, Illinois",
       "lat": 41.8661,
@@ -524,12 +748,36 @@
       "region": "Illinois"
     },
     {
+      "id": "white-county",
+      "label": "White County, Georgia",
+      "lat": 34.646,
+      "lng": -83.747,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
+      "id": "white-co",
+      "label": "White County, Georgia",
+      "lat": 34.646,
+      "lng": -83.747,
+      "country": "United States",
+      "region": "Georgia"
+    },
+    {
       "id": "winamac",
       "label": "Winamac, Indiana",
       "lat": 41.0514,
       "lng": -86.6031,
       "country": "United States",
       "region": "Indiana"
+    },
+    {
+      "id": "wyoming-otoe",
+      "label": "Wyoming, Otoe County, Nebraska",
+      "lat": 40.6672,
+      "lng": -95.7389,
+      "country": "United States",
+      "region": "Nebraska"
     },
     {
       "id": "württemberg",
@@ -549,8 +797,25 @@
     }
   ],
   "unresolved_place_strings": [
+    "donckers-6 marriage_place: (Scheidel, Maas) Brown confirmed: b. 31 Aug 1919",
     "donckers-12 death_place: recorded",
     "donckers-19 death_place: tree 18 Jun 1914",
-    "donckers-26 death_place: tree 29 May 1901"
+    "donckers-26 death_place: tree 29 May 1901",
+    "donckers-26 marriage_place: Anna 1881",
+    "stover-36 marriage_place: Lydia Bearden 1841",
+    "stover-48 marriage_place: Christina Rosina Ebinger (b. 1821)",
+    "stover-49 marriage_place: Johann Adam Quenzer",
+    "donckers-37 marriage_place: Carolus Ludovicus Impens 17 Nov 1847",
+    "donckers-38 marriage_place: Antonia Beeldens 21 Feb 1859",
+    "donckers-39 marriage_place: Joseph Van Broeck 21 Feb 1859",
+    "donckers-64 marriage_place: Petronella Hey 27 Apr 1825",
+    "donckers-132 marriage_place: Maria Theresia Peirsman 24 Apr 1781",
+    "stover-172 marriage_place: 1st Sarah (ca. 1754–1818), 2nd Lucy Beasley (1820)",
+    "donckers-256 marriage_place: 1st Joanna Isabella Rottiers (1726), 2nd Anna Maria De Doncker (25 Jan 1763)",
+    "donckers-512 marriage_place: Theresia Elisabeth Viers 24 Jan 1690",
+    "donckers-528 marriage_place: Anna van Acker 15 Jul 1699",
+    "donckers-1056 marriage_place: Elisabeth Van Assel 7 Jan 1657 (7 children)",
+    "donckers-144 marriage_place: Amelberga Cleys 3 May 1774",
+    "donckers-152 marriage_place: Barbara Judoca Peckstadt 25 Apr 1786"
   ]
 }

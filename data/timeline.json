@@ -77,13 +77,28 @@
       ]
     },
     {
+      "id": "evt-1720",
+      "year": 1720,
+      "end_year": 1720,
+      "title": "Abraham Stover born in Oley Township, Berks County, PA",
+      "era": "1750s–1830s Revolution & Frontier",
+      "kind": "life",
+      "summary": "Deepest verified paternal Stover ancestor: Abraham Stover, born 1720 in Oley Township, Berks County, Province of Pennsylvania, with wife Sarah Fulmer.",
+      "people": [
+        "stover-256",
+        "stover-257",
+        "stover-128",
+        "stover-64"
+      ]
+    },
+    {
       "id": "evt-revolution",
       "year": 1776,
       "end_year": 1783,
       "title": "American Revolution — DAR Patriot John Stiles Sr.",
       "era": "1750s–1830s Revolution & Frontier",
       "kind": "era",
-      "summary": "John Stiles Sr., DAR Patriot Ancestor #A204398, served as a private in the Georgia Militia and sergeant in the Continental Army.",
+      "summary": "Sgt. John Stiles Sr., DAR Patriot Ancestor #A204398, enlisted 4 Mar 1776 in Savannah, GA, in Capt. John Green's 6th Company, Lt. Col. Joseph Habersham's Georgia Battalion.",
       "people": [
         "stover-172",
         "stover-86",
@@ -97,7 +112,7 @@
       "title": "Tsar Alexander I Manifesto & Ulm → Güldendorf migration",
       "era": "1817–1865 Migrations & Civil War",
       "kind": "era",
-      "summary": "The 1804 manifesto invited German colonists to New Russia; Württemberg families moved via Ulm toward Güldendorf near Odessa, including the later Quenzer and Klingmann lines.",
+      "summary": "The 1804 manifesto invited German colonists to New Russia. Confirmed origin villages: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), and Wolfer from Bonlanden (Württemberg) reached Güldendorf in 1819; Hepperle from Oberstenfeld followed in 1820.",
       "people": [
         "stover-48",
         "stover-49",
@@ -158,10 +173,10 @@
       "id": "evt-1865",
       "year": 1865,
       "end_year": 1865,
-      "title": "Overland Trail — Thomas Biddle dies on the Plains",
+      "title": "Overland Trail — Henson Walker Company, 1865",
       "era": "1817–1865 Migrations & Civil War",
       "kind": "era",
-      "summary": "Thomas Biddle died in August 1865 crossing the American Plains; Harriet Westley continued to Ogden, Utah.",
+      "summary": "The 20 Sep 1865 Deseret News roster lists Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and arrived in Salt Lake City on 9 Nov 1865.",
       "people": [
         "stover-114",
         "stover-57",
@@ -286,6 +301,22 @@
       "place": "Lokeren"
     },
     {
+      "id": "ms-b-stover-256",
+      "year": 1720,
+      "person_id": "stover-256",
+      "kind": "birth",
+      "title": "Abraham Stover born",
+      "place": "Oley Township, Berks County, Province of Pennsylvania"
+    },
+    {
+      "id": "ms-b-stover-257",
+      "year": 1720,
+      "person_id": "stover-257",
+      "kind": "birth",
+      "title": "Sarah (Fulmer) Stover born",
+      "place": "Oley, Berks County, Province of Pennsylvania"
+    },
+    {
       "id": "ms-d-donckers-512",
       "year": 1732,
       "person_id": "donckers-512",
@@ -302,12 +333,44 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-b-stover-144",
+      "year": 1742,
+      "person_id": "stover-144",
+      "kind": "birth",
+      "title": "Richard Holden Sr. born",
+      "place": "Colony of Virginia"
+    },
+    {
+      "id": "ms-b-stover-129",
+      "year": 1743,
+      "person_id": "stover-129",
+      "kind": "birth",
+      "title": "Mary Catherine (Jewell) Stover born",
+      "place": "Cornwall, Litchfield County, Connecticut Colony"
+    },
+    {
+      "id": "ms-b-stover-128",
+      "year": 1745,
+      "person_id": "stover-128",
+      "kind": "birth",
+      "title": "Jeremiah Jacob Stover Sr. born",
+      "place": "Virginia / Pennsylvania"
+    },
+    {
       "id": "ms-b-donckers-132",
       "year": 1748,
       "person_id": "donckers-132",
       "kind": "birth",
       "title": "Josephus De Roover born",
       "place": "Kieldrecht (Austrian Netherlands)"
+    },
+    {
+      "id": "ms-d-stover-257",
+      "year": 1753,
+      "person_id": "stover-257",
+      "kind": "death",
+      "title": "Sarah (Fulmer) Stover died",
+      "place": "Oley, Berks County, Province of Pennsylvania"
     },
     {
       "id": "ms-b-stover-172",
@@ -332,6 +395,30 @@
       "kind": "birth",
       "title": "Petrus Josephus Donckers born",
       "place": "Melsbroek (Austrian Netherlands)"
+    },
+    {
+      "id": "ms-b-stover-65",
+      "year": 1763,
+      "person_id": "stover-65",
+      "kind": "birth",
+      "title": "Sarah (Wells) Stover born",
+      "place": "North Carolina Colony"
+    },
+    {
+      "id": "ms-b-stover-64",
+      "year": 1768,
+      "person_id": "stover-64",
+      "kind": "birth",
+      "title": "Jacob L. Stover born",
+      "place": "Botetourt County, Virginia Colony"
+    },
+    {
+      "id": "ms-b-stover-145",
+      "year": 1770,
+      "person_id": "stover-145",
+      "kind": "birth",
+      "title": "Jane B. (Langston) Holden born",
+      "place": "South Carolina Colony"
     },
     {
       "id": "ms-b-donckers-68",
@@ -374,6 +461,22 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-d-stover-256",
+      "year": 1787,
+      "person_id": "stover-256",
+      "kind": "death",
+      "title": "Abraham Stover died",
+      "place": "Virginia / Pennsylvania"
+    },
+    {
+      "id": "ms-b-stover-74",
+      "year": 1790,
+      "person_id": "stover-74",
+      "kind": "birth",
+      "title": "Thomas Bearden born",
+      "place": "Georgia / South Carolina"
+    },
+    {
       "id": "ms-b-donckers-76",
       "year": 1791,
       "person_id": "donckers-76",
@@ -390,12 +493,28 @@
       "place": "Lincoln Co., NC"
     },
     {
+      "id": "ms-b-stover-72",
+      "year": 1793,
+      "person_id": "stover-72",
+      "kind": "birth",
+      "title": "Uriah B. Holden born",
+      "place": "South Carolina, USA"
+    },
+    {
       "id": "ms-b-donckers-70",
       "year": 1795,
       "person_id": "donckers-70",
       "kind": "birth",
       "title": "Bavo Moenssens born",
       "place": "Kallo"
+    },
+    {
+      "id": "ms-b-stover-73",
+      "year": 1795,
+      "person_id": "stover-73",
+      "kind": "birth",
+      "title": "Rhoda (Wallace) Holden born",
+      "place": "South Carolina, USA"
     },
     {
       "id": "ms-b-stover-87",
@@ -438,6 +557,14 @@
       "place": "Kieldrecht (French département de l'Escaut)"
     },
     {
+      "id": "ms-b-stover-75",
+      "year": 1804,
+      "person_id": "stover-75",
+      "kind": "birth",
+      "title": "Rice (Hulsey) Bearden born",
+      "place": "Georgia, USA"
+    },
+    {
       "id": "ms-b-stover-114",
       "year": 1805,
       "person_id": "stover-114",
@@ -446,12 +573,44 @@
       "place": "Walsall, Staffordshire, England"
     },
     {
+      "id": "ms-d-stover-128",
+      "year": 1807,
+      "person_id": "stover-128",
+      "kind": "death",
+      "title": "Jeremiah Jacob Stover Sr. died",
+      "place": "Botetourt County, Virginia, USA"
+    },
+    {
+      "id": "ms-d-stover-129",
+      "year": 1807,
+      "person_id": "stover-129",
+      "kind": "death",
+      "title": "Mary Catherine (Jewell) Stover died",
+      "place": "Botetourt County, Virginia, USA"
+    },
+    {
+      "id": "ms-b-stover-32",
+      "year": 1811,
+      "person_id": "stover-32",
+      "kind": "birth",
+      "title": "Elisha Beauregard Stover born",
+      "place": "North Carolina, USA"
+    },
+    {
       "id": "ms-b-donckers-34",
       "year": 1813,
       "person_id": "donckers-34",
       "kind": "birth",
       "title": "Josephus Cavens born",
       "place": "Kallo"
+    },
+    {
+      "id": "ms-b-stover-33",
+      "year": 1814,
+      "person_id": "stover-33",
+      "kind": "birth",
+      "title": "Rutha (Ralston/Rolston) Stover born",
+      "place": "Georgia, USA"
     },
     {
       "id": "ms-b-stover-42",
@@ -534,6 +693,14 @@
       "place": "Melsele, Beveren-Waas"
     },
     {
+      "id": "ms-b-stover-34",
+      "year": 1826,
+      "person_id": "stover-34",
+      "kind": "birth",
+      "title": "Amos Johnson born",
+      "place": "Forsyth County, Georgia, USA"
+    },
+    {
       "id": "ms-b-donckers-39",
       "year": 1828,
       "person_id": "donckers-39",
@@ -558,6 +725,14 @@
       "place": "Kieldrecht"
     },
     {
+      "id": "ms-b-stover-35",
+      "year": 1830,
+      "person_id": "stover-35",
+      "kind": "birth",
+      "title": "Elizabeth Ann \"Betty\" (Jones) Johnson born",
+      "place": "South Carolina, USA"
+    },
+    {
       "id": "ms-d-donckers-128",
       "year": 1831,
       "person_id": "donckers-128",
@@ -572,6 +747,14 @@
       "kind": "death",
       "title": "John Stiles Sr. (DAR Patriot #A204398) died",
       "place": "Haywood/Jackson Co., NC"
+    },
+    {
+      "id": "ms-d-stover-144",
+      "year": 1833,
+      "person_id": "stover-144",
+      "kind": "death",
+      "title": "Richard Holden Sr. died",
+      "place": "South Carolina, USA"
     },
     {
       "id": "ms-d-donckers-66",
@@ -646,6 +829,14 @@
       "place": "prob. Polk Co., TN"
     },
     {
+      "id": "ms-d-stover-33",
+      "year": 1850,
+      "person_id": "stover-33",
+      "kind": "death",
+      "title": "Rutha (Ralston/Rolston) Stover died",
+      "place": "Gilmer County, Georgia, USA"
+    },
+    {
       "id": "ms-b-stover-26",
       "year": 1851,
       "person_id": "stover-26",
@@ -694,6 +885,14 @@
       "place": null
     },
     {
+      "id": "ms-d-stover-65",
+      "year": 1856,
+      "person_id": "stover-65",
+      "kind": "death",
+      "title": "Sarah (Wells) Stover died",
+      "place": "White County, Georgia, USA"
+    },
+    {
       "id": "ms-b-stover-17",
       "year": 1857,
       "person_id": "stover-17",
@@ -732,6 +931,22 @@
       "kind": "birth",
       "title": "Mary Ann (Mathis) Holden born",
       "place": null
+    },
+    {
+      "id": "ms-d-stover-73",
+      "year": 1860,
+      "person_id": "stover-73",
+      "kind": "death",
+      "title": "Rhoda (Wallace) Holden died",
+      "place": "Georgia / South Carolina"
+    },
+    {
+      "id": "ms-d-stover-145",
+      "year": 1860,
+      "person_id": "stover-145",
+      "kind": "death",
+      "title": "Jane B. (Langston) Holden died",
+      "place": "Pickens County, South Carolina, USA"
     },
     {
       "id": "ms-b-donckers-17",
@@ -796,6 +1011,22 @@
       "kind": "death",
       "title": "Thomas Biddle died",
       "place": "crossing the American Plains near Missouri"
+    },
+    {
+      "id": "ms-d-stover-72",
+      "year": 1866,
+      "person_id": "stover-72",
+      "kind": "death",
+      "title": "Uriah B. Holden died",
+      "place": "Gilmer County, Georgia, USA"
+    },
+    {
+      "id": "ms-d-stover-64",
+      "year": 1868,
+      "person_id": "stover-64",
+      "kind": "death",
+      "title": "Jacob L. Stover died",
+      "place": "Cleveland, White County, Georgia, USA"
     },
     {
       "id": "ms-b-stover-30",
@@ -980,6 +1211,14 @@
       "kind": "death",
       "title": "Jacob Lang died",
       "place": "tree 29 May 1901"
+    },
+    {
+      "id": "ms-d-stover-32",
+      "year": 1901,
+      "person_id": "stover-32",
+      "kind": "death",
+      "title": "Elisha Beauregard Stover died",
+      "place": "Georgia, USA"
     },
     {
       "id": "ms-d-stover-24",
@@ -1965,6 +2204,24 @@
       "estimated": true
     },
     {
+      "person_id": "stover-32",
+      "name": "Elisha Beauregard Stover",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1811,
+      "end": 1901,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-33",
+      "name": "Rutha (Ralston/Rolston) Stover",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1814,
+      "end": 1850,
+      "estimated": false
+    },
+    {
       "person_id": "stover-42",
       "name": "Rev. Larkin Albert Lindsay",
       "branch": "stover",
@@ -2010,12 +2267,75 @@
       "estimated": false
     },
     {
+      "person_id": "stover-34",
+      "name": "Amos Johnson",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1826,
+      "end": 1904,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-35",
+      "name": "Elizabeth Ann \"Betty\" (Jones) Johnson",
+      "branch": "stover",
+      "generation": 5,
+      "start": 1830,
+      "end": 1908,
+      "estimated": true
+    },
+    {
+      "person_id": "stover-65",
+      "name": "Sarah (Wells) Stover",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1763,
+      "end": 1856,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-64",
+      "name": "Jacob L. Stover",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1768,
+      "end": 1868,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-74",
+      "name": "Thomas Bearden",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1790,
+      "end": 1868,
+      "estimated": true
+    },
+    {
       "person_id": "stover-86",
       "name": "Charles Middleton Stiles",
       "branch": "stover",
       "generation": 6,
       "start": 1792,
       "end": 1850,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-72",
+      "name": "Uriah B. Holden",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1793,
+      "end": 1866,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-73",
+      "name": "Rhoda (Wallace) Holden",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1795,
+      "end": 1860,
       "estimated": false
     },
     {
@@ -2028,12 +2348,48 @@
       "estimated": false
     },
     {
+      "person_id": "stover-75",
+      "name": "Rice (Hulsey) Bearden",
+      "branch": "stover",
+      "generation": 6,
+      "start": 1804,
+      "end": 1882,
+      "estimated": true
+    },
+    {
       "person_id": "stover-114",
       "name": "Thomas Biddle",
       "branch": "stover",
       "generation": 6,
       "start": 1805,
       "end": 1865,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-144",
+      "name": "Richard Holden Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1742,
+      "end": 1833,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-129",
+      "name": "Mary Catherine (Jewell) Stover",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1743,
+      "end": 1807,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-128",
+      "name": "Jeremiah Jacob Stover Sr.",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1745,
+      "end": 1807,
       "estimated": false
     },
     {
@@ -2053,6 +2409,33 @@
       "start": 1765,
       "end": 1837,
       "estimated": true
+    },
+    {
+      "person_id": "stover-145",
+      "name": "Jane B. (Langston) Holden",
+      "branch": "stover",
+      "generation": 7,
+      "start": 1770,
+      "end": 1860,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-256",
+      "name": "Abraham Stover",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1720,
+      "end": 1787,
+      "estimated": false
+    },
+    {
+      "person_id": "stover-257",
+      "name": "Sarah (Fulmer) Stover",
+      "branch": "stover",
+      "generation": 8,
+      "start": 1720,
+      "end": 1753,
+      "estimated": false
     }
   ],
   "journeys": [
@@ -2078,19 +2461,21 @@
     },
     {
       "id": "appalachia",
-      "name": "Appalachian & Revolutionary War 1757–1956",
+      "name": "Appalachian & Revolutionary War 1720–1956",
       "years": [
-        1757,
+        1720,
         1956
       ],
       "branch": "stover",
-      "summary": "DAR Patriot John Stiles Sr. (#A204398), the 1837 Macon County McConnell deed, Cowee and Fannin County, and the Stover–Holden mountain families of north Georgia.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
       "path": [
-        "Virginia",
+        "Oley Twp., Berks Co., PA",
+        "Botetourt Co., VA",
         "Savannah, GA",
-        "Haywood Co., NC",
+        "South Carolina",
+        "White Co., GA",
+        "Gilmer Co., GA",
         "Macon Co., NC",
-        "Fannin Co., GA",
         "Ellijay, GA"
       ],
       "people_heritage": "appalachia"
@@ -2103,10 +2488,12 @@
         1922
       ],
       "branch": "stover",
-      "summary": "Black Sea German colonists after the 1804 manifesto: Ulm to Güldendorf near Odessa, then Campbell and Corson Counties, South Dakota, and later California.",
+      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
       "path": [
-        "Württemberg",
-        "Ulm",
+        "Hoffenheim, Baden",
+        "Gauangelloch, Baden",
+        "Bonlanden, Württemberg",
+        "Oberstenfeld, Württemberg",
         "Güldendorf / Odessa",
         "Campbell Co., SD",
         "McLaughlin, SD",
@@ -2122,10 +2509,11 @@
         1892
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle of Walsall died crossing the plains in August 1865; Harriet Westley continued to Ogden, Utah, where the Stone family later appears.",
+      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
       "path": [
-        "Walsall, England",
-        "American Plains (1865)",
+        "Wednesbury, England",
+        "Wyoming, Otoe Co., NE",
+        "Salt Lake City, UT",
         "Ogden, UT",
         "San Diego, CA"
       ],
@@ -2139,7 +2527,7 @@
         1990
       ],
       "branch": "donckers",
-      "summary": "Nigro and Finocchiaro emigrants from Carlentini, Siracusa, who settled Omaha’s Little Italy.",
+      "summary": "Rosario Sebastiano Nigro (1889–1990) and Giuseppe Finocchiaro & Sebastiana Innao (1914 arrival) emigrated from Carlentini, Siracusa, and settled Omaha’s Little Italy.",
       "path": [
         "Carlentini, Sicily",
         "Omaha, NE"
@@ -2154,7 +2542,7 @@
         1978
       ],
       "branch": "donckers",
-      "summary": "Gallagher, Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
+      "summary": "Thomas Joseph Gallagher & Rosina (Gallagher) Brown, with Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
       "path": [
         "Motherwell",
         "Toronto",

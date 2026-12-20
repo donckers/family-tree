@@ -15,6 +15,7 @@ function haystack(person: Person): string {
     ...person.citations.map((item) => `${item.label} ${item.url}`),
     ...person.military.map((item) => item.detail || ""),
     ...person.historical_links.map((item) => item.detail || ""),
+    ...(person.notes || []),
   ]
     .filter(Boolean)
     .join(" ")

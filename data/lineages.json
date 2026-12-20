@@ -496,10 +496,46 @@
       "relation": "mother"
     },
     {
+      "id": "pc-stover-32-stover-16",
+      "parent": "stover-32",
+      "child": "stover-16",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-33-stover-16",
+      "parent": "stover-33",
+      "child": "stover-16",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-34-stover-17",
+      "parent": "stover-34",
+      "child": "stover-17",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-35-stover-17",
+      "parent": "stover-35",
+      "child": "stover-17",
+      "relation": "mother"
+    },
+    {
       "id": "pc-stover-36-stover-18",
       "parent": "stover-36",
       "child": "stover-18",
       "relation": "father"
+    },
+    {
+      "id": "pc-stover-72-stover-36",
+      "parent": "stover-72",
+      "child": "stover-36",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-73-stover-36",
+      "parent": "stover-73",
+      "child": "stover-36",
+      "relation": "mother"
     },
     {
       "id": "pc-stover-48-stover-24",
@@ -728,6 +764,54 @@
       "parent": "donckers-2112",
       "child": "donckers-1056",
       "relation": "father"
+    },
+    {
+      "id": "pc-stover-64-stover-32",
+      "parent": "stover-64",
+      "child": "stover-32",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-65-stover-32",
+      "parent": "stover-65",
+      "child": "stover-32",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-128-stover-64",
+      "parent": "stover-128",
+      "child": "stover-64",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-129-stover-64",
+      "parent": "stover-129",
+      "child": "stover-64",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-256-stover-128",
+      "parent": "stover-256",
+      "child": "stover-128",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-257-stover-128",
+      "parent": "stover-257",
+      "child": "stover-128",
+      "relation": "mother"
+    },
+    {
+      "id": "pc-stover-144-stover-72",
+      "parent": "stover-144",
+      "child": "stover-72",
+      "relation": "father"
+    },
+    {
+      "id": "pc-stover-145-stover-72",
+      "parent": "stover-145",
+      "child": "stover-72",
+      "relation": "mother"
     }
   ],
   "spouses": [
@@ -1144,6 +1228,61 @@
       "a": "stover-174",
       "b": "stover-175",
       "marriage": null
+    },
+    {
+      "id": "sp-stover-32-stover-33",
+      "a": "stover-32",
+      "b": "stover-33",
+      "marriage": {
+        "year": 1836,
+        "month": 8,
+        "day": 28,
+        "iso": "1836-08-28",
+        "display": "28 Aug 1836",
+        "precision": "day"
+      }
+    },
+    {
+      "id": "sp-stover-64-stover-65",
+      "a": "stover-64",
+      "b": "stover-65",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-128-stover-129",
+      "a": "stover-128",
+      "b": "stover-129",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-256-stover-257",
+      "a": "stover-256",
+      "b": "stover-257",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-72-stover-73",
+      "a": "stover-72",
+      "b": "stover-73",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-144-stover-145",
+      "a": "stover-144",
+      "b": "stover-145",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-74-stover-75",
+      "a": "stover-74",
+      "b": "stover-75",
+      "marriage": null
+    },
+    {
+      "id": "sp-stover-34-stover-35",
+      "a": "stover-34",
+      "b": "stover-35",
+      "marriage": null
     }
   ],
   "heritage_lineages": [
@@ -1169,19 +1308,21 @@
     },
     {
       "id": "appalachia",
-      "name": "Appalachian & Revolutionary War 1757–1956",
+      "name": "Appalachian & Revolutionary War 1720–1956",
       "years": [
-        1757,
+        1720,
         1956
       ],
       "branch": "stover",
-      "summary": "DAR Patriot John Stiles Sr. (#A204398), the 1837 Macon County McConnell deed, Cowee and Fannin County, and the Stover–Holden mountain families of north Georgia.",
+      "summary": "Paternal Stover line from Abraham Stover (1720, Oley Twp., Berks Co., PA) through Botetourt Co., VA into White and Gilmer Counties, GA; DAR Patriot Sgt. John Stiles Sr. (#A204398, enlisted 4 Mar 1776 Savannah); Holden, Bearden, and Johnson mountain families; 1837 Macon County McConnell deed.",
       "path": [
-        "Virginia",
+        "Oley Twp., Berks Co., PA",
+        "Botetourt Co., VA",
         "Savannah, GA",
-        "Haywood Co., NC",
+        "South Carolina",
+        "White Co., GA",
+        "Gilmer Co., GA",
         "Macon Co., NC",
-        "Fannin Co., GA",
         "Ellijay, GA"
       ],
       "people_heritage": "appalachia"
@@ -1194,10 +1335,12 @@
         1922
       ],
       "branch": "stover",
-      "summary": "Black Sea German colonists after the 1804 manifesto: Ulm to Güldendorf near Odessa, then Campbell and Corson Counties, South Dakota, and later California.",
+      "summary": "Black Sea German origins confirmed 4-for-4: Quenzer from Hoffenheim (Baden), Klingmann from Gauangelloch (Baden), Wolfer from Bonlanden (Württemberg), and Hepperle from Oberstenfeld (Württemberg) to Güldendorf near Odessa (1819–1820), then Campbell and Corson Counties, South Dakota, and later California.",
       "path": [
-        "Württemberg",
-        "Ulm",
+        "Hoffenheim, Baden",
+        "Gauangelloch, Baden",
+        "Bonlanden, Württemberg",
+        "Oberstenfeld, Württemberg",
         "Güldendorf / Odessa",
         "Campbell Co., SD",
         "McLaughlin, SD",
@@ -1213,10 +1356,11 @@
         1892
       ],
       "branch": "stover",
-      "summary": "Thomas Biddle of Walsall died crossing the plains in August 1865; Harriet Westley continued to Ogden, Utah, where the Stone family later appears.",
+      "summary": "Thomas Biddle married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker's Company, which left Wyoming, Otoe Co., NE on 12 Aug 1865 and reached Salt Lake City on 9 Nov 1865. The Stone line later appears in Ogden, Utah.",
       "path": [
-        "Walsall, England",
-        "American Plains (1865)",
+        "Wednesbury, England",
+        "Wyoming, Otoe Co., NE",
+        "Salt Lake City, UT",
         "Ogden, UT",
         "San Diego, CA"
       ],
@@ -1230,7 +1374,7 @@
         1990
       ],
       "branch": "donckers",
-      "summary": "Nigro and Finocchiaro emigrants from Carlentini, Siracusa, who settled Omaha’s Little Italy.",
+      "summary": "Rosario Sebastiano Nigro (1889–1990) and Giuseppe Finocchiaro & Sebastiana Innao (1914 arrival) emigrated from Carlentini, Siracusa, and settled Omaha’s Little Italy.",
       "path": [
         "Carlentini, Sicily",
         "Omaha, NE"
@@ -1245,7 +1389,7 @@
         1978
       ],
       "branch": "donckers",
-      "summary": "Gallagher, Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
+      "summary": "Thomas Joseph Gallagher & Rosina (Gallagher) Brown, with Neeson, Docherty and Brown households linking Motherwell, Toronto and Chicago’s west and south sides.",
       "path": [
         "Motherwell",
         "Toronto",

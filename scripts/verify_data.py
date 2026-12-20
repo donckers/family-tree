@@ -47,13 +47,13 @@ def main() -> None:
     ]
     if source_living:
         raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
-    if len(source.get("people") or {}) != 132:
-        raise SystemExit(f"Expected 132 source people, found {len(source.get('people') or {})}")
+    if len(source.get("people") or {}) != 136:
+        raise SystemExit(f"Expected 136 source people, found {len(source.get('people') or {})}")
 
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
-    if len(ancestors) != 132:
-        raise SystemExit(f"Expected 132 verified ancestors, found {len(ancestors)}")
+    if len(ancestors) != 136:
+        raise SystemExit(f"Expected 136 verified ancestors, found {len(ancestors)}")
 
     living = [
         p["name"]
@@ -72,8 +72,8 @@ def main() -> None:
         if edge["a"] not in ids or edge["b"] not in ids:
             raise SystemExit(f"Broken spouse edge: {edge}")
 
-    if len(pruned["pruned_branches"]) != 8:
-        raise SystemExit("Expected 8 pruned branches")
+    if len(pruned["pruned_branches"]) != 9:
+        raise SystemExit("Expected 9 pruned branches")
     if len(pruned["non_tree_spouses"]) != 4:
         raise SystemExit("Expected 4 historical non-tree spouses")
 

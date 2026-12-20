@@ -29,7 +29,7 @@ export const LINEAGE_STORIES: LineageStory[] = [
     title: "1720 Oley Township Stover roots",
     year: 1720,
     personId: "stover-256",
-    summary: "Abraham Stover and Sarah Fulmer of Oley Township, Berks County, Pennsylvania, open the direct paternal Stover line that later moved through Botetourt County, Virginia, into White and Gilmer Counties, Georgia.",
+    summary: "Abraham Stover and Sarah Fulmer of Oley Township, Berks County, Pennsylvania, open the direct paternal Stover line that later moved through Botetourt County, Virginia, and Hunting Creek, Wilkes County, North Carolina, into White and Gilmer Counties, Georgia. The Jacob Stover and Sarah Boone (Daniel Boone's aunt) famous-person attachment is pruned.",
     mapMode: "journey",
   },
   {
@@ -49,11 +49,27 @@ export const LINEAGE_STORIES: LineageStory[] = [
     mapMode: "journey",
   },
   {
+    id: "stover-patriot-1776",
+    title: "Revolutionary War patriot Jeremiah Jacob Stover Sr.",
+    year: 1776,
+    personId: "stover-128",
+    summary: "NSSAR Patriot Ancestor #351359 is confirmed for Patriotic Service in Virginia. The 1785 Botetourt tax list, 1807 Wilkes County will, and Old Hunting Creek Cemetery burial at Wilkesboro, NC support the 88% [Confirmed] identification.",
+    mapMode: "journey",
+  },
+  {
+    id: "mcconnell-1720",
+    title: "McConnell line back to 1720 Pennsylvania",
+    year: 1720,
+    personId: "stover-696",
+    summary: "William McConnell and Nancy Jane Coles extend the McConnell line to Chartier's Landing, Cumberland County, and Somerset, Pennsylvania. Philip McConnell and Sarah McClelland married 18 Feb 1763 in Rowan County, NC.",
+    mapMode: "journey",
+  },
+  {
     id: "odessa-1819",
     title: "1819–1820 German origin villages to Güldendorf",
     year: 1819,
     personId: "stover-48",
-    summary: "Four origin villages are now confirmed: Quenzer from Hoffenheim, Klingmann from Gauangelloch, Wolfer from Bonlanden, and Hepperle from Oberstenfeld, then Güldendorf near Odessa and the Dakotas.",
+    summary: "Four origin villages are confirmed with 1700s Baden/Württemberg pioneer context: Quenzer from Hoffenheim, Klingmann from Gauangelloch, Wolfer from Bonlanden, and Hepperle from Oberstenfeld, then Güldendorf near Odessa and the Dakotas.",
     mapMode: "timelapse",
   },
   {
@@ -61,7 +77,7 @@ export const LINEAGE_STORIES: LineageStory[] = [
     title: "1837 Macon County NC deed",
     year: 1837,
     personId: "stover-174",
-    summary: "William McConnell’s Macon County deed names heirs including Kesiah (McConnell) Stiles and anchors the Appalachian line.",
+    summary: "William Philip McConnell Sr. and Rachel (Adams) McConnell are confirmed at 95% and 90%. The 1837 Macon County deed names heirs including Kesiah (McConnell) Stiles; Rachel later appears in Cherokee County, NC.",
     mapMode: "journey",
   },
   {
@@ -69,7 +85,7 @@ export const LINEAGE_STORIES: LineageStory[] = [
     title: "1865 Henson Walker Overland Trail",
     year: 1865,
     personId: "stover-114",
-    summary: "Thomas Biddle married Harriet Westley in Wednesbury in 1832. The 20 Sep 1865 Deseret News roster places Thomas Biddle and family in Capt. Henson Walker’s Company, from Wyoming, Otoe Co., NE on 12 Aug 1865 to Salt Lake City on 9 Nov 1865.",
+    summary: "Thomas Biddle married Harriet Westley in Wednesbury in 1832. FamilySearch LZF6-89X retains William Biddle and Mary Kendall as his parents; the Mary Arnold noble-graft pedigree is rejected. The 20 Sep 1865 Deseret News roster places the family in Capt. Henson Walker’s Company from Wyoming, Otoe Co., NE to Salt Lake City.",
     mapMode: "journey",
   },
   {

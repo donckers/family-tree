@@ -132,6 +132,7 @@ export function notableTag(person: Person): string | null {
   const military = person.military[0]?.detail?.toLowerCase() ?? "";
   if (military.includes("purple heart")) return "WWII Purple Heart";
   if (military.includes("dar patriot") || person.name.includes("DAR Patriot")) return "DAR Patriot";
+  if (military.includes("nssar") || (person.notes || []).some((note) => note.toLowerCase().includes("nssar"))) return "NSSAR Patriot";
   if (military.includes("marine")) return "WWII Marines";
   if (military.includes("navy")) return "WWII Navy";
   const job = person.occupations[0]?.detail;

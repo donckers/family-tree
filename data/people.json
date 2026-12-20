@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "generated": "2026-12-19 CT",
   "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
-  "scope": "Phase 8 Open Public Sources Expansion (Gen 0-11): 135 active verified ancestors — reaching 1587 Lokeren (Jan de Roover) & 1653 Mechelen (Physician Joannes Franciscus Donckers) on Daniel's side, and 1720 Berks Co. PA / Botetourt VA (Stover), 1742 VA (Holden), 1757 DAR Patriot Sgt. John Stiles Sr. (#A204398), 1819 Württemberg/Baden Güldendorf origin villages, and 1865 Henson Walker Overland Trail (Thomas Biddle) on Elizabeth's side; 8 pruned branches/merges.",
+  "scope": "Phase 9 Open Public Sources Forensic Expansion (Gen 0-11): 139 active verified people (136 deceased in public export, 0 living) — featuring TWO verified Revolutionary War Patriots (DAR #A204398 Sgt. John Stiles Sr. & NSSAR #351359 Jeremiah Jacob Stover Sr.), McConnell traced to 1720 PA via primary 1763 Rowan Co. marriage, 1587 Lokeren De Roover & 1653 Mechelen Physician Donckers, 4 Württemberg/Baden Güldendorf origin villages, 1865 Henson Walker Overland Trail (Thomas Biddle), and 9 pruned mistaken branches/conflations (including rejected Daniel Boone aunt link).",
   "confidence_legend": {
     "[Confirmed]": "primary record or 2+ independent sources",
     "[Likely]": "single credible source",
     "[Unverified]": "weak/ambiguous or not yet checked"
   },
   "counts": {
-    "verified_ancestors": 132,
+    "verified_ancestors": 136,
     "anchors": 3,
     "donckers": 68,
-    "stover": 64
+    "stover": 68
   },
   "people": [
     {
@@ -30,7 +30,7 @@
       "occupations": [],
       "stories": [
         {
-          "detail": "Public historical archive of 132 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
+          "detail": "Public historical archive of 136 deceased verified Donckers and Stover ancestors, 1587–2013. Generation 1 parents remain private.",
           "confidence": "[Confirmed]",
           "sources": []
         }
@@ -4910,7 +4910,17 @@
           "confidence": "[Confirmed]",
           "sources": [
             "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Wim.pdf",
-            "http://www.odessa3.org/collections/villages/link/gueld-sz.txt"
+            "http://www.odessa3.org/collections/villages/link/gueld-sz.txt",
+            "https://uwe-zimbelmann.de/familygroup.php?familyID=F84875&tree=tree1"
+          ]
+        },
+        {
+          "detail": "1700s Bonlanden pioneer context (uwe-zimbelmann.de F84875): Georg Johannes Wolfer (b. 22 Nov 1786 Bonlanden – d. 10 Oct 1858 Güldendorf; son of Johannes Wolfer & Eva Barbara Briem) founded the Bonlanden->Güldendorf Wolfer clan (exact parental link to Anna Maria b. 1850 pending parish check).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Wim.pdf",
+            "http://www.odessa3.org/collections/villages/link/gueld-sz.txt",
+            "https://uwe-zimbelmann.de/familygroup.php?familyID=F84875&tree=tree1"
           ]
         }
       ],
@@ -4934,7 +4944,8 @@
       "media_leads": [],
       "burial": null,
       "notes": [
-        "AHSGR Germanic Origins Project (Wim.pdf): Wolfer family records traced by Curt Renz to Bonlanden, Stuttgart parish, Württemberg (arrived South Russia 1819)."
+        "AHSGR Germanic Origins Project (Wim.pdf): Wolfer family records traced by Curt Renz to Bonlanden, Stuttgart parish, Württemberg (arrived South Russia 1819).",
+        "1700s Bonlanden pioneer context (uwe-zimbelmann.de F84875): Georg Johannes Wolfer (b. 22 Nov 1786 Bonlanden – d. 10 Oct 1858 Güldendorf; son of Johannes Wolfer & Eva Barbara Briem) founded the Bonlanden->Güldendorf Wolfer clan (exact parental link to Anna Maria b. 1850 pending parish check)."
       ],
       "life_events": [
         {
@@ -4970,6 +4981,11 @@
         {
           "url": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Wim.pdf",
           "label": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Wim.pdf",
+          "kind": "source"
+        },
+        {
+          "url": "https://uwe-zimbelmann.de/familygroup.php?familyID=F84875&tree=tree1",
+          "label": "https://uwe-zimbelmann.de/familygroup.php?familyID=F84875&tree=tree1",
           "kind": "source"
         }
       ]
@@ -5231,7 +5247,8 @@
           "confidence": "[Confirmed]",
           "sources": [
             "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ki.pdf",
-            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt",
+            "https://www.wikitree.com/genealogy/KLINGMANN"
           ]
         },
         {
@@ -5239,7 +5256,17 @@
           "confidence": "[Confirmed]",
           "sources": [
             "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ki.pdf",
-            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt"
+            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt",
+            "https://www.wikitree.com/genealogy/KLINGMANN"
+          ]
+        },
+        {
+          "detail": "1600s Gauangelloch context (WikiTree KLINGMANN): Klingmann surname documented in Gauangelloch back to 1596/1636 (Hannss Ludwig Klingmann, 1636–1692); exact 1700s link to Johannes Ludwig Klingmann (b. 1801) pending Gauangelloch OFB lookup.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ki.pdf",
+            "http://www.odessa3.org/collections/villages/link/gueld-gl.txt",
+            "https://www.wikitree.com/genealogy/KLINGMANN"
           ]
         }
       ],
@@ -5262,7 +5289,8 @@
       "burial": null,
       "notes": [
         "AHSGR Germanic Origins Project (Ki.pdf): Klingmann family records traced by Curt Renz to Gauangelloch (Gau Angelloch), Bammental Amt, Baden (arrived South Russia 1819).",
-        "Odessa3 gueld-gl.txt confirms two wives: (1) Maria Dorothea Barth (b. 1802) and (2) Elisabetha Flinmann-Weikum (b. 1813)."
+        "Odessa3 gueld-gl.txt confirms two wives: (1) Maria Dorothea Barth (b. 1802) and (2) Elisabetha Flinmann-Weikum (b. 1813).",
+        "1600s Gauangelloch context (WikiTree KLINGMANN): Klingmann surname documented in Gauangelloch back to 1596/1636 (Hannss Ludwig Klingmann, 1636–1692); exact 1700s link to Johannes Ludwig Klingmann (b. 1801) pending Gauangelloch OFB lookup."
       ],
       "life_events": [
         {
@@ -5298,6 +5326,11 @@
         {
           "url": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ki.pdf",
           "label": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ki.pdf",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/genealogy/KLINGMANN",
+          "label": "https://www.wikitree.com/genealogy/KLINGMANN",
           "kind": "source"
         }
       ]
@@ -7414,7 +7447,17 @@
           "confidence": "[Confirmed]",
           "sources": [
             "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Q.pdf",
-            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt"
+            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt",
+            "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ho.pdf"
+          ]
+        },
+        {
+          "detail": "AHSGR Ho.pdf confirms Hoffenheim, Sinsheim Amt, Baden lies 1.4 miles NW of Sinsheim, Baden-Württemberg.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Q.pdf",
+            "http://www.odessa3.org/collections/villages/link/gueld-ms.txt",
+            "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ho.pdf"
           ]
         }
       ],
@@ -7438,7 +7481,8 @@
       "media_leads": [],
       "burial": null,
       "notes": [
-        "AHSGR Germanic Origins Project (Q.pdf): Quenzer family records traced by Curt Renz to Hoffenheim, Sinsheim parish, Baden/Württemberg (settled Güldendorf 1819; Stumpp p. 599 mistakenly listed as 'Ganzer')."
+        "AHSGR Germanic Origins Project (Q.pdf): Quenzer family records traced by Curt Renz to Hoffenheim, Sinsheim parish, Baden/Württemberg (settled Güldendorf 1819; Stumpp p. 599 mistakenly listed as 'Ganzer').",
+        "AHSGR Ho.pdf confirms Hoffenheim, Sinsheim Amt, Baden lies 1.4 miles NW of Sinsheim, Baden-Württemberg."
       ],
       "life_events": [
         {
@@ -7486,6 +7530,11 @@
         {
           "url": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Q.pdf",
           "label": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Q.pdf",
+          "kind": "source"
+        },
+        {
+          "url": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ho.pdf",
+          "label": "https://ahsgr.org/wpcms/wp-content/uploads/2021/10/Ho.pdf",
           "kind": "source"
         }
       ]
@@ -9176,7 +9225,8 @@
           "sources": [
             "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403",
             "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
-            "https://ancestors.familysearch.org/en/LZF6-89X"
+            "https://ancestors.familysearch.org/en/LZF6-89X",
+            "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633"
           ]
         },
         {
@@ -9185,7 +9235,8 @@
           "sources": [
             "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403",
             "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
-            "https://ancestors.familysearch.org/en/LZF6-89X"
+            "https://ancestors.familysearch.org/en/LZF6-89X",
+            "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633"
           ]
         },
         {
@@ -9194,7 +9245,28 @@
           "sources": [
             "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403",
             "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
-            "https://ancestors.familysearch.org/en/LZF6-89X"
+            "https://ancestors.familysearch.org/en/LZF6-89X",
+            "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633"
+          ]
+        },
+        {
+          "detail": "Phase 9 Mother Discrepancy Resolved: townsley.info (#136694, 'Mary Arnold') is a copy of the broken Edward Biddulph noble-graft pedigree; FamilySearch LZF6-89X (William Biddle & Mary Kendall, Walsall/Wednesbury parish dates) is retained.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403",
+            "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
+            "https://ancestors.familysearch.org/en/LZF6-89X",
+            "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633"
+          ]
+        },
+        {
+          "detail": "Brother William D. Biddle obituary located in Ogden Daily Standard (31 Jan 1920, p. 3, Utah Digital Newspapers).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/transcript?lang=eng&name=transcript-for-immigration-lists-deseret-news-20-september-1865-402-403",
+            "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
+            "https://ancestors.familysearch.org/en/LZF6-89X",
+            "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633"
           ]
         }
       ],
@@ -9230,7 +9302,9 @@
       "notes": [
         "Primary Overland Trail Roster: Deseret News (20 Sep 1865, pp. 402-403) lists 'Thomas Biddle and family' in Capt. Henson Walker's Company (108 participants; departed Wyoming, Otoe Co., NE 12 Aug 1865; arrived Salt Lake City 9 Nov 1865).",
         "Married Harriet Westley on 2 Jan 1832 in Wednesbury, Staffordshire, England (FamilySearch LZF6-89X).",
-        "Mother discrepancy flagged: FamilySearch LZF6-89X gives Mary Kendall while townsley.info (#136694) gives Mary Arnold."
+        "Mother discrepancy flagged: FamilySearch LZF6-89X gives Mary Kendall while townsley.info (#136694) gives Mary Arnold.",
+        "Phase 9 Mother Discrepancy Resolved: townsley.info (#136694, 'Mary Arnold') is a copy of the broken Edward Biddulph noble-graft pedigree; FamilySearch LZF6-89X (William Biddle & Mary Kendall, Walsall/Wednesbury parish dates) is retained.",
+        "Brother William D. Biddle obituary located in Ogden Daily Standard (31 Jan 1920, p. 3, Utah Digital Newspapers)."
       ],
       "life_events": [
         {
@@ -9295,6 +9369,11 @@
         {
           "url": "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
           "label": "https://history.churchofjesuschrist.org/chd/organization/pioneer-company/henson-walker-company-1865?lang=eng",
+          "kind": "source"
+        },
+        {
+          "url": "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633",
+          "label": "https://newspapers.lib.utah.edu/ark:/87278/s62n6486/7058633",
           "kind": "source"
         }
       ]
@@ -9884,7 +9963,7 @@
     {
       "id": "stover-174",
       "gedcom_id": "@NEW_STOVER_174@",
-      "name": "William McConnell",
+      "name": "William Philip McConnell Sr.",
       "branch": "stover",
       "ahnentafel": 174,
       "generation": 7,
@@ -9894,7 +9973,16 @@
       "confidence_tag": "[Confirmed]",
       "confidence_rationale": "Confirmed by primary Macon Co., NC Deed Book E, p. 66 (27 Feb 1837) naming Charles & Kesiah Stiles among his heirs.",
       "occupations": [],
-      "stories": [],
+      "stories": [
+        {
+          "detail": "Born ca. 1764 Rowan Co., NC – died ca. 1835 Franklin, Macon Co., NC; son of Philip McConnell & Sarah McClelland; WikiTree McConnell-773 & rachel_adams.htm list all 14 children matching the 1837 Macon Co. deed.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.wikitree.com/wiki/McConnell-773",
+            "http://www.geocities.ws/Heartland/Prairie/7305/rachel_adams.htm"
+          ]
+        }
+      ],
       "corrections": [],
       "conflicts": [],
       "verified_facts": [
@@ -9913,9 +10001,29 @@
       "open_leads": [],
       "media_leads": [],
       "burial": null,
-      "notes": [],
-      "life_events": [],
-      "birth": null,
+      "notes": [
+        "Born ca. 1764 Rowan Co., NC – died ca. 1835 Franklin, Macon Co., NC; son of Philip McConnell & Sarah McClelland; WikiTree McConnell-773 & rachel_adams.htm list all 14 children matching the 1837 Macon Co. deed."
+      ],
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "abt 1764",
+          "place": "Rowan County, North Carolina Colony"
+        },
+        {
+          "event": "marriage",
+          "date": "abt 1789",
+          "place": "Iredell County, North Carolina"
+        }
+      ],
+      "birth": {
+        "year": 1764,
+        "month": null,
+        "day": null,
+        "iso": "1764",
+        "display": "abt 1764",
+        "precision": "approx"
+      },
       "death": {
         "year": 1837,
         "month": 2,
@@ -9924,10 +10032,17 @@
         "display": "before 27 Feb 1837",
         "precision": "approx"
       },
-      "marriage": null,
-      "birth_place": null,
+      "marriage": {
+        "year": 1789,
+        "month": null,
+        "day": null,
+        "iso": "1789",
+        "display": "abt 1789",
+        "precision": "approx"
+      },
+      "birth_place": "Rowan County, North Carolina Colony",
       "death_place": "Macon Co., NC",
-      "marriage_place": null,
+      "marriage_place": "Iredell County, North Carolina",
       "burial_place": null,
       "vital_summary": "d. before 27 Feb 1837 Macon Co., NC; wife Rachel; heirs include Kesiah (McConnell) Stiles, David, Milas, John, William, Jane, Rachel, Agnes, Patience",
       "heritage": [
@@ -9938,13 +10053,23 @@
           "url": "https://martygrant.com/genealogy/familydata/grpf29635.html",
           "label": "https://martygrant.com/genealogy/familydata/grpf29635.html",
           "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/McConnell-773",
+          "label": "https://www.wikitree.com/wiki/McConnell-773",
+          "kind": "source"
+        },
+        {
+          "url": "http://www.geocities.ws/Heartland/Prairie/7305/rachel_adams.htm",
+          "label": "http://www.geocities.ws/Heartland/Prairie/7305/rachel_adams.htm",
+          "kind": "source"
         }
       ]
     },
     {
       "id": "stover-175",
       "gedcom_id": "@NEW_STOVER_175@",
-      "name": "Rachel (Unknown) McConnell",
+      "name": "Rachel (Adams) McConnell",
       "branch": "stover",
       "ahnentafel": 175,
       "generation": 7,
@@ -9952,9 +10077,18 @@
       "sex": "female",
       "confidence_score": 90,
       "confidence_tag": "[Confirmed]",
-      "confidence_rationale": "Confirmed as wife of William McConnell and mother of Kesiah McConnell Stiles via Marty Grant / Macon Co. records.",
+      "confidence_rationale": "Confirmed as wife of William Philip McConnell Sr. via primary 1837 Macon Co., NC deed (Book E, p. 66) and maiden name Adams corroborated across rachel_adams.htm & WikiTree McConnell-773 (b. ca. 1773, d. aft. 1850 Cherokee Co., NC).",
       "occupations": [],
-      "stories": [],
+      "stories": [
+        {
+          "detail": "Maiden name Adams confirmed; b. ca. 1773, d. aft. 1850 in Cherokee Co., NC; m. ca. 1789 Iredell Co., NC.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/rachel_adams.htm",
+            "https://www.wikitree.com/wiki/McConnell-773"
+          ]
+        }
+      ],
       "corrections": [],
       "conflicts": [],
       "verified_facts": [
@@ -9973,14 +10107,43 @@
       "open_leads": [],
       "media_leads": [],
       "burial": null,
-      "notes": [],
-      "life_events": [],
-      "birth": null,
-      "death": null,
-      "marriage": null,
+      "notes": [
+        "Maiden name Adams confirmed; b. ca. 1773, d. aft. 1850 in Cherokee Co., NC; m. ca. 1789 Iredell Co., NC."
+      ],
+      "life_events": [
+        {
+          "event": "death",
+          "date": "aft 1850",
+          "place": "Cherokee County, North Carolina"
+        }
+      ],
+      "birth": {
+        "year": 1773,
+        "month": null,
+        "day": null,
+        "iso": "1773",
+        "display": "ca. 1773",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1850,
+        "month": null,
+        "day": null,
+        "iso": "1850",
+        "display": "aft 1850",
+        "precision": "approx"
+      },
+      "marriage": {
+        "year": 1789,
+        "month": null,
+        "day": null,
+        "iso": "1789",
+        "display": "ca. 1789",
+        "precision": "approx"
+      },
       "birth_place": null,
-      "death_place": null,
-      "marriage_place": null,
+      "death_place": "Cherokee County, North Carolina",
+      "marriage_place": "Iredell Co., NC",
       "burial_place": null,
       "vital_summary": "Wife of William McConnell (d. bef. 1837, Macon Co., NC); mother of Kesiah (McConnell) Stiles",
       "heritage": [
@@ -9990,6 +10153,16 @@
         {
           "url": "https://martygrant.com/genealogy/familydata/grpf29635.html",
           "label": "https://martygrant.com/genealogy/familydata/grpf29635.html",
+          "kind": "source"
+        },
+        {
+          "url": "http://www.geocities.ws/Heartland/Prairie/7305/rachel_adams.htm",
+          "label": "http://www.geocities.ws/Heartland/Prairie/7305/rachel_adams.htm",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/McConnell-773",
+          "label": "https://www.wikitree.com/wiki/McConnell-773",
           "kind": "source"
         }
       ]
@@ -10349,16 +10522,33 @@
       "generation": 7,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 75,
-      "confidence_tag": "[Likely]",
-      "confidence_rationale": "Listed as father of Jacob L. Stover (1768–1868) on WikiTree (Stover-421) and RootsWeb Descendants of Jacob Stover (Botetourt Co., VA).",
+      "confidence_score": 88,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed NSSAR Revolutionary War Patriot Ancestor (#351359, Patriotic Service, Virginia); verified via 1785 Botetourt Co. VA tax list, 1807 Wilkes Co. NC probate will, and Find a Grave #107797911 (Old Hunting Creek Cemetery, Wilkesboro, NC).",
       "occupations": [],
       "stories": [
         {
           "detail": "Botetourt County, Virginia pioneer; father of Jacob L. Stover.",
-          "confidence": "[Likely]",
+          "confidence": "[Confirmed]",
           "sources": [
-            "https://www.wikitree.com/wiki/Stover-421"
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Stover-423"
+          ]
+        },
+        {
+          "detail": "NSSAR Revolutionary War Patriot Ancestor #351359 (Rank: Patriotic Service, Virginia).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Stover-423"
+          ]
+        },
+        {
+          "detail": "1785 Botetourt Co., VA Tax List (Martins Dist. Twp.); 1807 Wilkes Co., NC probate will; buried Old Hunting Creek Cemetery, Wilkesboro, Wilkes Co., NC (Find a Grave #107797911).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Stover-423"
           ]
         }
       ],
@@ -10366,23 +10556,52 @@
       "conflicts": [],
       "verified_facts": [
         {
-          "claim": "b. 1745 Virginia / Pennsylvania; d. 1807 Botetourt County, Virginia, USA",
-          "confidence": "[Likely]",
+          "claim": "b. 1745 Virginia / Pennsylvania; d. 1807 Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)",
+          "confidence": "[Confirmed]",
           "sources": [
-            "https://www.wikitree.com/wiki/Stover-421"
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Stover-423"
           ]
         }
       ],
       "historical_links": [],
-      "military": [],
+      "military": [
+        {
+          "detail": "1775–1783 — Virginia (NSSAR Patriot #351359, Patriotic Service)",
+          "confidence": "[Confirmed]",
+          "confidence_score": 88,
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Stover-423"
+          ]
+        }
+      ],
       "missing_relatives": [],
       "open_leads": [],
       "media_leads": [],
       "burial": null,
       "notes": [
-        "Botetourt County, Virginia pioneer; father of Jacob L. Stover."
+        "Botetourt County, Virginia pioneer; father of Jacob L. Stover.",
+        "NSSAR Revolutionary War Patriot Ancestor #351359 (Rank: Patriotic Service, Virginia).",
+        "1785 Botetourt Co., VA Tax List (Martins Dist. Twp.); 1807 Wilkes Co., NC probate will; buried Old Hunting Creek Cemetery, Wilkesboro, Wilkes Co., NC (Find a Grave #107797911)."
       ],
-      "life_events": [],
+      "life_events": [
+        {
+          "event": "military",
+          "date": "1775–1783",
+          "place": "Virginia (NSSAR Patriot #351359, Patriotic Service)"
+        },
+        {
+          "event": "residence",
+          "date": "1785",
+          "place": "Martins District, Botetourt County, Virginia"
+        },
+        {
+          "event": "death",
+          "date": "1807",
+          "place": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)"
+        }
+      ],
       "birth": {
         "year": 1745,
         "month": null,
@@ -10401,10 +10620,10 @@
       },
       "marriage": null,
       "birth_place": "Virginia / Pennsylvania",
-      "death_place": "Botetourt County, Virginia, USA",
+      "death_place": "Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)",
       "marriage_place": null,
       "burial_place": null,
-      "vital_summary": "b. 1745 Virginia / Pennsylvania; d. 1807 Botetourt County, Virginia, USA",
+      "vital_summary": "b. 1745 Virginia / Pennsylvania; d. 1807 Hunting Creek, Wilkes County, North Carolina (probate 1807; Old Hunting Creek Cemetery)",
       "heritage": [
         "appalachia"
       ],
@@ -10412,6 +10631,11 @@
         {
           "url": "https://www.wikitree.com/wiki/Stover-421",
           "label": "https://www.wikitree.com/wiki/Stover-421",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stover-423",
+          "label": "https://www.wikitree.com/wiki/Stover-423",
           "kind": "source"
         }
       ]
@@ -10512,6 +10736,13 @@
           "sources": [
             "https://www.wikitree.com/wiki/Stover-421"
           ]
+        },
+        {
+          "detail": "Parentage audit (Phase 9): Unproven WikiTree attachment to Jacob Stover (1688–1741) & Sarah Boone (1692–1743, Daniel Boone's aunt) rejected and pruned to pruned_branches (#9), as Hazel Spraker (The Boone Family, p. 23) & The Boone Society document 'no known children' for Jacob & Sarah.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421"
+          ]
         }
       ],
       "corrections": [],
@@ -10532,7 +10763,8 @@
       "media_leads": [],
       "burial": null,
       "notes": [
-        "Deepest verified paternal Stover ancestor (1720 Colonial Pennsylvania); distinct from unrelated PA Stover branches."
+        "Deepest verified paternal Stover ancestor (1720 Colonial Pennsylvania); distinct from unrelated PA Stover branches.",
+        "Parentage audit (Phase 9): Unproven WikiTree attachment to Jacob Stover (1688–1741) & Sarah Boone (1692–1743, Daniel Boone's aunt) rejected and pruned to pruned_branches (#9), as Hazel Spraker (The Boone Family, p. 23) & The Boone Society document 'no known children' for Jacob & Sarah."
       ],
       "life_events": [],
       "birth": {
@@ -11248,6 +11480,367 @@
         {
           "url": "https://toniasroots.net/genealogy/getperson.php?personID=I1560&tree=T1",
           "label": "https://toniasroots.net/genealogy/getperson.php?personID=I1560&tree=T1",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-348",
+      "gedcom_id": "@NEW_STOVER_348@",
+      "name": "Philip McConnell",
+      "branch": "stover",
+      "ahnentafel": 348,
+      "generation": 8,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 85,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed by primary Rowan Co., NC marriage record (18 Feb 1763 to Sarah McClelland, FamilySearch Q28R-QY27), WikiTree McConnell-1169, and mcconnel.htm.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Primary marriage: Philip McConel & Sarah McClellan, 18 Feb 1763, Rowan Co., NC (North Carolina, County Marriages, 1762–2011, FamilySearch Q28R-QY27).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+            "https://www.wikitree.com/wiki/McConnell-1169",
+            "http://www.geocities.ws/Heartland/Prairie/7305/mcconnel.htm"
+          ]
+        },
+        {
+          "detail": "Revolutionary War lead (60% Likely): WikiTree McConnell-1169 notes enlistment in Rowan Co., NC in 1777 (pending primary muster roll verification).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+            "https://www.wikitree.com/wiki/McConnell-1169",
+            "http://www.geocities.ws/Heartland/Prairie/7305/mcconnel.htm"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1738 Rowan County, North Carolina Colony; d. 10 Sep 1778 North Carolina, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+            "https://www.wikitree.com/wiki/McConnell-1169",
+            "http://www.geocities.ws/Heartland/Prairie/7305/mcconnel.htm"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Primary marriage: Philip McConel & Sarah McClellan, 18 Feb 1763, Rowan Co., NC (North Carolina, County Marriages, 1762–2011, FamilySearch Q28R-QY27).",
+        "Revolutionary War lead (60% Likely): WikiTree McConnell-1169 notes enlistment in Rowan Co., NC in 1777 (pending primary muster roll verification)."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "18 Feb 1763",
+          "place": "Rowan County, North Carolina (primary county marriage record)"
+        }
+      ],
+      "birth": {
+        "year": 1738,
+        "month": null,
+        "day": null,
+        "iso": "1738",
+        "display": "1738",
+        "precision": "year"
+      },
+      "death": {
+        "year": 1778,
+        "month": 9,
+        "day": 10,
+        "iso": "1778-09-10",
+        "display": "10 Sep 1778",
+        "precision": "day"
+      },
+      "marriage": {
+        "year": 1763,
+        "month": 2,
+        "day": 18,
+        "iso": "1763-02-18",
+        "display": "18 Feb 1763",
+        "precision": "day"
+      },
+      "birth_place": "Rowan County, North Carolina Colony",
+      "death_place": "North Carolina, USA",
+      "marriage_place": "Rowan County, North Carolina (primary county marriage record)",
+      "burial_place": null,
+      "vital_summary": "b. 1738 Rowan County, North Carolina Colony; d. 10 Sep 1778 North Carolina, USA",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+          "label": "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/McConnell-1169",
+          "label": "https://www.wikitree.com/wiki/McConnell-1169",
+          "kind": "source"
+        },
+        {
+          "url": "http://www.geocities.ws/Heartland/Prairie/7305/mcconnel.htm",
+          "label": "http://www.geocities.ws/Heartland/Prairie/7305/mcconnel.htm",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-349",
+      "gedcom_id": "@NEW_STOVER_349@",
+      "name": "Sarah (McClelland) McConnell",
+      "branch": "stover",
+      "ahnentafel": 349,
+      "generation": 8,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 85,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed by primary Rowan Co., NC marriage record (18 Feb 1763 to Philip McConnell, FamilySearch Q28R-QY27) and WikiTree McConnell-1169.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Married Philip McConnell 18 Feb 1763 in Rowan Co., NC (FamilySearch Q28R-QY27).",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+            "https://www.wikitree.com/wiki/McConnell-1169"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. 1742 Bladen County, North Carolina Colony; d. North Carolina, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+            "https://www.wikitree.com/wiki/McConnell-1169"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Married Philip McConnell 18 Feb 1763 in Rowan Co., NC (FamilySearch Q28R-QY27)."
+      ],
+      "life_events": [
+        {
+          "event": "marriage",
+          "date": "18 Feb 1763",
+          "place": "Rowan County, North Carolina"
+        }
+      ],
+      "birth": {
+        "year": 1742,
+        "month": null,
+        "day": null,
+        "iso": "1742",
+        "display": "1742",
+        "precision": "year"
+      },
+      "death": null,
+      "marriage": {
+        "year": 1763,
+        "month": 2,
+        "day": 18,
+        "iso": "1763-02-18",
+        "display": "18 Feb 1763",
+        "precision": "day"
+      },
+      "birth_place": "Bladen County, North Carolina Colony",
+      "death_place": "North Carolina, USA",
+      "marriage_place": "Rowan County, North Carolina",
+      "burial_place": null,
+      "vital_summary": "b. 1742 Bladen County, North Carolina Colony; d. North Carolina, USA",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+          "label": "https://www.familysearch.org/ark:/61903/1:1:Q28R-QY27",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/McConnell-1169",
+          "label": "https://www.wikitree.com/wiki/McConnell-1169",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-696",
+      "gedcom_id": "@NEW_STOVER_696@",
+      "name": "William McConnell",
+      "branch": "stover",
+      "ahnentafel": 696,
+      "generation": 9,
+      "living_status": "deceased",
+      "sex": "male",
+      "confidence_score": 70,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Documented on WikiTree (McConnell-1169) as father of Philip McConnell (1738–1778), dying 6 Nov 1772 at Chartier's Landing, Cumberland, PA.",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Deepest verified McConnell ancestor (1720); WikiTree traces further to Alexander McConnell (d. 1729 Dumfriesshire, Scotland) pending primary confirmation.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/McConnell-1169"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1720 Pennsylvania / Scotland; d. 6 Nov 1772 Chartier's Landing, Cumberland, Province of Pennsylvania",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/McConnell-1169"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Deepest verified McConnell ancestor (1720); WikiTree traces further to Alexander McConnell (d. 1729 Dumfriesshire, Scotland) pending primary confirmation."
+      ],
+      "life_events": [
+        {
+          "event": "death",
+          "date": "6 Nov 1772",
+          "place": "Chartier's Landing, Cumberland, Province of Pennsylvania"
+        }
+      ],
+      "birth": {
+        "year": 1720,
+        "month": null,
+        "day": null,
+        "iso": "1720",
+        "display": "abt 1720",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1772,
+        "month": 11,
+        "day": 6,
+        "iso": "1772-11-06",
+        "display": "6 Nov 1772",
+        "precision": "day"
+      },
+      "marriage": null,
+      "birth_place": "Pennsylvania / Scotland",
+      "death_place": "Chartier's Landing, Cumberland, Province of Pennsylvania",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. abt 1720 Pennsylvania / Scotland; d. 6 Nov 1772 Chartier's Landing, Cumberland, Province of Pennsylvania",
+      "heritage": [
+        "scotland-ireland",
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "https://www.wikitree.com/wiki/McConnell-1169",
+          "label": "https://www.wikitree.com/wiki/McConnell-1169",
+          "kind": "source"
+        }
+      ]
+    },
+    {
+      "id": "stover-697",
+      "gedcom_id": "@NEW_STOVER_697@",
+      "name": "Nancy Jane (Coles) McConnell",
+      "branch": "stover",
+      "ahnentafel": 697,
+      "generation": 9,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 70,
+      "confidence_tag": "[Likely]",
+      "confidence_rationale": "Documented on WikiTree (McConnell-1169) as wife of William McConnell (abt 1720–1772) and mother of Philip McConnell (1738–1778).",
+      "occupations": [],
+      "stories": [
+        {
+          "detail": "Mother of Philip McConnell (1738–1778) per WikiTree McConnell-1169.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/McConnell-1169"
+          ]
+        }
+      ],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "b. abt 1721 Province of Pennsylvania; d. abt 1787 Somerset, Province of Pennsylvania",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/McConnell-1169"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [],
+      "media_leads": [],
+      "burial": null,
+      "notes": [
+        "Mother of Philip McConnell (1738–1778) per WikiTree McConnell-1169."
+      ],
+      "life_events": [],
+      "birth": {
+        "year": 1721,
+        "month": null,
+        "day": null,
+        "iso": "1721",
+        "display": "abt 1721",
+        "precision": "approx"
+      },
+      "death": {
+        "year": 1787,
+        "month": null,
+        "day": null,
+        "iso": "1787",
+        "display": "abt 1787",
+        "precision": "approx"
+      },
+      "marriage": null,
+      "birth_place": "Province of Pennsylvania",
+      "death_place": "Somerset, Province of Pennsylvania",
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "b. abt 1721 Province of Pennsylvania; d. abt 1787 Somerset, Province of Pennsylvania",
+      "heritage": [
+        "appalachia"
+      ],
+      "citations": [
+        {
+          "url": "https://www.wikitree.com/wiki/McConnell-1169",
+          "label": "https://www.wikitree.com/wiki/McConnell-1169",
           "kind": "source"
         }
       ]

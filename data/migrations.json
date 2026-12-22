@@ -706,14 +706,44 @@
       "generation": 4,
       "events": [
         {
-          "kind": "lived",
-          "year": null,
+          "kind": "born",
+          "year": 1851,
           "place_id": "carlentini",
           "label": "Carlentini, Sicily",
           "lat": 37.274,
           "lng": 15.016,
-          "detail": "Documented place: Carlentini, Sicily",
-          "source_text": "GEDCOM cites U.S. Social Security NUMIDENT (APID 1,60901::611551559) via daughter Marietta (Nigro) Alemagna (b. 14 Nov 1883 Carlentini) naming parents Salvatore Nigro & Lucia Failla, plus alternate surname 'Salvatore Lo Nigro' and 6 Sep 1876 Carlentini marriage; no open indexed Carlentini civil record matched yet (image-only registers). no open record matched this pass"
+          "detail": "Salvatore Nigro born",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "lived",
+          "year": 1851,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "worked",
+          "year": 1851,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "colono (farm worker)",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "married",
+          "year": 1876,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Salvatore Nigro married",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
         }
       ]
     },
@@ -724,14 +754,44 @@
       "generation": 4,
       "events": [
         {
-          "kind": "lived",
-          "year": null,
+          "kind": "born",
+          "year": 1856,
           "place_id": "carlentini",
           "label": "Carlentini, Sicily",
           "lat": 37.274,
           "lng": 15.016,
-          "detail": "Documented place: Carlentini, Sicily",
-          "source_text": "GEDCOM cites U.S. Social Security NUMIDENT (APID 1,60901::761551559) via daughter Marietta (Nigro) Alemagna (b. 14 Nov 1883 Carlentini) plus exact Carlentini marriage (6 Sep 1876) and death (20 Nov 1912); no open indexed Carlentini civil record matched yet (image-only registers). no open record matched this pass"
+          "detail": "Lucia Failla born",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "lived",
+          "year": 1856,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "worked",
+          "year": 1856,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "industriosa",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "married",
+          "year": 1876,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Lucia Failla married",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
         }
       ]
     },
@@ -2158,21 +2218,132 @@
       "name": "Antonio Nigro",
       "branch": "donckers",
       "generation": 5,
-      "events": []
+      "events": [
+        {
+          "kind": "born",
+          "year": 1818,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Antonio Nigro born",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "lived",
+          "year": 1818,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "worked",
+          "year": 1818,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "colono (farm worker)",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ]
     },
     {
       "person_id": "donckers-41",
       "name": "Carmella Failla",
       "branch": "donckers",
       "generation": 5,
-      "events": []
+      "events": [
+        {
+          "kind": "born",
+          "year": 1828,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Carmella Failla born",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "lived",
+          "year": 1828,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ]
     },
     {
       "person_id": "donckers-42",
       "name": "Rosario Failla",
       "branch": "donckers",
       "generation": 5,
-      "events": []
+      "events": [
+        {
+          "kind": "born",
+          "year": 1819,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Rosario Failla born",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "lived",
+          "year": 1819,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "worked",
+          "year": 1819,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "colono (farm worker)",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ]
+    },
+    {
+      "person_id": "donckers-43",
+      "name": "Maria Matarazzo",
+      "branch": "donckers",
+      "generation": 5,
+      "events": [
+        {
+          "kind": "born",
+          "year": 1823,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Maria Matarazzo born",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "kind": "lived",
+          "year": 1823,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Documented residence: Carlentini, Sicily",
+          "source_text": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ]
     },
     {
       "person_id": "donckers-48",

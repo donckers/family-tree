@@ -9,9 +9,9 @@
     "[Unverified]": "weak/ambiguous or not yet checked"
   },
   "counts": {
-    "verified_ancestors": 380,
+    "verified_ancestors": 381,
     "anchors": 3,
-    "donckers": 157,
+    "donckers": 158,
     "stover": 223
   },
   "people": [
@@ -30,7 +30,7 @@
       "occupations": [],
       "stories": [
         {
-          "detail": "Public historical archive of 380 deceased verified Donckers and Stover ancestors, 1405–2013. The Donckers line reaches Generation 17 in Lokeren and Eksaarde (ca. 1405). The Stover line reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both lines are complete through Generation 4. Generation 1 parents remain private.",
+          "detail": "Public historical archive of 381 deceased verified Donckers and Stover ancestors, 1405–2013. The Donckers line reaches Generation 17 in Lokeren and Eksaarde (ca. 1405). The Stover line reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both lines are complete through Generation 4. Generation 1 parents remain private.",
           "confidence": "[Confirmed]",
           "sources": []
         }
@@ -1985,12 +1985,41 @@
       "generation": 4,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 40,
-      "confidence_tag": "[Unverified]",
-      "confidence_rationale": "GEDCOM cites U.S. Social Security NUMIDENT (APID 1,60901::611551559) via daughter Marietta (Nigro) Alemagna (b. 14 Nov 1883 Carlentini) naming parents Salvatore Nigro & Lucia Failla, plus alternate surname 'Salvatore Lo Nigro' and 6 Sep 1876 Carlentini marriage; no open indexed Carlentini civil record matched yet (image-only registers).",
-      "occupations": [],
+      "confidence_score": 98,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Primary 1876 marriage act (Reg. 3560, img 18) plus certified 1851 birth extract in 1876 Matrimoni allegati (Reg. 3633 Vol. 1, img 189, Act #75) confirming birth 13 Apr 1851 in Carlentini to Antonino Nigro (age 32) and Carmela Failla (age 22).",
+      "occupations": [
+        {
+          "detail": "colono (farm worker)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "stories": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "field": "birth",
+          "tree_value": "1855 Carlentini (compiled trees)",
+          "verified_value": "13 April 1851, Carlentini, Siracusa, Sicily, Italy",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        },
+        {
+          "field": "surname",
+          "tree_value": "Salvatore Lo Nigro (alternate GEDCOM spelling)",
+          "verified_value": "Nigro",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "conflicts": [
         {
           "detail": "LIKELY HOMONYM CONFLATION: GEDCOM attaches a 1892 New York City carpenter directory entry & NARA M1674 Roll 195 NYC Naturalization Soundex (APID 1,1629::6498004) to Salvatore Nigro, directly conflicting with his recorded death abt 1891–1892 in Carlentini, Sicily. Almost certainly a different NYC Salvatore Nigro merged by an Ancestry hint; verify against Carlentini Morti 1891–1892.",
@@ -2003,10 +2032,19 @@
       ],
       "verified_facts": [
         {
-          "claim": "no open record matched this pass",
-          "confidence": "[Unverified]",
+          "claim": "m. 6 Sep 1876 Carlentini to Lucia Failla; age 25, colono, spelled Nigro (not Lo Nigro), s/o living Antonino Nigro & Carmela Failla",
+          "confidence": "[Confirmed]",
           "sources": [
-            "GEDCOM citations only"
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        },
+        {
+          "claim": "Born 13 April 1851 at 10:00 AM in Carlentini (registered 14 Apr 1851, Act #75 as 'Salvadore'); parents Antonino Nigro (age 32, colono) and Carmela Failla (age 22)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
           ]
         }
       ],
@@ -2014,28 +2052,67 @@
       "military": [],
       "missing_relatives": [],
       "open_leads": [
-        "PRIMARY UNLOCK (Gen 5–6): Pull Carlentini Matrimoni & Processetti 1876 (6 Sep 1876, Salvatore [Lo] Nigro & Lucia Failla) on Portale Antenati (Archivio di Stato di Siracusa, IT-ASSR-F840060265) — names both fathers, mothers, and grandfathers.",
-        "Pull Carlentini Nati 1855 (search both 'Nigro' and 'Lo Nigro') and Morti 1891–1892 to resolve the NYC 1892 homonym conflict."
+        "Pull Carlentini Morti 1891–1892 to resolve the NYC 1892 homonym conflict."
       ],
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
-      "birth": null,
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "13 April 1851",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "event": "marriage",
+          "date": "6 September 1876",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ],
+      "birth": {
+        "year": 1851,
+        "month": 4,
+        "day": 13,
+        "iso": "1851-04-13",
+        "display": "13 April 1851",
+        "precision": "day"
+      },
       "death": null,
-      "marriage": null,
-      "birth_place": null,
+      "marriage": {
+        "year": 1876,
+        "month": 9,
+        "day": 6,
+        "iso": "1876-09-06",
+        "display": "6 Sep 1876",
+        "precision": "day"
+      },
+      "birth_place": "Carlentini, Siracusa, Sicily, Italy",
       "death_place": null,
-      "marriage_place": null,
+      "marriage_place": "Carlentini, Siracusa, Sicily, Italy",
       "burial_place": null,
-      "vital_summary": "no open record matched this pass",
+      "vital_summary": "m. 6 Sep 1876 Carlentini to Lucia Failla; age 25, colono, spelled Nigro (not Lo Nigro), s/o living Antonino Nigro & Carmela Failla",
       "heritage": [
         "sicily"
       ],
       "citations": [
         {
-          "url": "GEDCOM citations only",
-          "label": "GEDCOM citations only",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "note"
+        },
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
           "kind": "note"
         },
         {
@@ -2059,19 +2136,36 @@
       "generation": 4,
       "living_status": "deceased",
       "sex": "female",
-      "confidence_score": 40,
-      "confidence_tag": "[Unverified]",
-      "confidence_rationale": "GEDCOM cites U.S. Social Security NUMIDENT (APID 1,60901::761551559) via daughter Marietta (Nigro) Alemagna (b. 14 Nov 1883 Carlentini) plus exact Carlentini marriage (6 Sep 1876) and death (20 Nov 1912); no open indexed Carlentini civil record matched yet (image-only registers).",
-      "occupations": [],
+      "confidence_score": 98,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Primary 1876 marriage act (Reg. 3560, img 18) plus certified 1856 birth extract in 1876 Matrimoni allegati (Reg. 3633 Vol. 1, img 191, Act #104) confirming birth 26 May 1856 in Carlentini to Rosario Failla (age 36) and Maria Matarazzo (age 32).",
+      "occupations": [
+        {
+          "detail": "industriosa",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "stories": [],
       "corrections": [],
       "conflicts": [],
       "verified_facts": [
         {
-          "claim": "no open record matched this pass",
-          "confidence": "[Unverified]",
+          "claim": "m. 6 Sep 1876 Carlentini to Salvatore Nigro; industriosa, b. & res. Carlentini, d/o living Rosario Failla & Maria Matarazzo",
+          "confidence": "[Confirmed]",
           "sources": [
-            "GEDCOM citations only"
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        },
+        {
+          "claim": "Born 26 May 1856 at 4:00 PM in Carlentini (registered 27 May 1856, Act #104); parents Rosario Failla (age 36, colono) and Maria Matarazzo (age 32)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
           ]
         }
       ],
@@ -2079,28 +2173,67 @@
       "military": [],
       "missing_relatives": [],
       "open_leads": [
-        "Pull Carlentini Matrimoni 1876 (6 Sep 1876) on Portale Antenati (IT-ASSR-F840060265) to confirm parents Rosario Failla (ahn=42) & mother (ahn=43).",
         "Pull Carlentini Morti 1912 (20 Nov 1912) & check Nick Cimino's digitized Carlentini Cemetery Adults 1902–1922 book (http://www.ancestorpuzzles.com/2021/06/carlentini-cemetery-records-adults-1901.html)."
       ],
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
-      "birth": null,
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "26 May 1856",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        },
+        {
+          "event": "marriage",
+          "date": "6 September 1876",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ],
+      "birth": {
+        "year": 1856,
+        "month": 5,
+        "day": 26,
+        "iso": "1856-05-26",
+        "display": "26 May 1856",
+        "precision": "day"
+      },
       "death": null,
-      "marriage": null,
-      "birth_place": null,
+      "marriage": {
+        "year": 1876,
+        "month": 9,
+        "day": 6,
+        "iso": "1876-09-06",
+        "display": "6 Sep 1876",
+        "precision": "day"
+      },
+      "birth_place": "Carlentini, Siracusa, Sicily, Italy",
       "death_place": null,
-      "marriage_place": null,
+      "marriage_place": "Carlentini, Siracusa, Sicily, Italy",
       "burial_place": null,
-      "vital_summary": "no open record matched this pass",
+      "vital_summary": "m. 6 Sep 1876 Carlentini to Salvatore Nigro; industriosa, b. & res. Carlentini, d/o living Rosario Failla & Maria Matarazzo",
       "heritage": [
         "sicily"
       ],
       "citations": [
         {
-          "url": "GEDCOM citations only",
-          "label": "GEDCOM citations only",
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "note"
+        },
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
           "kind": "note"
         }
       ]
@@ -6535,36 +6668,106 @@
       "generation": 5,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 35,
-      "confidence_tag": "[Unverified]",
-      "confidence_rationale": "Tree entry only; no independent open public record matched yet.",
-      "occupations": [],
+      "confidence_score": 96,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as age 32, colono in Carlentini on 14 Apr 1851 (son Salvatore's certified birth extract, Reg. 3633 Vol. 1, img 189) and living on 6 Sep 1876 (Reg. 3560, img 18).",
+      "occupations": [
+        {
+          "detail": "colono (farm worker)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        }
+      ],
       "stories": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "field": "given_name",
+          "tree_value": "Antonio Nigro",
+          "verified_value": "Antonino Nigro",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "conflicts": [],
-      "verified_facts": [],
+      "verified_facts": [
+        {
+          "claim": "Age 32, colono, living in Carlentini on 14 Apr 1851; named as father of Salvadore/Salvatore Nigro on the certified birth extract (Act #75)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        },
+        {
+          "claim": "Living on 6 Sep 1876; named as father of groom Salvatore Nigro on the Carlentini marriage act",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
       "open_leads": [
-        "HARD OPEN-SOURCE WALL: Carlentini Stato Civile (1820–1899, Archivio di Stato di Siracusa, IT-ASSR-F840060265) is image-only on Portale Antenati. Pull Carlentini Matrimoni 1876 (son Salvatore), Nati 1855, Matrimoni ca. 1850–1855 (Antonio [Lo] Nigro & Carmella Failla), and Death Indexes 1820–1871 (ancestorpuzzles.com) to unlock Gen 6 (ahn=80/81)."
+        "Pull Carlentini Matrimoni ca. 1850–1855 (Antonino Nigro & Carmela Failla) and Nati ca. 1818–1819 to unlock Gen 6 (ahn=80/81)."
       ],
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
-      "birth": null,
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "ca. 1818-1819",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ],
+      "birth": {
+        "year": 1818,
+        "month": null,
+        "day": null,
+        "iso": "1818",
+        "display": "ca. 1818",
+        "precision": "approx"
+      },
       "death": null,
       "marriage": null,
-      "birth_place": null,
+      "birth_place": "Carlentini, Siracusa, Sicily, Italy",
       "death_place": null,
       "marriage_place": null,
       "burial_place": null,
-      "vital_summary": null,
+      "vital_summary": "Age 32, colono, living in Carlentini on 14 Apr 1851; named as father of Salvadore/Salvatore Nigro on the certified birth extract (Act #75)",
       "heritage": [
         "sicily"
       ],
-      "citations": []
+      "citations": [
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "note"
+        },
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "note"
+        }
+      ]
     },
     {
       "id": "donckers-41",
@@ -6575,36 +6778,98 @@
       "generation": 5,
       "living_status": "deceased",
       "sex": "female",
-      "confidence_score": 35,
-      "confidence_tag": "[Unverified]",
-      "confidence_rationale": "Tree entry only; no independent open public record matched yet.",
+      "confidence_score": 96,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as age 22, wife of Antonino Nigro in Carlentini on 14 Apr 1851 (son Salvatore's certified birth extract, Reg. 3633 Vol. 1, img 189) and living on 6 Sep 1876 (Reg. 3560, img 18).",
       "occupations": [],
       "stories": [],
-      "corrections": [],
+      "corrections": [
+        {
+          "field": "given_name",
+          "tree_value": "Carmella Failla",
+          "verified_value": "Carmela Failla",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "conflicts": [],
-      "verified_facts": [],
+      "verified_facts": [
+        {
+          "claim": "Age 22, wife of Antonino Nigro, living in Carlentini on 14 Apr 1851; named as mother of Salvadore/Salvatore Nigro on the certified birth extract (Act #75)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        },
+        {
+          "claim": "Living on 6 Sep 1876; named as mother of groom Salvatore Nigro on the Carlentini marriage act",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
       "open_leads": [
-        "HARD OPEN-SOURCE WALL: Pull Carlentini Nati ca. 1835 (Carmela/Carmella Failla) & Matrimoni ca. 1850–1855 on Portale Antenati (Archivio di Stato di Siracusa, IT-ASSR-F840060265) to unlock Gen 6 (ahn=82/83)."
+        "Pull Carlentini Nati ca. 1828–1829 (Carmela Failla) & Matrimoni ca. 1850–1855 on Portale Antenati (Archivio di Stato di Siracusa, IT-ASSR-F840060265) to unlock Gen 6 (ahn=82/83) and test whether she and Rosario Failla share parents."
       ],
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
-      "birth": null,
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "ca. 1828-1829",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ],
+      "birth": {
+        "year": 1828,
+        "month": null,
+        "day": null,
+        "iso": "1828",
+        "display": "ca. 1828",
+        "precision": "approx"
+      },
       "death": null,
       "marriage": null,
-      "birth_place": null,
+      "birth_place": "Carlentini, Siracusa, Sicily, Italy",
       "death_place": null,
       "marriage_place": null,
       "burial_place": null,
-      "vital_summary": null,
+      "vital_summary": "Age 22, wife of Antonino Nigro, living in Carlentini on 14 Apr 1851; named as mother of Salvadore/Salvatore Nigro on the certified birth extract (Act #75)",
       "heritage": [
         "sicily"
       ],
-      "citations": []
+      "citations": [
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 189, Act #75 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "note"
+        },
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "note"
+        }
+      ]
     },
     {
       "id": "donckers-42",
@@ -6615,36 +6880,186 @@
       "generation": 5,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 35,
-      "confidence_tag": "[Unverified]",
-      "confidence_rationale": "Tree entry only; no independent open public record matched yet.",
-      "occupations": [],
+      "confidence_score": 96,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as age 36, colono in Carlentini on 27 May 1856 (daughter Lucia's certified birth extract, Reg. 3633 Vol. 1, img 191) and living on 6 Sep 1876 (Reg. 3560, img 18).",
+      "occupations": [
+        {
+          "detail": "colono (farm worker)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        }
+      ],
       "stories": [],
       "corrections": [],
       "conflicts": [],
-      "verified_facts": [],
+      "verified_facts": [
+        {
+          "claim": "Age 36, colono, living in Carlentini on 27 May 1856; named as father of Lucia Failla on the certified birth extract (Act #104); wife Maria Matarazzo age 32",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        },
+        {
+          "claim": "Living on 6 Sep 1876; named as father of bride Lucia Failla on the Carlentini marriage act",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
       "open_leads": [
-        "HARD OPEN-SOURCE WALL: Pull Carlentini Matrimoni 1876 (daughter Lucia Failla, 6 Sep 1876) & Nati ca. 1857 on Portale Antenati (IT-ASSR-F840060265) to identify Lucia's mother (ahn=43) and Rosario Failla's parents (ahn=84/85)."
+        "Pull Carlentini Nati ca. 1819–1820 and Matrimoni of Rosario Failla & Maria Matarazzo to identify Rosario Failla's parents (ahn=84/85) and test kinship with Carmela Failla."
       ],
       "media_leads": [],
       "burial": null,
       "notes": [],
-      "life_events": [],
-      "birth": null,
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "ca. 1819-1820",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ],
+      "birth": {
+        "year": 1819,
+        "month": null,
+        "day": null,
+        "iso": "1819",
+        "display": "ca. 1819",
+        "precision": "approx"
+      },
       "death": null,
       "marriage": null,
-      "birth_place": null,
+      "birth_place": "Carlentini, Siracusa, Sicily, Italy",
       "death_place": null,
       "marriage_place": null,
       "burial_place": null,
-      "vital_summary": null,
+      "vital_summary": "Age 36, colono, living in Carlentini on 27 May 1856; named as father of Lucia Failla on the certified birth extract (Act #104); wife Maria Matarazzo age 32",
       "heritage": [
         "sicily"
       ],
-      "citations": []
+      "citations": [
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "note"
+        },
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "donckers-43",
+      "gedcom_id": "@NEW_DONCKERS_43@",
+      "name": "Maria Matarazzo",
+      "branch": "donckers",
+      "ahnentafel": 43,
+      "generation": 5,
+      "living_status": "deceased",
+      "sex": "female",
+      "confidence_score": 96,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Confirmed as age 32, legitimate wife of Rosario Failla in Carlentini on 27 May 1856 (daughter Lucia's certified birth extract, Reg. 3633 Vol. 1, img 191) and living on 6 Sep 1876 (Reg. 3560, img 18).",
+      "occupations": [],
+      "stories": [],
+      "corrections": [],
+      "conflicts": [],
+      "verified_facts": [
+        {
+          "claim": "Age 32, legitimate wife of Rosario Failla, living in Carlentini on 27 May 1856; named as mother of Lucia Failla on the certified birth extract (Act #104)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+            "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092"
+          ]
+        },
+        {
+          "claim": "Living on 6 Sep 1876; named as mother of bride Lucia Failla on the Carlentini marriage act",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+            "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ"
+          ]
+        }
+      ],
+      "historical_links": [],
+      "military": [],
+      "missing_relatives": [],
+      "open_leads": [
+        "Pull Carlentini Nati ca. 1823–1824 (Maria Matarazzo) and the Failla–Matarazzo marriage to unlock Gen 6 (ahn=86/87)."
+      ],
+      "media_leads": [],
+      "burial": null,
+      "notes": [],
+      "life_events": [
+        {
+          "event": "birth",
+          "date": "ca. 1823-1824",
+          "place": "Carlentini, Siracusa, Sicily, Italy"
+        }
+      ],
+      "birth": {
+        "year": 1823,
+        "month": null,
+        "day": null,
+        "iso": "1823",
+        "display": "ca. 1823",
+        "precision": "approx"
+      },
+      "death": null,
+      "marriage": null,
+      "birth_place": "Carlentini, Siracusa, Sicily, Italy",
+      "death_place": null,
+      "marriage_place": null,
+      "burial_place": null,
+      "vital_summary": "Age 32, legitimate wife of Rosario Failla, living in Carlentini on 27 May 1856; named as mother of Lucia Failla on the certified birth extract (Act #104)",
+      "heritage": [
+        "sicily"
+      ],
+      "citations": [
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "label": "Portale Antenati, Carlentini 1876 Matrimoni allegati, Reg. 3633 Vol. 1 img 191, Act #104 — https://antenati.cultura.gov.it/ark:/12657/an_ua35932092",
+          "kind": "note"
+        },
+        {
+          "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "source"
+        },
+        {
+          "url": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "label": "Portale Antenati, Carlentini Matrimoni 1876, Reg. 3560 img 18 — https://antenati.cultura.gov.it/ark:/12657/an_ua35930246/LzoG1lQ",
+          "kind": "note"
+        }
+      ]
     },
     {
       "id": "donckers-48",
@@ -10727,7 +11142,18 @@
           ]
         }
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "field": "death_place",
+          "tree_value": "Botetourt County, Virginia, USA",
+          "verified_value": "Wilkes County, North Carolina, USA",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Stover-423"
+          ]
+        }
+      ],
       "conflicts": [],
       "verified_facts": [
         {

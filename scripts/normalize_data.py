@@ -613,7 +613,7 @@ def main() -> None:
             "confidence_rationale": "Visual archive root. Living generations are omitted for privacy.",
             "occupations": [],
             "stories": [{
-                "detail": "Public historical archive of 380 deceased verified Donckers and Stover ancestors, 1405–2013. The Donckers line reaches Generation 17 in Lokeren and Eksaarde (ca. 1405). The Stover line reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both lines are complete through Generation 4. Generation 1 parents remain private.",
+                "detail": "Public historical archive of 381 deceased verified Donckers and Stover ancestors, 1405–2013. The Donckers line reaches Generation 17 in Lokeren and Eksaarde (ca. 1405). The Stover line reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both lines are complete through Generation 4. Generation 1 parents remain private.",
                 "confidence": "[Confirmed]",
                 "sources": [],
             }],

@@ -53,17 +53,24 @@ def main() -> None:
     ]
     if source_living:
         raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
-    if len(source.get("people") or {}) != 380:
-        raise SystemExit(f"Expected 380 source people, found {len(source.get('people') or {})}")
+    if len(source.get("people") or {}) != 381:
+        raise SystemExit(f"Expected 381 source people, found {len(source.get('people') or {})}")
+    source_keys = [
+        (rec.get("branch"), rec.get("ahnentafel"))
+        for rec in (source.get("people") or {}).values()
+    ]
+    duplicate_keys = sorted({key for key in source_keys if source_keys.count(key) > 1})
+    if duplicate_keys:
+        raise SystemExit(f"Duplicate (branch, ahnentafel) keys: {duplicate_keys}")
     if str(source.get("schema_version")) != "10.0":
         raise SystemExit(f"Expected source schema_version 10.0, found {source.get('schema_version')}")
 
     people = people_doc["people"]
     ancestors = [p for p in people if not p.get("is_anchor")]
-    if len(ancestors) != 380:
-        raise SystemExit(f"Expected 380 verified ancestors, found {len(ancestors)}")
-    if sum(1 for p in ancestors if p.get("branch") == "donckers") != 157:
-        raise SystemExit("Expected 157 Donckers ancestors")
+    if len(ancestors) != 381:
+        raise SystemExit(f"Expected 381 verified ancestors, found {len(ancestors)}")
+    if sum(1 for p in ancestors if p.get("branch") == "donckers") != 158:
+        raise SystemExit("Expected 158 Donckers ancestors")
     if sum(1 for p in ancestors if p.get("branch") == "stover") != 223:
         raise SystemExit("Expected 223 Stover ancestors")
 

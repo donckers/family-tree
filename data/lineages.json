@@ -292,6 +292,12 @@
       "relation": "father"
     },
     {
+      "id": "pc-donckers-43-donckers-21",
+      "parent": "donckers-43",
+      "child": "donckers-21",
+      "relation": "mother"
+    },
+    {
       "id": "pc-donckers-48-donckers-24",
       "parent": "donckers-48",
       "child": "donckers-24",
@@ -2376,7 +2382,14 @@
       "id": "sp-donckers-20-donckers-21",
       "a": "donckers-20",
       "b": "donckers-21",
-      "marriage": null
+      "marriage": {
+        "year": 1876,
+        "month": 9,
+        "day": 6,
+        "iso": "1876-09-06",
+        "display": "6 Sep 1876",
+        "precision": "day"
+      }
     },
     {
       "id": "sp-donckers-22-donckers-23",
@@ -2608,6 +2621,12 @@
       "id": "sp-donckers-40-donckers-41",
       "a": "donckers-40",
       "b": "donckers-41",
+      "marriage": null
+    },
+    {
+      "id": "sp-donckers-42-donckers-43",
+      "a": "donckers-42",
+      "b": "donckers-43",
       "marriage": null
     },
     {

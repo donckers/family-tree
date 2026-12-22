@@ -35,7 +35,7 @@ GITHUB_PAGES=1 npm run preview
 
 | File | Contents |
 | --- | --- |
-| `data/people.json` | 380 deceased ancestors plus visual anchors |
+| `data/people.json` | 381 deceased ancestors plus visual anchors |
 | `data/lineages.json` | Parent-child and spouse edges, heritage lineages |
 | `data/timeline.json` | Lifespans, milestones, historical events |
 | `data/pruned-branches.json` | 19 pruned branches and 4 historical non-tree spouses |
@@ -63,7 +63,7 @@ python3 scripts/verify_data.py
 
 ## Privacy
 
-The public archive contains **380 deceased verified ancestors** (157 Donckers, 223 Stover) and **0 living people**. The Donckers line reaches Generation 17 at Lokeren and Eksaarde (ca. 1405). The Stover side reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both Donckers and Stover are complete through Generation 4. Do not add living relatives.
+The public archive contains **381 deceased verified ancestors** (158 Donckers, 223 Stover) and **0 living people**. The Donckers line reaches Generation 17 at Lokeren and Eksaarde (ca. 1405). The Stover side reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both Donckers and Stover are complete through Generation 4. Do not add living relatives.
 
 ## GitHub Pages
 

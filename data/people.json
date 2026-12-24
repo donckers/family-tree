@@ -579,7 +579,22 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Pvt Edward W. Brown",
+          "born": "1924",
+          "died": "1944",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8065526/florence-brown",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://www.honorstates.org/profiles/38114/"
+          ],
+          "note": "Find a Grave memorial of mother Florence Lang Brown (8065526) lists child 'Pvt Edward W Brown 1924-1944'; GEDCOM lists brother Edward Brown b. abt 1925 Illinois in the 1930/1940 Chicago household of Frank & Florence. Honor States lists Edward W Brown, Private, Illinois, WWII casualty (page behind JS challenge; not read). Birth year differs by one (1924 vs abt 1925)."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -646,6 +661,21 @@
         {
           "url": "https://www.dignitymemorial.com/obituaries/chicago-il/lydia-brown-6296203",
           "label": "https://www.dignitymemorial.com/obituaries/chicago-il/lydia-brown-6296203",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/8065526/florence-brown",
+          "label": "https://www.findagrave.com/memorial/8065526/florence-brown",
+          "kind": "source"
+        },
+        {
+          "url": "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+          "label": "GEDCOM family-tree export",
+          "kind": "note"
+        },
+        {
+          "url": "https://www.honorstates.org/profiles/38114/",
+          "label": "https://www.honorstates.org/profiles/38114/",
           "kind": "source"
         }
       ]
@@ -1260,7 +1290,60 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Eduard Impens",
+          "born": "1 Dec 1881 Beveren",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=eduard+%C2%B0"
+          ],
+          "note": "Geneanet sdebock1 lists Eduard as child of Vitalis Impens & Leonia van Broeck; page says 'Deceased' with no date."
+        },
+        {
+          "name": "Joseph Impens",
+          "born": "16 Nov 1882 Beveren",
+          "died": "after 1917",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=joseph+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1882-1917/ (died after 1917); m. 7 Sep 1903 Beveren Maria Mathildis Weyn."
+        },
+        {
+          "name": "Marie Stephanie Impens",
+          "born": "13 Jan 1884 Beveren",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=marie+stephanie+%C2%B0"
+          ],
+          "note": "Geneanet sdebock1 lists her among the children; page says 'Deceased' with no date."
+        },
+        {
+          "name": "Hieronymus Impens",
+          "born": "10 Aug 1885 Beveren",
+          "died": "after 1908",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=hieronymus+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1885-1908/ (died after 1908); m. 14 Mar 1908 Vrasene Maria Leontina Pierssens."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -1317,6 +1400,31 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=eduard+%C2%B0",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=eduard+%C2%B0",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=joseph+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=joseph+%C2%B0x",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=marie+stephanie+%C2%B0",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=marie+stephanie+%C2%B0",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=hieronymus+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=hieronymus+%C2%B0x",
+          "kind": "source"
         }
       ]
     },
@@ -1526,7 +1634,37 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Vincenzo (\"Vincient\") Finocchiaro",
+          "born": "abt 1900 Italy",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
+          ],
+          "note": "GEDCOM sibling (1920/1930 Omaha census citations); 2002 descendant account names Sebastiana's children as Vincenzo, Cirino and Rosa; Nigro v. Hobby (D. Neb. 1954) says Giuseppe had two sons, one a lawyer and one a physician. Identity of the lawyer son as Vincenzo is not stated in the court record. Not the same man as Vincenzo Finocchiaro 1894-1927 (Holy Sepulchre, Omaha)."
+        },
+        {
+          "name": "Dr. Cirino Finocchiaro",
+          "born": "abt 1905 Italy",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845"
+          ],
+          "note": "Nigro v. Hobby (D. Neb. 1954) quotes 'Dr. Cirino Finocchiaro, the wage earner's son' (Giuseppe's son); Rosa was Giuseppe's daughter and plaintiff. 2002 descendant account names Cirino as Rosa's brother, family practitioner in California. Alive Dec 1943; death date not found. Son Michael Vincent (1948-2020) obituary names parents Dr. Cirino and Mary Finocchiaro."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -1572,6 +1710,26 @@
         {
           "url": "https://www.findagrave.com/memorial/154479018/rosa-nigro",
           "label": "https://www.findagrave.com/memorial/154479018/rosa-nigro",
+          "kind": "source"
+        },
+        {
+          "url": "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+          "label": "GEDCOM family-tree export",
+          "kind": "note"
+        },
+        {
+          "url": "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",
+          "label": "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",
+          "kind": "source"
+        },
+        {
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+          "label": "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845",
+          "label": "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845",
           "kind": "source"
         }
       ]
@@ -2207,7 +2365,22 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Carolus Ludovicus Cavens",
+          "born": "2 Feb 1865 Kallo",
+          "died": "9 Feb 1865 Kallo",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=moenssens&p=nathalie+%C2%B0xx",
+            "https://gw.geneanet.org/renjan?lang=en&n=cavens&p=carolus+ludovicus"
+          ],
+          "note": "Infant; born after father Josephus died 13 Jan 1865. Listed as child of Josephus Cavens & Nathalie Moenssens on Geneanet sdebock1 (mother's page) and renjan (renjan cites De Bock for the death, so partly dependent). Geneanet dcarole10 omits him."
+        }
+      ],
       "open_leads": [
         "19 May 1884 New York arrival: check manifest to see whether it is Cavens or a namesake [Unverified]"
       ],
@@ -2266,6 +2439,21 @@
         {
           "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Gustavus&prenom_operateur=or&size=50",
           "label": "https://www.geneanet.org/fonds/individus/?go=1&nom=Donckers&prenom=Gustavus&prenom_operateur=or&size=50",
+          "kind": "source"
+        },
+        {
+          "url": "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+          "label": "GEDCOM family-tree export",
+          "kind": "note"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=moenssens&p=nathalie+%C2%B0xx",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=moenssens&p=nathalie+%C2%B0xx",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/renjan?lang=en&n=cavens&p=carolus+ludovicus",
+          "label": "https://gw.geneanet.org/renjan?lang=en&n=cavens&p=carolus+ludovicus",
           "kind": "source"
         }
       ]
@@ -2336,7 +2524,125 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Philomena Impens",
+          "born": "1848",
+          "died": "1867",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1 sibling list of Vitalis; child of Carolus Ludovicus Impens & Amelie Deckers."
+        },
+        {
+          "name": "Franciscus (Frans) Impens",
+          "born": "1851",
+          "died": "after 1903",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1851-1903/."
+        },
+        {
+          "name": "Livina Impens",
+          "born": "1853",
+          "died": "after 1879",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1853-1879/."
+        },
+        {
+          "name": "Hieronimus Impens",
+          "born": "1856",
+          "died": "after 1885",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1856-1885/."
+        },
+        {
+          "name": "Augustus Impens",
+          "born": "1858",
+          "died": "after 1889",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1858-1889/."
+        },
+        {
+          "name": "Maria Leonia Impens",
+          "born": "31 Jan 1862 Beveren",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=maria+leonia+%C2%B0"
+          ],
+          "note": "Geneanet sdebock1: page says 'Deceased', no date; m. 8 Jan 1887 Antwerp Camillus de Clercq."
+        },
+        {
+          "name": "Isidorius Augustinus Impens",
+          "born": "1863",
+          "died": "after 1885",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1863-1885/."
+        },
+        {
+          "name": "Petrus Augustinus Impens",
+          "born": "1865",
+          "died": "after 1889",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1: 1865-1889/."
+        },
+        {
+          "name": "Maria Stephania Impens",
+          "born": "21 Jul 1868 Beveren",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=maria+stephania+%C2%B0"
+          ],
+          "note": "Geneanet sdebock1: page says 'Deceased', no date."
+        }
+      ],
       "open_leads": [
         "Confirm parents with Beveren civil birth record; death date unknown"
       ],
@@ -2373,6 +2679,26 @@
         {
           "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50",
           "label": "https://www.geneanet.org/fonds/individus/?go=1&nom=Impens&prenom=Vitalis&prenom_operateur=or&size=50",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=vitalis+%C2%B0x",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=carolus+ludovicus+%28charles+louis%29+%C2%B0x",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=maria+leonia+%C2%B0",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=maria+leonia+%C2%B0",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=maria+stephania+%C2%B0",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=impens&p=maria+stephania+%C2%B0",
           "kind": "source"
         }
       ]
@@ -2436,7 +2762,21 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Maria Florentia van Broeck",
+          "born": "25 May 1863 Beveren",
+          "died": "after 1933",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/sdebock1?lang=en&n=van+broeck&p=leonia+%C2%B0x",
+            "https://gw.geneanet.org/sdebock1?lang=en&n=van+broeck&p=maria+florentia+%C2%B0x"
+          ],
+          "note": "Geneanet sdebock1 lists her as Leonia's only sibling; child of Joseph van Broeck & Antonia Beeldens; m. 5 Mar 1894 Beveren Aloysius Franciscus de Bock."
+        }
+      ],
       "open_leads": [],
       "media_leads": [],
       "burial": null,
@@ -2476,6 +2816,16 @@
         {
           "url": "https://www.findagrave.com/memorial/135081774/hortense-donckers",
           "label": "https://www.findagrave.com/memorial/135081774/hortense-donckers",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=van+broeck&p=leonia+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=van+broeck&p=leonia+%C2%B0x",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/sdebock1?lang=en&n=van+broeck&p=maria+florentia+%C2%B0x",
+          "label": "https://gw.geneanet.org/sdebock1?lang=en&n=van+broeck&p=maria+florentia+%C2%B0x",
           "kind": "source"
         }
       ]
@@ -3553,7 +3903,21 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "James Greenan",
+          "born": "abt 1850 Rutherglen",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.freecen.org.uk/search_records/5a14f9d2f4040b9d6e02d01c/james-greenan-1851-lanarkshire-rutherglen-1850-",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "FreeCEN 1851 Rutherglen (ED 9 p 6): Patrick Greenan 25 head, Ireland; Mary wife 21, Ireland; James son 1, Rutherglen. GEDCOM (1851/1861/1871 census citations) lists James abt 1850 as son of Patrick Greenan & Mary McGurk, parents of Elizabeth."
+        }
+      ],
       "open_leads": [
         "Scottish records; media caption typo 1958 -> 1858",
         "no open record checked beyond tree censuses 1861/1871"
@@ -3576,6 +3940,16 @@
       "citations": [
         {
           "url": "GEDCOM",
+          "label": "GEDCOM family-tree export",
+          "kind": "note"
+        },
+        {
+          "url": "https://www.freecen.org.uk/search_records/5a14f9d2f4040b9d6e02d01c/james-greenan-1851-lanarkshire-rutherglen-1850-",
+          "label": "https://www.freecen.org.uk/search_records/5a14f9d2f4040b9d6e02d01c/james-greenan-1851-lanarkshire-rutherglen-1850-",
+          "kind": "source"
+        },
+        {
+          "url": "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
           "label": "GEDCOM family-tree export",
           "kind": "note"
         }
@@ -4015,7 +4389,22 @@
         }
       ],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Thelma (Quenzer) Holland",
+          "born": "16 Dec 1924, McLaughlin, Corson Co., SD",
+          "died": "5 May 2009, San Joaquin Co., CA",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/155501495",
+            "https://www.findagrave.com/memorial/224155561",
+            "https://www.findagrave.com/memorial/108185212"
+          ],
+          "relation": "sister",
+          "note": "Buried Cherokee Memorial Park, Lodi, CA. Memorial names parents Fred Quenzer & Rosina Klingman; Milton's memorial lists her as sibling; Fred's 1946 obituary names daughter Mrs. Thelma Holland of Lodi. Earlier conflict resolved: the 1924-2018 'Thelma Holland' is Thelma Maull Holland of Delaware (Find a Grave 202533419 / 250297420), a different person."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -4061,6 +4450,16 @@
         {
           "url": "https://www.findagrave.com/memorial/224155561",
           "label": "https://www.findagrave.com/memorial/224155561",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/155501495",
+          "label": "https://www.findagrave.com/memorial/155501495",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/108185212",
+          "label": "https://www.findagrave.com/memorial/108185212",
           "kind": "source"
         }
       ]
@@ -4195,7 +4594,99 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Sarah Jane (Stover) Bell",
+          "born": "1877",
+          "died": "1931",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        },
+        {
+          "name": "Ruth Elizabeth \"Lizzy\" (Stover) Mathis",
+          "born": "1879",
+          "died": "1968",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        },
+        {
+          "name": "Jacob Wheeler Stover",
+          "born": "1880",
+          "died": "1969",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        },
+        {
+          "name": "Rachel Rosetta (Stover) Cochran",
+          "born": "1883",
+          "died": "1962",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        },
+        {
+          "name": "Snow Louise (Stover) Parker",
+          "born": "1893",
+          "died": "1949",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        },
+        {
+          "name": "Mary Ethel (Stover) Mooney",
+          "born": "1897",
+          "died": "1990",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        },
+        {
+          "name": "William Messer \"Bill\" Stover",
+          "born": "1900",
+          "died": "1970",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://www.findagrave.com/memorial/18345722"
+          ],
+          "relation": "sibling",
+          "note": "Child of Samuel Messer Stover & Mary Melissa (Johnson) Stover, listed on both parents' memorials. Roll himself is not linked in the list."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -4244,6 +4735,16 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+          "label": "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/18345722",
+          "label": "https://www.findagrave.com/memorial/18345722",
+          "kind": "source"
         }
       ]
     },
@@ -4276,7 +4777,47 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Dovie K. (Holden) Long",
+          "born": "1883",
+          "died": "1969",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "https://www.findagrave.com/memorial/28210478/mary_ann-holden"
+          ],
+          "relation": "sister",
+          "note": "Listed as child of Andrew J. Holden and of Mary Ann (Mathis) Holden."
+        },
+        {
+          "name": "John Andrew Holden",
+          "born": "1886",
+          "died": "1933",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "https://www.findagrave.com/memorial/28210478/mary_ann-holden"
+          ],
+          "relation": "brother",
+          "note": "Listed as child of Andrew J. Holden and of Mary Ann (Mathis) Holden."
+        },
+        {
+          "name": "Judson W. \"Jud\" Holden",
+          "born": "1897",
+          "died": "1944",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "https://www.findagrave.com/memorial/28210478/mary_ann-holden"
+          ],
+          "relation": "brother",
+          "note": "Listed as child of Andrew J. Holden and of Mary Ann (Mathis) Holden."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -4328,6 +4869,16 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/28210479",
+          "label": "https://www.findagrave.com/memorial/28210479",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/28210478/mary_ann-holden",
+          "label": "https://www.findagrave.com/memorial/28210478/mary_ann-holden",
+          "kind": "source"
         }
       ]
     },
@@ -4723,7 +5274,32 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Edward Quenzer",
+          "born": "1887",
+          "died": "1955",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632"
+          ],
+          "relation": "brother",
+          "note": "Listed as a child of Georg Quenzer & Maria (Wolfer) Quenzer on Georg's memorial."
+        },
+        {
+          "name": "Karl Quenzer",
+          "born": "1891",
+          "died": "1961",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/96015632"
+          ],
+          "relation": "brother",
+          "note": "Listed as a child of Georg Quenzer & Maria (Wolfer) Quenzer on Georg's memorial. Married Magdalena Klingman 14 Jun 1920 Herreid (Find a Grave 96022400); lived in Lodi, CA."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -4787,6 +5363,11 @@
           "url": "GEDCOM birthplaces",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/96015632",
+          "label": "https://www.findagrave.com/memorial/96015632",
+          "kind": "source"
         }
       ]
     },
@@ -5018,7 +5599,22 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Margaret (Stone) Baxter",
+          "born": "26 Apr 1894, Ogden, UT",
+          "died": "11 Nov 1974, Ogden, UT",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/117808833",
+            "https://www.findagrave.com/memorial/86153762",
+            "https://www.findagrave.com/memorial/86149609"
+          ],
+          "relation": "sister",
+          "note": "1974 Ogden Standard-Examiner obituary: daughter of Fredrick William and Nellie F. Pearce Stone. George Leonard is the GEDCOM/tree son of the same couple."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -5070,6 +5666,21 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/117808833",
+          "label": "https://www.findagrave.com/memorial/117808833",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/86153762",
+          "label": "https://www.findagrave.com/memorial/86153762",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/86149609",
+          "label": "https://www.findagrave.com/memorial/86149609",
+          "kind": "source"
         }
       ]
     },
@@ -5232,7 +5843,133 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Rev. David (Andrew Jackson) Stover",
+          "born": "11 Jun 1837",
+          "died": "22 Jun 1917",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling",
+          "note": "RootsWeb: 'Reverend David J. Stover', b. 11 Jun 1837, d. 22 Jun 1917 Whitfield Co., GA, bur. Westhill Cemetery."
+        },
+        {
+          "name": "John Lumpkin Stover",
+          "born": "1838 or 1841",
+          "died": "1925 or 1927",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling",
+          "note": "Date conflict: Find a Grave 1841-1925; RootsWeb b. 23 Sep 1838, d. 12 Mar 1927, bur. New Liberty, Gilmer Co."
+        },
+        {
+          "name": "Jacob W. Stover",
+          "born": "1840 or 1841",
+          "died": "May 1896",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling",
+          "note": "Find a Grave 1841-1896; RootsWeb b. 1840, d. May 1896 Gilmer Co."
+        },
+        {
+          "name": "Martin V. Stover",
+          "born": "15 Aug 1845",
+          "died": "7 Oct 1926",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Robert (P.) Stover",
+          "born": "Sep 1845",
+          "died": "10 Apr 1889",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "William (B./Bufford) Stover",
+          "born": "15 Mar 1848",
+          "died": "10 Dec 1928",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Clarissa Elizabeth \"Lizzie\" (Stover) Bearden",
+          "born": "1849",
+          "died": "1881",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling",
+          "note": "RootsWeb 'Clarissa Elizabeth Stover' b. 1849 (no death date); Find a Grave 'Lizzie Stover Bearden' 1849-1881."
+        },
+        {
+          "name": "Sarah Francis \"Sarrah\" Stover",
+          "born": "1849",
+          "died": "1936 or 1939",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling",
+          "note": "Death conflict: RootsWeb 7 Oct 1936; Find a Grave 1939."
+        },
+        {
+          "name": "Rachel (E.) Stover",
+          "born": "Oct 1853",
+          "died": "16 Dec 1890",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Rutha Jane(s) Stover",
+          "born": "Sep 1855",
+          "died": "7 Oct 1894",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+            "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm"
+          ],
+          "relation": "sibling"
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -5284,6 +6021,16 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+          "label": "https://www.findagrave.com/memorial/18345655/samuel-messer-stover",
+          "kind": "source"
+        },
+        {
+          "url": "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm",
+          "label": "https://freepages.rootsweb.com/~batesmillerhistory/genealogy/descendantpages/stoverdescendants.htm",
+          "kind": "source"
         }
       ]
     },
@@ -5328,7 +6075,60 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "James W. Johnson",
+          "born": "1849",
+          "died": "1925",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345722",
+            "https://www.findagrave.com/memorial/63561496"
+          ],
+          "relation": "sibling",
+          "note": "Child of Amos Johnson & Elizabeth Ann 'Betty' (Jones) Johnson; listed on Mary Melissa's memorial and on Amos Johnson's memorial."
+        },
+        {
+          "name": "William Russell Johnson",
+          "born": "1850",
+          "died": "1949",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345722",
+            "https://www.findagrave.com/memorial/63561496"
+          ],
+          "relation": "sibling",
+          "note": "Child of Amos Johnson & Elizabeth Ann 'Betty' (Jones) Johnson; listed on Mary Melissa's memorial and on Amos Johnson's memorial."
+        },
+        {
+          "name": "Reuben Phillip Johnson",
+          "born": "1853",
+          "died": "1911",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345722",
+            "https://www.findagrave.com/memorial/63561496"
+          ],
+          "relation": "sibling",
+          "note": "Child of Amos Johnson & Elizabeth Ann 'Betty' (Jones) Johnson; listed on Mary Melissa's memorial and on Amos Johnson's memorial."
+        },
+        {
+          "name": "Robert James Johnson",
+          "born": "1860",
+          "died": "1909",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/18345722",
+            "https://www.findagrave.com/memorial/63561496"
+          ],
+          "relation": "sibling",
+          "note": "Child of Amos Johnson & Elizabeth Ann 'Betty' (Jones) Johnson; listed on Mary Melissa's memorial and on Amos Johnson's memorial. Born 1860, after Amos's recorded death (22 Oct 1858), but the memorial notes Amos's death date is probably wrong because he appears in the 1860 census."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -5380,6 +6180,11 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/63561496",
+          "label": "https://www.findagrave.com/memorial/63561496",
+          "kind": "source"
         }
       ]
     },
@@ -5423,7 +6228,143 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Uriah (Richard/R.) Holden",
+          "born": "1843 (Find a Grave: 1838)",
+          "died": "1 Jan 1920, Irwin Co., GA (Find a Grave death year 1920)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling",
+          "note": "Birth conflict: DGM/1850 census age 6 (b. 14 Mar 1843) vs Find a Grave 1838."
+        },
+        {
+          "name": "Elizabeth \"Betty\" (Holden) Stamey",
+          "born": "1844/45",
+          "died": "1926",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Rhoda/Roda Ann (Holden) Long",
+          "born": "1 Sep 1846",
+          "died": "ca. 1942",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Lydia Catharine (Holden) Long",
+          "born": "1848/49",
+          "died": "1892",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Mary Pauline \"Polly\" (Holden) Brookshire",
+          "born": "10 Jan 1851 (Find a Grave: 1855)",
+          "died": "17 Apr 1911, Gilmer Co., GA",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling",
+          "note": "Birth conflict: DGM 1851 vs Find a Grave 1855."
+        },
+        {
+          "name": "John Miles Holden",
+          "born": "1852/53",
+          "died": "not found (died Hamilton Co., FL)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling",
+          "note": "Born before 1910, so deceased. Not linked on Find a Grave."
+        },
+        {
+          "name": "Joseph L. Holden",
+          "born": "1857/58",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling",
+          "note": "Born before 1910, so deceased. Not linked on Find a Grave."
+        },
+        {
+          "name": "Richard Nelson Holden",
+          "born": "17 Feb 1861",
+          "died": "1941",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Roland Asbury Fletcher / Fletcher Roland Holden",
+          "born": "Dec 1864 (sources differ: 1866/1867)",
+          "died": "1933",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "James Bunyan / John Bunyan Holden",
+          "born": "1865/66",
+          "died": "1951",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling",
+          "note": "Given-name conflict: DGM 'James Bunyan', Find a Grave 'John Bunyan'."
+        },
+        {
+          "name": "Marion Cicero/Cisero Holden",
+          "born": "1867/68 or 18 Mar 1869",
+          "died": "6 Jun 1959, Gilmer Co., GA",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/28210479",
+            "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html"
+          ],
+          "relation": "sibling"
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -5475,6 +6416,11 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html",
+          "label": "http://dgmweb.net/FGS/H/HoldenJohnWilliam-LydiaBearden.html",
+          "kind": "source"
         }
       ]
     },
@@ -5639,7 +6585,53 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Jesse Jefferson 'Jeff' Holden",
+          "born": "18 Aug 1823",
+          "died": "abt 1915",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Holden-413"
+          ],
+          "note": "b. Pendleton District, SC; d. Mobile, Fannin Co., GA; m. Elizabeth Mashburn 1848 Gilmer Co. Named as a sibling of Rev. John William Holden on WikiTree Holden-413 (children of Uriah Holden 1793-1866 & Rhoda (Wallace) Holden)."
+        },
+        {
+          "name": "Rhoda Julie A. (Holden) Mashburn",
+          "born": "unknown",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Holden-413"
+          ],
+          "note": "Named as a sibling of Rev. John William Holden on WikiTree Holden-413 (children of Uriah Holden 1793-1866 & Rhoda (Wallace) Holden). Married Manoah A. Mashburn 1848 (per search result); no dates found."
+        },
+        {
+          "name": "Catherine (Holden) Prather",
+          "born": "unknown",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Holden-413"
+          ],
+          "note": "Named as a sibling of Rev. John William Holden on WikiTree Holden-413 (children of Uriah Holden 1793-1866 & Rhoda (Wallace) Holden). No dates found."
+        },
+        {
+          "name": "Asbury P. Holden",
+          "born": "1836",
+          "died": "aft 1860 (buried Sugar Creek Baptist Church Cemetery, Blue Ridge, Fannin Co., GA)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Holden-7742",
+            "https://www.wikitree.com/wiki/Holden-413"
+          ],
+          "note": "b. Fannin Co., GA; in 1860 census with wife Louisa J.; Named as a sibling of Rev. John William Holden on WikiTree Holden-413 (children of Uriah Holden 1793-1866 & Rhoda (Wallace) Holden)."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -5698,6 +6690,16 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Holden-413",
+          "label": "https://www.wikitree.com/wiki/Holden-413",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Holden-7742",
+          "label": "https://www.wikitree.com/wiki/Holden-7742",
+          "kind": "source"
         }
       ]
     },
@@ -5765,7 +6767,45 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Margaret L. (Cloer) Grant",
+          "born": "1849/50, Macon Co., NC",
+          "died": "1875/76, Macon Co., NC (before 10 Dec 1876)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://martygrant.com/genealogy/familydata/grpf4866.html",
+            "https://marvingrant.com/getperson.php?personID=I7767&tree=martykarla"
+          ],
+          "relation": "sibling",
+          "note": "m. John Riley Grant 20 Nov 1871 Macon Co."
+        },
+        {
+          "name": "James E. Cloer",
+          "born": "1851/52, Macon Co., NC",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://martygrant.com/genealogy/familydata/grpf4866.html"
+          ],
+          "relation": "sibling",
+          "note": "In the 1860 Cartoogechaye Twp census household. Born before 1910, so deceased. 'James E Cloer' is also one of the names merged into the tree's record for Elijah."
+        },
+        {
+          "name": "Rebecca E. Cloer",
+          "born": "1858/59, Macon Co., NC",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://martygrant.com/genealogy/familydata/grpf4866.html"
+          ],
+          "relation": "sibling",
+          "note": "In the 1860 census household. Born before 1910, so deceased."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -5811,6 +6851,16 @@
           "url": "GEDCOM",
           "label": "GEDCOM family-tree export",
           "kind": "note"
+        },
+        {
+          "url": "http://martygrant.com/genealogy/familydata/grpf4866.html",
+          "label": "http://martygrant.com/genealogy/familydata/grpf4866.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://marvingrant.com/getperson.php?personID=I7767&tree=martykarla",
+          "label": "https://marvingrant.com/getperson.php?personID=I7767&tree=martykarla",
+          "kind": "source"
         }
       ]
     },
@@ -6619,7 +7669,49 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Emma Jane (Stone) Parry",
+          "born": "1870",
+          "died": "1943",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/86148888/william_sydney-stone",
+            "https://www.findagrave.com/memorial/86154029",
+            "https://www.findagrave.com/memorial/86153762"
+          ],
+          "relation": "sibling",
+          "note": "Child of William Sydney/Sidney Stone & Emma (Biddle) Stone (Find a Grave links to both parents); Fredrick's memorial names the same parents."
+        },
+        {
+          "name": "Ernest Bert Stone",
+          "born": "12 Oct 1887, Washington Terrace, Weber Co., UT",
+          "died": "16 Mar 1946, Ogden, UT",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/86154029",
+            "https://www.findagrave.com/memorial/86153762"
+          ],
+          "relation": "sibling",
+          "note": "Child of William Sydney/Sidney Stone & Emma (Biddle) Stone (Find a Grave links to both parents); Fredrick's memorial names the same parents."
+        },
+        {
+          "name": "Elsie Irene (Stone) Noble",
+          "born": "16 Mar 1892, Ogden, UT",
+          "died": "21 Feb 1978, Ogden, UT",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/107750062",
+            "https://www.findagrave.com/memorial/86154029",
+            "https://www.findagrave.com/memorial/86153762"
+          ],
+          "relation": "sibling",
+          "note": "Child of William Sydney/Sidney Stone & Emma (Biddle) Stone (Find a Grave links to both parents); Fredrick's memorial names the same parents."
+        }
+      ],
       "open_leads": [
         "no open-source match found/checked in Phase 3 [Unverified]"
       ],
@@ -6638,7 +7730,28 @@
       "heritage": [
         "overland"
       ],
-      "citations": []
+      "citations": [
+        {
+          "url": "https://www.findagrave.com/memorial/86148888/william_sydney-stone",
+          "label": "https://www.findagrave.com/memorial/86148888/william_sydney-stone",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/86154029",
+          "label": "https://www.findagrave.com/memorial/86154029",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/86153762",
+          "label": "https://www.findagrave.com/memorial/86153762",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/107750062",
+          "label": "https://www.findagrave.com/memorial/107750062",
+          "kind": "source"
+        }
+      ]
     },
     {
       "id": "stover-29",
@@ -6668,7 +7781,60 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "William Edward Pearce",
+          "born": "1866",
+          "died": "1868",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241669",
+            "https://www.findagrave.com/memorial/86149609"
+          ],
+          "relation": "sibling",
+          "note": "Listed as child of William Pearce on his memorial; Nellie's memorial names father William Pearce & mother Margaret Jenkins (m. 1863)."
+        },
+        {
+          "name": "Tyna S. Pearce",
+          "born": "1868",
+          "died": "1880",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241669",
+            "https://www.findagrave.com/memorial/86149609"
+          ],
+          "relation": "sibling",
+          "note": "Listed as child of William Pearce on his memorial; Nellie's memorial names father William Pearce & mother Margaret Jenkins (m. 1863)."
+        },
+        {
+          "name": "Francis Albert Pearce",
+          "born": "1878",
+          "died": "1910",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241669",
+            "https://www.findagrave.com/memorial/86149609"
+          ],
+          "relation": "sibling",
+          "note": "Listed as child of William Pearce on his memorial; Nellie's memorial names father William Pearce & mother Margaret Jenkins (m. 1863)."
+        },
+        {
+          "name": "Elizabeth (Pearce) Halverson",
+          "born": "1885",
+          "died": "1960",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/23241669",
+            "https://www.findagrave.com/memorial/86149609"
+          ],
+          "relation": "sibling",
+          "note": "Listed as child of William Pearce; born 1885, the year William married his second wife Martha Ann Jackson (16 Dec 1885), so possibly a half-sibling."
+        }
+      ],
       "open_leads": [
         "no open-source match found/checked in Phase 3 [Unverified]"
       ],
@@ -6697,6 +7863,16 @@
         "overland"
       ],
       "citations": [
+        {
+          "url": "https://www.findagrave.com/memorial/23241669",
+          "label": "https://www.findagrave.com/memorial/23241669",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/86149609",
+          "label": "https://www.findagrave.com/memorial/86149609",
+          "kind": "source"
+        },
         {
           "url": "https://www.werelate.org/wiki/Family:Fredrick_Stone_and_Nellie_Pearce_%281%29",
           "label": "https://www.werelate.org/wiki/Family:Fredrick_Stone_and_Nellie_Pearce_%281%29",
@@ -7180,7 +8356,68 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Rosalia (de Roover) Van Geetsom",
+          "born": "30 May 1821",
+          "died": "19 Nov 1856",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=rosalia",
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=victoria"
+          ],
+          "note": "Kieldrecht; m. Dominicus Van Geetsom 12 Nov 1845. Geneanet pweyn1 lists them among the siblings of Victoria de Roover (1829-1899); father recorded there as 'Petrus Augustinus' de Roover = tree's Petrus Johannes De Roover (same 1782-1834 dates, same wife Joanna Cornelia Van Ranst, same grandparents Josephus de Roover & Maria Theresia Peirsman)."
+        },
+        {
+          "name": "Maria Magdalena (de Roover) Mendonck",
+          "born": "9 Feb 1823",
+          "died": "20 May 1883",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=maria+magdalena"
+          ],
+          "note": "b. Kieldrecht; d. Kallo (Beveren-Waas); m. Joannes Baptista Mendonck 10 Jan 1844. GEDCOM family @F39@ (Petrus Johannes De Roover + Joanna Cornelia Van Ranst) lists her beside Victoria."
+        },
+        {
+          "name": "Jan Frans de Roover",
+          "born": "6 Apr 1825",
+          "died": "17 Oct 1859",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=jan+frans",
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=victoria"
+          ],
+          "note": "b. Kieldrecht; d. Soissons, Aisne, France; m. Rosalia Van Goey 8 Dec 1852. Geneanet pweyn1 lists them among the siblings of Victoria de Roover (1829-1899); father recorded there as 'Petrus Augustinus' de Roover = tree's Petrus Johannes De Roover (same 1782-1834 dates, same wife Joanna Cornelia Van Ranst, same grandparents Josephus de Roover & Maria Theresia Peirsman)."
+        },
+        {
+          "name": "Carolus Ludovicus de Roover",
+          "born": "28 May 1832",
+          "died": "unknown (born 1832; m. 1857)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=carolus+ludovicus",
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=victoria"
+          ],
+          "note": "Kieldrecht; m. Maria Ludovica De Wilde 9 Sep 1857. No death date recorded; born 1832 so certainly deceased. Geneanet pweyn1 lists them among the siblings of Victoria de Roover (1829-1899); father recorded there as 'Petrus Augustinus' de Roover = tree's Petrus Johannes De Roover (same 1782-1834 dates, same wife Joanna Cornelia Van Ranst, same grandparents Josephus de Roover & Maria Theresia Peirsman)."
+        },
+        {
+          "name": "Theodorus Michael de Roover",
+          "born": "21 Jul 1834",
+          "died": "7 Dec 1904",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=theodorus+michael",
+            "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=victoria"
+          ],
+          "note": "b. Kieldrecht; d. Antwerpen; m. Johanna Josepha Van Grimbergen 13 Feb 1867. Geneanet pweyn1 lists them among the siblings of Victoria de Roover (1829-1899); father recorded there as 'Petrus Augustinus' de Roover = tree's Petrus Johannes De Roover (same 1782-1834 dates, same wife Joanna Cornelia Van Ranst, same grandparents Josephus de Roover & Maria Theresia Peirsman)."
+        }
+      ],
       "open_leads": [],
       "media_leads": [],
       "burial": null,
@@ -7220,6 +8457,41 @@
         {
           "url": "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=50",
           "label": "https://www.geneanet.org/fonds/individus/?go=1&nom=De+Roover&prenom=Victoria&prenom_operateur=or&size=50",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=rosalia",
+          "label": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=rosalia",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=victoria",
+          "label": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=victoria",
+          "kind": "source"
+        },
+        {
+          "url": "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+          "label": "GEDCOM family-tree export",
+          "kind": "note"
+        },
+        {
+          "url": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=maria+magdalena",
+          "label": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=maria+magdalena",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=jan+frans",
+          "label": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=jan+frans",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=carolus+ludovicus",
+          "label": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=carolus+ludovicus",
+          "kind": "source"
+        },
+        {
+          "url": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=theodorus+michael",
+          "label": "https://gw.geneanet.org/pweyn1?lang=en&n=de+roover&p=theodorus+michael",
           "kind": "source"
         }
       ]
@@ -8417,7 +9689,20 @@
           ]
         }
       ],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Burton Hughes",
+          "born": "not found (adult witness in 1877, so born before 1910)",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ],
+          "relation": "brother",
+          "note": "Louisa's memorial biography: William P. Hughes was 'the son of Gilbert Daniel Hughes and Louisa Jane Mason Hughes. His brother Burton served as one of the witnesses to their wedding' (13 May 1877, Macon Co., NC)."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -8523,7 +9808,148 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "George J. (J) Lindsay",
+          "born": "ca. 1841, Macon Co., NC",
+          "died": "16 Dec 1861, Staunton, VA (Civil War)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ],
+          "relation": "sibling",
+          "note": "In the 1860 Cowee census household (age 20) transcribed on Louisa's memorial; death from the Lindsay family page."
+        },
+        {
+          "name": "William E(lijah) Lindsay",
+          "born": "10 Jan 1842 (Find a Grave: 1840), Macon Co., NC",
+          "died": "18 Feb 1908, Rabun Co., GA",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Reuben/Ruben A. Lindsay",
+          "born": "1843, Macon Co., NC",
+          "died": "Jun 1911, Madison Co., NC",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Sarah A. Lindsay",
+          "born": "ca. 1846, Macon Co., NC",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ],
+          "relation": "sibling",
+          "note": "In the 1860 census household (age 14). Born before 1910, so deceased."
+        },
+        {
+          "name": "Margaret Rebecca Lindsay",
+          "born": "1849, Macon Co., NC",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ],
+          "relation": "sibling",
+          "note": "In the 1860 census household (age 12); m. Wm. Mason 28 Jun 1871. Born before 1910, so deceased."
+        },
+        {
+          "name": "Ruth/Ruthea Ann (Lindsay) Jones",
+          "born": "1849, Macon Co., NC",
+          "died": "1914",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling",
+          "note": "m. Rufus Jones 25 Apr 1870."
+        },
+        {
+          "name": "Mary J. Lindsay",
+          "born": "1852, Macon Co., NC",
+          "died": "not found",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm",
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes"
+          ],
+          "relation": "sibling",
+          "note": "In the 1860 census household (age 8). Born before 1910, so deceased."
+        },
+        {
+          "name": "Letta/Letitia Emeline \"Lettie\" (Lindsay) Mason",
+          "born": "1855 or 1856, Macon Co., NC",
+          "died": "1940",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling",
+          "note": "m. A. M. Mason 27 Nov 1879."
+        },
+        {
+          "name": "Charlotte K. \"Lottie\" (Lindsay/Lindsey) Lowe/Low",
+          "born": "10 Apr 1858, Macon Co., NC",
+          "died": "30 Oct 1910, Macon Co., NC",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling"
+        },
+        {
+          "name": "Arta M. \"Artie\" (Lindsay) Waldroop/Hoolbrocks",
+          "born": "1859, Macon Co., NC",
+          "died": "1940",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling",
+          "note": "m. A. Waldroop 9 Dec 1880."
+        },
+        {
+          "name": "Alice/Allice Lucinda (Lindsay) Lamb/Cabe",
+          "born": "1861 (Find a Grave: 1870), Macon Co., NC",
+          "died": "1933",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/19786372/louisa_m-hughes",
+            "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm"
+          ],
+          "relation": "sibling",
+          "note": "Birth conflict: Lindsay family page ca. 1861 vs Find a Grave 1870."
+        }
+      ],
       "open_leads": [],
       "media_leads": [
         {
@@ -8825,7 +10251,149 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "John B. Stiles",
+          "born": "ca. 1815/16",
+          "died": "aft 1860",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. Rebecca Ashe 17 Mar 1836 Macon Co."
+        },
+        {
+          "name": "Benjamin W. Stiles",
+          "born": "6 Feb 1818",
+          "died": "1876",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. b. Haywood Co.; m. Mary 'Polly' Hoffman 4 May 1839, 2nd Winnie Medlin 20 May 1860."
+        },
+        {
+          "name": "Aaron M. Stiles",
+          "born": "ca. 1823-1825",
+          "died": "unknown (born 1820s)",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-491"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. Twin of Albert; m. Zilpha (Brice); 1870 Hot House, Cherokee Co., NC."
+        },
+        {
+          "name": "Albert C. Stiles",
+          "born": "ca. 1823-1825",
+          "died": "1905",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. Twin of Aaron; m. Cynthia."
+        },
+        {
+          "name": "William McConnell (M.) Stiles",
+          "born": "2 Jan 1824",
+          "died": "12 Apr 1880",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. Eliza Pack."
+        },
+        {
+          "name": "Sarah 'Sallie' (Stiles) Bain",
+          "born": "ca. 1827-1840",
+          "died": "aft 1900",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. John S. Bain 31 Aug 1850 Monroe Co., TN."
+        },
+        {
+          "name": "Nancy A. (Stiles) Ashe",
+          "born": "28 Oct 1828",
+          "died": "25 Jun 1893",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. b. Macon Co.; d. Swain Co., NC; m. Amos David Ash."
+        },
+        {
+          "name": "Elizabeth 'Eliza' / E. McConnell (Stiles) Ashe",
+          "born": "ca. 1830-1840",
+          "died": "29 Apr 1890",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. Marcus L. Ashe. Birth-year conflict: geocities ca. 1830/35 vs WikiTree 4 Mar 1840; WikiTree death place Jackson, Northampton Co., NC looks odd for this family."
+        },
+        {
+          "name": "Charles Stiles",
+          "born": "ca. 1835",
+          "died": "unknown (born 1830s)",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. Rosetta."
+        },
+        {
+          "name": "Samantha Kesiah (Stiles) Ashe",
+          "born": "ca. 1837",
+          "died": "29 May 1904",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. William Marion Ash 11 Jul 1861 Jackson Co., NC."
+        },
+        {
+          "name": "Thomas James (J.) Stiles",
+          "born": "ca. 1842",
+          "died": "aft 1900",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+            "https://www.wikitree.com/wiki/Stiles-635",
+            "https://www.wikitree.com/wiki/Stiles-474"
+          ],
+          "note": "Child of Charles (Middleton) Stiles & Kisiah McConnell (m. 24 Apr 1813 Haywood Co., NC), sibling of Rachel (Stiles) Lindsay. m. Amanda Jones Gates; Jackson Co., NC."
+        }
+      ],
       "open_leads": [],
       "media_leads": [],
       "burial": null,
@@ -8872,6 +10440,26 @@
         {
           "url": "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm",
           "label": "http://www.geocities.ws/Heartland/Prairie/7305/lindsay.htm",
+          "kind": "source"
+        },
+        {
+          "url": "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+          "label": "http://www.geocities.ws/Heartland/Prairie/7305/stiles.htm",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stiles-635",
+          "label": "https://www.wikitree.com/wiki/Stiles-635",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stiles-474",
+          "label": "https://www.wikitree.com/wiki/Stiles-474",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stiles-491",
+          "label": "https://www.wikitree.com/wiki/Stiles-491",
           "kind": "source"
         }
       ]
@@ -11771,7 +13359,148 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Rebecca Stover",
+          "born": "1793",
+          "died": "18 Aug 1872",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-430",
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "b. North Carolina; d. Ozark, Franklin Co., Arkansas. Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree. Also in the Genealogy.com Judy Standridge-Jones child list."
+        },
+        {
+          "name": "Joseph Stover",
+          "born": "abt 1795",
+          "died": "11 Jan 1882",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0050.html",
+            "https://www.wikitree.com/wiki/Stover-421"
+          ],
+          "note": "b. NC; d. White Co., GA; buried Shoal Creek Cemetery; m. Nancy Harris 22 Jun 1823 Habersham Co. Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree."
+        },
+        {
+          "name": "Charity (Stover) Holbert",
+          "born": "unknown (born before 1811)",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Wells-2592",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree. No dates found in open sources; parents married 1791, so born well before 1910 and deceased."
+        },
+        {
+          "name": "Jeremiah Stover",
+          "born": "unknown (born before 1811)",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Wells-2592",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree. No dates found in open sources; born well before 1910 and deceased."
+        },
+        {
+          "name": "Jacob Sidney Stover",
+          "born": "abt 1801",
+          "died": "aft 1860",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.fgs-project.com/georgia/groups/s/stover-jacob-sidney.html",
+            "https://www.wikitree.com/wiki/Stover-421"
+          ],
+          "note": "b. abt 1801 SC; father Jacob Stover, mother Sarah 'Sally' Wells (FGS Project sheet); m. Virginia Childress 24 Sep 1828 Botetourt, VA; alive 1860. Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree."
+        },
+        {
+          "name": "John Henry Stover",
+          "born": "2 Jun 1802",
+          "died": "31 Mar 1865",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-403",
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "b. Cherokee/Rutherford, NC; d. Delaware District, Cherokee Nation, Indian Territory; m. Charlotte Ward (Cherokee) 13 Jan 1824; Old Settler emigrant. Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree."
+        },
+        {
+          "name": "Rachel Melvenia (Stover) Chastain",
+          "born": "1804",
+          "died": "1884",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-429",
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "b. Rutherford Co., NC; d. Ellijay, Gilmer Co., GA; m. Jonathan Davis Chastain 26 Dec 1822. WikiTree cites Find a Grave memorial 10827018. Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree."
+        },
+        {
+          "name": "Elizabeth (Stover) Walker",
+          "born": "unknown (born before 1811)",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Wells-2592",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree. No dates found in open sources; born well before 1910 and deceased."
+        },
+        {
+          "name": "Nancy Ann (Stover) Gaddis",
+          "born": "1809",
+          "died": "1882",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Wells-2592",
+            "https://www.findagrave.com/memorial/11118750/nancy_ann-gaddis"
+          ],
+          "note": "Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree. Dates from Find a Grave memorial title (not opened directly; Find a Grave blocks fetches)."
+        },
+        {
+          "name": "Powell Stover",
+          "born": "unknown (born after 1811)",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-421",
+            "https://www.wikitree.com/wiki/Wells-2592",
+            "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html"
+          ],
+          "note": "Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree. No dates found in open sources."
+        },
+        {
+          "name": "Artemelissa Elizabeth 'Arty' (Stover) Postell",
+          "born": "1814",
+          "died": "1896",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.wikitree.com/wiki/Stover-416",
+            "https://www.wikitree.com/wiki/Stover-421"
+          ],
+          "note": "b. North Carolina; d. Canada, Union Co., GA. Listed among the children of Jacob L Stover (1768-1868) & Sarah (Wells) Stover (Stover-421, Wells-2592) on WikiTree."
+        }
+      ],
       "open_leads": [],
       "media_leads": [],
       "burial": null,
@@ -11812,6 +13541,56 @@
         "appalachia"
       ],
       "citations": [
+        {
+          "url": "https://www.wikitree.com/wiki/Stover-430",
+          "label": "https://www.wikitree.com/wiki/Stover-430",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stover-421",
+          "label": "https://www.wikitree.com/wiki/Stover-421",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html",
+          "label": "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0053.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0050.html",
+          "label": "https://www.genealogy.com/ftm/s/t/a/Judy-A-Standridge-jones/WEBSITE-0001/UHP-0050.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Wells-2592",
+          "label": "https://www.wikitree.com/wiki/Wells-2592",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.fgs-project.com/georgia/groups/s/stover-jacob-sidney.html",
+          "label": "https://www.fgs-project.com/georgia/groups/s/stover-jacob-sidney.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stover-403",
+          "label": "https://www.wikitree.com/wiki/Stover-403",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stover-429",
+          "label": "https://www.wikitree.com/wiki/Stover-429",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/11118750/nancy_ann-gaddis",
+          "label": "https://www.findagrave.com/memorial/11118750/nancy_ann-gaddis",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.wikitree.com/wiki/Stover-416",
+          "label": "https://www.wikitree.com/wiki/Stover-416",
+          "kind": "source"
+        },
         {
           "url": "http://genealogytrails.com/geo/lumpkin/marriages-1.html",
           "label": "http://genealogytrails.com/geo/lumpkin/marriages-1.html",
@@ -13809,7 +15588,44 @@
       "historical_links": [],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Esther (Pearce) Lindsay",
+          "born": "6 Feb 1835",
+          "died": "24 Feb 1913",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/individual/esther-pearce-1835?lang=eng",
+            "https://history.churchofjesuschrist.org/chd/individual/edward-pearce-1801?lang=eng"
+          ],
+          "note": "Travelled in the Horton D. Haight Company (1862) in the family group 'Edward Pearce (60) Elizabeth Bennett (56) Esther Pearce (27) Eliza Pearce (23) William Pearce (20) Sarah Pearce (16)' (Deseret News, 24 Sep 1862, p. 2, as cited by CHD)."
+        },
+        {
+          "name": "Eliza (Pearce) Pickering",
+          "born": "6 Jan 1839",
+          "died": "1 Oct 1911",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/individual/eliza-pearce-1839?lang=eng",
+            "https://history.churchofjesuschrist.org/chd/individual/edward-pearce-1801?lang=eng"
+          ],
+          "note": "Travelled in the Horton D. Haight Company (1862) in the family group 'Edward Pearce (60) Elizabeth Bennett (56) Esther Pearce (27) Eliza Pearce (23) William Pearce (20) Sarah Pearce (16)' (Deseret News, 24 Sep 1862, p. 2, as cited by CHD)."
+        },
+        {
+          "name": "Sarah (Pearce) Fowler",
+          "born": "15 Nov 1845",
+          "died": "23 Apr 1914",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://history.churchofjesuschrist.org/chd/individual/sarah-pearce-1845?lang=eng",
+            "https://history.churchofjesuschrist.org/chd/individual/edward-pearce-1801?lang=eng"
+          ],
+          "note": "Travelled in the Horton D. Haight Company (1862) in the family group 'Edward Pearce (60) Elizabeth Bennett (56) Esther Pearce (27) Eliza Pearce (23) William Pearce (20) Sarah Pearce (16)' (Deseret News, 24 Sep 1862, p. 2, as cited by CHD). m. John Fowler 15 May 1869."
+        }
+      ],
       "open_leads": [],
       "media_leads": [],
       "burial": null,
@@ -13862,6 +15678,26 @@
         "overland"
       ],
       "citations": [
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/esther-pearce-1835?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/esther-pearce-1835?lang=eng",
+          "kind": "source"
+        },
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/edward-pearce-1801?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/edward-pearce-1801?lang=eng",
+          "kind": "source"
+        },
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/eliza-pearce-1839?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/eliza-pearce-1839?lang=eng",
+          "kind": "source"
+        },
+        {
+          "url": "https://history.churchofjesuschrist.org/chd/individual/sarah-pearce-1845?lang=eng",
+          "label": "https://history.churchofjesuschrist.org/chd/individual/sarah-pearce-1845?lang=eng",
+          "kind": "source"
+        },
         {
           "url": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",
           "label": "https://history.churchofjesuschrist.org/chd/individual/william-pearce-1841?lang=eng",

@@ -10,7 +10,7 @@ interface Props {
 
 const FILTERS: { id: MediaGalleryFilter | "all"; label: string }[] = [
   { id: "all", label: "All verified images" },
-  { id: "portraits", label: "Portraits & Monuments" },
+  { id: "portraits", label: "Portraits, Photos & Monuments" },
   { id: "family_arms", label: "Family Coats of Arms" },
   { id: "civic_arms", label: "Ancestral Town Arms" },
 ];
@@ -39,7 +39,7 @@ export function GalleryView({ archive, onOpenMedia }: Props) {
         <h1>Portraits & Heraldry</h1>
         <p className="muted">
           Museum catalogue of {archive.media.counts.total_assets} verified images across {new Set(archive.media.assets.map((asset) => asset.file)).size} files:
-          portraits, monuments, documented family coats of arms, and ancestral town arms. Civic town arms are labelled
+          portraits, photographs, monuments, documented family coats of arms, and ancestral town arms. Civic town arms are labelled
           <strong> Ancestral Town Arms (civic)</strong> and are never personal family crests. Every linked person is a deceased ancestor.
         </p>
       </div>

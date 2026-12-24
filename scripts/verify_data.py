@@ -274,10 +274,10 @@ def main() -> None:
 def verify_media(people: list) -> None:
     manifest = load("media-manifest.json")
     assets = manifest.get("assets") or []
-    if len(assets) != 30:
-        raise SystemExit(f"Expected 30 media assets, found {len(assets)}")
-    if manifest.get("counts", {}).get("total_assets") != 30:
-        raise SystemExit("media-manifest.json counts.total_assets must be 30")
+    if len(assets) != 60:
+        raise SystemExit(f"Expected 60 media assets, found {len(assets)}")
+    if manifest.get("counts", {}).get("total_assets") != 60:
+        raise SystemExit("media-manifest.json counts.total_assets must be 60")
 
     gedcom_ids = {p.get("gedcom_id") for p in people if p.get("gedcom_id")}
     living_gedcom = {
@@ -330,8 +330,8 @@ def verify_media(people: list) -> None:
                 raise SystemExit(f"Civic arms {asset_id} must state they are not personal crests")
 
     unique_files = set(files)
-    if len(unique_files) != 29:
-        raise SystemExit(f"Expected 29 unique media files, found {len(unique_files)}")
+    if len(unique_files) != 59:
+        raise SystemExit(f"Expected 59 unique media files, found {len(unique_files)}")
     disk_files = {str(path.relative_to(MEDIA)).replace("\\", "/") for path in MEDIA.rglob("*") if path.is_file()}
     missing_on_disk = unique_files - disk_files
     extra_on_disk = disk_files - unique_files
@@ -342,7 +342,7 @@ def verify_media(people: list) -> None:
 
     expected_counts = {
         "portrait": 3,
-        "photo": 0,
+        "photo": 30,
         "monument": 5,
         "family_arms": 5,
         "civic_arms": 17,

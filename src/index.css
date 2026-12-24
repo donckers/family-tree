@@ -461,7 +461,7 @@ a { color: var(--cyan); }
 .lightbox-close { position: absolute; top: 12px; right: 12px; z-index: 1; }
 .lightbox-image { height: min(72vh, 640px); }
 .lightbox-image img { max-height: min(72vh, 640px); }
-.lightbox-copy { padding-top: 28px; }
+.lightbox-copy { padding-top: 28px; overflow-wrap: anywhere; }
 .lightbox-copy h2 { margin: 8px 0; letter-spacing: -0.03em; }
 .lightbox-copy h3 { margin: 16px 0 8px; font-size: 0.95rem; }
 

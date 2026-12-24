@@ -11,7 +11,7 @@ export function PersonMedia({ assets, onOpenMedia }: Props) {
   if (!assets.length) return null;
   return (
     <section className="person-media">
-      <h3>Portraits, monuments & arms</h3>
+      <h3>Portraits, photographs, monuments & arms</h3>
       <div className="person-media-grid">
         {assets.map((asset) => (
           <button key={asset.id} className="person-media-card" onClick={() => onOpenMedia(asset.id)}>

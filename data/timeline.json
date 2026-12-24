@@ -4944,6 +4944,14 @@
       "place": "Indiana"
     },
     {
+      "id": "ms-b-donckers-23",
+      "year": 1879,
+      "person_id": "donckers-23",
+      "kind": "birth",
+      "title": "Sebastiana Inno born",
+      "place": "Carlentini, Sicily"
+    },
+    {
       "id": "ms-b-stover-10",
       "year": 1880,
       "person_id": "stover-10",
@@ -5200,6 +5208,14 @@
       "place": "Beveren-Waas"
     },
     {
+      "id": "ms-d-stover-25",
+      "year": 1916,
+      "person_id": "stover-25",
+      "kind": "death",
+      "title": "Anna Maria (Wolfer) Quenzer died",
+      "place": null
+    },
+    {
       "id": "ms-b-stover-5",
       "year": 1919,
       "person_id": "stover-5",
@@ -5326,6 +5342,14 @@
       "kind": "death",
       "title": "Mary Ann (Mathis) Holden died",
       "place": null
+    },
+    {
+      "id": "ms-d-donckers-23",
+      "year": 1934,
+      "person_id": "donckers-23",
+      "kind": "death",
+      "title": "Sebastiana Inno died",
+      "place": "East Los Angeles, CA"
     },
     {
       "id": "ms-d-donckers-8",
@@ -5707,6 +5731,15 @@
       "generation": 4,
       "start": 1862,
       "end": 1914,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-23",
+      "name": "Sebastiana Inno",
+      "branch": "donckers",
+      "generation": 4,
+      "start": 1879,
+      "end": 1934,
       "estimated": false
     },
     {
@@ -6921,8 +6954,8 @@
       "branch": "stover",
       "generation": 4,
       "start": 1850,
-      "end": 1928,
-      "estimated": true
+      "end": 1916,
+      "estimated": false
     },
     {
       "person_id": "stover-26",

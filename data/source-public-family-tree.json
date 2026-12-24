@@ -1,6 +1,6 @@
 {
   "schema_version": "10.0",
-  "generated": "2026-12-19",
+  "generated": "2026-12-23",
   "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
   "scope": "Donckers & Stover Family Tree — Phase 12 (Nigro) + Renaissance Wave (Flanders Gen 17/1405, Colonial American & British Gen 13/1585, Baden-Württemberg & Switzerland Gen 14/1538)",
   "confidence_legend": {
@@ -85,7 +85,56 @@
       ],
       "open_leads": [],
       "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged.",
+      "siblings": [
+        {
+          "name": "Valerie Mary (Donckers) Vuca",
+          "born": "20 Jan 1921",
+          "died": "22 May 2007",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/115208973/august-emiel-donckers",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Gus's obituary on Find a Grave calls him \"brother of the late Valerie (George) Vuca\"; GEDCOM gives birth/death."
+        },
+        {
+          "name": "Emile Desire Donckers",
+          "born": "3 Feb 1919",
+          "died": "6 Feb 1919",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus"
+          ],
+          "note": "Infant; listed among Hortense & Honore's children on Geneanet dcarole10."
+        },
+        {
+          "name": "Emiel Gustaaf Desire Donckers",
+          "born": "14 Dec 1919",
+          "died": "5 Feb 1922",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus"
+          ],
+          "note": "Died in childhood at Superior, WI."
+        },
+        {
+          "name": "Francis H Donckers",
+          "born": "11 Mar 1930",
+          "died": "21 Nov 1930",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Infant; buried Evergreen Park, Cook Co., IL (GEDCOM). Geneanet dcarole10 lists \"Francis DONCKERS\" without dates."
+        }
+      ]
     },
     "@I75648580@": {
       "name": "Luciella Irene (Nigro) Donckers",
@@ -133,7 +182,49 @@
       ],
       "open_leads": [],
       "confidence_score": 92,
-      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree.",
+      "siblings": [
+        {
+          "name": "Nelly Amelia Nigro",
+          "born": "1 May 1925",
+          "died": "3 Aug 2017",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.legacy.com/us/obituaries/latimes/name/nelly-nigro-obituary?id=15242927",
+            "https://www.moorefuneral.com/obituaries/richard-nigro",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Obituary: second child of Rosario Nigro and Rosa Finocchiaro Nigro; died Los Angeles."
+        },
+        {
+          "name": "Salvatore Luciano (Dr. Salvatore L.) Nigro",
+          "born": "26 Sep 1926",
+          "died": "4 Aug 2009",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.legacy.com/us/obituaries/latimes/name/nelly-nigro-obituary?id=15242927",
+            "https://www.moorefuneral.com/obituaries/richard-nigro",
+            "https://www.ctsnet.org/article/tribute-salvatore-l-nigro",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Both sisters'/brother's obituaries name him as predeceased brother."
+        },
+        {
+          "name": "Richard A(ntonio) Nigro",
+          "born": "13 Jan 1930",
+          "died": "23 Oct 2014",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.moorefuneral.com/obituaries/richard-nigro",
+            "https://www.legacy.com/us/obituaries/latimes/name/nelly-nigro-obituary?id=15242927",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Obituary: born to Rosario and Rosa (Finocchiaro) Nigro; died Tulsa, OK."
+        }
+      ]
     },
     "@I75648802@": {
       "name": "Francis James \"Bud\" Brown",
@@ -268,6 +359,79 @@
       ],
       "sources": [
         "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm"
+      ],
+      "siblings": [
+        {
+          "name": "Joseph Gallagher",
+          "born": "22 May 1913",
+          "died": "9 Jan 1979",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Named among \"the late\" siblings in Sr. Mary's 2012 obituary; burial Evergreen Park (GEDCOM)."
+        },
+        {
+          "name": "Patrick (A.) Gallagher",
+          "born": "abt 1916 (GEDCOM) / 1915 (Find a Grave, prior audit)",
+          "died": "1981 (Find a Grave, prior audit)",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Obituary names \"the late ... Patrick Gallagher\"; deceased status confirmed, birth/death years differ between sources."
+        },
+        {
+          "name": "Gerald J Gallagher",
+          "born": "abt 1917 (GEDCOM) / 1916 (Find a Grave, prior audit)",
+          "died": "1986 (Find a Grave, prior audit)",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Obituary names \"the late ... Gerald Gallagher\"."
+        },
+        {
+          "name": "Dunston Gallagher",
+          "born": "unknown",
+          "died": "unknown (\"the late\" by 14 Jul 2012)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm"
+          ],
+          "note": "Named among \"the late\" siblings in Sr. Mary's obituary; not in GEDCOM; no dates found."
+        },
+        {
+          "name": "Elizabeth \"Betty\" (Gallagher) Durkin",
+          "born": "abt 1921 (GEDCOM) / 1920 (Find a Grave, prior audit)",
+          "died": "1983 (Find a Grave, prior audit)",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Obituary names \"the late ... Elizabeth Durkin\"."
+        },
+        {
+          "name": "Sr. Mary (Teresa) Gallagher, R.S.M.",
+          "born": "23 Jun 1931",
+          "died": "14 Jul 2012",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.thompsonkuensterfuneralhome.com/obituaries/2012/7/14/sr-mary-gallagher-rsm",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Died Hardeeville, SC; inurned Holy Sepulchre Cemetery, Chicago."
+        }
       ]
     },
     "@I1751603772@": {
@@ -381,7 +545,210 @@
       ],
       "open_leads": [],
       "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged.",
+      "siblings": [
+        {
+          "name": "Juliana Victoria Donckers",
+          "born": "8 Nov 1886",
+          "died": "5 May 1962",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus",
+            "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged"
+          ],
+          "note": "Died Corbeil-Essonnes, France (GEDCOM)."
+        },
+        {
+          "name": "Germania Philomina Donckers",
+          "born": "1888",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ]
+        },
+        {
+          "name": "Emilius Henricus Donckers",
+          "born": "1890",
+          "died": "1918",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ]
+        },
+        {
+          "name": "Alphonsina Maria Donckers",
+          "born": "1891",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ]
+        },
+        {
+          "name": "Emilia Maria Donckers",
+          "born": "1893",
+          "died": "1939",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ]
+        },
+        {
+          "name": "Petrus Ludovicus Donckers",
+          "born": "1894",
+          "died": "1894",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ],
+          "note": "Infant."
+        },
+        {
+          "name": "Clothilda Maria Donckers",
+          "born": "1895",
+          "died": "1896",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=gustavus"
+          ],
+          "note": "Infant."
+        },
+        {
+          "name": "Rumondus Donckers",
+          "born": "1897",
+          "died": "1945",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Arthur Josephus Donckers",
+          "born": "1900",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Coralia Valentina Donckers",
+          "born": "1900",
+          "died": "1972",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Achillus Donckers",
+          "born": "1902",
+          "died": "1996",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Petrus Donckers",
+          "born": "1903",
+          "died": "1903",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Cesarius Alphonsius Donckers",
+          "born": "1904",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Sylvia Emilia Donckers",
+          "born": "1905",
+          "died": "1995",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Augusta Maria Donckers",
+          "born": "1906",
+          "died": "1906",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Martha Augusta (Maria Augusta) Donckers",
+          "born": "1909",
+          "died": "1991",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        },
+        {
+          "name": "Albertus Josephus Donckers",
+          "born": "1910",
+          "died": "1911",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/dcarole10?lang=en&n=donckers&p=honoreus",
+            "https://gw.geneanet.org/masuy63?lang=en&n=van+megroot&p=maria+ludovica"
+          ],
+          "relation": "half-sibling (father Gustavus + 2nd wife Maria Ludovica van Megroot)"
+        }
+      ]
     },
     "@I20443858880@": {
       "name": "Hortense (Impens) Donckers",
@@ -467,7 +834,7 @@
           ]
         },
         {
-          "claim": "Children with Rosa Finocchiaro include Luciella Irene Donckers (1924–2018), Nelly Amelia Nigro (1925–2017, Creighton Pharmacy '45 / UCLA Medical Center), Dr. Salvatore L. Nigro (1926–2009, thoracic surgeon, Chicago suburbs), Joseph Valentino Nigro (b. 1928), and Richard A. Nigro (1930–2014, Tulsa, OK)",
+          "claim": "Children with Rosa Finocchiaro include Luciella Irene Donckers (1924–2018), Nelly Amelia Nigro (1925–2017, Creighton Pharmacy '45 / UCLA Medical Center), Dr. Salvatore L. Nigro (1926–2009, thoracic surgeon, Chicago suburbs), and Richard A. Nigro (1930–2014, Tulsa, OK)",
           "confidence": "[Confirmed]",
           "sources": [
             "https://www.findagrave.com/memorial/154479019/rosario-sebastiano-nigro",
@@ -671,7 +1038,59 @@
       ],
       "open_leads": [],
       "confidence_score": 65,
-      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending.",
+      "siblings": [
+        {
+          "name": "Mary C. (Lang) Fitzgerald",
+          "born": "1884",
+          "died": "1974",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        },
+        {
+          "name": "Margaret (Lang) Brennan",
+          "born": "1887",
+          "died": "1913",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        },
+        {
+          "name": "Catherine Lang",
+          "born": "1889",
+          "died": "1914",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        },
+        {
+          "name": "Josephine V. (Lang) Crowley",
+          "born": "1891",
+          "died": "1971",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        },
+        {
+          "name": "Helen Ann (Lang) Peterson",
+          "born": "1893",
+          "died": "1954",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/8464303/jacob-lang"
+          ]
+        }
+      ]
     },
     "@I352539554018@": {
       "name": "Thomas Joseph Gallagher",
@@ -845,7 +1264,29 @@
       "media_leads": [],
       "open_leads": [],
       "confidence_score": 92,
-      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree.",
+      "siblings": [
+        {
+          "name": "Joanna Ludovica Donckers",
+          "born": "1857",
+          "died": "1940",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/mmdewilde?lang=en&n=donckers&p=gustavus"
+          ]
+        },
+        {
+          "name": "Petrus Joannes Donckers",
+          "born": "1858",
+          "died": "unknown (born before 1910)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://gw.geneanet.org/mmdewilde?lang=en&n=donckers&p=gustavus"
+          ]
+        }
+      ]
     },
     "@I352539557499@": {
       "name": "Maria Ludovica Cavens",
@@ -1220,15 +1661,28 @@
       "corrections": [],
       "verified_facts": [
         {
-          "claim": "no open record matched this pass",
-          "confidence": "[Unverified]",
+          "claim": "b. 1 May 1879; d. 25 Nov 1934, East Los Angeles, CA (as Sebastiana Innao Finocchiaro)",
+          "confidence": "[Likely]",
           "sources": [
-            "GEDCOM citations only"
+            "https://www.findagrave.com/memorial/search?lastname=Finocchiaro&firstname=Sebastiana"
           ]
         }
       ],
       "missing_relatives": [],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "field": "death place",
+          "values": {
+            "tree": "Omaha, NE (1934)",
+            "findagrave": "East Los Angeles, CA (25 Nov 1934; absent from NE Death Index 1904-1955)"
+          },
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/search?lastname=Finocchiaro&firstname=Sebastiana",
+            "https://archive.org/details/NE_Death_Index_-_1904-1955_-_Book_03_Pages_501-550"
+          ]
+        }
+      ],
       "stories": [],
       "historical_links": [],
       "military": [],
@@ -1236,7 +1690,7 @@
       "burial": null,
       "media_leads": [],
       "open_leads": [
-        "Omaha death 1934; Nebraska death index"
+        "California Death Index 1934 & Find a Grave memorial page for parents"
       ],
       "confidence_score": 65,
       "confidence_rationale": "2002 Omaha Finocchiaro descendant account confirms Sebastiana Innao Finocchiaro emigrated in 1914 with children Vincenzo, Cirino & Rosa to Omaha, NE.",
@@ -1283,7 +1737,20 @@
           ]
         }
       ],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "field": "death date",
+          "values": {
+            "tree": "Dec 1941, Omaha, NE",
+            "american_citizen_index": "20 Nov 1944, Holy Sepulchre Cemetery, Omaha, NE (no age given; absent from NE Death Index 1904-1955)"
+          },
+          "confidence": "[Likely]",
+          "sources": [
+            "http://nmancuso.blogspot.com/2009/03/american-citizen-omaha-ne-sept-21-1942.html",
+            "https://archive.org/details/NE_Death_Index_-_1904-1955_-_Book_03_Pages_501-550"
+          ]
+        }
+      ],
       "stories": [],
       "historical_links": [
         {
@@ -1755,7 +2222,91 @@
       ],
       "open_leads": [],
       "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged.",
+      "siblings": [
+        {
+          "name": "Bertha Mae (Stover) Johnson",
+          "born": "1910",
+          "died": "1987",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Ova J (Stover) Coffee",
+          "born": "1911",
+          "died": "1996",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Ollie S (Stover) Cochran",
+          "born": "1915",
+          "died": "1984",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Charlie Hassell Stover",
+          "born": "1917",
+          "died": "1977",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Toy H Stover",
+          "born": "1920",
+          "died": "1993",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Howard Sammy Stover",
+          "born": "1922",
+          "died": "1944",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Paul E Stover",
+          "born": "1928",
+          "died": "2001",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109"
+          ]
+        },
+        {
+          "name": "Pauline (Stover) Simmons",
+          "born": "29 Dec 1932",
+          "died": "18 Aug 2013",
+          "living_status": "deceased",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/166675109",
+            "https://gilmer.fetchyournews.com/2013/08/19/pauline-stover-simmons-obituary/"
+          ],
+          "note": "Obituary: born Ellijay to the late Roll and Daisey Holden Stover; buried Macedonia Baptist Church Cemetery."
+        }
+      ]
     },
     "@I352539570310@": {
       "name": "Cora Inez (Hughes) Stover",
@@ -1824,7 +2375,69 @@
       ],
       "open_leads": [],
       "confidence_score": 65,
-      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending."
+      "confidence_rationale": "Supported by single credible public/compiled source; primary act pending.",
+      "siblings": [
+        {
+          "name": "Carrie N (Hughes) Batey",
+          "born": "1916",
+          "died": "1994",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        },
+        {
+          "name": "J. C. Hughes",
+          "born": "1921",
+          "died": "2006",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        },
+        {
+          "name": "Lucy Ethel (Hughes) Askew",
+          "born": "1923",
+          "died": "2006",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        },
+        {
+          "name": "Rufus Henry Hughes",
+          "born": "1925",
+          "died": "1983",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        },
+        {
+          "name": "James Samuel Hughes",
+          "born": "1928",
+          "died": "1984",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        },
+        {
+          "name": "Maria B (Hughes) Bitzis",
+          "born": "1934",
+          "died": "1990",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/235564007"
+          ]
+        }
+      ]
     },
     "@I352539569914@": {
       "name": "Milton D(iesert) Quenzer",
@@ -2127,7 +2740,19 @@
       ],
       "open_leads": [],
       "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged.",
+      "siblings": [
+        {
+          "name": "Elizabeth \"Lizzie\" (Hughes) McConnell",
+          "born": "1885",
+          "died": "1939",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/3530685/william-patrick-hughes"
+          ]
+        }
+      ]
     },
     "@I352539571553@": {
       "name": "Kitty Elizabeth Cloer (Elizabeth \"Lizzie\" Clore)",
@@ -2206,7 +2831,32 @@
       ],
       "open_leads": [],
       "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged.",
+      "siblings": [
+        {
+          "name": "Abe Clore",
+          "born": "1898 (24 Jul 1898 per SSDI-derived listing)",
+          "died": "1975 (Jan 1975)",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388124",
+            "https://www.ancientfaces.com/surname/clore-family-history/12646/people/0"
+          ],
+          "note": "Find a Grave lists Abe as child of Elizabeth's father Elijah Berton Clore; mother not stated (Elijah remarried 1897), so possibly a half-sibling."
+        },
+        {
+          "name": "George D. Clore",
+          "born": "1900",
+          "died": "1925",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/36388124"
+          ],
+          "note": "Listed as child of Elijah Berton Clore; possibly a half-sibling (father remarried 1897)."
+        }
+      ]
     },
     "@I352539682225@": {
       "name": "Fred H. Quenzer",
@@ -2351,7 +3001,75 @@
       ],
       "open_leads": [],
       "confidence_score": 92,
-      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree."
+      "confidence_rationale": "Primary or multi-source public records agree cleanly with tree.",
+      "siblings": [
+        {
+          "name": "August Klingman",
+          "born": "1898",
+          "died": "1943",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ],
+          "relation": "brother"
+        },
+        {
+          "name": "Elisabeth (Klingman) Sieler",
+          "born": "1873",
+          "died": "1948",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ],
+          "relation": "half-sibling (father Ludwig Sr + 1st wife Caroline Hepperle)"
+        },
+        {
+          "name": "Johann Jakob Klingman",
+          "born": "1874",
+          "died": "1948",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ],
+          "relation": "half-sibling (father Ludwig Sr + 1st wife Caroline Hepperle)"
+        },
+        {
+          "name": "Ludwig Klingman Jr",
+          "born": "1877",
+          "died": "1931",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ],
+          "relation": "half-sibling (father Ludwig Sr + 1st wife Caroline Hepperle)"
+        },
+        {
+          "name": "Karl Klingman",
+          "born": "1879",
+          "died": "1910",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ],
+          "relation": "half-sibling (father Ludwig Sr + 1st wife Caroline Hepperle)"
+        },
+        {
+          "name": "Frederick J Klingman",
+          "born": "1881",
+          "died": "1954",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/108184537"
+          ],
+          "relation": "half-sibling (father Ludwig Sr + 1st wife Caroline Hepperle)"
+        }
+      ]
     },
     "@I352539681789@": {
       "name": "George Leonard Stone",
@@ -2474,7 +3192,19 @@
       ],
       "open_leads": [],
       "confidence_score": 78,
-      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged."
+      "confidence_rationale": "Core vital dates confirmed; minor date/place/merge discrepancy flagged.",
+      "siblings": [
+        {
+          "name": "Rev. Russell Franklin Pruitt",
+          "born": "1893",
+          "died": "1946",
+          "living_status": "deceased",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/113911723/gladys-lucille-stone"
+          ]
+        }
+      ]
     },
     "@I352539573412@": {
       "name": "Samuel Messer Stover",
@@ -2645,6 +3375,13 @@
           "sources": [
             "https://www.findagrave.com/memorial/28210478",
             "GEDCOM"
+          ]
+        },
+        {
+          "claim": "Married Andrew J. Holden in Gilmer County, GA in 1874; bride recorded as \"Mathews, Mary Ann\"",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://georgiaarchives.org/what_do_we_have/online_indexes/pdi/RG161/161-02-010.htm"
           ]
         }
       ],
@@ -2922,6 +3659,14 @@
           "sources": [
             "http://www.odessa3.org/collections/villages/link/gueld-sz.txt"
           ]
+        },
+        {
+          "claim": "b. 18 Mar 1850; d. 6 Oct 1916 (recorded as Maria Wolfer Quenzer)",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/search?firstname=Maria&lastname=Quenzer&deathyear=1916&deathyearfilter=exact",
+            "GEDCOM"
+          ]
         }
       ],
       "missing_relatives": [],
@@ -2930,10 +3675,16 @@
       "historical_links": [],
       "military": [],
       "occupations": [],
-      "burial": null,
+      "burial": {
+        "place": "Knodenfeldt Cemetery, Campbell Co., SD",
+        "confidence": "[Likely]",
+        "sources": [
+          "https://www.findagrave.com/memorial/search?firstname=Maria&lastname=Quenzer&deathyear=1916&deathyearfilter=exact"
+        ]
+      },
       "media_leads": [],
       "open_leads": [
-        "death 6 Oct 1916 Herreid SD and burial not found on Find a Grave"
+        "Parents in Güldendorf parish records"
       ],
       "confidence_score": 88,
       "confidence_rationale": "Confirmed in Odessa3 Güldendorf register & AHSGR Germanic Origins Project (Wim.pdf): Wolfer pioneers originated in Bonlanden, Stuttgart parish, Württemberg (arrived South Russia 1819).",

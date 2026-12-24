@@ -28,6 +28,7 @@ export function PersonDrawer({ archive, person, onClose, onJump, onOpenMedia }: 
   const occupation = person.occupations[0]?.detail;
   const citations = useMemo(() => person.citations, [person]);
   const lifePath = archive.pathById.get(person.id)?.events ?? [];
+  const siblings = person.siblings ?? [];
 
   return (
     <>
@@ -85,6 +86,43 @@ export function PersonDrawer({ archive, person, onClose, onJump, onOpenMedia }: 
               ) : null}
             </div>
           </section>
+
+          {siblings.length ? (
+            <section>
+              <h3>Verified Deceased Siblings</h3>
+              <div className="sibling-list">
+                {siblings.map((sibling) => {
+                  const siblingTag = sibling.confidence.includes("Confirmed")
+                    ? "confirmed"
+                    : sibling.confidence.includes("Likely")
+                      ? "likely"
+                      : "unverified";
+                  return (
+                    <article className="sibling-card" key={`${sibling.name}-${sibling.born}-${sibling.died}`}>
+                      <div className="sibling-head">
+                        <strong>{sibling.name}</strong>
+                        <span className={`badge ${siblingTag}`}>{sibling.confidence}</span>
+                      </div>
+                      <div className="muted">{sibling.born} – {sibling.died}</div>
+                      {sibling.relation ? <div className="muted">{sibling.relation}</div> : null}
+                      {sibling.note ? <p>{sibling.note}</p> : null}
+                      {sibling.sources.length ? (
+                        <div className="sibling-sources">
+                          {sibling.sources.map((source) => (
+                            isExternal(source) ? (
+                              <a key={source} href={source} target="_blank" rel="noreferrer">{source}</a>
+                            ) : (
+                              <span key={source}>{source.startsWith("GEDCOM") ? "GEDCOM family-tree export" : source}</span>
+                            )
+                          ))}
+                        </div>
+                      ) : null}
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          ) : null}
 
           <div className="tabs">
             {([
@@ -176,7 +214,12 @@ export function PersonDrawer({ archive, person, onClose, onJump, onOpenMedia }: 
               {person.conflicts.map((item, index) => (
                 <article className="fact" key={`k-${index}`}>
                   <strong>Conflict · {item.field}</strong>
-                  <p>{item.assessment}</p>
+                  {item.assessment ? <p>{item.assessment}</p> : null}
+                  {item.values
+                    ? Object.entries(item.values).map(([label, value]) => (
+                        <p key={label}>{label}: {value}</p>
+                      ))
+                    : null}
                 </article>
               ))}
               {person.open_leads.map((lead) => (

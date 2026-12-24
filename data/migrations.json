@@ -802,6 +802,16 @@
       "generation": 4,
       "events": [
         {
+          "kind": "born",
+          "year": 1879,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Sebastiana Inno born",
+          "source_text": "Carlentini, Sicily"
+        },
+        {
           "kind": "traveled",
           "year": 1914,
           "place_id": "carlentini",
@@ -822,24 +832,34 @@
           "source_text": "Omaha, Nebraska"
         },
         {
-          "kind": "born",
-          "year": null,
-          "place_id": "carlentini",
-          "label": "Carlentini, Sicily",
-          "lat": 37.274,
-          "lng": 15.016,
-          "detail": "Sebastiana Inno born",
-          "source_text": "Carlentini, Sicily"
+          "kind": "lived",
+          "year": 1934,
+          "place_id": "east-los-angeles",
+          "label": "East Los Angeles, California",
+          "lat": 34.0239,
+          "lng": -118.172,
+          "detail": "Later residence: East Los Angeles, California",
+          "source_text": "East Los Angeles, CA"
         },
         {
-          "kind": "lived",
-          "year": null,
-          "place_id": "carlentini",
-          "label": "Carlentini, Sicily",
-          "lat": 37.274,
-          "lng": 15.016,
-          "detail": "Documented residence: Carlentini, Sicily",
-          "source_text": "Carlentini, Sicily"
+          "kind": "traveled",
+          "year": 1934,
+          "place_id": "east-los-angeles",
+          "label": "East Los Angeles, California",
+          "lat": 34.0239,
+          "lng": -118.172,
+          "detail": "Moved from Carlentini, Sicily to East Los Angeles, California",
+          "source_text": "East Los Angeles, CA"
+        },
+        {
+          "kind": "died",
+          "year": 1934,
+          "place_id": "east-los-angeles",
+          "label": "East Los Angeles, California",
+          "lat": 34.0239,
+          "lng": -118.172,
+          "detail": "Sebastiana Inno died",
+          "source_text": "East Los Angeles, CA"
         }
       ]
     },
@@ -1623,8 +1643,8 @@
         {
           "kind": "died",
           "year": 1907,
-          "place_id": "campbell-co",
-          "label": "Campbell County, South Dakota",
+          "place_id": "knodenfeldt",
+          "label": "Knodenfeldt Cemetery, Campbell County, South Dakota",
           "lat": 45.77,
           "lng": -100.05,
           "detail": "Johann Georg (Georg) Quenzer died",
@@ -1667,6 +1687,16 @@
           "lng": 9.2167,
           "detail": "Documented origin village: Bonlanden",
           "source_text": "Bonlanden"
+        },
+        {
+          "kind": "died",
+          "year": 1916,
+          "place_id": "knodenfeldt",
+          "label": "Knodenfeldt Cemetery, Campbell County, South Dakota",
+          "lat": 45.77,
+          "lng": -100.05,
+          "detail": "Anna Maria (Wolfer) Quenzer died",
+          "source_text": "Knodenfeldt Cemetery, Campbell Co., SD"
         }
       ]
     },

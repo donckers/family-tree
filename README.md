@@ -63,7 +63,7 @@ python3 scripts/verify_data.py
 
 ## Privacy
 
-The public archive contains **381 deceased verified ancestors** (158 Donckers, 223 Stover) and **0 living people**. The Donckers line reaches Generation 17 at Lokeren and Eksaarde (ca. 1405). The Stover side reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both Donckers and Stover are complete through Generation 4. Do not add living relatives.
+The public archive contains **381 deceased verified ancestors** (158 Donckers, 223 Stover) and **0 living people**. Generation 2–4 profiles also list verified deceased siblings. The Donckers line reaches Generation 17 at Lokeren and Eksaarde (ca. 1405). The Stover side reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both Donckers and Stover are complete through Generation 4. Do not add living relatives.
 
 ## GitHub Pages
 

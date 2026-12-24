@@ -232,6 +232,15 @@ a { color: var(--cyan); }
   text-align: left; border: 1px solid var(--line); background: var(--surface-2);
   border-radius: 12px; padding: 10px 12px;
 }
+.sibling-list { display: grid; gap: 8px; }
+.sibling-card {
+  border: 1px solid var(--line); background: var(--surface-2);
+  border-radius: 12px; padding: 10px 12px;
+}
+.sibling-head { display: flex; gap: 8px; align-items: flex-start; justify-content: space-between; }
+.sibling-card p { margin: 6px 0 0; }
+.sibling-sources { display: grid; gap: 4px; margin-top: 8px; }
+.sibling-sources a, .sibling-sources span { overflow-wrap: anywhere; font-size: 0.82rem; }
 .fact, .story, .cite { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .badge {
   display: inline-flex; align-items: center; gap: 6px; border-radius: 999px;

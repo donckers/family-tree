@@ -34,6 +34,17 @@ export interface Citation {
   kind: string;
 }
 
+export interface Sibling {
+  name: string;
+  born: string;
+  died: string;
+  living_status: string;
+  confidence: string;
+  sources: string[];
+  note?: string;
+  relation?: string;
+}
+
 export interface FactItem {
   claim?: string;
   detail?: string;
@@ -67,6 +78,7 @@ export interface Person {
   historical_links: FactItem[];
   military: FactItem[];
   missing_relatives: unknown[];
+  siblings?: Sibling[];
   open_leads: string[];
   media_leads: { type?: string; url?: string; id?: string }[];
   burial: { place?: string; confidence?: string; sources?: string[] } | null;

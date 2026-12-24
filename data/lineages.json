@@ -2488,7 +2488,14 @@
       "id": "sp-stover-18-stover-19",
       "a": "stover-18",
       "b": "stover-19",
-      "marriage": null
+      "marriage": {
+        "year": 1874,
+        "month": null,
+        "day": null,
+        "iso": "1874",
+        "display": "1874",
+        "precision": "year"
+      }
     },
     {
       "id": "sp-stover-36-stover-37",

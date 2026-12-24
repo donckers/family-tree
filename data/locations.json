@@ -428,6 +428,14 @@
       "region": "Brabant"
     },
     {
+      "id": "east-los-angeles",
+      "label": "East Los Angeles, California",
+      "lat": 34.0239,
+      "lng": -118.172,
+      "country": "United States",
+      "region": "California"
+    },
+    {
       "id": "eden-erie",
       "label": "Eden, Erie County, New York",
       "lat": 42.652,
@@ -892,6 +900,14 @@
       "region": "Alsace"
     },
     {
+      "id": "knodenfeldt",
+      "label": "Knodenfeldt Cemetery, Campbell County, South Dakota",
+      "lat": 45.77,
+      "lng": -100.05,
+      "country": "United States",
+      "region": "South Dakota"
+    },
+    {
       "id": "koewacht",
       "label": "Koewacht, Netherlands",
       "lat": 51.2283,
@@ -1002,6 +1018,14 @@
       "lng": -0.1278,
       "country": "United Kingdom",
       "region": "England"
+    },
+    {
+      "id": "los-angeles",
+      "label": "Los Angeles, California",
+      "lat": 34.0522,
+      "lng": -118.2437,
+      "country": "United States",
+      "region": "California"
     },
     {
       "id": "loudoun",

@@ -38,6 +38,12 @@ export async function loadArchive(): Promise<Archive> {
   if (living.length) {
     throw new Error("Archive contains non-public living records.");
   }
+  const livingSiblings = people.people.flatMap((person) =>
+    (person.siblings ?? []).filter((sibling) => sibling.living_status !== "deceased"),
+  );
+  if (livingSiblings.length) {
+    throw new Error("Archive contains non-public living sibling records.");
+  }
 
   const byId = new Map<string, Person>(people.people.map((person) => [person.id, person]));
   const pathById = new Map<string, PersonPath>(migrations.people.map((row) => [row.person_id, row]));

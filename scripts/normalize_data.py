@@ -172,6 +172,10 @@ def extract_place(fragment: str) -> str | None:
     ).strip(" ;,.")
     fragment = re.split(r",\s*d\.", fragment, flags=re.I)[0].strip(" ;,.")
     fragment = re.sub(r"^\((.*)\)$", r"\1", fragment).strip()
+    # Drop identity notes such as "(as Sebastiana Innao Finocchiaro)" that are not places.
+    fragment = re.sub(r"\s*\((?:as|recorded as)\s+[^)]*\)\s*$", "", fragment, flags=re.I).strip(" ;,.")
+    if re.fullmatch(r"(?:as|recorded as)\s+.+", fragment, flags=re.I):
+        return None
     if not fragment or fragment.lower() in {"no death recorded", "no open record matched this pass"}:
         return None
     if len(fragment) > 90:
@@ -510,7 +514,7 @@ def collect_citations(rec: dict) -> list[dict]:
         seen.add(url)
         citations.append({"url": url, "label": label or url, "kind": kind})
 
-    for bucket in ("verified_facts", "stories", "corrections", "conflicts", "occupations", "military", "historical_links"):
+    for bucket in ("verified_facts", "stories", "corrections", "conflicts", "occupations", "military", "historical_links", "siblings"):
         for item in rec.get(bucket) or []:
             if not isinstance(item, dict):
                 continue
@@ -518,7 +522,7 @@ def collect_citations(rec: dict) -> list[dict]:
                 if isinstance(src, str) and src.startswith("http"):
                     add(src)
                 elif isinstance(src, str):
-                    add(src, src, "note")
+                    add(src, "GEDCOM family-tree export" if src.startswith("GEDCOM") else src, "note")
     burial = rec.get("burial")
     if isinstance(burial, dict):
         for src in burial.get("sources") or []:
@@ -531,7 +535,7 @@ def collect_citations(rec: dict) -> list[dict]:
         if isinstance(src, str) and src.startswith("http"):
             add(src)
         elif isinstance(src, str):
-            add(src, src, "note")
+            add(src, "GEDCOM family-tree export" if src.startswith("GEDCOM") else src, "note")
     return citations
 
 
@@ -578,6 +582,7 @@ def main() -> None:
             "historical_links": rec.get("historical_links") or [],
             "military": synthesized_military(rec),
             "missing_relatives": rec.get("missing_relatives") or [],
+            "siblings": rec.get("siblings") or [],
             "open_leads": rec.get("open_leads") or [],
             "media_leads": rec.get("media_leads") or [],
             "burial": rec.get("burial"),
@@ -623,6 +628,7 @@ def main() -> None:
             "historical_links": [],
             "military": [],
             "missing_relatives": [],
+            "siblings": [],
             "open_leads": [],
             "media_leads": [],
             "burial": None,
@@ -662,6 +668,7 @@ def main() -> None:
             "historical_links": [],
             "military": [],
             "missing_relatives": [],
+            "siblings": [],
             "open_leads": [],
             "media_leads": [],
             "burial": None,
@@ -701,6 +708,7 @@ def main() -> None:
             "historical_links": [],
             "military": [],
             "missing_relatives": [],
+            "siblings": [],
             "open_leads": [],
             "media_leads": [],
             "burial": None,

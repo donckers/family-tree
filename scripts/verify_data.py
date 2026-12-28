@@ -277,10 +277,10 @@ def main() -> None:
 def verify_media(people: list) -> None:
     manifest = load("media-manifest.json")
     assets = manifest.get("assets") or []
-    if len(assets) != 30:
-        raise SystemExit(f"Expected 30 media assets, found {len(assets)}")
-    if manifest.get("counts", {}).get("total_assets") != 30:
-        raise SystemExit("media-manifest.json counts.total_assets must be 30")
+    if len(assets) != 60:
+        raise SystemExit(f"Expected 60 media assets, found {len(assets)}")
+    if manifest.get("counts", {}).get("total_assets") != 60:
+        raise SystemExit("media-manifest.json counts.total_assets must be 60")
 
     gedcom_ids = {p.get("gedcom_id") for p in people if p.get("gedcom_id")}
     living_gedcom = {
@@ -322,6 +322,30 @@ def verify_media(people: list) -> None:
                 raise SystemExit(f"Media {asset_id} links unknown person {person_id}")
             if person_id in living_gedcom:
                 raise SystemExit(f"Media {asset_id} links a living person {person_id}")
+        identifications = asset.get("identifications") or []
+        if identifications and not isinstance(identifications, list):
+            raise SystemExit(f"Media {asset_id} identifications must be a list")
+        for row in identifications:
+            if not isinstance(row, dict):
+                raise SystemExit(f"Media {asset_id} has a malformed identification")
+            if row.get("confidence") not in MEDIA_CONFIDENCE:
+                raise SystemExit(f"Media {asset_id} identification must be Confirmed or Likely")
+            name = str(row.get("name") or "")
+            if not name or "unidentified" in name.lower() or "possibly living" in name.lower():
+                raise SystemExit(f"Media {asset_id} identification is not a named deceased person")
+        media_blob = " ".join(
+            [
+                str(asset.get("title") or ""),
+                str(asset.get("caption") or ""),
+                str(asset.get("notes") or ""),
+                json.dumps(identifications),
+            ]
+        )
+        if "[Unverified]" in media_blob:
+            raise SystemExit(f"Media {asset_id} contains an [Unverified] entry")
+        for forbidden in ("Mary Hennessy", "Leo Hennessy"):
+            if forbidden in media_blob:
+                raise SystemExit(f"Media {asset_id} names a potentially living person")
         if category == "civic_arms":
             blob = " ".join(
                 str(asset.get(key) or "")
@@ -333,8 +357,8 @@ def verify_media(people: list) -> None:
                 raise SystemExit(f"Civic arms {asset_id} must state they are not personal crests")
 
     unique_files = set(files)
-    if len(unique_files) != 29:
-        raise SystemExit(f"Expected 29 unique media files, found {len(unique_files)}")
+    if len(unique_files) != 59:
+        raise SystemExit(f"Expected 59 unique media files, found {len(unique_files)}")
     disk_files = {str(path.relative_to(MEDIA)).replace("\\", "/") for path in MEDIA.rglob("*") if path.is_file()}
     missing_on_disk = unique_files - disk_files
     extra_on_disk = disk_files - unique_files
@@ -345,7 +369,7 @@ def verify_media(people: list) -> None:
 
     expected_counts = {
         "portrait": 3,
-        "photo": 0,
+        "photo": 30,
         "monument": 5,
         "family_arms": 5,
         "civic_arms": 17,
@@ -355,6 +379,12 @@ def verify_media(people: list) -> None:
             raise SystemExit(f"Expected {value} {key} assets, found {category_counts[key]}")
         if manifest.get("counts", {}).get(key) != value:
             raise SystemExit(f"Manifest counts.{key} must be {value}")
+
+    listed_bytes = sum((MEDIA / asset["file"]).stat().st_size for asset in assets)
+    if manifest.get("counts", {}).get("total_bytes_listed_files") != listed_bytes:
+        raise SystemExit(
+            f"Manifest counts.total_bytes_listed_files must be {listed_bytes}"
+        )
 
     print(f"Media check passed: {len(assets)} assets, {len(unique_files)} files, 0 living links.")
 

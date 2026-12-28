@@ -257,12 +257,19 @@ export interface MediaIntegrity {
   integrity: string;
 }
 
+export interface MediaIdentification {
+  position: string;
+  name: string;
+  confidence: MediaConfidence;
+}
+
 export interface MediaAsset {
   id: string;
   category: MediaCategory;
   file: string;
   title: string;
   caption: string;
+  identifications?: MediaIdentification[];
   person_ids: string[];
   surname: string | null;
   branch: string;

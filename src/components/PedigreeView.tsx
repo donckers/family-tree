@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useRef, useState, type PointerEvent, type TouchEvent, type WheelEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type PointerEvent, type TouchEvent } from "react";
 import type { Archive } from "../types";
 import { lineagePath, yearsLabel } from "../lib/graph";
 import { preferredMedia } from "../lib/media";
+import { clampPan, clampScale, keepItemsVisible, type ContentBounds } from "../lib/viewport";
 import { MediaImage } from "./MediaImage";
 import {
   CARD_H,
@@ -44,8 +45,15 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
   const [focusId, setFocusId] = useState<string | null>(selectedId);
   const [view, setView] = useState({ x: 24, y: 24, k: 0.9 });
   const [animate, setAnimate] = useState(true);
-  const drag = useRef<{ x: number; y: number; vx: number; vy: number } | null>(null);
+  const viewRef = useRef(view);
+  const drag = useRef<{ pointerId: number; x: number; y: number; vx: number; vy: number } | null>(null);
   const pinch = useRef<{ dist: number; k: number } | null>(null);
+  viewRef.current = view;
+
+  const viewportSize = () => {
+    const el = wrapRef.current;
+    return { width: el?.clientWidth ?? 1, height: el?.clientHeight ?? 1 };
+  };
 
   useEffect(() => {
     setRootId(defaultRoot(branch));
@@ -73,6 +81,19 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
   );
   const layout = useMemo(() => layoutPedigree(archive, rootId, visible, orientation), [archive, rootId, visible, orientation]);
   const nodeMap = useMemo(() => new Map(layout.nodes.map((node) => [node.person.id, node])), [layout]);
+  const contentBounds = (): ContentBounds => {
+    if (!layout.nodes.length) return { minX: 0, minY: 0, maxX: layout.width, maxY: layout.height };
+    return {
+      minX: Math.min(...layout.nodes.map((node) => node.x)),
+      minY: Math.min(...layout.nodes.map((node) => node.y)),
+      maxX: Math.max(...layout.nodes.map((node) => node.x + CARD_W)),
+      maxY: Math.max(...layout.nodes.map((node) => node.y + CARD_H)),
+    };
+  };
+  const applyView = (next: { x: number; y: number; k: number }) => {
+    const clamped = clampPan({ ...next, k: clampScale(next.k, 0.28, 2.4) }, viewportSize(), contentBounds());
+    setView(keepItemsVisible(clamped, viewportSize(), layout.nodes, CARD_W, CARD_H));
+  };
   const activeId = hoverId ?? focusId ?? selectedId;
   const path = activeId ? lineagePath(archive, activeId) : highlightIds;
   const crumbs = focusId ? pathFromRoot(archive, rootId, focusId) : pathFromRoot(archive, rootId, rootId);
@@ -174,34 +195,30 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
     return () => window.removeEventListener("keydown", onKey);
   });
 
+  const endDrag = (event: PointerEvent<HTMLDivElement>) => {
+    if (drag.current?.pointerId === event.pointerId) drag.current = null;
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
+  };
+
   const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
     if ((event.target as Element).closest(".pedi-card, .zoom-stack, .pedi-crumbs, .minimap, .minimap-toggle, .pedi-toolbar")) return;
-    event.currentTarget.setPointerCapture(event.pointerId);
+    try {
+      event.currentTarget.setPointerCapture(event.pointerId);
+    } catch {
+      /* Capture can fail if the pointer is already released. */
+    }
     setAnimate(false);
-    drag.current = { x: event.clientX, y: event.clientY, vx: view.x, vy: view.y };
+    drag.current = { pointerId: event.pointerId, x: event.clientX, y: event.clientY, vx: view.x, vy: view.y };
   };
 
   const onPointerMove = (event: PointerEvent<HTMLDivElement>) => {
-    if (!drag.current) return;
-    setView((prev) => ({
-      ...prev,
-      x: drag.current!.vx + (event.clientX - drag.current!.x),
-      y: drag.current!.vy + (event.clientY - drag.current!.y),
-    }));
-  };
-
-  const onWheel = (event: WheelEvent<HTMLDivElement>) => {
-    event.preventDefault();
-    const el = wrapRef.current;
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    const mx = event.clientX - rect.left;
-    const my = event.clientY - rect.top;
-    const nextK = Math.min(2.4, Math.max(0.28, view.k * (event.deltaY > 0 ? 0.92 : 1.08)));
-    const wx = (mx - view.x) / view.k;
-    const wy = (my - view.y) / view.k;
-    setAnimate(false);
-    setView({ k: nextK, x: mx - wx * nextK, y: my - wy * nextK });
+    const start = drag.current;
+    if (!start || start.pointerId !== event.pointerId) return;
+    const nextX = start.vx + (event.clientX - start.x);
+    const nextY = start.vy + (event.clientY - start.y);
+    setView((prev) => keepItemsVisible(clampPan({ ...prev, x: nextX, y: nextY }, viewportSize(), contentBounds()), viewportSize(), layout.nodes, CARD_W, CARD_H));
   };
 
   const onTouchMove = (event: TouchEvent<HTMLDivElement>) => {
@@ -209,14 +226,36 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
     const dx = event.touches[0].clientX - event.touches[1].clientX;
     const dy = event.touches[0].clientY - event.touches[1].clientY;
     const dist = Math.hypot(dx, dy);
+    if (!Number.isFinite(dist) || dist <= 0) return;
     if (!pinch.current) {
       pinch.current = { dist, k: view.k };
       return;
     }
-    const nextK = Math.min(2.4, Math.max(0.28, pinch.current.k * (dist / pinch.current.dist)));
+    if (pinch.current.dist <= 0) return;
+    const nextK = clampScale(pinch.current.k * (dist / pinch.current.dist), 0.28, 2.4);
     setAnimate(false);
-    setView((prev) => ({ ...prev, k: nextK }));
+    setView((prev) => keepItemsVisible(clampPan({ ...prev, k: nextK }, viewportSize(), contentBounds()), viewportSize(), layout.nodes, CARD_W, CARD_H));
   };
+
+  useEffect(() => {
+    const el = wrapRef.current;
+    if (!el) return;
+    const onWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      const current = viewRef.current;
+      const rect = el.getBoundingClientRect();
+      const mx = event.clientX - rect.left;
+      const my = event.clientY - rect.top;
+      const nextK = clampScale(current.k * (event.deltaY > 0 ? 0.92 : 1.08), 0.28, 2.4);
+      const scale = current.k || 1;
+      const wx = (mx - current.x) / scale;
+      const wy = (my - current.y) / scale;
+      setAnimate(false);
+      setView(keepItemsVisible(clampPan({ k: nextK, x: mx - wx * nextK, y: my - wy * nextK }, viewportSize(), contentBounds()), viewportSize(), layout.nodes, CARD_W, CARD_H));
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }, [layout.width, layout.height]);
 
   const selectCard = (id: string) => {
     setFocusId(id);
@@ -269,8 +308,9 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
         tabIndex={0}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
-        onPointerUp={() => { drag.current = null; }}
-        onWheel={onWheel}
+        onPointerUp={endDrag}
+        onPointerCancel={endDrag}
+        onLostPointerCapture={endDrag}
         onTouchMove={onTouchMove}
         onTouchEnd={() => { pinch.current = null; }}
       >
@@ -428,8 +468,8 @@ export function PedigreeView({ archive, branch, selectedId, highlightIds, onSele
         </div>
 
         <div className="zoom-stack">
-          <button className="icon-btn" onClick={() => setView((v) => ({ ...v, k: Math.min(2.4, v.k * 1.15) }))}>+</button>
-          <button className="icon-btn" onClick={() => setView((v) => ({ ...v, k: Math.max(0.28, v.k / 1.15) }))}>−</button>
+          <button className="icon-btn" onClick={() => applyView({ ...view, k: view.k * 1.15 })}>+</button>
+          <button className="icon-btn" onClick={() => applyView({ ...view, k: view.k / 1.15 })}>−</button>
           <button className="icon-btn" onClick={fit} title="Fit to screen">Fit</button>
           <button className="icon-btn" onClick={() => { setRootId(defaultRoot(branch)); setFocusId(defaultRoot(branch)); }} title="Reset root">⌂</button>
           <button className="icon-btn" onClick={() => setOrientation((value) => (value === "horizontal" ? "vertical" : "horizontal"))} title="Toggle orientation">⇄</button>

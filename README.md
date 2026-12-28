@@ -13,7 +13,7 @@ Living people remain excluded. Generation 0/1 uses visual anchors, **Donckers Li
 - **Who was alive together?** year explorer with ages and historical events
 - **Analytics** for heritage, occupations, confidence, century, and military service
 - **Lineage stories**, animated timeline, command-palette search (`⌘K` / `/`), and the pruned-branches audit log
-- **Portraits & Heraldry** gallery of verified portraits, monuments, family coats of arms, and ancestral town arms
+- **Portraits & Heraldry** gallery of verified portraits, photographs, monuments, family coats of arms, and ancestral town arms
 
 ## Run locally
 
@@ -42,8 +42,8 @@ GITHUB_PAGES=1 npm run preview
 | `data/locations.json` | Gazetteer of documented places with lat/lng |
 | `data/migrations.json` | Per-person life-event waypoints and named routes |
 | `data/source-public-family-tree.json` | Phase 12 v10.0 source archive |
-| `data/media-manifest.json` | 30 verified media records covering 29 image files |
-| `public/media/` | Portraits, monuments, family arms, and civic town arms |
+| `data/media-manifest.json` | 60 verified media records covering 59 image files |
+| `public/media/` | Portraits, photographs, monuments, family arms, and civic town arms |
 
 ### `locations.json`
 

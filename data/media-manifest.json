@@ -1,6 +1,6 @@
 {
   "schema": "media-manifest/1.0",
-  "generated": "2026-12-19 (America/Chicago)",
+  "generated": "2026-12-24 (America/Chicago)",
   "tree_source": "/workspace/dossiers/donckers-tree/public-family-tree.json (v10.0, 381 deceased, 0 living)",
   "privacy": "All person_ids refer to deceased ancestors in public-family-tree.json.",
   "category_legend": {
@@ -11,13 +11,13 @@
     "civic_arms": "Official historic town arms of an ancestral origin town; ancestral town arms, never personal crests"
   },
   "counts": {
-    "total_assets": 30,
+    "total_assets": 60,
     "portrait": 3,
-    "photo": 0,
+    "photo": 30,
     "monument": 5,
     "family_arms": 5,
     "civic_arms": 17,
-    "total_bytes_listed_files": 5246698
+    "total_bytes_listed_files": 26430962
   },
   "assets": [
     {
@@ -1019,6 +1019,1041 @@
         "sha256": "c63d831c3ca5ad4bd342766c995d2bf00a574b57a623cc3f6f7e1749ad30ebbc",
         "integrity": "passed"
       }
+    },
+    {
+      "id": "photo-donckers-ahn4-august-emiel-gus-donckers",
+      "category": "photo",
+      "file": "portraits/donckers-ahn4-august-emiel-gus-donckers.jpg",
+      "title": "August Emiel \"Gus\" Donckers — archival photograph",
+      "caption": "Color head-and-shoulders portrait of an older man with glasses, white shirt and tie. Same image on two independent sources (Find a Grave + funeral-home obituary). 450x600. Visually inspected.",
+      "person_ids": [
+        "@I75648294@"
+      ],
+      "surname": "Donckers",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 115208973, Person photo added by JoDy (29 Aug 2014)",
+      "source_url": "https://www.findagrave.com/memorial/115208973/august-emiel-donckers",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 115208973, Person photo added by JoDy (29 Aug 2014); image https://images.findagrave.com/photos/2014/240/135082357_1409359666.jpg. Identical file (same MD5) is the obituary photo at https://www.williams-kampp.com/obituaries/August-E-Donckers?obId=4389990 (image https://d1q40j6jx1d8h6.cloudfront.net/Obituaries/4389990/Image.jpg).",
+      "integrity_check": {
+        "bytes": 63248,
+        "width": 450,
+        "height": 600,
+        "format": "JPEG",
+        "sha256": "4b0d2cad458ce253c118011ed3b68cf4bb403482099275b3b2ac3fb49356f457",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn5-luciella-irene-nigro-donckers",
+      "category": "photo",
+      "file": "portraits/donckers-ahn5-luciella-irene-nigro-donckers.jpg",
+      "title": "Luciella Irene (Nigro) Donckers — archival photograph",
+      "caption": "Color portrait of an elderly woman with white hair, green top. Her Find a Grave memorial 190639804 has only a gravestone photo. Low resolution (220x323). Visually inspected.",
+      "person_ids": [
+        "@I75648580@"
+      ],
+      "surname": "Donckers",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Williams-Kampp Funeral Home official obituary of Luciella N. Donckers (14 Feb 1924 - 15 Jun 2018)",
+      "source_url": "https://www.williams-kampp.com/obituaries/Luciella-N-Donckers?obId=4388202",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Williams-Kampp Funeral Home official obituary of Luciella N. Donckers (14 Feb 1924 - 15 Jun 2018); image https://d1q40j6jx1d8h6.cloudfront.net/Obituaries/4388202/Image.jpg",
+      "integrity_check": {
+        "bytes": 38916,
+        "width": 220,
+        "height": 323,
+        "format": "JPEG",
+        "sha256": "ef7fe2f9e1a319674686fc5bf9f581742e7005128d07f03314e8e00f5134f717",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn6-francis-james-bud-brown",
+      "category": "photo",
+      "file": "portraits/donckers-ahn6-francis-james-bud-brown.jpg",
+      "title": "Francis James \"Bud\" Brown — archival photograph",
+      "caption": "Black-and-white photo of an older man in front of a sign (partial \"CONSOLIDATED...\" lettering). Uncaptioned; identification rests on it being the Person photo on his own memorial. The Dignity Memorial obituary page (https://www.dignitymemorial.com/obituaries/chicago-il/francis-brown-5009980) returned a Cloudflare 403, so the higher-res copy's origin could not be re-checked. Visually inspected.",
+      "person_ids": [
+        "@I75648802@"
+      ],
+      "surname": "Brown",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 285108573, Person photo added by LivLvr (21 Jul 2025)",
+      "source_url": "https://www.findagrave.com/memorial/285108573/francis-j-brown",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Find a Grave memorial 285108573, Person photo added by LivLvr (21 Jul 2025); image https://images.findagrave.com/photos/2025/202/285108573_e433ffbc-02a9-45d5-8440-4f436e6c658a.jpeg (208x179). Saved file is a higher-resolution copy (765x658) found in the sweep obituary folder (obit/bud-obit.jpg); pixel correlation 0.9987 with the Find a Grave photo, i.e. the same image.",
+      "integrity_check": {
+        "bytes": 142206,
+        "width": 765,
+        "height": 658,
+        "format": "JPEG",
+        "sha256": "2f304c7186ed07730f0c19150fd7a0b5c6f0e8007667207d34a76f3006ae4162",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn8-honore-emile-donckers",
+      "category": "photo",
+      "file": "portraits/donckers-ahn8-honore-emile-donckers.jpg",
+      "title": "Honore Emile \"Henry\" Donckers — archival photograph",
+      "caption": "Captioned bust crop of the groom from the 1917 wedding portrait. Low resolution (235x233); same size as Ancestry GEDCOM media @O82@. Visually inspected.",
+      "person_ids": [
+        "@I1751603772@"
+      ],
+      "surname": "Donckers",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 135081684, Person photo captioned \"Honore Donckers in 1917 on his wedding day.\", added by JoDy",
+      "source_url": "https://www.findagrave.com/memorial/135081684/honore-donckers",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 135081684, Person photo captioned \"Honore Donckers in 1917 on his wedding day.\", added by JoDy; image https://images.findagrave.com/photos/2014/240/135081684_1409360390.jpg",
+      "integrity_check": {
+        "bytes": 26040,
+        "width": 235,
+        "height": 233,
+        "format": "JPEG",
+        "sha256": "8d5720e6243b8ca20a13743e2e5b6661588c11ed8b3ea02a3b153d15319e75c2",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn8-honore-emile-donckers-2",
+      "category": "photo",
+      "file": "portraits/donckers-ahn8-honore-emile-donckers-2.jpg",
+      "title": "Honore Emile \"Henry\" Donckers — archival photograph",
+      "caption": "Full-length 1917 wedding portrait of Honore (left) and Hortense (right). Same file as donckers-ahn9-hortense-impens-donckers-2.jpg. 709x1012. Visually inspected. Verified identifications: Left (standing groom): Honore Emile \"Henry\" Donckers (Confirmed); Right (standing bride): Hortense (Impens) Donckers (Confirmed).",
+      "person_ids": [
+        "@I1751603772@",
+        "@I20443858880@"
+      ],
+      "surname": "Donckers",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 135081774 (wife Hortense), Person photo captioned \"1917-Marriage to Honore Donckers\", added by JoDy",
+      "source_url": "https://www.findagrave.com/memorial/135081774/hortense-donckers",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 135081774 (wife Hortense), Person photo captioned \"1917-Marriage to Honore Donckers\", added by JoDy; image https://images.findagrave.com/photos/2014/240/135081774_1409360755.jpg",
+      "integrity_check": {
+        "bytes": 113693,
+        "width": 709,
+        "height": 1012,
+        "format": "JPEG",
+        "sha256": "7fb2e26eb4680f3232e24b7b0329dae0271ff3840e4b32fdba7b2c5e6b1f44d5",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left (standing groom)",
+          "name": "Honore Emile \"Henry\" Donckers",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Right (standing bride)",
+          "name": "Hortense (Impens) Donckers",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-donckers-ahn9-hortense-impens-donckers",
+      "category": "photo",
+      "file": "portraits/donckers-ahn9-hortense-impens-donckers.jpg",
+      "title": "Hortense (Impens) Donckers — archival photograph",
+      "caption": "Full-length studio portrait, 1906. 691x901. Visually inspected.",
+      "person_ids": [
+        "@I20443858880@"
+      ],
+      "surname": "Donckers",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 135081774, Person photo captioned \"1906-Hortense at 17 years old.\", added by JoDy",
+      "source_url": "https://www.findagrave.com/memorial/135081774/hortense-donckers",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 135081774, Person photo captioned \"1906-Hortense at 17 years old.\", added by JoDy; image https://images.findagrave.com/photos/2014/240/135081774_1409360699.jpg",
+      "integrity_check": {
+        "bytes": 178398,
+        "width": 691,
+        "height": 901,
+        "format": "JPEG",
+        "sha256": "f3952430ee4d5e321226310d305c294168b15ed933dfb3455f0e8eb8e7137c67",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn9-hortense-impens-donckers-3",
+      "category": "photo",
+      "file": "portraits/donckers-ahn9-hortense-impens-donckers-3.jpg",
+      "title": "Hortense (Impens) Donckers — archival photograph",
+      "caption": "Outdoor snapshot, 1957, seated on a bench. 985x1471. Visually inspected.",
+      "person_ids": [
+        "@I20443858880@"
+      ],
+      "surname": "Donckers",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 135081774, Person photo captioned \"Hortense in 1957\", added by JoDy",
+      "source_url": "https://www.findagrave.com/memorial/135081774/hortense-donckers",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 135081774, Person photo captioned \"Hortense in 1957\", added by JoDy; image https://images.findagrave.com/photos/2014/240/135081774_1409360804.jpg",
+      "integrity_check": {
+        "bytes": 294562,
+        "width": 985,
+        "height": 1471,
+        "format": "JPEG",
+        "sha256": "55b83eebb244e82b951b99117fd2bcc9611c2381964c6dca131e311286af2130",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-giuseppe-finocchiaro-photo-1944",
+      "category": "photo",
+      "file": "portraits/giuseppe-finocchiaro-photo-1944.png",
+      "title": "Giuseppe Finocchiaro — archival photograph",
+      "caption": "Already captured before this sweep; halftone newspaper portrait of a man in suit and tie. The same notice, saying a photo was printed, also ran 24 Jan 1944 (seq-2) and 13, 20 and 27 Mar 1944 (seq-2); those reprints were not extracted. Enhanced versions: giuseppe-finocchiaro-photo-1944-lifted.png. Visually inspected.",
+      "person_ids": [
+        "@I352539557430@"
+      ],
+      "surname": "Finocchiaro",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "The American Citizen (Omaha), 6 Mar 1944, p. 2, missing-person notice by Mrs. Lucia Finocchiaro (\"riproduciamo ... la sua fotografia\")",
+      "source_url": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-03-06/ed-1/seq-2.pdf",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "The American Citizen (Omaha), 6 Mar 1944, p. 2, missing-person notice by Mrs. Lucia Finocchiaro (\"riproduciamo ... la sua fotografia\")",
+      "integrity_check": {
+        "bytes": 277415,
+        "width": 566,
+        "height": 865,
+        "format": "PNG",
+        "sha256": "3d7ef0bcb91f80433932706ea1d660808b85f8a3bde0c2112869444ee50e99ba",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn25-florence-flora-docherty-brown",
+      "category": "photo",
+      "file": "portraits/donckers-ahn25-florence-flora-docherty-brown.jpg",
+      "title": "Florence (Flora) Docherty — archival photograph",
+      "caption": "Hand-tinted studio portrait of an elderly woman, stamped \"Steffany Studio, Berwyn, Ill.\". Memorial not linked in the tree. Identity match: GEDCOM gives Florence (Flora) Docherty d. 4 Mar 1956 Berwyn, Cook, Illinois (exact date and place match); memorial bio names her sons Harry Norman, Alfred H. and Frank J. Brown (Alfred is a child of John Henry & Florence in the GEDCOM; Frank J. Brown b. 1895 Ontario is buried at Holy Sepulchre Alsip next to Florence Lang Brown). Photo uncaptioned. 1464x2040. Visually inspected.",
+      "person_ids": [
+        "@I352539554690@"
+      ],
+      "surname": "Docherty",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 8464211 \"Florence Dougharty Brown\" (3 Mar 1860 Ontario - 4 Mar 1956 Berwyn, IL), Person photo added by john hennessy (",
+      "source_url": "https://www.findagrave.com/memorial/8464211/florence-brown",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Find a Grave memorial 8464211 \"Florence Dougharty Brown\" (3 Mar 1860 Ontario - 4 Mar 1956 Berwyn, IL), Person photo added by john hennessy (28 Dec 2011); image https://images.findagrave.com/photos/2011/361/8464211_132509068891.jpg",
+      "integrity_check": {
+        "bytes": 1357515,
+        "width": 1464,
+        "height": 2040,
+        "format": "JPEG",
+        "sha256": "906c7e79cce3d8bcc406ba97dd6610783925a7853b1bb01af8ce937c667a1c51",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn26-jacob-lang",
+      "category": "photo",
+      "file": "portraits/donckers-ahn26-jacob-lang.jpg",
+      "title": "Jacob Lang — archival photograph",
+      "caption": "Oval studio portrait of a man in suit, decorative floral mount. Uncaptioned; Person photo on his own memorial, which links spouse Anna and daughter Florence Lang Brown. Grayscale. 700x1059. Visually inspected.",
+      "person_ids": [
+        "@I352543130747@"
+      ],
+      "surname": "Lang",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 8464303 (21 Mar 1860 - 28 May 1901), Person photo added by john hennessy (15 Dec 2010)",
+      "source_url": "https://www.findagrave.com/memorial/8464303/jacob-lang",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Find a Grave memorial 8464303 (21 Mar 1860 - 28 May 1901), Person photo added by john hennessy (15 Dec 2010); image https://images.findagrave.com/photos/2010/348/8464303_129245978594.jpg",
+      "integrity_check": {
+        "bytes": 175285,
+        "width": 700,
+        "height": 1059,
+        "format": "JPEG",
+        "sha256": "5da176e8a3b9eb900658254ce55727afe3db9cfe489210295aba47f7b81afce5",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn27-anna-veronica-nieson-lang",
+      "category": "photo",
+      "file": "portraits/donckers-ahn27-anna-veronica-nieson-lang.jpg",
+      "title": "Anna Veronica Nieson (Lang, Lundin, Schlack) — archival photograph",
+      "caption": "Studio bust portrait of a young woman. Uncaptioned; Person photo on her own memorial, linked as spouse of Jacob Lang. Dimensions 1374x2087 exactly match Ancestry GEDCOM media @O38@ \"Anna Lang\", so it is likely the same scan. Visually inspected.",
+      "person_ids": [
+        "@I352543130769@"
+      ],
+      "surname": "Nieson",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 8464347 \"Anna V Neison Schlack\" (29 Sep 1861 - 13 Mar 1930), Person photo added by john hennessy (15 Dec 2010)",
+      "source_url": "https://www.findagrave.com/memorial/8464347/anna_v-schlack",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Find a Grave memorial 8464347 \"Anna V Neison Schlack\" (29 Sep 1861 - 13 Mar 1930), Person photo added by john hennessy (15 Dec 2010); image https://images.findagrave.com/photos/2010/348/8464347_129246075559.jpg",
+      "integrity_check": {
+        "bytes": 297958,
+        "width": 1374,
+        "height": 2087,
+        "format": "JPEG",
+        "sha256": "64b886f4b99fd74f89ed22a726454aeaf25f07cad7b012e0dff2a037861a27cd",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-stover-ahn4-arville-woodrow-stover",
+      "category": "photo",
+      "file": "portraits/stover-ahn4-arville-woodrow-stover.jpg",
+      "title": "Arville Woodrow Stover — archival photograph",
+      "caption": "Couple studio portrait captioned 'Woodrow and Cora Hughes Stover'. Memorial dates 12 Oct 1912 - 22 May 1992; spouse Cora Inez Hughes Stover. Same portrait, larger scan, is on Cora's memorial 235564007. Visually inspected. Verified identifications: Left (man with glasses, plaid jacket): Arville Woodrow Stover (Confirmed); Right (woman with glasses): Cora Inez (Hughes) Stover (Confirmed).",
+      "person_ids": [
+        "@I352539571270@",
+        "@I352539570310@"
+      ],
+      "surname": "Stover",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 166675109 (cover photo, added by Shyrl Bailey)",
+      "source_url": "https://www.findagrave.com/memorial/166675109",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 166675109 (cover photo, added by Shyrl Bailey); image https://images.findagrave.com/photos/2016/190/166675109_1468076553.jpg",
+      "integrity_check": {
+        "bytes": 280888,
+        "width": 866,
+        "height": 717,
+        "format": "JPEG",
+        "sha256": "04a5f8a66b43df6f53015c4ca4ddbe821259a174ad09a637a57b5584ba23db5b",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left (man with glasses, plaid jacket)",
+          "name": "Arville Woodrow Stover",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Right (woman with glasses)",
+          "name": "Cora Inez (Hughes) Stover",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn5-cora-inez-hughes-stover",
+      "category": "photo",
+      "file": "portraits/stover-ahn5-cora-inez-hughes-stover.jpeg",
+      "title": "Cora Inez (Hughes) Stover — archival photograph",
+      "caption": "Same couple portrait captioned 'Woodrow and Cora Hughes Stover' (higher-resolution scan, 1536x1233). Memorial dates 14 May 1919 - 25 Feb 1999; parents G. T. C. 'Cam' Hughes & Elizabeth Clore Hughes. Visually inspected. Verified identifications: Left (man with glasses, plaid jacket): Arville Woodrow Stover (Confirmed); Right (woman with glasses): Cora Inez (Hughes) Stover (Confirmed).",
+      "person_ids": [
+        "@I352539570310@",
+        "@I352539571270@"
+      ],
+      "surname": "Stover",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 235564007 (cover photo, added by Richard Holt)",
+      "source_url": "https://www.findagrave.com/memorial/235564007",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 235564007 (cover photo, added by Richard Holt); image https://images.findagrave.com/photos/2022/5/235564007_63dd2811-18c0-4055-bcb6-a63abb747951.jpeg",
+      "integrity_check": {
+        "bytes": 676251,
+        "width": 1536,
+        "height": 1233,
+        "format": "JPEG",
+        "sha256": "9bbae1c4284d5c431fa863f82d0cd0d8b241000f98d03e64d6cfbc951bbc8033",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left (man with glasses, plaid jacket)",
+          "name": "Arville Woodrow Stover",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Right (woman with glasses)",
+          "name": "Cora Inez (Hughes) Stover",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn8-henry-roland-stover",
+      "category": "photo",
+      "file": "portraits/stover-ahn8-henry-roland-stover.jpg",
+      "title": "Henry Roland \"Roll\" Stover — archival photograph",
+      "caption": "Snapshot of a couple standing by a car; handwritten caption in left margin reads 'Henry \"Roll\" / Daisy Holden Stover'. Memorial dates 7 Mar 1887 - 15 Jan 1967. Low resolution (984x717). Visually inspected. Verified identifications: Left (man in overalls): Henry Roland \"Roll\" Stover (Likely); Right (woman in light top): Daisy L(ula) Holden Stover (Likely).",
+      "person_ids": [
+        "@I352539573323@",
+        "@I352539573356@"
+      ],
+      "surname": "Stover",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 63314468 (cover photo, added by Shyrl Bailey)",
+      "source_url": "https://www.findagrave.com/memorial/63314468",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Confirmed",
+      "confidence_score": 95,
+      "notes": "Find a Grave memorial 63314468 (cover photo, added by Shyrl Bailey); image https://images.findagrave.com/photos/2016/190/63314468_1468074856.jpg",
+      "integrity_check": {
+        "bytes": 152675,
+        "width": 984,
+        "height": 717,
+        "format": "JPEG",
+        "sha256": "7773f3b4f5e6884e8f22437726d2eb268bdeb3de7eafb5179e56c3380a45ae8e",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left (man in overalls)",
+          "name": "Henry Roland \"Roll\" Stover",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Right (woman in light top)",
+          "name": "Daisy L(ula) Holden Stover",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn15-gladys-lucille-pruitt-stone",
+      "category": "photo",
+      "file": "portraits/stover-ahn15-gladys-lucille-pruitt-stone.jpeg",
+      "title": "Gladys Lucille (Pruitt) Stone — archival photograph",
+      "caption": "Snapshot of a woman standing outdoors beside a 1930s-40s car, mounted on album page. No caption or name written on the photo; identification rests on it being the cover photo of her own memorial (b. 10 Dec 1901 Missouri, d. 1 Jul 1944 San Diego Co.; daughter of William Franklin Pruitt; wife of George Leonard Stone; mother of Lucile Margaret Stone Quenzer). Visually inspected.",
+      "person_ids": [
+        "@I352539681887@"
+      ],
+      "surname": "Stone",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 113911723 (cover photo, added by Trudee Rouse)",
+      "source_url": "https://www.findagrave.com/memorial/113911723",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Find a Grave memorial 113911723 (cover photo, added by Trudee Rouse); image https://images.findagrave.com/photos/2023/56/113911723_b7fa644d-27c1-491c-b2ea-7628ba53ccd8.jpeg",
+      "integrity_check": {
+        "bytes": 1094722,
+        "width": 2190,
+        "height": 2040,
+        "format": "JPEG",
+        "sha256": "69a73b49b8e09ef4f5a19cbd490e026275fc727eb93080402aad714ea4d7f5f8",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-stover-ahn56-william-sidney-stone",
+      "category": "photo",
+      "file": "portraits/stover-ahn56-william-sidney-stone.jpeg",
+      "title": "William Sidney Stone (Stonehouse) — archival photograph",
+      "caption": "Cabinet-card style studio portrait of a mustached man. No caption on image; identification rests on it being the cover photo of his memorial (b. 9 Jan 1842 Castle Cary, Somerset; d. 26 Mar 1896 Ogden, Utah; son of William Gillard Stone & Jane Stride; spouse Emma Biddle Stone; Ogden City Cemetery D-5-1-1E). Memorial linked from son Fredrick William Stone's record (86153762). Daniel's GEDCOM also lists a tree photo 'WilliamStone' (Ancestry-hosted, not checked). Visually inspected.",
+      "person_ids": [
+        "@I352560103221@"
+      ],
+      "surname": "Stone",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Find a Grave memorial 86148888 'William Sydney Stone (1842-1896)' (cover photo, added by G.T. Burnett)",
+      "source_url": "https://www.findagrave.com/memorial/86148888/william_sydney-stone",
+      "license": "Archival family/obituary/Find a Grave photograph (fair use / personal genealogy archive)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Find a Grave memorial 86148888 'William Sydney Stone (1842-1896)' (cover photo, added by G.T. Burnett); image https://images.findagrave.com/photos/2023/293/86148888_92470df6-cd73-4cfb-bb98-f784ad34c8cb.jpeg",
+      "integrity_check": {
+        "bytes": 1599524,
+        "width": 3024,
+        "height": 4032,
+        "format": "JPEG",
+        "sha256": "2d8fbf9f5ff8aa4ae807b86faf9d8a4311e5a97afeb9d11c1b8da9927f69ce12",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-donckers-ahn12-brown-family-1940s",
+      "category": "photo",
+      "file": "portraits/donckers-ahn12-brown-family-1940s.jpg",
+      "title": "Brown Family (1940s) — Frank James Brown, Florence Grace (Lang) Brown & Francis James \"Bud\" Brown",
+      "caption": "1940s family photograph from Daniel Donckers' Ancestry tree gallery (tree 14207231). Verified identifications: Left to right, 1st (young man in sailor-collar jacket): Francis James \"Bud\" Brown (Confirmed); Left to right, 3rd (woman partly behind, between 2nd and the man holding the baby): Florence Grace (Lang) Brown (Confirmed); Left to right, 4th (man in white shirt and tie holding a baby): Frank James Brown (Confirmed). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539551848@",
+        "@I75648802@",
+        "@I352539551849@"
+      ],
+      "surname": "Brown",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 171815,
+        "width": 1133,
+        "height": 882,
+        "format": "JPEG",
+        "sha256": "b59458eaa9036ea6bb5261b0a8b0d04ef2462edbae8d1e7ec206724aa0bf4eed",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left to right, 1st (young man in sailor-collar jacket)",
+          "name": "Francis James \"Bud\" Brown",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Left to right, 3rd (woman partly behind, between 2nd and the man holding the baby)",
+          "name": "Florence Grace (Lang) Brown",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Left to right, 4th (man in white shirt and tie holding a baby)",
+          "name": "Frank James Brown",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-donckers-ahn12-brown-family-2",
+      "category": "photo",
+      "file": "portraits/donckers-ahn12-brown-family-2.jpg",
+      "title": "Frank James Brown — Brown Family photograph",
+      "caption": "Family photograph from Frank James Brown's gallery in Daniel Donckers' Ancestry tree (14207231). Verified identifications: Center (older man, glasses, gray suit, boutonniere): Frank James Brown (Likely). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539551848@"
+      ],
+      "surname": "Brown",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Likely",
+      "confidence_score": 85,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 426260,
+        "width": 1584,
+        "height": 1020,
+        "format": "JPEG",
+        "sha256": "71e94f64caac918c74e630fd7aef333a4c2ae66161c38a0735beb1bc66d296de",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Center (older man, glasses, gray suit, boutonniere)",
+          "name": "Frank James Brown",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-donckers-ahn12-honey-and-grampa",
+      "category": "photo",
+      "file": "portraits/donckers-ahn12-honey-and-grampa.jpg",
+      "title": "Frank James Brown ('Honey and Grampa')",
+      "caption": "Family photograph titled 'Honey and Grampa' from Frank James Brown's gallery in Daniel Donckers' Ancestry tree (14207231). Verified identifications: Left (elderly man, glasses, plaid shirt): Frank James Brown (Likely). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539551848@"
+      ],
+      "surname": "Brown",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Likely",
+      "confidence_score": 85,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 911151,
+        "width": 1422,
+        "height": 1991,
+        "format": "JPEG",
+        "sha256": "2a3b0d270d783d49e81749ae0401914a9e1b8c4a2e00b3e16fd0230f4658c98a",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left (elderly man, glasses, plaid shirt)",
+          "name": "Frank James Brown",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-donckers-ahn14-gallagher-framed-portraits",
+      "category": "photo",
+      "file": "portraits/donckers-ahn14-gallagher-framed-portraits.jpg",
+      "title": "Thomas Joseph Gallagher — framed sepia family portraits",
+      "caption": "Framed sepia portraits from Thomas Joseph Gallagher's gallery in Daniel Donckers' Ancestry tree (14207231). Verified identifications: Left frame (young woman): Rosina \"Lena\" (Neeson) Gallagher (Likely); Right frame (young man): Thomas Joseph Gallagher (Likely).",
+      "person_ids": [
+        "@I352539554018@",
+        "@I352539554056@"
+      ],
+      "surname": "Gallagher",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Likely",
+      "confidence_score": 80,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1326201,
+        "width": 4032,
+        "height": 3024,
+        "format": "JPEG",
+        "sha256": "9a5fc45e2b593920c0adc1677cf4213d613e3625dd19bed3bf7c0698bacede3d",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left frame (young woman)",
+          "name": "Rosina \"Lena\" (Neeson) Gallagher",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Right frame (young man)",
+          "name": "Thomas Joseph Gallagher",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-donckers-ahn30-patrick-neeson-family",
+      "category": "photo",
+      "file": "portraits/donckers-ahn30-patrick-neeson-family.jpg",
+      "title": "Patrick Neeson — family group photograph",
+      "caption": "Black-and-white family group photograph from Patrick Neeson's gallery in Daniel Donckers' Ancestry tree (14207231). Verified identifications: Seated, left of center (older man with mustache): Patrick Neeson (Likely); Seated, right of center (woman in dark dress with white lace collar): Elizabeth (Greenan) Neeson (Likely). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539554817@",
+        "@I352539554842@"
+      ],
+      "surname": "Neeson",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Likely",
+      "confidence_score": 85,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 526316,
+        "width": 1318,
+        "height": 1016,
+        "format": "JPEG",
+        "sha256": "a5087df91ab74e75e0a2c2b06e95fdf4dc2cb0c472af9cc10146dd74946eb244",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Seated, left of center (older man with mustache)",
+          "name": "Patrick Neeson",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Seated, right of center (woman in dark dress with white lace collar)",
+          "name": "Elizabeth (Greenan) Neeson",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-donckers-ahn31-neeson-greenan",
+      "category": "photo",
+      "file": "portraits/donckers-ahn31-neeson-greenan.jpg",
+      "title": "Patrick Neeson (1853–1938) & Elizabeth (Greenan) Neeson",
+      "caption": "Couple portrait titled 'Patrick Neeson & Elizabeth (neé) Greenan' from Daniel Donckers' Ancestry tree (14207231). Verified identifications: Left, standing (older man): Patrick Neeson (Likely); Right, seated (older woman): Elizabeth (Greenan) Neeson (Likely).",
+      "person_ids": [
+        "@I352539554817@",
+        "@I352539554842@"
+      ],
+      "surname": "Neeson",
+      "branch": "donckers",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 110504,
+        "width": 720,
+        "height": 960,
+        "format": "JPEG",
+        "sha256": "08018503fb3c08d8c0a075041f982f5f7d82e16511f02daedbd4bfebe3d701c0",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left, standing (older man)",
+          "name": "Patrick Neeson",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Right, seated (older woman)",
+          "name": "Elizabeth (Greenan) Neeson",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn11-rosina-klingman-wedding",
+      "category": "photo",
+      "file": "portraits/stover-ahn11-rosina-klingman-wedding.jpg",
+      "title": "Rosina (Klingman) Quenzer — wedding portrait",
+      "caption": "Wedding portrait from Rosina Klingman's gallery in Daniel Donckers' Ancestry tree (14207231). Verified identifications: Left, standing (bride in veil): Rosina (Klingman) Quenzer (Likely); Right, seated (groom): Fred H. Quenzer (Likely).",
+      "person_ids": [
+        "@I352539682247@",
+        "@I352539682225@"
+      ],
+      "surname": "Quenzer",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1666570,
+        "width": 3000,
+        "height": 4000,
+        "format": "JPEG",
+        "sha256": "374e5d84f8efc2f7af98e92e758cd8c6e509772864c801bac2f55a4f9f81b774",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left, standing (bride in veil)",
+          "name": "Rosina (Klingman) Quenzer",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Right, seated (groom)",
+          "name": "Fred H. Quenzer",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn11-rosina-photo",
+      "category": "photo",
+      "file": "portraits/stover-ahn11-rosina-photo.jpg",
+      "title": "Rosina (Klingman) Quenzer — family portrait",
+      "caption": "Portrait from Rosina Klingman's gallery in Daniel Donckers' Ancestry tree (14207231).",
+      "person_ids": [
+        "@I352539682247@"
+      ],
+      "surname": "Quenzer",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Likely",
+      "confidence_score": 85,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1561278,
+        "width": 1556,
+        "height": 3244,
+        "format": "JPEG",
+        "sha256": "f7c0d1d1eb087eb5f1b2cc2c0a8aa3f8dc23b1de81ddac1b515262f29724e91a",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-stover-ahn16-mary-and-sam-stover",
+      "category": "photo",
+      "file": "portraits/stover-ahn16-mary-and-sam-stover.jpg",
+      "title": "Samuel Messer Stover & Mary Melissa (Johnson) Stover",
+      "caption": "Family photograph titled 'Mary and Sam Stover' from Daniel Donckers' Ancestry tree (14207231). Verified identifications: Left (woman): Mary Melissa (Johnson) Stover (Likely); Right (man with mustache): Samuel Messer Stover (Likely).",
+      "person_ids": [
+        "@I352539573412@",
+        "@I352539573399@"
+      ],
+      "surname": "Stover",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1137334,
+        "width": 2560,
+        "height": 1920,
+        "format": "JPEG",
+        "sha256": "3e4581fe62c8f99565c00763a366470a198aeea877d8fb0c28fba0267550c68f",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Left (woman)",
+          "name": "Mary Melissa (Johnson) Stover",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Right (man with mustache)",
+          "name": "Samuel Messer Stover",
+          "confidence": "Likely"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn18-daisy-holden-family",
+      "category": "photo",
+      "file": "portraits/stover-ahn18-daisy-holden-family.jpg",
+      "title": "Andrew Jackson Holden, Mary Ann (Mathis) Holden, Daisy Holden & Arville Woodrow Stover",
+      "caption": "Family photograph titled 'Daisy Holden & Family' showing Andrew Jackson Holden, Mary Ann Mathis, Daisy Holden, and young Arville Woodrow Stover (Ancestry tree 14207231). Verified identifications: Back center, standing (young woman holding a toddler): Daisy L(ula) Holden Stover (Confirmed); Held by the back-center woman (toddler): Arville Woodrow Stover (Likely); Front left, seated (older man): Andrew Jackson \"Andy\" Holden (Confirmed); Front right, seated (older woman): Mary Ann (Mathis) Holden (Confirmed). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539573376@",
+        "@I352539573365@",
+        "@I352539573356@",
+        "@I352539571270@"
+      ],
+      "surname": "Holden",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 92,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1027491,
+        "width": 2393,
+        "height": 3556,
+        "format": "JPEG",
+        "sha256": "62097d291f2a27ca6e33290e212d2d132ce12811fb12a008c7bb5e74fc44485d",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Back center, standing (young woman holding a toddler)",
+          "name": "Daisy L(ula) Holden Stover",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Held by the back-center woman (toddler)",
+          "name": "Arville Woodrow Stover",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Front left, seated (older man)",
+          "name": "Andrew Jackson \"Andy\" Holden",
+          "confidence": "Confirmed"
+        },
+        {
+          "position": "Front right, seated (older woman)",
+          "name": "Mary Ann (Mathis) Holden",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn20-johann-georg-quenzer",
+      "category": "photo",
+      "file": "portraits/stover-ahn20-johann-georg-quenzer.jpg",
+      "title": "Johann Georg Quenzer — vintage family portrait (marked with X)",
+      "caption": "19th/early-20th-century family portrait from Johann Georg Quenzer's gallery (Ancestry tree 14207231), with pencil X marked above his head. Verified identifications: Center (older man with gray beard, seated/front): Johann Georg (Georg) Quenzer (Confirmed). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539682340@"
+      ],
+      "surname": "Quenzer",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1531212,
+        "width": 3000,
+        "height": 4000,
+        "format": "JPEG",
+        "sha256": "cd0912d140733d64449f221f21583aa676657e9a616dcc11f16c506fb78f4fc8",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Center (older man with gray beard, seated/front)",
+          "name": "Johann Georg (Georg) Quenzer",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn21-anna-maria-wolfer",
+      "category": "photo",
+      "file": "portraits/stover-ahn21-anna-maria-wolfer.jpg",
+      "title": "Anna Maria (Wolfer) Quenzer — vintage family portrait (marked with X)",
+      "caption": "Companion detail of the vintage Quenzer family portrait (Ancestry tree 14207231), with pencil X marked above Anna Maria Wolfer's head. Verified identifications: Far left edge (partial bearded man): Johann Georg (Georg) Quenzer (Likely); Center (seated woman with hands folded): Anna Maria (Wolfer) Quenzer (Confirmed). Other figures are unidentified or omitted for privacy.",
+      "person_ids": [
+        "@I352539682419@",
+        "@I352539682340@"
+      ],
+      "surname": "Wolfer",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 1523963,
+        "width": 3000,
+        "height": 4000,
+        "format": "JPEG",
+        "sha256": "83d78b77a94fc9593dadabe41dcc3119a2f949d9aa4a740f26c4d989f7e0db5f",
+        "integrity": "passed"
+      },
+      "identifications": [
+        {
+          "position": "Far left edge (partial bearded man)",
+          "name": "Johann Georg (Georg) Quenzer",
+          "confidence": "Likely"
+        },
+        {
+          "position": "Center (seated woman with hands folded)",
+          "name": "Anna Maria (Wolfer) Quenzer",
+          "confidence": "Confirmed"
+        }
+      ]
+    },
+    {
+      "id": "photo-stover-ahn30-william-franklin-pruitt",
+      "category": "photo",
+      "file": "portraits/stover-ahn30-william-franklin-pruitt.jpg",
+      "title": "William Franklin Pruitt — portrait",
+      "caption": "Portrait titled 'William Pruitt fixed' from William Franklin Pruitt's gallery in Daniel Donckers' Ancestry tree (14207231).",
+      "person_ids": [
+        "@I352560103345@"
+      ],
+      "surname": "Pruitt",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Likely",
+      "confidence_score": 85,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 352160,
+        "width": 893,
+        "height": 1295,
+        "format": "JPEG",
+        "sha256": "1729b5e118d08464898964cc63d714e313a6f190ef6458f76edaa971ce2ab306",
+        "integrity": "passed"
+      }
+    },
+    {
+      "id": "photo-stover-ahn57-emma-biddle-stone",
+      "category": "photo",
+      "file": "portraits/stover-ahn57-emma-biddle-stone.jpg",
+      "title": "Emma (Biddle) Stone — Thomas Studio portrait (Ogden, Utah)",
+      "caption": "Cabinet-card studio portrait from Emma Biddle Stone's gallery (Ancestry tree 14207231), inscribed 'Taken at The Thomas Studio, 2457 Washington Ave. Ogden, Ut.'",
+      "person_ids": [
+        "@I352560103230@"
+      ],
+      "surname": "Biddle",
+      "branch": "stover",
+      "date_label": "Historical family photograph (Gen 2–5)",
+      "blazon": null,
+      "source_name": "Daniel Donckers' Ancestry Family Tree (Tree 14207231)",
+      "source_url": "https://www.ancestry.com/family-tree/tree/14207231",
+      "license": "Private family archive contributed by Daniel Donckers (deceased ancestors only)",
+      "confidence": "Confirmed",
+      "confidence_score": 90,
+      "notes": "Downloaded read-only from Daniel Donckers' Ancestry tree gallery; visually verified as authentic photograph (not gravestone).",
+      "integrity_check": {
+        "bytes": 2142713,
+        "width": 3024,
+        "height": 4032,
+        "format": "JPEG",
+        "sha256": "466eef75f93fee2d9a1253bcb1900f2a6bcc3cf5df132407164e13a39614e203",
+        "integrity": "passed"
+      }
     }
   ],
   "excluded_or_held": [
@@ -1057,10 +2092,17 @@
     {
       "item": "Stover/Stauffer, Stiles, McConnell, Bearden, Bosch, Schock, Stutzmann, Rose surname arms",
       "reason": "No authentic, lineage-tied historical arms located in open heraldic sources; nothing included rather than generic surname crests."
+    },
+    {
+      "item": "Rosina (Klingman) Quenzer four-generations snapshot (stover-ahn11-rosina-4-generations.jpg)",
+      "person_ids": [
+        "@I352539682247@"
+      ],
+      "reason": "Held, not published: the snapshot shows Rosina with later-generation adults and a baby. Those sitters are not verified deceased ancestors in public-family-tree.json, and a baby photographed with Rosina (d. 1970) cannot be treated as deceased."
     }
   ],
   "gaps": [
-    "No public-domain or CC-licensed portraits/photographs were found for 19th–20th century Donckers, Nigro, Brown, Gallagher, Stover, Hughes, Quenzer, Stone or Holden ancestors. Family photos in Daniel's Ancestry tree media (e.g. \"August Emile Donckers\", Jacob Lang, Anna Lang, Brown Family, Rosina Klingman wedding portrait, Patrick Neeson & Elizabeth Greenan) are private uploads and could be added only if Daniel supplies or approves them.",
+    "Generation 2–5 photographs now include Daniel-supplied Ancestry/open-archive scans for many Donckers, Nigro, Brown, Gallagher, Stover, Quenzer, Stone, Holden, Lang, and Neeson ancestors. Remaining 19th–20th century ancestors still lack a verified likeness.",
     "WikiTree (HTTP 202 challenge) and WeRelate (HTTP 403) profile pages could not be read from the box, so any public-domain photos hosted there were not checked.",
     "Revolutionary War patriots (John Stiles Sr., Jeremiah Jacob Stover Sr., Philip McConnell, Richard Daniel Bearden Sr.): no portraits or marker images with clear PD/CC license found."
   ]

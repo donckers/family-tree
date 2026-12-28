@@ -48,6 +48,19 @@ export function MediaLightbox({ asset, onClose, onPerson }: Props) {
           <h2>{asset.title}</h2>
           <p className="muted">{asset.date_label}</p>
           <p>{asset.caption}</p>
+          {asset.identifications?.length ? (
+            <div>
+              <h3>Identified people</h3>
+              <ul className="identification-list">
+                {asset.identifications.map((row) => (
+                  <li key={`${row.position}-${row.name}`}>
+                    <strong>{row.name}</strong>
+                    <span className="muted"> · {row.position} · {row.confidence}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
           {asset.blazon ? (
             <p className="blazon"><strong>Blazon.</strong> {asset.blazon}</p>
           ) : null}

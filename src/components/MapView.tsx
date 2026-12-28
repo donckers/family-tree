@@ -4,6 +4,7 @@ import { feature } from "topojson-client";
 import world from "world-atlas/countries-110m.json";
 import type { Archive, LifeEvent, MapMode } from "../types";
 import { descendantsTowardRoot } from "../lib/graph";
+import { boundsFromSize, clampPan, clampScale, keepCenterVisible } from "../lib/viewport";
 
 interface Props {
   archive: Archive;
@@ -48,10 +49,23 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
   const [depth, setDepth] = useState(6);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
   const [activeEvent, setActiveEvent] = useState<LifeEvent | null>(null);
-  const drag = useRef<{ x: number; y: number; vx: number; vy: number } | null>(null);
+  const viewRef = useRef(view);
+  const drag = useRef<{ pointerId: number; x: number; y: number; vx: number; vy: number } | null>(null);
+  viewRef.current = view;
 
   const width = 960;
   const height = 560;
+  const mapViewport = () => ({ width, height });
+  const mapBounds = () => boundsFromSize(width, height);
+
+  const svgScale = () => {
+    const svg = wrapRef.current?.querySelector("svg");
+    const rect = svg?.getBoundingClientRect();
+    return {
+      x: rect && rect.width ? width / rect.width : 1,
+      y: rect && rect.height ? height / rect.height : 1,
+    };
+  };
   const projection = useMemo(
     () => geoNaturalEarth1().fitExtent([[20, 20], [width - 20, height - 20]], { type: "Sphere" }),
     [],
@@ -135,11 +149,55 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
     return points;
   }, [archive, year]);
 
+  const endDrag = (event: PointerEvent<HTMLDivElement>) => {
+    if (drag.current?.pointerId === event.pointerId) drag.current = null;
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
+  };
+
   const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
     if ((event.target as Element).closest(".waypoint, .event-card-float, button")) return;
-    event.currentTarget.setPointerCapture(event.pointerId);
-    drag.current = { x: event.clientX, y: event.clientY, vx: view.x, vy: view.y };
+    try {
+      event.currentTarget.setPointerCapture(event.pointerId);
+    } catch {
+      /* Capture can fail if the pointer is already released. */
+    }
+    drag.current = { pointerId: event.pointerId, x: event.clientX, y: event.clientY, vx: view.x, vy: view.y };
   };
+
+  const onPointerMove = (event: PointerEvent<HTMLDivElement>) => {
+    const start = drag.current;
+    if (!start || start.pointerId !== event.pointerId) return;
+    const scale = svgScale();
+    const nextX = start.vx + (event.clientX - start.x) * scale.x;
+    const nextY = start.vy + (event.clientY - start.y) * scale.y;
+    setView((prev) => keepCenterVisible(clampPan({ ...prev, x: nextX, y: nextY }, mapViewport(), mapBounds()), mapViewport(), { width, height }));
+  };
+
+  useEffect(() => {
+    const el = wrapRef.current;
+    if (!el) return;
+    const onWheel = (event: WheelEvent) => {
+      event.preventDefault();
+      const current = viewRef.current;
+      const nextK = clampScale(current.k * (event.deltaY > 0 ? 0.92 : 1.08), 0.8, 6);
+      const svg = el.querySelector("svg");
+      const rect = svg?.getBoundingClientRect();
+      if (!rect || !rect.width || !rect.height) {
+        setView((prev) => keepCenterVisible(clampPan({ ...prev, k: nextK }, mapViewport(), mapBounds()), mapViewport(), { width, height }));
+        return;
+      }
+      const mx = ((event.clientX - rect.left) / rect.width) * width;
+      const my = ((event.clientY - rect.top) / rect.height) * height;
+      const scale = current.k || 1;
+      const wx = (mx - current.x) / scale;
+      const wy = (my - current.y) / scale;
+      setView(keepCenterVisible(clampPan({ k: nextK, x: mx - wx * nextK, y: my - wy * nextK }, mapViewport(), mapBounds()), mapViewport(), { width, height }));
+    };
+    el.addEventListener("wheel", onWheel, { passive: false });
+    return () => el.removeEventListener("wheel", onWheel);
+  }, []);
 
   return (
     <div className="map-shell">
@@ -206,15 +264,10 @@ export function MapView({ archive, selectedId, onSelect }: Props) {
           className="map-canvas"
           ref={wrapRef}
           onPointerDown={onPointerDown}
-          onPointerMove={(event) => {
-            if (!drag.current) return;
-            setView((prev) => ({ ...prev, x: drag.current!.vx + event.clientX - drag.current!.x, y: drag.current!.vy + event.clientY - drag.current!.y }));
-          }}
-          onPointerUp={() => { drag.current = null; }}
-          onWheel={(event) => {
-            event.preventDefault();
-            setView((prev) => ({ ...prev, k: Math.min(6, Math.max(0.8, prev.k * (event.deltaY > 0 ? 0.92 : 1.08))) }));
-          }}
+          onPointerMove={onPointerMove}
+          onPointerUp={endDrag}
+          onPointerCancel={endDrag}
+          onLostPointerCapture={endDrag}
         >
           <svg className="map-svg" viewBox={`0 0 ${width} ${height}`}>
             <g transform={`translate(${view.x} ${view.y}) scale(${view.k})`}>

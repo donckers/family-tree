@@ -36,6 +36,29 @@ function fuzzyScore(query: string, text: string): number {
   return qi === query.length ? 20 : 0;
 }
 
+export function searchArchive(
+  people: Person[],
+  places: { id: string; label: string; country: string; region: string }[],
+  query: string,
+): { people: Person[]; places: { id: string; label: string; country: string; region: string }[] } {
+  const q = query.trim().toLowerCase();
+  const rankedPeople = people
+    .filter((person) => !person.is_anchor)
+    .map((person) => ({ person, score: fuzzyScore(q, haystack(person)) }))
+    .filter((row) => (q ? row.score > 0 : true))
+    .sort((a, b) => b.score - a.score || a.person.name.localeCompare(b.person.name))
+    .map((row) => row.person);
+  const rankedPlaces = places
+    .map((place) => ({
+      place,
+      score: fuzzyScore(q, `${place.label} ${place.country} ${place.region}`.toLowerCase()),
+    }))
+    .filter((row) => (q ? row.score > 0 : true))
+    .sort((a, b) => b.score - a.score || a.place.label.localeCompare(b.place.label))
+    .map((row) => row.place);
+  return { people: rankedPeople, places: rankedPlaces };
+}
+
 export function searchPeople(people: Person[], query: string, filters: Filters): Person[] {
   const q = query.trim().toLowerCase();
   return people

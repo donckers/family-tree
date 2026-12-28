@@ -13,8 +13,8 @@ export interface PedigreeNode {
   wallCount: number;
 }
 
-export const CARD_W = 228;
-export const CARD_H = 108;
+export const CARD_W = 248;
+export const CARD_H = 214;
 const GAP_X = 86;
 const GAP_Y = 18;
 

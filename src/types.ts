@@ -1,16 +1,5 @@
 export type Branch = "donckers" | "stover" | "both";
-export type ViewId =
-  | "tree"
-  | "fan"
-  | "map"
-  | "alive"
-  | "analytics"
-  | "stories"
-  | "gallery"
-  | "timeline"
-  | "search"
-  | "audit"
-  | "journeys";
+export type ViewId = "story" | "atlas" | "pedigree" | "fan" | "gallery" | "timeline";
 export type MediaCategory = "portrait" | "photo" | "monument" | "family_arms" | "civic_arms";
 export type MediaGalleryFilter = "portraits" | "family_arms" | "civic_arms";
 export type MediaConfidence = "Confirmed" | "Likely";

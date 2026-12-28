@@ -1,6 +1,6 @@
-# Donckers & Stover Family History Atlas
+# Donckers & Stover Family Archive
 
-A modern GitHub Pages explorer for the verified Donckers and Stover lines, **1405–2013**. Version 2 replaces the earlier parchment archive with a dark-first contemporary interface, an interactive migration map, a radial fan chart, and discovery tools for learning family history.
+A museum-grade GitHub Pages explorer for the verified Donckers and Stover lines. The interface is driven entirely by the public JSON archive, so later research commits populate the story, map, pedigree, gallery, search, and timeline without hardcoded ancestor lists.
 
 Living people remain excluded. Generation 0/1 uses visual anchors, **Donckers Line** and **Stover Line**.
 
@@ -8,12 +8,11 @@ Living people remain excluded. Generation 0/1 uses visual anchors, **Donckers Li
 
 ## Explore
 
-- **Map:** individual life journeys, descendant-dispersal arcs, and a 1405–2013 geographic time-lapse
-- **Pedigree** and **radial fan chart** with color-by branch, origin, confidence, or century, out to Generation 17
-- **Who was alive together?** year explorer with ages and historical events
-- **Analytics** for heritage, occupations, confidence, century, and military service
-- **Lineage stories**, animated timeline, command-palette search (`⌘K` / `/`), and the pruned-branches audit log
-- **Portraits & Heraldry** gallery of verified portraits, photographs, monuments, family coats of arms, and ancestral town arms
+- **Story:** animated two-rivers opening, live archive metrics, and chapters grounded in timeline events, heritage lineages, and verified media
+- **Atlas:** full-bleed migration map with great-circle arcs, era scrubber, branch and surname filters, and place drawers
+- **Pedigree** and **radial fan chart** with portrait thumbnails, sibling chips, lineage highlighting, and ancestor fly-to
+- **Gallery** of verified photographs, portraits, monuments, family arms, and ancestral town arms, including group identifications
+- **Dossier drawer**, `⌘K` search across ancestors, surnames, and places, and a generational lifespan timeline
 
 ## Run locally
 
@@ -35,14 +34,14 @@ GITHUB_PAGES=1 npm run preview
 
 | File | Contents |
 | --- | --- |
-| `data/people.json` | 381 deceased ancestors plus visual anchors |
+| `data/people.json` | Verified deceased ancestors plus visual anchors |
 | `data/lineages.json` | Parent-child and spouse edges, heritage lineages |
 | `data/timeline.json` | Lifespans, milestones, historical events |
-| `data/pruned-branches.json` | 19 pruned branches and 4 historical non-tree spouses |
+| `data/pruned-branches.json` | Pruned branches and historical non-tree spouses |
 | `data/locations.json` | Gazetteer of documented places with lat/lng |
 | `data/migrations.json` | Per-person life-event waypoints and named routes |
 | `data/source-public-family-tree.json` | Phase 12 v10.0 source archive |
-| `data/media-manifest.json` | 60 verified media records covering 59 image files |
+| `data/media-manifest.json` | Verified media records, including group identifications |
 | `public/media/` | Portraits, photographs, monuments, family arms, and civic town arms |
 
 ### `locations.json`
@@ -63,7 +62,7 @@ python3 scripts/verify_data.py
 
 ## Privacy
 
-The public archive contains **381 deceased verified ancestors** (158 Donckers, 223 Stover) and **0 living people**. Generation 2–5 profiles also list **175 verified deceased siblings** across 37 ancestors. The Donckers line reaches Generation 17 at Lokeren and Eksaarde (ca. 1405). The Stover side reaches Generation 14 in Bernhausen (1538) and colonial Virginia (ca. 1585). Both Donckers and Stover are complete through Generation 4. Do not add living relatives.
+The public archive contains only deceased verified ancestors and **0 living people**. Generation 2–5 profiles also list verified deceased siblings. Do not add living relatives.
 
 ## GitHub Pages
 

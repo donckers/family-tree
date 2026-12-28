@@ -319,6 +319,30 @@ def verify_media(people: list) -> None:
                 raise SystemExit(f"Media {asset_id} links unknown person {person_id}")
             if person_id in living_gedcom:
                 raise SystemExit(f"Media {asset_id} links a living person {person_id}")
+        identifications = asset.get("identifications") or []
+        if identifications and not isinstance(identifications, list):
+            raise SystemExit(f"Media {asset_id} identifications must be a list")
+        for row in identifications:
+            if not isinstance(row, dict):
+                raise SystemExit(f"Media {asset_id} has a malformed identification")
+            if row.get("confidence") not in MEDIA_CONFIDENCE:
+                raise SystemExit(f"Media {asset_id} identification must be Confirmed or Likely")
+            name = str(row.get("name") or "")
+            if not name or "unidentified" in name.lower() or "possibly living" in name.lower():
+                raise SystemExit(f"Media {asset_id} identification is not a named deceased person")
+        media_blob = " ".join(
+            [
+                str(asset.get("title") or ""),
+                str(asset.get("caption") or ""),
+                str(asset.get("notes") or ""),
+                json.dumps(identifications),
+            ]
+        )
+        if "[Unverified]" in media_blob:
+            raise SystemExit(f"Media {asset_id} contains an [Unverified] entry")
+        for forbidden in ("Mary Hennessy", "Leo Hennessy"):
+            if forbidden in media_blob:
+                raise SystemExit(f"Media {asset_id} names a potentially living person")
         if category == "civic_arms":
             blob = " ".join(
                 str(asset.get(key) or "")
@@ -352,6 +376,12 @@ def verify_media(people: list) -> None:
             raise SystemExit(f"Expected {value} {key} assets, found {category_counts[key]}")
         if manifest.get("counts", {}).get(key) != value:
             raise SystemExit(f"Manifest counts.{key} must be {value}")
+
+    listed_bytes = sum((MEDIA / asset["file"]).stat().st_size for asset in assets)
+    if manifest.get("counts", {}).get("total_bytes_listed_files") != listed_bytes:
+        raise SystemExit(
+            f"Manifest counts.total_bytes_listed_files must be {listed_bytes}"
+        )
 
     print(f"Media check passed: {len(assets)} assets, {len(unique_files)} files, 0 living links.")
 

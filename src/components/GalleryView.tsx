@@ -77,6 +77,9 @@ function GalleryCard({ asset, onOpen }: { asset: ResolvedMedia; onOpen: () => vo
       </div>
       <h2>{asset.title}</h2>
       <p className="muted">{mediaPlaceLabel(asset)} · {asset.date_label}</p>
+      {asset.identifications?.length ? (
+        <p className="muted">{asset.identifications.map((row) => row.name).join(" · ")}</p>
+      ) : null}
       {asset.blazon ? <p className="blazon">{asset.blazon}</p> : null}
       <p className="muted">{asset.license}</p>
       <p>

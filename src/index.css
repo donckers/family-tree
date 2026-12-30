@@ -250,6 +250,10 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.03e
   text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 12px;
 }
 .cite { padding: 8px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.fact-list { display: grid; gap: 8px; }
+.fact-card { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 12px; }
+.fact-card p { margin: 6px 0; }
+.lead-list { padding-left: 18px; }
 .person-media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
 .person-media-card { text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 8px; }
 

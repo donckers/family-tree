@@ -37,7 +37,10 @@ export interface Sibling {
 export interface FactItem {
   claim?: string;
   detail?: string;
+  title?: string;
+  text?: string;
   field?: string;
+  date?: string;
   confidence?: string;
   confidence_score?: number;
   sources?: string[];

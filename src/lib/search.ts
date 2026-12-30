@@ -10,7 +10,7 @@ function haystack(person: Person): string {
     person.confidence_rationale,
     person.heritage.join(" "),
     ...person.occupations.map((item) => item.detail || ""),
-    ...person.stories.map((item) => item.detail || ""),
+    ...person.stories.map((item) => [item.title, item.text, item.detail].filter(Boolean).join(" ")),
     ...person.verified_facts.map((item) => item.claim || ""),
     ...person.citations.map((item) => `${item.label} ${item.url}`),
     ...person.military.map((item) => item.detail || ""),

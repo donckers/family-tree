@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-23",
+  "generated": "2026-12-30",
   "privacy_note": "Public historical archive: living individuals are omitted to protect privacy. All entries are deceased ancestors, historical spouses, or pruned/audited historical records.",
   "scope": "Donckers & Stover Family Tree — Phase 12 (Nigro) + Renaissance Wave (Flanders Gen 17/1405, Colonial American & British Gen 13/1585, Baden-Württemberg & Switzerland Gen 14/1538)",
   "confidence_legend": {
@@ -1475,7 +1475,22 @@
           ]
         }
       ],
-      "conflicts": [],
+      "conflicts": [
+        {
+          "field": "sibling Marietta M. (Nigro) Alemagna birth year",
+          "values": {
+            "ss5_sortedbyname": "14 Nov 1883, CARLTINI, Italy (SS-5 transcription)",
+            "findagrave": "1884, Sicilia, Italy"
+          },
+          "assessment": "SS-5 application Oct 1944 transcription gives 14 Nov 1883; Find a Grave memorial gives 1884. SS-5 image not yet viewed.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://sortedbyname.com/letter_a/alemagna.html",
+            "https://www.findagrave.com/memorial/19998747",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1947-11-03/ed-1/seq-2/"
+          ]
+        }
+      ],
       "verified_facts": [
         {
           "claim": "b. 2 Jan 1889 Carlentini, Siracusa, Sicily; d. 22 Sep 1990 Omaha, NE (aged 101); bur. Calvary Catholic Cemetery (Holy Family plot)",
@@ -1516,7 +1531,22 @@
       ],
       "military": [],
       "missing_relatives": [],
-      "siblings": [],
+      "siblings": [
+        {
+          "name": "Marietta M. (Nigro) Alemagna",
+          "born": "14 Nov 1883, Carlentini, Siracusa (Find a Grave: 1884)",
+          "died": "Dec 1963, Omaha, NE",
+          "living_status": "deceased",
+          "relation": "sibling",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://sortedbyname.com/letter_a/alemagna.html",
+            "https://www.findagrave.com/memorial/19998747",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1947-11-03/ed-1/seq-2/"
+          ],
+          "note": "U.S. Social Security Applications and Claims Index / SS-5 application Oct 1944, as transcribed at sortedbyname.com, names birthplace CARLTINI and parents Sam Nigro and Louise Failla (Americanized Salvatore Nigro & Lucia Failla). Find a Grave memorial: Marietta M. Nigro Alemagna, 1884–1963, Holy Sepulchre Cemetery, Omaha. Birth year conflict: SS-5 transcription 14 Nov 1883 vs Find a Grave 1884. SS-5 image not yet viewed, transcription only. Buried Holy Sepulchre Cemetery, Omaha. The American Citizen, 3 Nov 1947, reports the death of Antonino Alemagna, survived by wife Marietta and son Joseph. Spouse Antonino \"Tony\" Alemagna (1880–1947); son Joseph Rosario Alemagna (1915–1996)."
+        }
+      ],
       "open_leads": [
         "Pull Carlentini Nati 1889 (2 Jan 1889) on Portale Antenati / Archivio di Stato di Siracusa (IT-ASSR-F840060265) to confirm parents' ages and street address.",
         "Pull Ellis Island passenger manifest & Omaha naturalization packet (NARA Kansas City) for exact immigration year."
@@ -1600,6 +1630,21 @@
           "kind": "source"
         },
         {
+          "url": "https://sortedbyname.com/letter_a/alemagna.html",
+          "label": "https://sortedbyname.com/letter_a/alemagna.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/19998747",
+          "label": "https://www.findagrave.com/memorial/19998747",
+          "kind": "source"
+        },
+        {
+          "url": "https://nebnewspapers.unl.edu/lccn/sn81002003/1947-11-03/ed-1/seq-2/",
+          "label": "https://nebnewspapers.unl.edu/lccn/sn81002003/1947-11-03/ed-1/seq-2/",
+          "kind": "source"
+        },
+        {
           "url": "https://historyharvest.unl.edu/exhibits/show/omaha-little-italy-2018/becoming-american",
           "label": "https://historyharvest.unl.edu/exhibits/show/omaha-little-italy-2018/becoming-american",
           "kind": "source"
@@ -1637,32 +1682,35 @@
       "siblings": [
         {
           "name": "Vincenzo (\"Vincient\") Finocchiaro",
-          "born": "abt 1900 Italy",
-          "died": "unknown (born before 1910)",
+          "born": "4 Feb 1900, Italy",
+          "died": "28 Jun 1971, Omaha, NE",
           "living_status": "deceased",
           "relation": "sibling",
           "confidence": "[Likely]",
           "sources": [
             "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
             "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",
-            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://sortedbyname.com/letter_f/finocchiaro/index_13.html",
+            "https://www.findagrave.com/memorial/191682699"
           ],
-          "note": "GEDCOM sibling (1920/1930 Omaha census citations); 2002 descendant account names Sebastiana's children as Vincenzo, Cirino and Rosa; Nigro v. Hobby (D. Neb. 1954) says Giuseppe had two sons, one a lawyer and one a physician. Identity of the lawyer son as Vincenzo is not stated in the court record. Not the same man as Vincenzo Finocchiaro 1894-1927 (Holy Sepulchre, Omaha)."
+          "note": "GEDCOM sibling (1920/1930 Omaha census citations); 2002 descendant account names Sebastiana's children as Vincenzo, Cirino and Rosa; Nigro v. Hobby (D. Neb. 1954) says Giuseppe had two sons, one a lawyer and one a physician. Identity of the lawyer son as Vincenzo is not stated in the court record. Not the same man as Vincenzo Finocchiaro 1894-1927 (Holy Sepulchre, Omaha). Social Security Death Index: Vincent Finocchiaro, b. 4 Feb 1900, d. Jun 1971, last residence Nebraska ZIP 68104. Find a Grave: Vincent Finocchiaro, 1900–28 Jun 1971, Holy Sepulchre Cemetery, Omaha, Lady of Victory Row 11 Lot 19 Grave 4. Omaha attorney."
         },
         {
           "name": "Dr. Cirino Finocchiaro",
-          "born": "abt 1905 Italy",
-          "died": "unknown (born before 1910)",
+          "born": "7 Jun 1903, Italy",
+          "died": "Dec 1985, Pasadena, CA",
           "living_status": "deceased",
           "relation": "sibling",
-          "confidence": "[Confirmed]",
+          "confidence": "[Likely]",
           "sources": [
             "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
             "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",
             "GEDCOM /workspace/dossiers/donckers-tree/raw/donckers-family-tree-2026-12-19.ged",
-            "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845"
+            "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845",
+            "https://sortedbyname.com/letter_f/finocchiaro/index_3.html"
           ],
-          "note": "Nigro v. Hobby (D. Neb. 1954) quotes 'Dr. Cirino Finocchiaro, the wage earner's son' (Giuseppe's son); Rosa was Giuseppe's daughter and plaintiff. 2002 descendant account names Cirino as Rosa's brother, family practitioner in California. Alive Dec 1943; death date not found. Son Michael Vincent (1948-2020) obituary names parents Dr. Cirino and Mary Finocchiaro."
+          "note": "Nigro v. Hobby (D. Neb. 1954) quotes 'Dr. Cirino Finocchiaro, the wage earner's son' (Giuseppe's son); Rosa was Giuseppe's daughter and plaintiff. 2002 descendant account names Cirino as Rosa's brother, family practitioner in California. Alive Dec 1943; GEDCOM had abt 1905. Social Security Death Index: Cirino Finocchiaro, b. 7 Jun 1903, d. Dec 1985, last residence California ZIP 91105 (Pasadena). Son Michael Vincent (1948-2020) obituary names parents Dr. Cirino and Mary Finocchiaro."
         }
       ],
       "open_leads": [],
@@ -1728,8 +1776,23 @@
           "kind": "source"
         },
         {
+          "url": "https://sortedbyname.com/letter_f/finocchiaro/index_13.html",
+          "label": "https://sortedbyname.com/letter_f/finocchiaro/index_13.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.findagrave.com/memorial/191682699",
+          "label": "https://www.findagrave.com/memorial/191682699",
+          "kind": "source"
+        },
+        {
           "url": "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845",
           "label": "https://www.legacy.com/person/michael-vincent-finocchiaro-7187845",
+          "kind": "source"
+        },
+        {
+          "url": "https://sortedbyname.com/letter_f/finocchiaro/index_3.html",
+          "label": "https://sortedbyname.com/letter_f/finocchiaro/index_3.html",
           "kind": "source"
         }
       ]

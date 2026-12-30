@@ -70,8 +70,8 @@ def main() -> None:
                 raise SystemExit(f"Non-deceased sibling on {rec.get('name')}: {sibling.get('name')}")
             if sibling.get("confidence") not in {"[Confirmed]", "[Likely]"}:
                 raise SystemExit(f"Sibling confidence must be Confirmed or Likely: {sibling.get('name')}")
-    if sibling_total != 175 or sibling_hosts != 37:
-        raise SystemExit(f"Expected 175 deceased siblings across 37 ancestors, found {sibling_total} across {sibling_hosts}")
+    if sibling_total != 176 or sibling_hosts != 38:
+        raise SystemExit(f"Expected 176 deceased siblings across 38 ancestors, found {sibling_total} across {sibling_hosts}")
     if len(source.get("people") or {}) != 381:
         raise SystemExit(f"Expected 381 source people, found {len(source.get('people') or {})}")
     source_keys = [
@@ -111,8 +111,8 @@ def main() -> None:
         for person in ancestors
         for sibling in (person.get("siblings") or [])
     ]
-    if len(derived_siblings) != 175:
-        raise SystemExit(f"Expected 175 derived siblings, found {len(derived_siblings)}")
+    if len(derived_siblings) != 176:
+        raise SystemExit(f"Expected 176 derived siblings, found {len(derived_siblings)}")
     living_siblings = [s.get("name") for s in derived_siblings if str(s.get("living_status", "")).lower() != "deceased"]
     if living_siblings:
         raise SystemExit(f"Living or unknown-status siblings present: {living_siblings}")

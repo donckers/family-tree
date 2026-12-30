@@ -9,6 +9,11 @@ export function lifespanText(person: Person): string {
   return person.vital_summary || "Vital dates not yet confirmed";
 }
 
+export function storyText(item: { title?: string; text?: string; detail?: string }): string {
+  if (item.text) return item.title ? `${item.title}: ${item.text}` : item.text;
+  return item.detail || item.title || "";
+}
+
 export function placeLine(person: Person): string {
   return [person.birth_place, person.death_place].filter(Boolean).join(" → ") || person.burial_place || "";
 }

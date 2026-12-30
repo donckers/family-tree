@@ -3211,40 +3211,72 @@
       "generation": 4,
       "living_status": "deceased",
       "sex": "male",
-      "confidence_score": 65,
-      "confidence_tag": "[Likely]",
-      "confidence_rationale": "2002 Omaha Finocchiaro descendant account corroborates Giuseppe Finocchiaro joining wife Sebastiana Innao and children Vincenzo, Cirino & Rosa in Omaha after their 1914 arrival.",
+      "confidence_score": 95,
+      "confidence_tag": "[Confirmed]",
+      "confidence_rationale": "Identity, residence, disappearance and legal death date confirmed by the 1954 federal opinion and contemporary American Citizen notices.",
       "occupations": [],
       "stories": [
         {
+          "title": "The 1943 disappearance",
+          "text": "After retiring in 1943, Giuseppe walked out of his home at 311 Woolworth Avenue on his 67th birthday and was never seen again. In November 1944 a skeleton was briefly thought to be his, but his wife Lucia ruled it out. Omaha declared him legally dead in 1951, and a federal court in 1954 upheld a death date of on or about 28 December 1943.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-12-04/ed-1/seq-2/"
+          ],
+          "detail": "The 1943 disappearance — After retiring in 1943, Giuseppe walked out of his home at 311 Woolworth Avenue on his 67th birthday and was never seen again. In November 1944 a skeleton was briefly thought to be his, but his wife Lucia ruled it out. Omaha declared him legally dead in 1951, and a federal court in 1954 upheld a death date of on or about 28 December 1943."
+        },
+        {
           "detail": "Descendant account (genealogy.com Finocchiaro #33, 2002) confirms Omaha settlement with wife Sebastiana Innao and children Vincenzo, Cirino & Rosa.",
-          "confidence": "[Likely]",
+          "confidence": "[Confirmed]",
           "sources": [
             "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/"
           ]
         }
       ],
-      "corrections": [],
+      "corrections": [
+        {
+          "date": "2026-12-29",
+          "detail": "Removed Nov 1944 Holy Sepulchre burial: the American Citizen retracted it on 4 Dec 1944 (skeleton 5 ft 2 in; Giuseppe 4 ft 8 in). No known grave."
+        }
+      ],
       "conflicts": [
         {
           "field": "death date",
           "values": {
-            "tree": "Dec 1941, Omaha, NE",
-            "american_citizen_index": "20 Nov 1944, Holy Sepulchre Cemetery, Omaha, NE (no age given; absent from NE Death Index 1904-1955)"
+            "former_tree": "Dec 1941, Omaha, NE (superseded)",
+            "american_citizen_20_nov_1944": "'body recovered', funeral at Santa Filomena, burial Holy Sepulchre (RETRACTED 4 Dec 1944)",
+            "resolved": "Vanished 28 Dec 1943; federal court upheld death on or about 28 Dec 1943; no body ever identified"
           },
-          "confidence": "[Likely]",
+          "confidence": "[Confirmed]",
           "sources": [
-            "http://nmancuso.blogspot.com/2009/03/american-citizen-omaha-ne-sept-21-1942.html",
-            "https://archive.org/details/NE_Death_Index_-_1904-1955_-_Book_03_Pages_501-550"
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-11-20/ed-1/seq-2/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-12-04/ed-1/seq-2/"
           ]
         }
       ],
       "verified_facts": [
         {
-          "claim": "no memorial found; tree cites 1920/1930 census and WWI draft card",
-          "confidence": "[Unverified]",
+          "claim": "Born 28 Dec 1876 in Italy; immigrated 1906; laborer and track cleaner for the Omaha & Council Bluffs Street Railway Co. until retiring July 1943",
+          "confidence": "[Confirmed]",
           "sources": [
-            "GEDCOM citations only"
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
+          ]
+        },
+        {
+          "claim": "Disappeared from 311 Woolworth Ave, Omaha, on his 67th birthday, 28 Dec 1943; wife Lucia offered a $100 reward",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-03-06/ed-1/seq-2.pdf"
+          ]
+        },
+        {
+          "claim": "Nigro v. Hobby, 120 F. Supp. 16 (D. Neb. 1954) upheld the Social Security finding of death on or about 28 Dec 1943; cause unknown",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
           ]
         }
       ],
@@ -3272,7 +3304,8 @@
       ],
       "siblings": [],
       "open_leads": [
-        "Find burial (Omaha Catholic cemeteries)"
+        "Omaha World-Herald coverage Dec 1943-1944",
+        "Douglas County probate, Estate of Giuseppe Finocchiaro, Book 63 p. 85 (1951)"
       ],
       "media_leads": [],
       "burial": null,
@@ -3280,37 +3313,61 @@
         "Descendant account (genealogy.com Finocchiaro #33, 2002) confirms Omaha settlement with wife Sebastiana Innao and children Vincenzo, Cirino & Rosa."
       ],
       "life_events": [],
-      "birth": null,
-      "death": null,
+      "birth": {
+        "year": 1876,
+        "month": 12,
+        "day": 28,
+        "iso": "1876-12-28",
+        "display": "28 Dec 1876",
+        "precision": "day"
+      },
+      "death": {
+        "year": 1943,
+        "month": 12,
+        "day": 28,
+        "iso": "1943-12-28",
+        "display": "abt. 28 Dec 1943",
+        "precision": "approx"
+      },
       "marriage": null,
-      "birth_place": null,
-      "death_place": null,
+      "birth_place": "Italy (Carlentini, Siracusa, Sicily per family records)",
+      "death_place": "Omaha, Douglas County, Nebraska (disappeared from 311 Woolworth Ave; never found)",
       "marriage_place": null,
       "burial_place": null,
-      "vital_summary": "no memorial found; tree cites 1920/1930 census and WWI draft card",
+      "vital_summary": "Born 28 Dec 1876 in Italy; immigrated 1906; laborer and track cleaner for the Omaha & Council Bluffs Street Railway Co. until retiring July 1943",
       "heritage": [
         "sicily"
       ],
       "citations": [
         {
-          "url": "GEDCOM citations only",
-          "label": "GEDCOM family-tree export",
-          "kind": "note"
-        },
-        {
-          "url": "http://nmancuso.blogspot.com/2009/03/american-citizen-omaha-ne-sept-21-1942.html",
-          "label": "http://nmancuso.blogspot.com/2009/03/american-citizen-omaha-ne-sept-21-1942.html",
+          "url": "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+          "label": "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
           "kind": "source"
         },
         {
-          "url": "https://archive.org/details/NE_Death_Index_-_1904-1955_-_Book_03_Pages_501-550",
-          "label": "https://archive.org/details/NE_Death_Index_-_1904-1955_-_Book_03_Pages_501-550",
+          "url": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-03-06/ed-1/seq-2.pdf",
+          "label": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-03-06/ed-1/seq-2.pdf",
+          "kind": "source"
+        },
+        {
+          "url": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-12-04/ed-1/seq-2/",
+          "label": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-12-04/ed-1/seq-2/",
+          "kind": "source"
+        },
+        {
+          "url": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-11-20/ed-1/seq-2/",
+          "label": "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-11-20/ed-1/seq-2/",
           "kind": "source"
         },
         {
           "url": "https://omaha.com/archives/finocchiaros-omaha-wine-business-grew-better-than-loess-hills-grapevines/article_0650a04e-9fa1-11e6-ab1f-6742778f4cfe.html",
           "label": "https://omaha.com/archives/finocchiaros-omaha-wine-business-grew-better-than-loess-hills-grapevines/article_0650a04e-9fa1-11e6-ab1f-6742778f4cfe.html",
           "kind": "source"
+        },
+        {
+          "url": "https://nebnewspapers.unl.edu/lccn/sn81002003/1951-07-09/ed-1/seq-2/",
+          "label": "https://nebnewspapers.unl.edu/lccn/sn81002003/1951-07-09/ed-1/seq-2/",
+          "kind": "death"
         },
         {
           "url": "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/",

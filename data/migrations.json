@@ -870,14 +870,44 @@
       "generation": 4,
       "events": [
         {
+          "kind": "born",
+          "year": 1876,
+          "place_id": "carlentini",
+          "label": "Carlentini, Sicily",
+          "lat": 37.274,
+          "lng": 15.016,
+          "detail": "Giuseppe Finocchiaro born",
+          "source_text": "Italy (Carlentini, Siracusa, Sicily per family records)"
+        },
+        {
           "kind": "lived",
-          "year": null,
+          "year": 1943,
           "place_id": "omaha",
           "label": "Omaha, Nebraska",
           "lat": 41.2565,
           "lng": -95.9345,
-          "detail": "Documented place: Omaha, Nebraska",
-          "source_text": "2002 Omaha Finocchiaro descendant account corroborates Giuseppe Finocchiaro joining wife Sebastiana Innao and children Vincenzo, Cirino & Rosa in Omaha after their 1914 arrival. Descendant account (genealogy.com Finocchiaro #33, 2002) confirms Omaha settlement with wife Sebastiana Innao and children Vincenzo, Cirino & Rosa. no memorial found; tree cites 1920/1930 census and WWI draft card"
+          "detail": "Later residence: Omaha, Nebraska",
+          "source_text": "Omaha, Douglas County, Nebraska (disappeared from 311 Woolworth Ave; never found)"
+        },
+        {
+          "kind": "traveled",
+          "year": 1943,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Moved from Carlentini, Sicily to Omaha, Nebraska",
+          "source_text": "Omaha, Douglas County, Nebraska (disappeared from 311 Woolworth Ave; never found)"
+        },
+        {
+          "kind": "died",
+          "year": 1943,
+          "place_id": "omaha",
+          "label": "Omaha, Nebraska",
+          "lat": 41.2565,
+          "lng": -95.9345,
+          "detail": "Giuseppe Finocchiaro died",
+          "source_text": "Omaha, Douglas County, Nebraska (disappeared from 311 Woolworth Ave; never found)"
         }
       ]
     },

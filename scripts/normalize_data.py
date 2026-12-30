@@ -109,7 +109,7 @@ def parse_full_date(text: str) -> dict | None:
         return {"year": year, "display": f"bet {year}", "precision": "approx", "iso": f"{year:04d}"}
     # 14 Feb 1923 / 4 Nov 1653 / 30/31 Jan 1663 / ca 1405
     m = re.search(
-        r"(?:(?P<qual>abt|about|ca\.?|circa|bef(?:ore)?|aft(?:er)?|prob\.?)\s+)?"
+        r"(?:(?P<qual>on\s+or\s+about|abt\.?|about|ca\.?|circa|bef(?:ore)?|aft(?:er)?|prob\.?)\s+)?"
         r"(?:(?P<d1>\d{1,2})(?:/(?P<d2>\d{1,2}))?\s+)?"
         r"(?:(?P<mon>Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
         r"Jul(?:y)?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|"
@@ -137,7 +137,11 @@ def parse_full_date(text: str) -> dict | None:
     display_parts.append(str(year) + ("s" if text[m.end() - 1 : m.end()] == "s" or "1850s" in text else ""))
     display = " ".join(display_parts)
     if m.group("qual"):
-        display = f"{m.group('qual')} {display}"
+        qual = m.group("qual")
+        if re.fullmatch(r"on\s+or\s+about", qual, re.I):
+            display = f"abt. {display}"
+        else:
+            display = f"{qual} {display}"
     iso = f"{year:04d}"
     if month:
         iso += f"-{month:02d}"
@@ -448,7 +452,17 @@ def synthesized_military(rec: dict) -> list[dict]:
 
 
 def synthesized_stories(rec: dict) -> list[dict]:
-    stories = list(rec.get("stories") or [])
+    stories = []
+    for item in rec.get("stories") or []:
+        if not isinstance(item, dict):
+            continue
+        story = dict(item)
+        title = str(story.get("title") or "").strip()
+        text = str(story.get("text") or "").strip()
+        detail = str(story.get("detail") or "").strip()
+        if not detail:
+            story["detail"] = " — ".join(part for part in (title, text) if part) or None
+        stories.append(story)
     for note in rec.get("notes") or []:
         stories.append({
             "detail": note,
@@ -528,6 +542,12 @@ def collect_citations(rec: dict) -> list[dict]:
         for src in burial.get("sources") or []:
             if isinstance(src, str) and src.startswith("http"):
                 add(src, src, "burial")
+    for vital_key in ("birth", "death"):
+        vital = rec.get(vital_key)
+        if isinstance(vital, dict):
+            for src in vital.get("sources") or []:
+                if isinstance(src, str) and src.startswith("http"):
+                    add(src, src, vital_key)
     for media in rec.get("media_leads") or []:
         if isinstance(media, dict) and media.get("url"):
             add(media["url"], media.get("type") or media["url"], media.get("type") or "media")

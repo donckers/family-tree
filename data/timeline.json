@@ -4944,6 +4944,14 @@
       "place": "Indiana"
     },
     {
+      "id": "ms-b-donckers-22",
+      "year": 1876,
+      "person_id": "donckers-22",
+      "kind": "birth",
+      "title": "Giuseppe Finocchiaro born",
+      "place": "Italy (Carlentini, Siracusa, Sicily per family records)"
+    },
+    {
       "id": "ms-b-donckers-23",
       "year": 1879,
       "person_id": "donckers-23",
@@ -5368,6 +5376,14 @@
       "place": "Beveren"
     },
     {
+      "id": "ms-d-donckers-22",
+      "year": 1943,
+      "person_id": "donckers-22",
+      "kind": "death",
+      "title": "Giuseppe Finocchiaro died",
+      "place": "Omaha, Douglas County, Nebraska (disappeared from 311 Woolworth Ave; never found)"
+    },
+    {
       "id": "ms-d-stover-15",
       "year": 1944,
       "person_id": "stover-15",
@@ -5731,6 +5747,15 @@
       "generation": 4,
       "start": 1862,
       "end": 1914,
+      "estimated": false
+    },
+    {
+      "person_id": "donckers-22",
+      "name": "Giuseppe Finocchiaro",
+      "branch": "donckers",
+      "generation": 4,
+      "start": 1876,
+      "end": 1943,
       "estimated": false
     },
     {

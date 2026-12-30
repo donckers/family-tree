@@ -1966,13 +1966,33 @@
       "ahnentafel": 22,
       "generation": 4,
       "living_status": "deceased",
-      "corrections": [],
+      "corrections": [
+        {
+          "date": "2026-12-29",
+          "detail": "Removed Nov 1944 Holy Sepulchre burial: the American Citizen retracted it on 4 Dec 1944 (skeleton 5 ft 2 in; Giuseppe 4 ft 8 in). No known grave."
+        }
+      ],
       "verified_facts": [
         {
-          "claim": "no memorial found; tree cites 1920/1930 census and WWI draft card",
-          "confidence": "[Unverified]",
+          "claim": "Born 28 Dec 1876 in Italy; immigrated 1906; laborer and track cleaner for the Omaha & Council Bluffs Street Railway Co. until retiring July 1943",
+          "confidence": "[Confirmed]",
           "sources": [
-            "GEDCOM citations only"
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
+          ]
+        },
+        {
+          "claim": "Disappeared from 311 Woolworth Ave, Omaha, on his 67th birthday, 28 Dec 1943; wife Lucia offered a $100 reward",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-03-06/ed-1/seq-2.pdf"
+          ]
+        },
+        {
+          "claim": "Nigro v. Hobby, 120 F. Supp. 16 (D. Neb. 1954) upheld the Social Security finding of death on or about 28 Dec 1943; cause unknown",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
           ]
         }
       ],
@@ -1992,17 +2012,29 @@
         {
           "field": "death date",
           "values": {
-            "tree": "Dec 1941, Omaha, NE",
-            "american_citizen_index": "20 Nov 1944, Holy Sepulchre Cemetery, Omaha, NE (no age given; absent from NE Death Index 1904-1955)"
+            "former_tree": "Dec 1941, Omaha, NE (superseded)",
+            "american_citizen_20_nov_1944": "'body recovered', funeral at Santa Filomena, burial Holy Sepulchre (RETRACTED 4 Dec 1944)",
+            "resolved": "Vanished 28 Dec 1943; federal court upheld death on or about 28 Dec 1943; no body ever identified"
           },
-          "confidence": "[Likely]",
+          "confidence": "[Confirmed]",
           "sources": [
-            "http://nmancuso.blogspot.com/2009/03/american-citizen-omaha-ne-sept-21-1942.html",
-            "https://archive.org/details/NE_Death_Index_-_1904-1955_-_Book_03_Pages_501-550"
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-11-20/ed-1/seq-2/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-12-04/ed-1/seq-2/"
           ]
         }
       ],
-      "stories": [],
+      "stories": [
+        {
+          "title": "The 1943 disappearance",
+          "text": "After retiring in 1943, Giuseppe walked out of his home at 311 Woolworth Avenue on his 67th birthday and was never seen again. In November 1944 a skeleton was briefly thought to be his, but his wife Lucia ruled it out. Omaha declared him legally dead in 1951, and a federal court in 1954 upheld a death date of on or about 28 December 1943.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+            "https://nebnewspapers.unl.edu/lccn/sn81002003/1944-12-04/ed-1/seq-2/"
+          ]
+        }
+      ],
       "historical_links": [
         {
           "detail": "Omaha Finocchiaro family: six \"Finocchiaro Brothers\" grocery stores by mid-1930s; Louis Finocchiaro wholesale wine business; came from Carlentini",
@@ -2017,17 +2049,36 @@
       "burial": null,
       "media_leads": [],
       "open_leads": [
-        "Find burial (Omaha Catholic cemeteries)"
+        "Omaha World-Herald coverage Dec 1943-1944",
+        "Douglas County probate, Estate of Giuseppe Finocchiaro, Book 63 p. 85 (1951)"
       ],
-      "confidence_score": 65,
-      "confidence_rationale": "2002 Omaha Finocchiaro descendant account corroborates Giuseppe Finocchiaro joining wife Sebastiana Innao and children Vincenzo, Cirino & Rosa in Omaha after their 1914 arrival.",
-      "confidence": "[Likely]",
+      "confidence_score": 95,
+      "confidence_rationale": "Identity, residence, disappearance and legal death date confirmed by the 1954 federal opinion and contemporary American Citizen notices.",
+      "confidence": "[Confirmed]",
       "notes": [
         "Descendant account (genealogy.com Finocchiaro #33, 2002) confirms Omaha settlement with wife Sebastiana Innao and children Vincenzo, Cirino & Rosa."
       ],
       "sources": [
         "https://www.genealogy.com/forum/surnames/topics/finocchiaro/33/"
-      ]
+      ],
+      "death": {
+        "date": "on or about 28 Dec 1943",
+        "place": "Omaha, Douglas County, Nebraska (disappeared from 311 Woolworth Ave; never found)",
+        "legal_declaration": "Declared legally dead 3 Jul 1951, Douglas County, Nebraska",
+        "confidence": "[Confirmed]",
+        "sources": [
+          "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/",
+          "https://nebnewspapers.unl.edu/lccn/sn81002003/1951-07-09/ed-1/seq-2/"
+        ]
+      },
+      "birth": {
+        "date": "28 Dec 1876",
+        "place": "Italy (Carlentini, Siracusa, Sicily per family records)",
+        "confidence": "[Confirmed]",
+        "sources": [
+          "https://law.justia.com/cases/federal/district-courts/FSupp/120/16/1600336/"
+        ]
+      }
     },
     "@I352539554667@": {
       "name": "John Henry Brown",

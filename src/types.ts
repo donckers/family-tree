@@ -166,6 +166,24 @@ export interface TimelineDoc {
   journeys: HeritageLineage[];
 }
 
+export interface NonTreePerson {
+  name: string;
+  relationship: string;
+  related_to?: string;
+  birth?: string;
+  death?: string;
+  marriage?: string;
+  burial?: string;
+  occupation?: string;
+  parents?: string[];
+  notes?: string;
+  living_status?: string;
+  confidence: string;
+  confidence_score?: number;
+  sources: string[];
+  conflicts?: FactItem[];
+}
+
 export interface PrunedDoc {
   pruned_branches: {
     label: string;
@@ -177,19 +195,7 @@ export interface PrunedDoc {
     replaced_by: string;
     sources: string[];
   }[];
-  non_tree_spouses: {
-    name: string;
-    relationship: string;
-    birth?: string;
-    death?: string;
-    marriage?: string;
-    occupation?: string;
-    parents?: string[];
-    notes?: string;
-    confidence: string;
-    confidence_score: number;
-    sources: string[];
-  }[];
+  non_tree_spouses: NonTreePerson[];
   confidence_legend: Record<string, string>;
 }
 

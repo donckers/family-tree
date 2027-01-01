@@ -53,6 +53,25 @@ def main() -> None:
     ]
     if source_living:
         raise SystemExit(f"Source archive contains non-deceased people: {source_living}")
+    source_non_tree = source.get("non_tree_persons") or []
+    if len(source_non_tree) != 47:
+        raise SystemExit(f"Expected 47 non-tree persons, found {len(source_non_tree)}")
+    non_tree_living = []
+    non_tree_missing_death = []
+    for rec in source_non_tree:
+        status = str(rec.get("living_status") or "").lower()
+        if status and status != "deceased":
+            non_tree_living.append(rec.get("name"))
+        if not rec.get("death"):
+            non_tree_missing_death.append(rec.get("name"))
+        if rec.get("related_to") and rec.get("confidence") not in {"[Confirmed]", "[Likely]"}:
+            raise SystemExit(f"Non-tree confidence must be Confirmed or Likely: {rec.get('name')}")
+        if rec.get("related_to") and rec.get("related_to") not in (source.get("people") or {}):
+            raise SystemExit(f"Non-tree related_to is not a source person: {rec.get('name')} -> {rec.get('related_to')}")
+    if non_tree_living:
+        raise SystemExit(f"Source archive contains non-deceased non-tree persons: {non_tree_living}")
+    if non_tree_missing_death:
+        raise SystemExit(f"Non-tree persons missing death date/year: {non_tree_missing_death}")
     source_blob = json.dumps(source)
     living_mention = "Joseph " + "Valentino"
     if living_mention in source_blob:
@@ -133,8 +152,18 @@ def main() -> None:
 
     if len(pruned["pruned_branches"]) != 19:
         raise SystemExit("Expected 19 pruned branches")
-    if len(pruned["non_tree_spouses"]) != 4:
-        raise SystemExit("Expected 4 historical non-tree spouses")
+    if len(pruned["non_tree_spouses"]) != 47:
+        raise SystemExit("Expected 47 historical non-tree spouses and extended relatives")
+    derived_non_tree_living = [
+        rec.get("name")
+        for rec in pruned["non_tree_spouses"]
+        if str(rec.get("living_status", "")).lower() != "deceased" or not rec.get("death")
+    ]
+    if derived_non_tree_living:
+        raise SystemExit(f"Living, unknown-status, or undated non-tree persons present: {derived_non_tree_living}")
+    missing_related = [rec.get("name") for rec in pruned["non_tree_spouses"] if not rec.get("related_to")]
+    if missing_related:
+        raise SystemExit(f"Non-tree persons missing related_to host: {missing_related}")
 
     if timeline["span"]["start"] != 1405 or timeline["span"]["end"] != 2013:
         raise SystemExit("Timeline span must be 1405–2013")

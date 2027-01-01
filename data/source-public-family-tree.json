@@ -23044,6 +23044,686 @@
       "sources": [
         "https://www.findagrave.com/memorial/112348030/george-leonard-stone"
       ]
+    },
+    {
+      "name": "Josef Van Den Berghe",
+      "relationship": "Husband of Emilia Maria Donckers, Honore's sister",
+      "related_to": "@I1751603772@",
+      "birth": "13 Mar 1893 Kallo",
+      "death": "6 Nov 1977 Palos Heights, Cook County",
+      "living_status": "deceased",
+      "notes": "Memorial names him Joseph Petrus Nicodemus Van Den Berge; spouse Emilie Marie Donckers; children Edmund, Rosalie, Nellie and Emil.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/185009701/joseph-petrus_nicodemus-van_den_berge"
+      ],
+      "conflicts": [
+        {
+          "field": "death place",
+          "values": {
+            "independent": "Palos Heights, Cook County",
+            "FamilySearch": "Chicago"
+          },
+          "assessment": "Independent record used.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/185009701/joseph-petrus_nicodemus-van_den_berge"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Theofiel Suy",
+      "relationship": "Husband of Sylvia Emilia Donckers, Honore's half-sister",
+      "related_to": "@I1751603772@",
+      "birth": "22 May 1903 Beveren",
+      "death": "1992 Sint-Gillis",
+      "living_status": "deceased",
+      "notes": "Two prayer-card indexes agree on his birth and death. Sylvia Donckers's prayer card names her husband by the surname Suy.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/fde:4fda52c6-2a08-70bc-09db-2329b77e7b48/en",
+        "https://www.openarchieven.nl/cfg:64428c83-3181-e4a5-3734-471ce45752cb/en"
+      ],
+      "conflicts": [
+        {
+          "field": "death place",
+          "values": {
+            "independent": "Sint-Gillis",
+            "FamilySearch": "Kemzeke"
+          },
+          "assessment": "Independent record used.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.openarchieven.nl/fde:4fda52c6-2a08-70bc-09db-2329b77e7b48/en",
+            "https://www.openarchieven.nl/cfg:64428c83-3181-e4a5-3734-471ce45752cb/en"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frans Lodewijk Schelfhout",
+      "relationship": "Husband of Martha Augusta Donckers, Honore's half-sister",
+      "related_to": "@I1751603772@",
+      "birth": "9 Apr 1898 Beveren",
+      "death": "29 Jun 1981 Beveren",
+      "living_status": "deceased",
+      "notes": "Prayer card names his partner Martha Donckers.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.openarchieven.nl/haa:3b3279ae-01eb-956b-e364-c8bbd5310444/en"
+      ]
+    },
+    {
+      "name": "Edmund Gustave VanDenBerge",
+      "relationship": "Son of Emilia Maria Donckers and Josef Van Den Berghe",
+      "related_to": "@I1751603772@",
+      "birth": "29 Jun 1914 Superior",
+      "death": "1 Jul 1983 Kenosha County",
+      "burial": "Holy Name Cemetery, Wilmot",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/103335865/edmund-gustav-van_den_berge"
+      ]
+    },
+    {
+      "name": "Rosalie (Van Den Berge) Torphy",
+      "relationship": "Daughter of Emilia Maria Donckers and Josef Van Den Berghe",
+      "related_to": "@I1751603772@",
+      "birth": "29 Sep 1915 Superior",
+      "death": "15 Apr 2019 Chicago",
+      "living_status": "deceased",
+      "notes": "Memorial and quoted Chicago Tribune obituary, 16 Apr 2019.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.findagrave.com/memorial/214733886/rosalie-clementine-torphy"
+      ],
+      "conflicts": [
+        {
+          "field": "death date",
+          "values": {
+            "independent": "15 Apr 2019",
+            "FamilySearch": "1 May 2019"
+          },
+          "assessment": "Resolved in favor of the independent record.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.findagrave.com/memorial/214733886/rosalie-clementine-torphy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nellie Cornelia (VanDenBerge) Tomich",
+      "relationship": "Daughter of Emilia Maria Donckers and Josef Van Den Berghe",
+      "related_to": "@I1751603772@",
+      "birth": "17 May 1918 Superior",
+      "death": "27 Oct 2013 Chicago",
+      "burial": "Saint Mary Catholic Cemetery, Evergreen Park",
+      "living_status": "deceased",
+      "notes": "Memorial quotes Chicago Tribune obituary, 29 Oct 2013.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.findagrave.com/memorial/214734509/nellie-cornelia-tomich"
+      ]
+    },
+    {
+      "name": "Emil Joseph VanDenBerge",
+      "relationship": "Son of Emilia Maria Donckers and Josef Van Den Berghe",
+      "related_to": "@I1751603772@",
+      "birth": "4 Apr 1921 Superior",
+      "death": "25 Aug 1944 near Shingbwiyang, Burma",
+      "burial": "Saint Mary Catholic Cemetery, Evergreen Park",
+      "living_status": "deceased",
+      "notes": "Killed in action. Chicago Tribune, 20 Sep 1944, names him as son of Joseph and the late Emilie.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.findagrave.com/memorial/124301947/emil-joseph-van_den_berge",
+        "https://www.uswarmemorials.org/html/people_details.php?PeopleID=23259"
+      ]
+    },
+    {
+      "name": "Andrew Mark Tomich",
+      "relationship": "Husband of Nellie Cornelia VanDenBerge (Emilia Maria Donckers's family)",
+      "related_to": "@I1751603772@",
+      "birth": "8 Nov 1917 Chicago",
+      "death": "29 Oct 1996 Chicago",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/214734828/andrew-mark-tomich"
+      ]
+    },
+    {
+      "name": "Theresa Marie (Tomich) Carmody",
+      "relationship": "Daughter of Nellie Cornelia VanDenBerge and Andrew Mark Tomich (Emilia Maria Donckers's family)",
+      "related_to": "@I1751603772@",
+      "birth": "25 Aug 1956",
+      "death": "3 Apr 2023",
+      "living_status": "deceased",
+      "notes": "Nellie's obituary names her daughter Theresa M. Carmody.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/251747136/theresa-marie-carmody",
+        "https://www.findagrave.com/memorial/214734509/nellie-cornelia-tomich"
+      ],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "independent": "25 Aug 1956 (Find a Grave)",
+            "FamilySearch": "25 Oct 1956"
+          },
+          "assessment": "Unresolved; the independently sourced Find a Grave date is recorded.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/251747136/theresa-marie-carmody",
+            "https://www.findagrave.com/memorial/214734509/nellie-cornelia-tomich"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Felicitas van Den Berge",
+      "relationship": "Sibling of Josef Van Den Berghe, husband of Emilia Maria Donckers",
+      "related_to": "@I1751603772@",
+      "birth": "26 May 1898 Kallo",
+      "death": "19 May 1957 Kallo",
+      "living_status": "deceased",
+      "notes": "Prayer-card index does not name parents; matched by uncommon given name, birth year and Kallo.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.openarchieven.nl/rht:F624BA7F-8DDB-6560-E044-001A4B08D326/en"
+      ]
+    },
+    {
+      "name": "Anna Suy",
+      "relationship": "Daughter of Sylvia Emilia Donckers and Theofiel Suy",
+      "related_to": "@I1751603772@",
+      "birth": "26 Oct 1929",
+      "death": "30 Mar 2022",
+      "living_status": "deceased",
+      "notes": "Obituary index place: Roeselare. Exact birth and death dates match; the index does not name her parents.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.openarchieven.nl/fvm:af8b83ff-0916-8ce8-314a-f0499701e458/en"
+      ]
+    },
+    {
+      "name": "Patrick Schelfhout",
+      "relationship": "Schelfhout relative of Martha Augusta Donckers (Honore Donckers's half-sister); recorded on FamilySearch as her grandson",
+      "related_to": "@I1751603772@",
+      "birth": "1963",
+      "death": "27 Jul 1983",
+      "living_status": "deceased",
+      "notes": "Beveren Sint-Martinus prayer-card index; partially garbled, but birth year, death date and place match. The family connection is recorded on FamilySearch and is not independently confirmed.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.openarchieven.nl/cfg:f15fe935-193a-7acd-5cbb-37b40dd2f722/en"
+      ]
+    },
+    {
+      "name": "Lea Zulma Edward Hollanders",
+      "relationship": "Spouse in the Schelfhout family of Martha Augusta Donckers (Honore Donckers's half-sister); recorded on FamilySearch as married to her son",
+      "related_to": "@I1751603772@",
+      "birth": "1935 Vrasene",
+      "death": "1999 Beveren",
+      "living_status": "deceased",
+      "notes": "Prayer-card index does not name a spouse. Matched by name, years and Waasland places; the family connection is recorded on FamilySearch and is not independently confirmed.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.openarchieven.nl/fde:bf9b6558-38dd-c984-fb99-c824bc646701/en"
+      ]
+    },
+    {
+      "name": "Ronald George Vuca",
+      "relationship": "Son of Valerie Mary (Donckers) Vuca and George Vuca; nephew of August Emiel \"Gus\" Donckers",
+      "related_to": "@I75648294@",
+      "birth": "24 Jul 1951 Chicago",
+      "death": "24 Feb 2021 Arlington Heights",
+      "living_status": "deceased",
+      "notes": "Cremated. Memorial lists parents George Vuca and Valerie Mary Donckers Vuca.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.findagrave.com/memorial/224420673/ronald-george-vuca"
+      ]
+    },
+    {
+      "name": "Obren Trifko Vuca",
+      "relationship": "Father of George Vuca, husband of Valerie Mary (Donckers) Vuca",
+      "related_to": "@I75648294@",
+      "birth": "12 Mar 1888 Gacko",
+      "death": "8 Sep 1975 Chicago",
+      "burial": "Montrose Cemetery, 11 Sep 1975",
+      "living_status": "deceased",
+      "notes": "Spouse Frances Pearl Kleiby; children George and Michael.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/136229454/obren-trifko-vuca"
+      ]
+    },
+    {
+      "name": "Frances Pearl (Kleiby) Vuca",
+      "relationship": "Mother of George Vuca, husband of Valerie Mary (Donckers) Vuca",
+      "related_to": "@I75648294@",
+      "birth": "26 Oct 1899 Chicago",
+      "death": "6 Oct 1976 Chicago",
+      "burial": "Montrose Cemetery",
+      "living_status": "deceased",
+      "notes": "Parents August and Rosalie Kleiby; spouses Obren Vuca and Joseph Evankovich.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/136229703/frances-pearl-evankovich"
+      ]
+    },
+    {
+      "name": "Michael Arthur Vuca",
+      "relationship": "Brother of George Vuca, husband of Valerie Mary (Donckers) Vuca",
+      "related_to": "@I75648294@",
+      "birth": "10 Nov 1920 Chicago",
+      "death": "20 Aug 1922",
+      "burial": "Montrose Cemetery",
+      "living_status": "deceased",
+      "notes": "Birth certificate used the name Arthur; death certificate and gravestone used Michael.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/136806952/michael-vuca"
+      ]
+    },
+    {
+      "name": "August Kleiby",
+      "relationship": "Father of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "Jun 1863",
+      "death": "10 Oct 1941 Chicago",
+      "burial": "Saint Adalbert Catholic Cemetery, Niles",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/134961159/august-kleiby"
+      ],
+      "marriage": "17 Jun 1884, to Rosalie Miotke"
+    },
+    {
+      "name": "Rosalia (Miotke) Kleiby",
+      "relationship": "Mother of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "4 Jun 1859",
+      "death": "19 Jul 1944 Chicago",
+      "burial": "Saint Adalbert Catholic Cemetery, Niles",
+      "living_status": "deceased",
+      "notes": "Memorial name: Rosalie Miotke Kleiby.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/134961369/rosalie-kleiby"
+      ]
+    },
+    {
+      "name": "Joseph Evankovich",
+      "relationship": "Later spouse of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "28 Mar 1888",
+      "death": "12 Aug 1970 Chicago",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/136230184/joseph-evankovich"
+      ],
+      "marriage": "1953, to Frances Pearl Kleiby",
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "independent": "28 Mar 1888 (Find a Grave)",
+            "FamilySearch": "29 Mar 1888"
+          },
+          "assessment": "Unresolved one-day difference; the independently sourced Find a Grave date is recorded.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/136230184/joseph-evankovich"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Anna Celia Kleiby",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "27 May 1886",
+      "death": "27 Jan 1969",
+      "burial": "Lawrence, Van Buren County, Michigan",
+      "living_status": "deceased",
+      "notes": "Listed as a child on August Kleiby's memorial.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/119380103/anna-celia-schalk",
+        "https://www.findagrave.com/memorial/134961159/august-kleiby"
+      ]
+    },
+    {
+      "name": "Eduard Theodore John Kleiby",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "6 Apr 1888",
+      "death": "27 Apr 1889",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/136077340/edward-theodore_john-kleiby"
+      ]
+    },
+    {
+      "name": "Benedict Kleiby",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "7 Feb 1891",
+      "death": "13 Jul 1932",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/136214883/benedict-kleiby"
+      ]
+    },
+    {
+      "name": "George J Kleiby",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "29 Dec 1892",
+      "death": "28 Feb 1933",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/134961594/george-j-kleiby"
+      ]
+    },
+    {
+      "name": "Magadelena (Kleiby) Miklos",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "24 Mar 1895 Chicago",
+      "death": "15 Jun 1964 Plover, Wisconsin",
+      "living_status": "deceased",
+      "notes": "Memorial name Magdalena Kleiby Miklos; parents August and Rosalie.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/213099658/magdalena-miklos"
+      ]
+    },
+    {
+      "name": "Lorraine Rose Kleiby",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "12 Apr 1897 Chicago",
+      "death": "12 Sep 1983 Chicago",
+      "living_status": "deceased",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/211307688/lorraine-rose-latham"
+      ]
+    },
+    {
+      "name": "Kataren Kleiby",
+      "relationship": "Sibling of Frances Pearl Kleiby (mother of George Vuca, husband of Valerie Mary (Donckers) Vuca)",
+      "related_to": "@I75648294@",
+      "birth": "1904",
+      "death": "10 Sep 1911",
+      "living_status": "deceased",
+      "notes": "August Kleiby's memorial biography describes Catherine (aka Kateren) as an adopted daughter.",
+      "confidence": "[Likely]",
+      "sources": [
+        "https://www.findagrave.com/memorial/134961479/catherine-kleiby",
+        "https://www.findagrave.com/memorial/134961159/august-kleiby"
+      ],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "memorial_heading": "6 Jun 1904",
+            "august_kleiby_biography": "7 Jul 1904"
+          },
+          "assessment": "Unresolved; only the birth year 1904, on which the records agree, is recorded.",
+          "confidence": "[Likely]",
+          "sources": [
+            "https://www.findagrave.com/memorial/134961479/catherine-kleiby",
+            "https://www.findagrave.com/memorial/134961159/august-kleiby"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eugenius van Megroot",
+      "relationship": "Father of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "death": "31 Jan 1907 Koewacht",
+      "living_status": "deceased",
+      "notes": "Died aged 71; born Wachtebeke. Wife Natalia Kamoen. Death record KOE-O-1907 nr 7; also named as father on the 15 Mar 1867 birth of Maria Louisa van Megroot.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:133F3171-4D3D-4C32-9624-06ED4CBE2FBA/en",
+        "https://www.openarchieven.nl/zar:A894A506-A4F0-44A5-89E4-5FDBBAE78D8D/en"
+      ]
+    },
+    {
+      "name": "Natalia Kamoen",
+      "relationship": "Mother of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "29 Nov 1837 Koewacht",
+      "death": "16 Apr 1932 Koewacht",
+      "living_status": "deceased",
+      "notes": "Died aged 94, widow of Eugenius. Death record KOE-O-1932 nr 13.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:7B827812-E3DD-45C4-9327-C61520CACDCB/en",
+        "https://www.openarchieven.nl/zar:9DA73AF2-41BA-4AD2-B236-1441B87B486E/en"
+      ]
+    },
+    {
+      "name": "Petrus Joannes van Megroot",
+      "relationship": "Sibling of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "8 Jun 1868 Koewacht",
+      "death": "9 Apr 1960 Tilburg",
+      "living_status": "deceased",
+      "notes": "Birth record KOE-G-1868 nr 39 and Tilburg death record name parents Eugenius and Natalia Kamoen.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:A9E0A2EE-1FA7-4157-911C-27EF17130C0B/en",
+        "https://www.openarchieven.nl/bhi:591bb35c-0b51-1f68-10d5-537dbcff65bf/en"
+      ]
+    },
+    {
+      "name": "Angelina Maria van Megroot",
+      "relationship": "Sibling of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "20 Mar 1870 Koewacht",
+      "death": "2 Apr 1878 Koewacht",
+      "living_status": "deceased",
+      "notes": "Birth and death records name father Eugenius.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:AA4F56CD-9EB9-49D1-BBE4-82B425DE5951/en",
+        "https://www.openarchieven.nl/zar:8038E339-7B09-4533-B2BD-DA2492003252/en"
+      ]
+    },
+    {
+      "name": "Cijrillus van Megroot",
+      "relationship": "Sibling of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "27 Mar 1871 Koewacht",
+      "death": "30 Mar 1871 Koewacht",
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:5F57D5E6-7B6A-4C55-878C-7A0565F44F0F/en",
+        "https://www.openarchieven.nl/zar:C7F49104-BDF2-4B2A-B2DF-9BC0F1F60B36/en"
+      ]
+    },
+    {
+      "name": "Maria Leonie van Megroot",
+      "relationship": "Sibling of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "28 Sep 1872 Koewacht",
+      "death": "22 Dec 1882 Koewacht",
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:2CAACDDE-7743-4810-A6D0-8613BAA3F338/en",
+        "https://www.openarchieven.nl/zar:BCBE0D0D-002A-4D65-B6EC-A3B029554708/en"
+      ]
+    },
+    {
+      "name": "Alphonsius van Megroot",
+      "relationship": "Sibling of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "30 Apr 1874 Koewacht",
+      "death": "6 Oct 1943 Koewacht",
+      "living_status": "deceased",
+      "notes": "Died aged 69, widower of Josephina Maria Lippens. Death record KOE-O-1943 nr 17 names parents Eugenius and Natalia.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:241CE135-D26E-4666-9FAF-BE052163049A/en",
+        "https://www.openarchieven.nl/zar:6ACE2324-BF16-4E26-B2D8-A712F9BEAB64/en"
+      ]
+    },
+    {
+      "name": "Bertina Maria van Megroot",
+      "relationship": "Sibling of Maria Ludovica van Megroot, Gustavus Donckers's second wife",
+      "related_to": "@I352539557489@",
+      "birth": "10 Nov 1876 Koewacht",
+      "death": "4 May 1965 Zuiddorpe",
+      "living_status": "deceased",
+      "notes": "Died aged 88. Death record ZDD-O-1965 nr 2 names parents Eugenius and Natalia Kamoen.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:81890E2E-622B-4311-AF28-9BDAE79A6E25/en",
+        "https://www.openarchieven.nl/zar:0B888234-CE87-4753-827D-B6F82B68B9BF/en"
+      ]
+    },
+    {
+      "name": "Josephina Maria Lippens",
+      "relationship": "Wife of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "death": "1 Dec 1931 Koewacht",
+      "living_status": "deceased",
+      "notes": "Died aged 56. Death record KOE-O-1931 nr 23; marriage record KOE-H-1901 nr 16.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:90E8CB16-50C5-4F44-8D58-F7C25635DBB4/en",
+        "https://www.openarchieven.nl/zar:643C05B1-DD06-45A0-A637-C0B87F93EF58/en"
+      ],
+      "marriage": "13 Nov 1901 Koewacht, to Alphonsius van Megroot"
+    },
+    {
+      "name": "Josephus Clement van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "16 Dec 1901 Zuiddorpe",
+      "death": "10 Dec 1959 Koewacht",
+      "living_status": "deceased",
+      "notes": "Birth and death records name parents Alphonsius and Josephina Maria Lippens.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:497C9A75-9FE6-4EB1-AB07-4B3EAE1D3AB6/en",
+        "https://www.openarchieven.nl/zar:ED2E9440-82CD-494D-91C4-002EB6951E90/en"
+      ]
+    },
+    {
+      "name": "Bertha Ludovica van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "16 Mar 1906 Koewacht",
+      "death": "24 Mar 1906 Koewacht",
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:C034DE92-1708-4E2B-B70E-3D793B2A61A9/en",
+        "https://www.openarchieven.nl/zar:2A926741-A1FF-4D86-B5E1-1D9CF94F8E8C/en"
+      ]
+    },
+    {
+      "name": "Emma Albertina Maria van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "26 Feb 1907 Koewacht",
+      "death": "7 Jan 1976 Westdorpe",
+      "living_status": "deceased",
+      "notes": "Birth record names parents Alphonsius and Josephina Maria Lippens. A prayer card confirms the birth date and the death date. Spouse: Petrus van Paemel.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:4E553E2B-AFD7-41FE-BA70-3EB52F6C07D8/en",
+        "https://www.openarchieven.nl/zar:7BCE3996-D005-49DE-9B11-3FC4C997765B/en",
+        "https://www.openarchieven.nl/gcz:8EAD0E2A-9C3B-4284-9C4B-04CE7F7A4C8F/en"
+      ],
+      "conflicts": [
+        {
+          "field": "birth date",
+          "values": {
+            "independent": "26 Feb 1907",
+            "FamilySearch": "21 Feb 1907"
+          },
+          "assessment": "Resolved in favor of the Koewacht birth record.",
+          "confidence": "[Confirmed]",
+          "sources": [
+            "https://www.openarchieven.nl/zar:4E553E2B-AFD7-41FE-BA70-3EB52F6C07D8/en",
+            "https://www.openarchieven.nl/zar:7BCE3996-D005-49DE-9B11-3FC4C997765B/en",
+            "https://www.openarchieven.nl/gcz:8EAD0E2A-9C3B-4284-9C4B-04CE7F7A4C8F/en"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Petrus Eduardus van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "30 Aug 1908 Koewacht",
+      "death": "16 Sep 1908 Koewacht",
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:998A4912-7C35-42DD-BCC8-34D34BD4F64C/en",
+        "https://www.openarchieven.nl/zar:57170116-9A04-4F10-990E-104FCB699BB3/en"
+      ]
+    },
+    {
+      "name": "Magdalena Maria van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "13 Dec 1910 Koewacht",
+      "death": "24 Dec 1910 Koewacht",
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:D8210CFF-4D02-41F7-9892-7723832AFE67/en",
+        "https://www.openarchieven.nl/zar:2D71CCC9-FED3-41CF-8A69-4FF7CC5C38B3/en"
+      ]
+    },
+    {
+      "name": "Renatus Joseph van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "25 Mar 1913 Koewacht",
+      "death": "5 Apr 1913 Koewacht",
+      "living_status": "deceased",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:F929E050-2E44-4E88-8BEC-CBED41E868B3/en",
+        "https://www.openarchieven.nl/zar:709E14A1-943C-4982-BEFF-D85A00402891/en"
+      ]
+    },
+    {
+      "name": "Andre van Megroot",
+      "relationship": "Child of Alphonsius van Megroot (brother of Maria Ludovica van Megroot, Gustavus Donckers's second wife)",
+      "related_to": "@I352539557489@",
+      "birth": "30 Jan 1916 Koewacht",
+      "death": "26 Feb 1916",
+      "living_status": "deceased",
+      "notes": "Birth registered 31 Jan 1916; parents Alphonsius and Josephina Maria Lippens.",
+      "confidence": "[Confirmed]",
+      "sources": [
+        "https://www.openarchieven.nl/zar:244576EC-DD46-4B01-99D1-03A75B965D73/en",
+        "https://www.openarchieven.nl/zar:EFF1FA34-60B1-4791-8947-A33EB0FA1E0A/en"
+      ]
     }
   ],
   "pruned_branches": [

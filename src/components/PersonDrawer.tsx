@@ -2,6 +2,7 @@ import type { Archive, FactItem, Person } from "../types";
 import { childrenOf, parentsOf, spousesOf } from "../lib/graph";
 import { isExternal, lifespanText, placeLine, storyText } from "../lib/format";
 import { preferredMedia } from "../lib/media";
+import { relativeLifespan, relativesForPerson } from "../lib/relatives";
 import { MediaImage } from "./MediaImage";
 
 interface Props {
@@ -50,6 +51,7 @@ export function PersonDrawer({ archive, person, onClose, onJump, onOpenMedia, on
   const spouses = spousesOf(archive, person.id);
   const children = childrenOf(archive, person.id);
   const siblings = person.siblings ?? [];
+  const relatives = relativesForPerson(archive, person);
   const media = archive.mediaByPerson.get(person.id) ?? [];
   const header = preferredMedia(media);
   const events = archive.pathById.get(person.id)?.events ?? [];
@@ -165,6 +167,36 @@ export function PersonDrawer({ archive, person, onClose, onJump, onOpenMedia, on
                     </div>
                     <div className="muted">{sibling.born} – {sibling.died}</div>
                     {sibling.note ? <p>{sibling.note}</p> : null}
+                  </article>
+                ))}
+              </div>
+            </section>
+          ) : null}
+
+          {relatives.length ? (
+            <section>
+              <h3>Extended family</h3>
+              <div className="sibling-list">
+                {relatives.map((relative) => (
+                  <article className="sibling-card" key={`${relative.name}-${relative.death}`}>
+                    <div className="sibling-head">
+                      <strong>{relative.name}</strong>
+                      <span className={`badge ${relative.confidence.includes("Confirmed") ? "confirmed" : "likely"}`}>{relative.confidence}</span>
+                    </div>
+                    <div className="muted">{relative.relationship}</div>
+                    <div className="muted">{relativeLifespan(relative)}</div>
+                    {relative.marriage ? <div className="muted">Married {relative.marriage}</div> : null}
+                    {relative.burial ? <div className="muted">Buried {relative.burial}</div> : null}
+                    {relative.notes ? <p>{relative.notes}</p> : null}
+                    {relative.sources.length ? (
+                      <div className="relative-sources">
+                        {relative.sources.map((url) => (
+                          <div className="cite" key={url}>
+                            {isExternal(url) ? <a href={url} target="_blank" rel="noreferrer">{url}</a> : <span>{url}</span>}
+                          </div>
+                        ))}
+                      </div>
+                    ) : null}
                   </article>
                 ))}
               </div>

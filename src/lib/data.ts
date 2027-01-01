@@ -44,6 +44,12 @@ export async function loadArchive(): Promise<Archive> {
   if (livingSiblings.length) {
     throw new Error("Archive contains non-public living sibling records.");
   }
+  const livingRelatives = pruned.non_tree_spouses.filter(
+    (relative) => relative.living_status !== "deceased" || !relative.death,
+  );
+  if (livingRelatives.length) {
+    throw new Error("Archive contains non-public living or undated extended-relative records.");
+  }
 
   const byId = new Map<string, Person>(people.people.map((person) => [person.id, person]));
   const pathById = new Map<string, PersonPath>(migrations.people.map((row) => [row.person_id, row]));

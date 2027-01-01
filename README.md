@@ -12,7 +12,7 @@ Living people remain excluded. Generation 0/1 uses visual anchors, **Donckers Li
 - **Atlas:** full-bleed migration map with great-circle arcs, era scrubber, branch and surname filters, and place drawers
 - **Pedigree** and **radial fan chart** with portrait thumbnails, sibling chips, lineage highlighting, and ancestor fly-to
 - **Gallery** of verified photographs, portraits, monuments, family arms, and ancestral town arms, including group identifications
-- **Dossier drawer**, `⌘K` search across ancestors, surnames, and places, and a generational lifespan timeline
+- **Dossier drawer**, `⌘K` search across ancestors, extended relatives, surnames, and places, and a generational lifespan timeline
 
 ## Run locally
 
@@ -37,7 +37,7 @@ GITHUB_PAGES=1 npm run preview
 | `data/people.json` | Verified deceased ancestors plus visual anchors |
 | `data/lineages.json` | Parent-child and spouse edges, heritage lineages |
 | `data/timeline.json` | Lifespans, milestones, historical events |
-| `data/pruned-branches.json` | Pruned branches and historical non-tree spouses |
+| `data/pruned-branches.json` | Pruned branches, historical non-tree spouses, and corroborated extended relatives |
 | `data/locations.json` | Gazetteer of documented places with lat/lng |
 | `data/migrations.json` | Per-person life-event waypoints and named routes |
 | `data/source-public-family-tree.json` | Phase 12 v10.0 source archive |
@@ -62,7 +62,7 @@ python3 scripts/verify_data.py
 
 ## Privacy
 
-The public archive contains only deceased verified ancestors and **0 living people**. Generation 2–5 profiles also list verified deceased siblings. Do not add living relatives.
+The public archive contains only deceased verified ancestors and **0 living people**. Generation 2–5 profiles also list verified deceased siblings. Extended-family dossiers list corroborated deceased relatives who sit outside the pedigree. Do not add living relatives.
 
 ## GitHub Pages
 

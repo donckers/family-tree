@@ -485,6 +485,24 @@ def normalize_pruned_branch(item: dict) -> dict:
     }
 
 
+# Historical non-tree spouses that predate related_to still belong on a host dossier.
+HISTORICAL_NON_TREE_HOSTS = {
+    "Maria Ludovica (Maria Louisa) van Megroot": "@I352539557489@",
+    "Lydia M. (Scheidel, Maas) Brown": "@I75648802@",
+    "Caroline (Karolina) Hepperle": "@I352539683185@",
+    "Mary Elizabeth (Haywood) Stone": "@I352539681789@",
+}
+
+
+def normalize_non_tree_person(item: dict) -> dict:
+    rec = dict(item)
+    if not rec.get("related_to"):
+        rec["related_to"] = HISTORICAL_NON_TREE_HOSTS.get(rec.get("name") or "")
+    if not rec.get("living_status") and rec.get("death"):
+        rec["living_status"] = "deceased"
+    return rec
+
+
 def _needle_hit(hay: str, needle: str) -> bool:
     if len(needle) <= 4:
         return re.search(rf"(^|[^a-z]){re.escape(needle)}([^a-z]|$)", hay) is not None
@@ -1201,7 +1219,7 @@ def main() -> None:
         "schema_version": "1.0",
         "privacy_note": source["privacy_note"],
         "pruned_branches": [normalize_pruned_branch(item) for item in source["pruned_branches"]],
-        "non_tree_spouses": source["non_tree_persons"],
+        "non_tree_spouses": [normalize_non_tree_person(item) for item in source["non_tree_persons"]],
         "confidence_legend": source["confidence_legend"],
     }
 

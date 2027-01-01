@@ -1,6 +1,7 @@
-import type { Filters, Person } from "../types";
+import type { Filters, NonTreePerson, Person } from "../types";
+import { relativeHaystack } from "./relatives";
 
-function haystack(person: Person): string {
+function haystack(person: Person, extra: string[] = []): string {
   return [
     person.name,
     person.birth_place,
@@ -17,6 +18,7 @@ function haystack(person: Person): string {
     ...person.historical_links.map((item) => item.detail || ""),
     ...(person.siblings ?? []).flatMap((sibling) => [sibling.name, sibling.relation || "", sibling.note || ""]),
     ...(person.notes || []),
+    ...extra,
   ]
     .filter(Boolean)
     .join(" ")
@@ -40,14 +42,30 @@ export function searchArchive(
   people: Person[],
   places: { id: string; label: string; country: string; region: string }[],
   query: string,
-): { people: Person[]; places: { id: string; label: string; country: string; region: string }[] } {
+  relatives: NonTreePerson[] = [],
+): {
+  people: Person[];
+  places: { id: string; label: string; country: string; region: string }[];
+  relatives: NonTreePerson[];
+  peopleScores: Map<string, number>;
+  relativeScores: Map<string, number>;
+} {
   const q = query.trim().toLowerCase();
-  const rankedPeople = people
+  const relativesByHost = new Map<string, string[]>();
+  for (const relative of relatives) {
+    if (!relative.related_to) continue;
+    const bucket = relativesByHost.get(relative.related_to) ?? [];
+    bucket.push(relative.name, relative.relationship);
+    relativesByHost.set(relative.related_to, bucket);
+  }
+  const rankedPeopleRows = people
     .filter((person) => !person.is_anchor)
-    .map((person) => ({ person, score: fuzzyScore(q, haystack(person)) }))
+    .map((person) => ({
+      person,
+      score: fuzzyScore(q, haystack(person, person.gedcom_id ? relativesByHost.get(person.gedcom_id) ?? [] : [])),
+    }))
     .filter((row) => (q ? row.score > 0 : true))
-    .sort((a, b) => b.score - a.score || a.person.name.localeCompare(b.person.name))
-    .map((row) => row.person);
+    .sort((a, b) => b.score - a.score || a.person.name.localeCompare(b.person.name));
   const rankedPlaces = places
     .map((place) => ({
       place,
@@ -56,7 +74,17 @@ export function searchArchive(
     .filter((row) => (q ? row.score > 0 : true))
     .sort((a, b) => b.score - a.score || a.place.label.localeCompare(b.place.label))
     .map((row) => row.place);
-  return { people: rankedPeople, places: rankedPlaces };
+  const rankedRelativeRows = relatives
+    .map((relative) => ({ relative, score: fuzzyScore(q, relativeHaystack(relative)) }))
+    .filter((row) => (q ? row.score > 0 : false))
+    .sort((a, b) => b.score - a.score || a.relative.name.localeCompare(b.relative.name));
+  return {
+    people: rankedPeopleRows.map((row) => row.person),
+    places: rankedPlaces,
+    relatives: rankedRelativeRows.map((row) => row.relative),
+    peopleScores: new Map(rankedPeopleRows.map((row) => [row.person.id, row.score])),
+    relativeScores: new Map(rankedRelativeRows.map((row) => [`${row.relative.name}-${row.relative.death}`, row.score])),
+  };
 }
 
 export function searchPeople(people: Person[], query: string, filters: Filters): Person[] {

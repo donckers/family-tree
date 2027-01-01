@@ -249,6 +249,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.03e
 .rel-btn, .sibling-card {
   text-align: left; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 12px;
 }
+.sibling-head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.sibling-card p { margin: 8px 0 0; }
+.relative-sources { margin-top: 6px; }
 .cite { padding: 8px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 .fact-list { display: grid; gap: 8px; }
 .fact-card { border: 1px solid var(--line); background: var(--surface); border-radius: 12px; padding: 10px 12px; }
